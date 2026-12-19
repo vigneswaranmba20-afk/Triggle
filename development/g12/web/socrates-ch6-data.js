@@ -38458,9 +38458,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Put the road at «y=0», with «x=0» at the centre. The vertex is «(0,10)» and the arch reaches the road at «x=\\pm15».",
-    "checkEn": "The width at ground level is 30 m, so the points on the ground are each 15 m from the central axis. The equation uses «x^2» because points at equal distances on opposite sides have equal heights.",
+    "checkEn": "The drop from the centre varies as the square of the distance. At «6» m its fraction of the full drop is «(\\dfrac{6}{15})^2=\\dfrac{4}{25}». This gives «10(\\dfrac{4}{25})=1.6» m, leaving «10-1.6=8.4» m.",
     "planTa": "சாலையை «y=0» என்றும் மையத்தில் «x=0» என்றும் கொள்க. முனை «(0,10)». வளைவு «x=\\pm15»-இல் சாலையைச் சந்திக்கிறது.",
-    "checkTa": "தரைமட்ட அகலம் 30 மீ. ஆகவே தரையைத் தொடும் இரு புள்ளிகளும் மைய அச்சிலிருந்து 15 மீ தூரத்தில் உள்ளன. எதிர்ப்புறங்களில் சம தொலைவிலுள்ள புள்ளிகளின் உயரங்கள் சமம் என்பதால் சமன்பாட்டில் «x^2» வருகிறது.",
+    "checkTa": "மையத்திலிருந்து உயரக் குறைவு தொலைவின் வர்க்கத்திற்கு நேர்விகிதத்தில் உள்ளது. «6» மீ தொலைவில் மொத்தக் குறைவில் «(\\dfrac{6}{15})^2=\\dfrac{4}{25}» பங்கு குறையும். குறைவு «10(\\dfrac{4}{25})=1.6» மீ என்பதால் எஞ்சிய உயரம் «10-1.6=8.4» மீ.",
     "steps": [
       {
         "m": 1,
@@ -38508,9 +38508,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q10": {
     "diagram": null,
     "planEn": "Place «A=(-5,0)» and «B=(5,0)». For location «P», the difference «PB-PA» is 6. The focus distance from the centre is 5 and the half-difference is 3.",
-    "checkEn": "A fixed nonzero difference in distances to two foci defines a hyperbola. The equation of both branches comes from the absolute difference. Here «PB>PA», so the location is on the branch closer to «A», with «x\\leq-3» in the chosen coordinates.",
+    "checkEn": "At «(-3,0)», «PB-PA=8-2=6» km. At «(3,0)» the difference is «2-8=-6» km. Both points satisfy the squared equation, but only the left vertex has the required sign.",
     "planTa": "«A=(-5,0)», «B=(5,0)» என அமைக்கவும். «P» என்ற இடத்திற்கு «PB-PA» என்பது 6. மையத்திலிருந்து குவியத் தொலைவு 5, தொலைவுகளின் வித்தியாசத்தின் பாதி 3.",
-    "checkTa": "இரு குவியங்களுக்கான தொலைவுகளின் வித்தியாசம் ஒரு மாறாத, பூச்சியமற்ற மதிப்பாக இருந்தால் அதிபரவளையம் கிடைக்கும். வித்தியாசத்தின் தனிமதிப்பைப் பயன்படுத்தினால் இரு கிளைகளும் கிடைக்கும். இங்கு «PB>PA» என்பதால் «A»-க்கு அருகிலுள்ள «x\\leq-3» கிளை மட்டுமே பொருந்தும்.",
+    "checkTa": "«(-3,0)» இல் «PB-PA=8-2=6» கி.மீ. «(3,0)» இல் வித்தியாசம் «2-8=-6» கி.மீ. இரு புள்ளிகளும் வர்க்கப்படுத்திய சமன்பாட்டை நிறைவு செய்தாலும் இடப்புற முனையில் மட்டுமே தேவையான குறி கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -38563,9 +38563,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q2": {
     "diagram": null,
     "planEn": "Let «a» be the half-width and use the nominal height of 5 m as the vertical semiaxis. The road edges lie at «x=\\pm8».",
-    "checkEn": "The opening gets higher at «x=8» as «a» increases. A wider opening clears the truck, but a width below «80/3» m is too narrow at the stated height. The printed 26.6 m is a low approximation. To the nearest centimetre, use 26.67 m.",
+    "checkEn": "At the limiting width the two terms of the ellipse equation at either road edge are «(\\dfrac{8\\cdot3}{40})^2=\\dfrac{9}{25}» and «(\\dfrac{4}{5})^2=\\dfrac{16}{25}». Their sum is «1», so the truck height is attained exactly.",
     "planTa": "திறப்பின் அரை அகலத்தை «a» என்க. கொடுக்கப்பட்ட 5 மீ உயரத்தைச் செங்குத்து அரை அச்சாகக் கொள்க. சாலையின் விளிம்புகள் «x=\\pm8»-இல் உள்ளன.",
-    "checkTa": "«a» அதிகரிக்கும்போது «x=8»-இல் திறப்பின் உயரம் அதிகரிக்கும். அகலத்தை அதிகரித்தால் வாகனம் செல்ல முடியும். கொடுக்கப்பட்ட உயரத்திற்கு «80/3» மீட்டரைவிடக் குறைந்த அகலம் போதாது. நூலின் 26.6 மீ மதிப்பு குறைவான தோராயம். அருகிலுள்ள சென்டிமீட்டருக்குத் தோராயமாக 26.67 மீ எடுக்கவும்.",
+    "checkTa": "குறைந்தபட்ச அகலத்தில், சாலையின் இரு விளிம்புகளிலும் நீள்வட்டச் சமன்பாட்டின் உறுப்புகள் «(\\dfrac{8\\cdot3}{40})^2=\\dfrac{9}{25}», «(\\dfrac{4}{5})^2=\\dfrac{16}{25}». இவற்றின் கூடுதல் «1» என்பதால் வாகனத்தின் உயரம் சரியாகக் கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -38604,9 +38604,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Use the origin «(0,0)» and the vertex «(0.5,4)».",
-    "checkEn": "The vertex is the highest point. At the requested location the water has moved a quarter metre horizontally from the vertex, making its height drop by one metre.",
+    "checkEn": "The points at «x=\\dfrac{1}{4}» and «x=\\dfrac{3}{4}» lie equally far from the axis «x=\\dfrac{1}{2}». On the rising side «4-16(-\\dfrac{1}{4})^2=3», confirming the height on the falling side.",
     "planTa": "ஆதி «(0,0)», முனை «(0.5,4)» ஆகியவற்றைப் பயன்படுத்துக.",
-    "checkTa": "முனையே மிக உயரமான புள்ளி. கேட்கப்பட்ட இடம் முனையிலிருந்து கிடைமட்டமாகக் கால் மீட்டர் தள்ளி உள்ளது. அந்தத் தொலைவில் நீரின் உயரம் ஒரு மீட்டர் குறைகிறது.",
+    "checkTa": "«x=\\dfrac{1}{4}», «x=\\dfrac{3}{4}» ஆகிய இடங்கள் «x=\\dfrac{1}{2}» என்ற அச்சிலிருந்து சம தொலைவில் உள்ளன. ஏறும்போது உயரம் «4-16(-\\dfrac{1}{4})^2=3» என்பதால் இறங்கும்போதும் அதே உயரம் கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -38654,9 +38654,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q4-a": {
     "diagram": null,
     "planEn": "Put the vertex at the origin and take the positive «x»-axis towards the opening. The focus is «(1.2,0)».",
-    "checkEn": "In the standard horizontal parabola, «a» is the vertex-to-focus distance. The rim width fixes a later measurement and is not needed to find the curve equation.",
+    "checkEn": "On the vertical line through the focus «x=\\dfrac{6}{5}», the equation gives «y^2=\\dfrac{144}{25}». Both points are «\\dfrac{12}{5}» m from the focus and «\\dfrac{6}{5}+\\dfrac{6}{5}=\\dfrac{12}{5}» m from the directrix.",
     "planTa": "முனையை ஆதியாகக் கொள்க. திறப்பை நோக்கி நேர்ம «x»-அச்சை அமைக்கவும். குவியம் «(1.2,0)».",
-    "checkTa": "கிடைமட்டப் பரவளையத்தின் திட்ட வடிவில் «a» என்பது முனைக்கும் குவியத்திற்கும் இடையேயான தொலைவு. விளிம்பின் அகலம் ஆழத்தைக் கணக்கிட உதவும். வளைவரையின் சமன்பாட்டைக் காணக் குவியத் தொலைவு போதும்.",
+    "checkTa": "குவியம் வழியே செல்லும் «x=\\dfrac{6}{5}» என்ற செங்குத்துக் கோட்டில் «y^2=\\dfrac{144}{25}» கிடைக்கும். இரு புள்ளிகளும் குவியத்திலிருந்து «\\dfrac{12}{5}» மீ தொலைவிலும் இயக்குவரையிலிருந்து «\\dfrac{6}{5}+\\dfrac{6}{5}=\\dfrac{12}{5}» மீ தொலைவிலும் உள்ளன.",
     "steps": [
       {
         "m": 1,
@@ -38680,9 +38680,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q4-b": {
     "diagram": null,
     "planEn": "The rim is 5 m wide, so its vertical coordinates are «y=\\pm2.5». Substitute into the parabola from part (a).",
-    "checkEn": "The rim has the same «x»-coordinate above and below the symmetry axis. Its distance from the vertex along this axis is the depth.",
+    "checkEn": "At this depth «y^2=(\\dfrac{24}{5})(\\dfrac{125}{96})=\\dfrac{25}{4}». The two rim points are «\\dfrac{5}{2}-(-\\dfrac{5}{2})=5» m apart, as required.",
     "planTa": "விளிம்பு 5 மீ அகலம் கொண்டது. அதன் செங்குத்து ஆயங்கள் «y=\\pm2.5». இவற்றைப் பகுதி (a)-இல் பெற்ற பரவளையச் சமன்பாட்டில் பிரதியிடுக.",
-    "checkTa": "சமச்சீர் அச்சுக்கு மேலும் கீழும் விளிம்பின் «x»-ஆயம் ஒன்றே. அச்சின் வழியாக முனையிலிருந்து விளிம்பு வரை உள்ள தொலைவே ஆழம்.",
+    "checkTa": "இந்த ஆழத்தில் «y^2=(\\dfrac{24}{5})(\\dfrac{125}{96})=\\dfrac{25}{4}». எனவே இரு விளிம்புப் புள்ளிகளுக்கும் இடையே கொடுக்கப்பட்ட «\\dfrac{5}{2}-(-\\dfrac{5}{2})=5» மீ அகலம் கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -38711,9 +38711,9 @@ window.SocratesGrade12 = {
       "prompt": true
     },
     "planEn": "Measure height «y» above the road and horizontal distance «x» from the midpoint. The diagram gives «(0,3)» and «(30,16)».",
-    "checkEn": "The vertex cable is already 3 m long. The first two away from it are one and two intervals from the centre. Since the road is horizontal at height zero, each cable length equals the height of the parabola there.",
+    "checkEn": "Doubling the horizontal distance should quadruple the rise above the vertex. Indeed «3.52-3=0.52» and «5.08-3=2.08=4(0.52)».",
     "planTa": "சாலைக்கு மேல் உள்ள உயரத்தை «y» என்றும் நடுப்புள்ளியிலிருந்து கிடைமட்டத் தூரத்தை «x» என்றும் கொள்க. படத்திலிருந்து «(0,3)», «(30,16)» கிடைக்கின்றன.",
-    "checkTa": "முனையிலுள்ள கம்பிவடத்தின் நீளம் 3 மீ. முனையை விட்டு முதல் இரு கம்பிவடங்களும் முறையே ஒன்று, இரண்டு இடைவெளிகளில் உள்ளன. சாலை உயரம் பூச்சியம் என்பதால் ஒவ்வொரு கம்பிவடத்தின் நீளமும் அந்த இடத்திலுள்ள பரவளையத்தின் உயரத்திற்குச் சமம்.",
+    "checkTa": "கிடைமட்டத் தொலைவு இருமடங்கானால் முனைக்கு மேலுள்ள உயரம் நான்கு மடங்காக வேண்டும். இங்கு «3.52-3=0.52», «5.08-3=2.08=4(0.52)».",
     "steps": [
       {
         "m": 1,
@@ -38751,9 +38751,9 @@ window.SocratesGrade12 = {
       "prompt": true
     },
     "planEn": "The centre is between the top and base. Their distance ratio is 1:2, so use «y=50» at the top and «y=-100» at the base.",
-    "checkEn": "At each height the sides occur at opposite horizontal coordinates, so the diameter is twice the positive horizontal coordinate. Substituting the base height gives about 148.98 m. Both printed keys give 148.91 m.",
+    "checkEn": "The narrowest diameter is «60» m. The equation makes «D^2-60^2» proportional to «y^2». Its base-to-top ratio is «(-\\dfrac{100}{50})^2=4», consistent with the wider base.",
     "planTa": "மையம் மேல்பகுதிக்கும் அடிப்பகுதிக்கும் இடையில் உள்ளது. அவற்றின் தொலைவுகளின் விகிதம் 1:2. ஆகவே மேல்பகுதிக்கு «y=50», அடிப்பகுதிக்கு «y=-100» எனக் கொள்க.",
-    "checkTa": "ஒவ்வொரு உயரத்திலும் இரு பக்கங்களின் கிடைமட்ட ஆயங்கள் எதிர்க்குறிகளுடன் சம அளவு கொண்டவை. நேர்ம கிடைமட்ட ஆயத்தின் இரு மடங்கே விட்டம். அடிப்பகுதியின் உயரத்தைப் பிரதியிட்டால் சுமார் 148.98 மீ கிடைக்கும். இரு பாடநூல்களின் விடைக்குறிப்புகளிலும் 148.91 மீ என அச்சிடப்பட்டுள்ளது.",
+    "checkTa": "மிகக் குறைந்த விட்டம் «60» மீ. சமன்பாட்டின்படி «D^2-60^2» என்பது «y^2» க்கு நேர்விகிதத்தில் உள்ளது. அடிப்பகுதியிலும் மேல்பகுதியிலும் அதன் மதிப்புகளின் விகிதம் «(-\\dfrac{100}{50})^2=4». எனவே அடிப்பகுதி அகலமாக இருப்பது பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -38792,9 +38792,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Write the rod endpoints as «(u,0)» and «(0,v)». The point is one quarter of the way from the first endpoint to the second.",
-    "checkEn": "Every point on the ellipse can be obtained this way. For a point «(x,y)» on the ellipse, the endpoints «u=4x/3» and «v=4y» satisfy the rod length and recover that point at one quarter of the rod.",
+    "checkEn": "When the rod lies along the horizontal axis, the point is «1.2-0.3=0.9» m from the origin. With the rod vertical it is «0.3» m from the origin. These are the two semiaxes.",
     "planTa": "தடியின் முனைகளை «(u,0)», «(0,v)» என எழுதுக. முதல் முனையிலிருந்து இரண்டாவது முனை நோக்கிய தூரத்தின் நான்கில் ஒரு பங்கில் புள்ளி உள்ளது.",
-    "checkTa": "நீள்வட்டத்தின் ஒவ்வொரு புள்ளியையும் இவ்வாறு பெறலாம். அதன் மீது «(x,y)» என்ற புள்ளிக்கு «u=4x/3», «v=4y» என்ற முனை ஆயங்கள் தடியின் நீள நிபந்தனையை நிறைவு செய்கின்றன. அவற்றைப் பயன்படுத்தினால் தடியின் நான்கில் ஒரு பங்கு தொலைவில் அப்புள்ளி கிடைக்கும்.",
+    "checkTa": "தடி கிடைமட்ட அச்சில் இருக்கும்போது புள்ளி ஆதியிலிருந்து «1.2-0.3=0.9» மீ தொலைவில் உள்ளது. தடி செங்குத்தாக இருக்கும்போது இத்தொலைவு «0.3» மீ. இவையே இரு அரை அச்சுகளின் நீளங்கள்.",
     "steps": [
       {
         "m": 1,
@@ -38851,9 +38851,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Take the pipe opening as the origin and take «y» positive downwards. Use the known point «(3,2.5)».",
-    "checkEn": "The ground is three times as far below the pipe as the first measured point. The height drop is proportional to the square of the horizontal distance, so the distance grows by the square root of three.",
+    "checkEn": "Substitute the outward distance. The drop is «(\\dfrac{5}{18})(3\\sqrt3)^2=7.5» m, the full height of the pipe.",
     "planTa": "குழாய் வாயை ஆதியாகக் கொள்க. கீழ்நோக்கிய திசையை நேர்ம «y» எனக் கொள்க. தெரிந்த புள்ளி «(3,2.5)»-ஐப் பயன்படுத்துக.",
-    "checkTa": "குழாயிலிருந்து தரை வரை உள்ள செங்குத்துத் தூரம் முதலில் அளந்த தூரத்தைவிட மூன்று மடங்கு. கீழிறங்கிய உயரம் கிடைமட்டத் தூரத்தின் வர்க்கத்திற்கு நேர்விகிதத்தில் உள்ளது. எனவே கிடைமட்டத் தூரம் மூன்றின் வர்க்கமூல மடங்காகிறது.",
+    "checkTa": "வெளிநோக்கிய தொலைவைப் பிரதியிடுக. கீழிறங்கிய தூரம் «(\\dfrac{5}{18})(3\\sqrt3)^2=7.5» மீ. இது குழாயின் முழு உயரத்திற்குச் சமம்.",
     "steps": [
       {
         "m": 1,
@@ -38901,9 +38901,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q9": {
     "diagram": null,
     "planEn": "The ground intersections are «x=0» and «x=12». Use the vertex «(6,4)» to find the scale.",
-    "checkEn": "The angle of projection is the angle the tangent at the starting point makes with the horizontal ground. Its tangent equals the curve slope there.",
+    "checkEn": "The slope at the highest point is «\\dfrac{12-2\\cdot6}9=0». At landing it is «\\dfrac{12-2\\cdot12}9=-\\dfrac{4}{3}», opposite to the launch slope as symmetry requires.",
     "planTa": "பாதை தரையை «x=0», «x=12» ஆகிய இடங்களில் சந்திக்கிறது. அளவுக் காரணியைக் காண «(6,4)» என்ற முனையைப் பயன்படுத்துக.",
-    "checkTa": "எறிகோணம் என்பது தொடக்கப் புள்ளியில் பாதைக்கான தொடுகோடு கிடைமட்டத் தரையுடன் ஏற்படுத்தும் கோணம். அந்தக் கோணத்தின் டேன்ஜென்ட் அப்புள்ளியில் பாதையின் சாய்வுக்குச் சமம்.",
+    "checkTa": "உச்சியில் சாய்வு «\\dfrac{12-2\\cdot6}9=0». தரையை அடையும்போது சாய்வு «\\dfrac{12-2\\cdot12}9=-\\dfrac{4}{3}». சமச்சீருக்கு ஏற்ப இது தொடக்கச் சாய்வின் எதிரெண்.",
     "steps": [
       {
         "m": 1,
@@ -44985,10 +44985,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Express the fixed distance from the centre using the two coordinate differences.",
+    "planTa": "மையத்திலிருந்து உள்ள மாறாத தொலைவை இரு ஆய வேறுபாடுகளால் எழுதுக.",
+    "checkEn": "The point «(0,-4)» is three units to the right of the centre. It gives «16-32+16=0».",
+    "checkTa": "மையத்திலிருந்து மூன்று அலகுகள் வலப்புறமுள்ள «(0,-4)» என்ற புள்ளிக்கு «16-32+16=0».",
     "steps": [
       {
         "en": "Substitute «(h, k) = (-3, -4)» and «r = 3» into «(x - h)^2 + (y - k)^2 = r^2» and expand.",
@@ -45007,10 +45007,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Keep both chord endpoints fixed and choose the circle whose centre lies on the chord.",
+    "planTa": "நாணின் இரு முனைகளையும் மாறாமல் வைத்து மையம் நாணின் மீதமையும் வட்டத்தைத் தேர்க.",
+    "checkEn": "The centre «(-\\frac32,-\\frac12)» is on the line since «-9-1+10=0» after doubling.",
+    "checkTa": "மையம் «(-\\frac32,-\\frac12)» கோட்டின் மீதுள்ளது. பிரதியிட்டு இரண்டால் பெருக்கினால் «-9-1+10=0».",
     "steps": [
       {
         "en": "Any circle passing through the intersection of «x^2 + y^2 - 16 = 0» and «3x + y + 5 = 0» has the form «x^2 + y^2 - 16 + \\lambda(3x + y + 5) = 0».",
@@ -45040,10 +45040,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Separate the fixed centre from the radius that changes with «c».",
+    "planTa": "நிலையான மையத்தையும் «c»-க்கு ஏற்ப மாறும் ஆரத்தையும் தனித்தனியே காண்க.",
+    "checkEn": "At the boundary «c=13» the line still contains the centre but there is no positive diameter.",
+    "checkTa": "எல்லை மதிப்பு «c=13» எனில் மையம் கோட்டின் மீது இருந்தாலும் நேர்ம நீளமுள்ள விட்டம் இல்லை.",
     "steps": [
       {
         "en": "Read the centre of «x^2 + y^2 - 6x + 4y + c = 0» using «(-g, -f)».",
@@ -45065,10 +45065,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the right angle subtended by a diameter at another point of the circle.",
+    "planTa": "விட்டம் வட்டத்தின் மற்றொரு புள்ளியில் அமைக்கும் செங்கோணத்தைப் பயன்படுத்துக.",
+    "checkEn": "The centre «(-\\frac32,-\\frac12)» is the midpoint of the two endpoints.",
+    "checkTa": "மையம் «(-\\frac32,-\\frac12)» இரு முனைகளின் நடுப்புள்ளியே.",
     "steps": [
       {
         "en": "Apply the diameter form «(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0».",
@@ -45082,10 +45082,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare squared lengths to avoid taking square roots.",
+    "planTa": "வர்க்கமூலம் காணாமல் நீளங்களின் வர்க்கங்களை ஒப்பிடுக.",
+    "checkEn": "The point is one unit left and one unit below the centre, so «1+1<13».",
+    "checkTa": "மையத்திலிருந்து ஓர் அலகு இடப்புறமும் ஓர் அலகு கீழேயும் புள்ளி உள்ளது. எனவே «1+1<13».",
     "steps": [
       {
         "en": "Evaluate «S_1 = x_1^2 + y_1^2 - 6x_1 - 8y_1 + 12» at «(x_1, y_1) = (2, 3)».",
@@ -45099,10 +45099,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The two intercepts are the endpoints of the diameter.",
+    "planTa": "அச்சுகளுடன் கோடு வெட்டும் புள்ளிகளே விட்டத்தின் முனைகள்.",
+    "checkEn": "The midpoint is «(2,\\frac32)» and the diameter has length «\\sqrt{4^2+3^2}=5».",
+    "checkTa": "நடுப்புள்ளி «(2,\\frac32)». விட்டத்தின் நீளம் «\\sqrt{4^2+3^2}=5».",
     "steps": [
       {
         "en": "Find the intercepts «A» (set «y = 0») and «B» (set «x = 0»).",
@@ -45124,10 +45124,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Drop a perpendicular from the centre. It bisects the chord, making a right triangle with half the chord and a radius.",
+    "planTa": "மையத்திலிருந்து வரையும் செங்குத்து நாணைச் சமமாகப் பிரிக்கும். இந்தச் செங்குத்து, அரை நாண், ஆரம் ஆகியவை செங்கோண முக்கோணம் அமைக்கும்.",
+    "checkEn": "The chord length is «2\\sqrt{25-16}=6» units.",
+    "checkTa": "நாணின் நீளம் «2\\sqrt{25-16}=6» அலகுகள்.",
     "steps": [
       {
         "en": "Find the perpendicular distance «d» from the centre «(2, 1)» to «3x + 4y + 10 = 0».",
@@ -45150,10 +45150,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Tangency fixes both distances to the axes, so «|h|=|k|=3» for the centre «(h,k)».",
+    "planTa": "இரு அச்சுகளையும் தொடுவதால் மையம் «(h,k)» எனில் «|h|=|k|=3».",
+    "checkEn": "The feet «(h,0)» and «(0,k)» are each three units from the centre, giving both points of contact.",
+    "checkTa": "செங்குத்துகளின் அடிகள் «(h,0)», «(0,k)» மையத்திலிருந்து தலா மூன்று அலகுத் தொலைவில் உள்ளன. இவையே தொடுபுள்ளிகள்.",
     "steps": [
       {
         "en": "Since each circle has radius «3» and touches both axes, its centre is «(\\pm 3, \\pm 3)» in one of the four quadrants.",
@@ -45168,10 +45168,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "First make the quadratic coefficients equal. Then complete both squares.",
+    "planTa": "முதலில் இருபடிக் கெழுக்களைச் சமமாக்கி இரு முழு வர்க்கங்களை அமைக்க.",
+    "checkEn": "Expanding restores «1+\\frac94-\\frac54=2» as the constant.",
+    "checkTa": "விரித்தால் மாறிலி «1+\\frac94-\\frac54=2» என மீண்டும் கிடைக்கும்.",
     "steps": [
       {
         "en": "For a circle, the coefficients of «x^2» and «y^2» must be equal, which determines «a».",
@@ -45193,10 +45193,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Three noncollinear points determine one circle. The slopes from the first point are «-2» and «\\frac12».",
+    "planTa": "முதல் புள்ளியிலிருந்து மற்றவற்றுக்கான சாய்வுகள் «-2», «\\frac12». ஒரே கோட்டில் இல்லாத மூன்று புள்ளிகள் ஒரே வட்டத்தைத் தீர்மானிக்கும்.",
+    "checkEn": "The squared distances to the centre are all «2.5».",
+    "checkTa": "மையத்திலிருந்து மூன்று புள்ளிகளின் தொலைவுகளின் வர்க்கங்களும் «2.5».",
     "steps": [
       {
         "en": "Substitute the three points into «x^2 + y^2 + 2gx + 2fy + c = 0» to form a linear system in «g, f, c».",
@@ -45226,10 +45226,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The radius through the contact point is normal to the tangent.",
+    "planTa": "தொடுபுள்ளி வழியாக வரும் ஆரம் தொடுகோட்டிற்குச் செங்குத்தானது.",
+    "checkEn": "Both lines contain the point since «-9-16+25=0» and «-12+12=0».",
+    "checkTa": "«-9-16+25=0», «-12+12=0» என்பதால் இரு கோடுகளும் தொடுபுள்ளி வழியே செல்கின்றன.",
     "steps": [
       {
         "en": "Verify «(-3)^2 + 4^2 = 25» so «P» lies on the circle. Apply «xx_1 + yy_1 = a^2» for the tangent and «xy_1 - yx_1 = 0» for the normal.",
@@ -45243,10 +45243,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the centre and radius to locate both parallel tangents of the given slope.",
+    "planTa": "மையம், ஆரம் கொண்டு கொடுத்த சாய்வுள்ள இணைத் தொடுகோடுகள் இரண்டையும் காண்க.",
+    "checkEn": "In either case «|c|=3\\sqrt{17}» gives a distance of three.",
+    "checkTa": "இரு மதிப்புகளுக்கும் «|c|=3\\sqrt{17}» என்பதால் தொலைவு மூன்று.",
     "steps": [
       {
         "en": "Apply the tangency condition «c^2 = a^2(1 + m^2)» with «a^2 = 9» and «m = 4».",
@@ -45265,10 +45265,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Each span is a diameter. Count the widths of the pillars before placing the centres.",
+    "planTa": "ஒவ்வொரு திறப்பின் அகலமும் விட்டமே. மையங்களை அமைக்கும்போது தூண்களின் அகலங்களையும் சேர்க்க.",
+    "checkEn": "At water level the ends have «x=2,22» and «x=24,44», leaving two metres between the openings.",
+    "checkTa": "நீர்மட்டத்தில் முனைகள் «x=2,22» மற்றும் «x=24,44». இடைவெளி இரண்டு மீட்டர்.",
     "steps": [
       {
         "en": "Place the origin at the outer left edge of the first pillar along the water level («x»-axis). Each vent has radius «r = 10\\text{ m}».",
@@ -45291,10 +45291,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Intersect the parabola with the perpendicular to its axis through the focus.",
+    "planTa": "குவியம் வழியே அச்சுக்குச் செங்குத்தாக வரையும் கோடு பரவளையத்தை வெட்டும் புள்ளிகளைக் காண்க.",
+    "checkEn": "Each half of the chord has length «2a».",
+    "checkTa": "நாணின் ஒவ்வொரு பாதியின் நீளமும் «2a».",
     "steps": [
       {
         "en": "The latus rectum is the focal chord perpendicular to the axis of symmetry, passing through the focus «(a, 0)».",
@@ -45317,10 +45317,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The latus rectum is the chord through a focus perpendicular to the major axis.",
+    "planTa": "ஒரு குவியம் வழியே நெட்டச்சுக்குச் செங்குத்தாகச் செல்லும் நாணே செவ்வகலம்.",
+    "checkEn": "Both ordinates give «e^2+\\frac{b^2}{a^2}=1» for the horizontal case.",
+    "checkTa": "கிடைமட்ட நெட்டச்சுக்கு இரு முனைகளிலும் «e^2+\\frac{b^2}{a^2}=1».",
     "steps": [
       {
         "en": "For a horizontal major axis, substitute «x = ae» (the focus lies at «(ae, 0)» with «b^2 = a^2(1 - e^2)») into the ellipse equation.",
@@ -45343,10 +45343,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find the vertex halfway from the focus to its perpendicular foot on the directrix.",
+    "planTa": "குவியத்திற்கும் இயக்குவரையில் அதன் செங்குத்தின் அடிக்கும் இடையிலுள்ள நடுப்புள்ளியே முனை.",
+    "checkEn": "At the origin both distances equal «\\sqrt2». Only «x\\le0» allows a real ordinate.",
+    "checkTa": "ஆதியில் இரு தொலைவுகளும் «\\sqrt2». «x\\le0» எனில் மட்டுமே இரண்டாம் ஆயம் மெய்யெண்ணாகும்.",
     "steps": [
       {
         "en": "The vertex is the midpoint between focus «(-\\sqrt{2}, 0)» and directrix foot «(\\sqrt{2}, 0)», so vertex is «(0, 0)» and the parabola opens left with «a = \\sqrt{2}».",
@@ -45361,10 +45361,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the vertex as a temporary origin.",
+    "planTa": "முனையைப் புதிய ஆதியாகக் கொள்க.",
+    "checkEn": "The reflected focus gives the directrix «x=5+3=8».",
+    "checkTa": "குவியத்தின் எதிர்ப்புறம் இயக்குவரை «x=5+3=8».",
     "steps": [
       {
         "en": "Both points share «y = -2», and the focus «(2, -2)» is «3» units to the left of vertex «(5, -2)», so the parabola opens left with «a = 3».",
@@ -45379,10 +45379,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A vertical axis makes the horizontal displacement the squared term.",
+    "planTa": "அச்சு செங்குத்தாக இருப்பதால் கிடைமட்ட இடப்பெயர்ச்சியே வர்க்க உறுப்பாகும்.",
+    "checkEn": "The given point yields «9+6-12-3=0».",
+    "checkTa": "கொடுத்த புள்ளிக்கு «9+6-12-3=0».",
     "steps": [
       {
         "en": "An axis parallel to the «y»-axis with vertex «(-1, -2)» gives «(x + 1)^2 = 4a(y + 2)». Substitute «(3, 6)» to find «a».",
@@ -45410,10 +45410,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Complete the square by adding «(-2)^2=4» on both sides.",
+    "planTa": "இருபுறமும் «(-2)^2=4» சேர்த்து முழு வர்க்கமாக்குக.",
+    "checkEn": "The focus and directrix are each «\\frac54» units from the vertex.",
+    "checkTa": "முனையிலிருந்து குவியம், இயக்குவரை இரண்டும் தலா «\\frac54» அலகுத் தொலைவில் உள்ளன.",
     "steps": [
       {
         "en": "Complete the square in «x» to rewrite in standard form «(x - h)^2 = 4a(y - k)».",
@@ -45436,10 +45436,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Read the distances from the centre to a vertex and to a focus.",
+    "planTa": "மையத்திலிருந்து ஒரு முனைக்கும் ஒரு குவியத்திற்கும் உள்ள தொலைவுகளைக் காண்க.",
+    "checkEn": "At «(3,0)» the focal distances add to «1+5=6=2a».",
+    "checkTa": "«(3,0)» இல் குவியங்களுக்கான தொலைவுகளின் கூடுதல் «1+5=6=2a».",
     "steps": [
       {
         "en": "The centre is «(0, 0)» and the major axis lies along the «x»-axis with «a = 3» and «c = 2».",
@@ -45454,10 +45454,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The distance to the focus is half the distance to the directrix.",
+    "planTa": "குவியத்திற்கான தொலைவு இயக்குவரைக்கான தொலைவின் பாதி.",
+    "checkEn": "The axis ratio gives «e^2=1-\\frac{75}{100}=\\frac14».",
+    "checkTa": "அச்சுகளின் விகிதத்திலிருந்து «e^2=1-\\frac{75}{100}=\\frac14».",
     "steps": [
       {
         "en": "Use the focus-directrix definition «SP = e \\cdot PM» for a point «P(x, y)» on the ellipse.",
@@ -45479,10 +45479,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Read the semiaxes after normalising the right side to one.",
+    "planTa": "வலப்பக்கத்தை ஒன்றாக்கியபின் அரை அச்சுகளைக் காண்க.",
+    "checkEn": "Setting «y=4» gives «(x+5)^2=36» at the vertices.",
+    "checkTa": "«y=4» எனில் முனைகளில் «(x+5)^2=36».",
     "steps": [
       {
         "en": "Complete the squares in «x» and «y» and divide by «144».",
@@ -45504,10 +45504,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the centre before shifting along the longer axis.",
+    "planTa": "நெட்டச்சில் நகரும் முன் மையத்தைக் காண்க.",
+    "checkEn": "At «y=1\\pm2\\sqrt3» the endpoints satisfy «(x+3)^2=1», giving length two.",
+    "checkTa": "«y=1\\pm2\\sqrt3» இல் «(x+3)^2=1». எனவே செவ்வகல நீளம் இரண்டு.",
     "steps": [
       {
         "en": "Complete the squares in «x» and «y» and divide by «16».",
@@ -45530,10 +45530,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The common axis of the foci and vertices fixes the orientation.",
+    "planTa": "குவியங்களும் முனைகளும் அமைந்துள்ள அச்சே திசையைத் தீர்மானிக்கும்.",
+    "checkEn": "With «x=0» we recover «y=\\pm4». Also «\\sqrt{16+20}=6».",
+    "checkTa": "«x=0» எனில் «y=\\pm4». மேலும் «\\sqrt{16+20}=6».",
     "steps": [
       {
         "en": "Both vertices and foci lie on the «y»-axis symmetric about «(0, 0)», so the transverse axis is the «y»-axis with «a = 4», «c = 6».",
@@ -45548,10 +45548,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Set the right side to one before reading the axes.",
+    "planTa": "அச்சுகளைக் காணுமுன் வலப்பக்கத்தை ஒன்றாக்குக.",
+    "checkEn": "At «y=0», «9x^2=144» gives «x=\\pm4».",
+    "checkTa": "«y=0» எனில் «9x^2=144», எனவே «x=\\pm4».",
     "steps": [
       {
         "en": "Divide by «144» to get standard form «\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1».",
@@ -45573,10 +45573,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the centre by translating both squares.",
+    "planTa": "இரு முழு வர்க்கங்கள் மூலம் மையத்தைக் காண்க.",
+    "checkEn": "The foci are symmetric about «(2,1)» and «\\frac65>1».",
+    "checkTa": "குவியங்கள் «(2,1)»-ஐப் பொறுத்துச் சமச்சீரானவை. மேலும் «\\frac65>1».",
     "steps": [
       {
         "en": "Complete the squares in «x» and «y» and divide by «275».",
@@ -45599,10 +45599,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Halve both orbital dimensions to obtain semiaxes.",
+    "planTa": "சுற்றுப்பாதையின் இரு அளவுகளையும் பாதியாக்கி அரை அச்சுகளைப் பெறுக.",
+    "checkEn": "The ratio «\\frac{9.12}{36.18}=\\frac{4.56}{18.09}» gives the same eccentricity.",
+    "checkTa": "«\\frac{9.12}{36.18}=\\frac{4.56}{18.09}» என்ற விகிதமும் அதே மையத்தொலைத்தகவைத் தரும்.",
     "steps": [
       {
         "en": "The length and width equal «2a = 36.18» and «2b = 9.12», so «a = 18.09» and «b = 4.56».",
@@ -45617,10 +45617,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "There is no mixed «xy» term. Compare the two pure squares.",
+    "planTa": "கலப்பு உறுப்பு «xy» இல்லை. இரு வர்க்க உறுப்புகளையும் ஒப்பிடுக.",
+    "checkEn": "The last curve has two branches since «|x-2|» is at least three.",
+    "checkTa": "கடைசி வளைவரையில் «|x-2|» குறைந்தது மூன்று என்பதால் இரு கிளைகள் அமையும்.",
     "steps": [
       {
         "en": "Rewrite each in the form «Ax^2 + Cy^2 + Dx + Ey + F = 0» (here «B = 0») and compare «A» and «C».",
@@ -45634,10 +45634,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Translate the vertex to the origin, retaining the direction of both axes.",
+    "planTa": "அச்சுகளின் திசை மாறாமல் முனையை ஆதியாக மாற்றுக.",
+    "checkEn": "Substituting «y=-2x-1» gives the repeated root «(x-1)^2=0».",
+    "checkTa": "«y=-2x-1» எனப் பிரதியிட்டால் «(x-1)^2=0» என இரட்டை மூலம் கிடைக்கும்.",
     "steps": [
       {
         "en": "Complete the square to get «(x + 3)^2 = -4(y - 1)». Using «X = x + 3», «Y = y - 1», we have «X^2 = -4Y» and «(X_1, Y_1) = (4, -4)».",
@@ -45664,10 +45664,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.30": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the ellipse parameter to locate the point of contact.",
+    "planTa": "நீள்வட்ட அளபுரியால் தொடுபுள்ளியைக் காண்க.",
+    "checkEn": "Both lines pass through the point since «4+4=8» and «8-2=6».",
+    "checkTa": "«4+4=8», «8-2=6» என்பதால் இரு கோடுகளும் தொடுபுள்ளி வழியே செல்கின்றன.",
     "steps": [
       {
         "en": "Rewrite as «\\dfrac{x^2}{32} + \\dfrac{y^2}{8} = 1», so «a = 4\\sqrt{2}» and «b = 2\\sqrt{2}». At «\\theta = \\dfrac{\\pi}{4}», the point is «(a\\cos\\theta, b\\sin\\theta) = (4, 2)».",
@@ -45681,10 +45681,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.31": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare the arch and truck heights at the two upper corners.",
+    "planTa": "மேல் இரு மூலைகளில் வளைவின் உயரத்தையும் வாகன உயரத்தையும் ஒப்பிடுக.",
+    "checkEn": "Even before rounding, «\\frac{135}{16}>2.7^2».",
+    "checkTa": "தோராயமாக்கும் முன்னரே «\\frac{135}{16}>2.7^2».",
     "steps": [
       {
         "en": "Centre the truck in the opening as shown, with the road midpoint at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
@@ -45712,10 +45712,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.32": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Subtract the nearest distance from the farthest to cancel the semimajor axis.",
+    "planTa": "பெருமத் தொலைவிலிருந்து சிறுமத் தொலைவைக் கழித்தால் அரை நெட்டச்சு நீங்கும்.",
+    "checkEn": "In millions of kilometres «a=123.25» and «c=28.75» recover both distances.",
+    "checkTa": "மில்லியன் கிலோமீட்டரில் «a=123.25», «c=28.75» இரு தொலைவுகளையும் தருகின்றன.",
     "steps": [
       {
         "en": "With semi-major axis «a» and focal distance «c» from the centre, the aphelion is «a + c» and perihelion is «a - c».",
@@ -45735,10 +45735,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.33": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Place the origin at the top and measure height upwards.",
+    "planTa": "உச்சியை ஆதியாக வைத்து மேல்நோக்கி உயரத்தை அளக்க.",
+    "checkEn": "Both ends give «3(400)=-80(-15)=1200».",
+    "checkTa": "இரு முனைகளிலும் «3(400)=-80(-15)=1200».",
     "steps": [
       {
         "en": "Take the highest point (vertex) as «(0, 0)» with the parabola opening downward: «x^2 = -4ay». The base endpoints are «(\\pm 20, -15)».",
@@ -45753,10 +45753,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.34": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The focus fixes the shape. Measure width perpendicular to the axis.",
+    "planTa": "குவியம் வடிவத்தைத் தீர்மானிக்கும். அச்சுக்குச் செங்குத்தாக அகலத்தை அளக்க.",
+    "checkEn": "The edge ordinates differ by «2\\sqrt6-(-2\\sqrt6)=4\\sqrt6» metres.",
+    "checkTa": "ஓரங்களின் இரண்டாம் ஆய வேறுபாடு «2\\sqrt6-(-2\\sqrt6)=4\\sqrt6» மீட்டர்.",
     "steps": [
       {
         "en": "Model the cross-section as «y^2 = 4ax» with «a = 2», giving «y^2 = 8x».",
@@ -45779,10 +45779,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.35": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Parallel incident rays meet at the focus after reflection.",
+    "planTa": "இணையாக விழும் கதிர்கள் எதிரொளித்துக் குவியத்தில் சந்திக்கும்.",
+    "checkEn": "The focus «(0,8)» lies on the axis above the vertex.",
+    "checkTa": "குவியம் «(0,8)» அச்சின் மீது முனைக்கு மேலே உள்ளது.",
     "steps": [
       {
         "en": "Rewrite «y = \\dfrac{1}{32}x^2» in standard form «x^2 = 4ay».",
@@ -45797,10 +45797,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.36": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a rim point to find the equation and then locate the focus.",
+    "planTa": "விளிம்புப் புள்ளியால் சமன்பாட்டையும் அதிலிருந்து குவியத்தையும் காண்க.",
+    "checkEn": "At the rim «\\frac{40}{3}(30)=400=20^2».",
+    "checkTa": "விளிம்பில் «\\frac{40}{3}(30)=400=20^2».",
     "steps": [
       {
         "en": "Place the vertex at «(0, 0)» opening right: «y^2 = 4ax». At depth «30\\text{ cm}» and half-width «20\\text{ cm}», the point «(30, 20)» lies on the parabola.",
@@ -45823,10 +45823,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.37": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the shared focus from the ellipse first.",
+    "planTa": "முதலில் நீள்வட்டத்திலிருந்து பொதுக் குவியத்தைக் காண்க.",
+    "checkEn": "The parabola has its focus «\\sqrt7» units to the right of the vertex.",
+    "checkTa": "பரவளையத்தின் குவியம் முனைக்கு வலப்புறம் «\\sqrt7» அலகுத் தொலைவில் உள்ளது.",
     "steps": [
       {
         "en": "Find the right focus of the ellipse «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1».",
@@ -45849,10 +45849,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.38": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Symmetry places the two foci equally far from the middle.",
+    "planTa": "சமச்சீரால் இரு குவியங்களும் நடுவிலிருந்து சம தொலைவில் அமையும்.",
+    "checkEn": "Each focus is «17-15=2» metres from the nearer end.",
+    "checkTa": "ஒவ்வொரு குவியமும் அருகிலுள்ள முனையிலிருந்து «17-15=2» மீட்டர் தொலைவில் உள்ளது.",
     "steps": [
       {
         "en": "The length «2a = 34\\text{ m}» gives «a = 17\\text{ m}», and the ceiling height gives «b = 8\\text{ m}».",
@@ -45867,10 +45867,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.39": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the reflection property of the ellipse to locate the second focus.",
+    "planTa": "நீள்வட்டத்தின் எதிரொளிப்புப் பண்பால் மற்ற குவியத்தின் இடத்தைக் காண்க.",
+    "checkEn": "The two possible focus coordinates round to «(-9,0)» and «(31,0)». Their midpoint is «(11,0)».",
+    "checkTa": "முழுமையாக்கிய குவியங்கள் «(-9,0)», «(31,0)». அவற்றின் நடுப்புள்ளி «(11,0)».",
     "steps": [
       {
         "en": "Read «a^2 = 484» and «b^2 = 64» from the ellipse equation and compute «c».",
@@ -45885,10 +45885,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.40": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A constant nonzero difference smaller than the station separation defines a hyperbola.",
+    "planTa": "நிலைய இடைவெளியைவிடக் குறைந்த பூச்சியமற்ற மாறாத தொலைவு வேறுபாடு அதிபரவளையத்தைத் தரும்.",
+    "checkEn": "At «(0,400)» the difference is «400-200=200» kilometres.",
+    "checkTa": "«(0,400)» இல் வேறுபாடு «400-200=200» கிலோமீட்டர்.",
     "steps": [
       {
         "en": "The foci are «A(0, 0)» and «B(0, 600)», so the centre is «(0, 300)» with «2c = 600 \\implies c = 300» and vertical transverse axis.",
@@ -45911,10 +45911,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.41": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The two foci determine the centre and the vertex determines the transverse semiaxis.",
+    "planTa": "இரு குவியங்கள் மையத்தையும் முனை அரைக் குறுக்கச்சையும் தீர்மானிக்கும்.",
+    "checkEn": "The upper vertex is one metre below «(0,6)» and «25+11=36».",
+    "checkTa": "மேல் முனை «(0,6)»-க்கு ஒரு மீட்டர் கீழே உள்ளது. மேலும் «25+11=36».",
     "steps": [
       {
         "en": "Find the distance between the two foci «F_1» and «F_2» to determine «c».",

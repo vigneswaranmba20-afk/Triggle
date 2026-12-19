@@ -2443,5 +2443,665 @@
     "status": "repaired",
     "reason": "The sine and positive cosine obtained have squares summing to one and ratio x, preserving the sign of x.",
     "sha256": "7c7e9c1a60ebbf12e114720ab79331d976fe87722dd1036835b7b5cfa1d179a0"
+  },
+  "g12-ch5-ex5.1-q1": {
+    "status": "repaired",
+    "reason": "Setting y=0 gives x²=0 for both equations, hence the only contact is the origin.",
+    "sha256": "a30377cbd8cfac354a1469e44c7a489b43b2591440b6e59c536d3da97830dc57"
+  },
+  "g12-ch5-ex5.1-q2": {
+    "status": "repaired",
+    "reason": "The squared separation of (2,−1) and (3,6) is 1+49=50.",
+    "sha256": "eff7c3b5c09e013b11baa5282b3ffd20d934f506a3600bc6005694570274c1b4"
+  },
+  "g12-ch5-ex5.1-q3": {
+    "status": "repaired",
+    "reason": "For r=2 and 10 the squared separations are 4 and 36+64=100. Both centres are exactly r from each axis.",
+    "sha256": "b8252b10bcc486a0f7522b40587de161f6bf1c2a577f17ec6b3d146fa87912b1"
+  },
+  "g12-ch5-ex5.1-q4": {
+    "status": "repaired",
+    "reason": "(5,7) gives 15−14=1 and 20+7=27. The offsets 3 and 4 give radius 5.",
+    "sha256": "551279ec637e5f7186d99a7074fed7c3d66e7f8cb48fb7619702d12daf89381a"
+  },
+  "g12-ch5-ex5.1-q5": {
+    "status": "repaired",
+    "reason": "At (2,−7) the polynomial gives 4+49−10−21−22=0. The two endpoint offsets at the midpoint are opposites.",
+    "sha256": "0983adc6acbd3b368804dba35e682ef74f2f85c6481833e18b5c7d5aefa57045"
+  },
+  "g12-ch5-ex5.1-q6": {
+    "status": "repaired",
+    "reason": "The third point is off the chord, so the circle is unique. Every given point has squared norm 1.",
+    "sha256": "834afd816c8c3e71b14e0c2125959e3456b95296fe92c8d28e80a4e9293edefd"
+  },
+  "g12-ch5-ex5.1-q7": {
+    "status": "repaired",
+    "reason": "(3,2) is the unique common point and a radius of 3 gives area 9π.",
+    "sha256": "81cb1db45215d78638f0127e6aab551a1a71a69e12ae61cc3822784d1439e1a4"
+  },
+  "g12-ch5-ex5.1-q8": {
+    "status": "repaired",
+    "reason": "Substitution into the circle gives a quadratic with discriminant 576−4c², zero precisely at ±12.",
+    "sha256": "87213adfcef3fa004fd1ce6bddcbe7c3ab71cfd31c869cf90b13ca7ef4ee9efc"
+  },
+  "g12-ch5-ex5.1-q9": {
+    "status": "repaired",
+    "reason": "Both lines pass through (2,2). The normal contains (3,−3) and the tangent direction (5,1) is perpendicular to (−1,5).",
+    "sha256": "f06ea315211f95d73d55e685ae9cbbb132b47ee085745da93df0b0cca01f0aa4"
+  },
+  "g12-ch5-ex5.1-q10": {
+    "status": "repaired",
+    "reason": "Squared distances in quarters are 97/4, 29/4, 185/4. Relative to 49/4 the differences are 12, −5, 34.",
+    "sha256": "c09ced350e3fe984bcf3a3631bd837191df1541723f7f26287d2f411dea1d60b"
+  },
+  "g12-ch5-ex5.1-q11-i": {
+    "status": "repaired",
+    "reason": "Nonnegative real squares have zero sum exactly when x=0 and y=−2.",
+    "sha256": "40d8a946ac6eb280c2ca5857c8f7d81300afbb74562cf016db7cd9173b6c55a4"
+  },
+  "g12-ch5-ex5.1-q11-ii": {
+    "status": "repaired",
+    "reason": "At (−3,2) the original left side is −9. Adding 9 completes both squares.",
+    "sha256": "84bb03f4dd99dafe443d9ab5cffed4732d5b551b3ba0c0444a68f9b67d949215"
+  },
+  "g12-ch5-ex5.1-q11-iii": {
+    "status": "repaired",
+    "reason": "Expansion gives constant 1/4+1−17/4=−3 and linear terms −x+2y.",
+    "sha256": "450cf303c0b195a0195c0997570d26d97f5a266b6cc975c525dfa6fb38721830"
+  },
+  "g12-ch5-ex5.1-q11-iv": {
+    "status": "repaired",
+    "reason": "Multiplying the expanded standard equation by 2 recovers the constant 2 and coefficients −6 and 4.",
+    "sha256": "d97a49f91fa97f9a144ee778d464bec55f3df46d7218f0bd859f4b1dd15977bd"
+  },
+  "g12-ch5-ex5.1-q12": {
+    "status": "repaired",
+    "reason": "Expanding 3[(x−1)²+y²−25] gives 3x²+3y²−6x−72 as required. A positive radius establishes sufficiency.",
+    "sha256": "3a6028ba413ca862a8de470b7db76ba353301a2b42885685b1e03754483991ab"
+  },
+  "g12-ch5-ex5.2-q1-i": {
+    "status": "repaired",
+    "reason": "On y²=16x the focus distance squared is (x+4)². Nonnegative distances give the converse.",
+    "sha256": "3c2cd7c1e242beb8c7a1dad36b3cad2cff4cfe9acc4cd5577f503c074a49454a"
+  },
+  "g12-ch5-ex5.2-q1-ii": {
+    "status": "repaired",
+    "reason": "For every k≠−3 the squared abscissa at y=−3 is 4. At k=−3 the defining equation would require 4=0.",
+    "sha256": "a2f0f23f4f8fb938637c34ea219b8d42d1bc46f75616f9ae4d434d24076c71b6"
+  },
+  "g12-ch5-ex5.2-q1-iii": {
+    "status": "repaired",
+    "reason": "The point (1,−2) is the vertex, the shifted focus is (4,−2) and the directrix is x=−2.",
+    "sha256": "902754b2b66182f5de0c14a7e26286e96412fe2e69bef2808206bc7a9c0edb78"
+  },
+  "g12-ch5-ex5.2-q1-iv": {
+    "status": "repaired",
+    "reason": "The common focal abscissa 4 is h+p for (h,p)=(0,4) or (8,−4). Each gives y²=64 there.",
+    "sha256": "a8a132b792f3cceadf08d7ff0aa03edbae3e67b06b5c92386aac01edf34c5922"
+  },
+  "g12-ch5-ex5.2-q2-i": {
+    "status": "repaired",
+    "reason": "At (0,√27) both focal distances equal √(9+27)=6. Their sum is the major axis length 12.",
+    "sha256": "d92e6f9aa496cebb84c75df0bdce4fa02ceff9c972cc5c7bcaf65d6846fa2059"
+  },
+  "g12-ch5-ex5.2-q2-ii": {
+    "status": "repaired",
+    "reason": "At (3,0) the two focal distances are both 5, giving the same total distance as at (0,5).",
+    "sha256": "8139d9cef936f73377405996d3658d82c4f2879d896fe76ad0049b43fad34012"
+  },
+  "g12-ch5-ex5.2-q2-iii": {
+    "status": "repaired",
+    "reason": "Focal distance 15/4 gives e=3/5 and 2·25/(25/4)=8.",
+    "sha256": "6047dd0c0fab895400dad2218f4e7fcc12e970981acf0f6c9df28446c6e42e97"
+  },
+  "g12-ch5-ex5.2-q2-iv": {
+    "status": "repaired",
+    "reason": "Vertical semiaxis 4 and horizontal semiaxis √8 give focal separation 2√(16−8)=4√2 and chord length 4.",
+    "sha256": "3f13a1a22457002c855a9c872f67ecd25f20b3813267a5d0e6e0491245acfaa3"
+  },
+  "g12-ch5-ex5.2-q3-i": {
+    "status": "repaired",
+    "reason": "The given foci are recovered by c²=16/9+20/9=4, and 2/(4/3)=3/2.",
+    "sha256": "4b5aa0c4152b9e05aecc19dda19a5f83dbd781ec67a414360d38385235a7f4f3"
+  },
+  "g12-ch5-ex5.2-q3-ii": {
+    "status": "repaired",
+    "reason": "c²=12+24 gives c=6. Adding the offsets to the centre yields focus (8,1) and directrix x=4.",
+    "sha256": "428c6ee0a6dd5c25c1e0e0007c28d6a6f1147d37121b61647eccadafdf64df1d"
+  },
+  "g12-ch5-ex5.2-q3-iii": {
+    "status": "repaired",
+    "reason": "Substitution gives [(5−h)²−((5−h)²−16)]/16=1 for each h<1 or h>9. The endpoints give no finite b.",
+    "sha256": "06654638334942a033b7f5ee7aa43417913923e063db91926cbcae312be67e70"
+  },
+  "g12-ch5-ex5.2-q4-i": {
+    "status": "repaired",
+    "reason": "At x=4 the two ordinates are ±8, giving chord length 16.",
+    "sha256": "813453014ee3cc5331d16352af920d3ae38272665a27c693135add26fe878e7c"
+  },
+  "g12-ch5-ex5.2-q4-ii": {
+    "status": "repaired",
+    "reason": "At y=6 the two abscissae are ±12, giving chord length 24.",
+    "sha256": "928e914e398c18129faca23333f45930244e20a46a6f203ca589755c6d3af123"
+  },
+  "g12-ch5-ex5.2-q4-iii": {
+    "status": "repaired",
+    "reason": "At x=−2 the ordinates are ±4, giving length 8. The directrix lies to the right.",
+    "sha256": "340bad33e1fd98db8e8621773eb5d1243d40a8d956c3ab5babb510ab35f1c22a"
+  },
+  "g12-ch5-ex5.2-q4-iv": {
+    "status": "repaired",
+    "reason": "At y=−4 the equation gives (x−1)²=16. The chord has length 8 and midpoint (1,−4).",
+    "sha256": "4ec2d63e2ca0fbccee1fec4386d35bb05aaf7920a61f2a32ec392913937d7e34"
+  },
+  "g12-ch5-ex5.2-q4-v": {
+    "status": "repaired",
+    "reason": "At x=3 the equation gives (y−2)²=16. The chord has length 8 and midpoint (3,2).",
+    "sha256": "775ccd21c74ca70e13da7bbd808d97a83263cd28bc40353120f37acef1b26720"
+  },
+  "g12-ch5-ex5.2-q5-i": {
+    "status": "repaired",
+    "reason": "At (5,0) the focal distances 1 and 9 sum to 10. The near directrix gives ratio 1/(5/4)=4/5.",
+    "sha256": "e6a6fb0db8d2b932199fe3c041e745d01da68298611374aafe9234d764b9c898"
+  },
+  "g12-ch5-ex5.2-q5-ii": {
+    "status": "repaired",
+    "reason": "At (0,√10) the focal distances sum to 2√10. The directrix distance from the centre times √7 is 10.",
+    "sha256": "2c25184220032a20720dba811947127764c67b2b6bee30ec311f8c5dcf8c98f5"
+  },
+  "g12-ch5-ex5.2-q5-iii": {
+    "status": "repaired",
+    "reason": "At (5,0) the focal distances are 8 and 18. Their difference is 10 and 13·(25/13)=25.",
+    "sha256": "68859315874097704906ad6a580818bbe8cc7b83cbee42e174afdadc5752d20e"
+  },
+  "g12-ch5-ex5.2-q5-iv": {
+    "status": "repaired",
+    "reason": "At (0,4) the focal distances are 1 and 9. Their difference is 8 and 5·(16/5)=16.",
+    "sha256": "0dd35d3b9380cdda2e7d2b0dd211b6e6449819775f0f92af951d120dc1885c58"
+  },
+  "g12-ch5-ex5.2-q6": {
+    "status": "repaired",
+    "reason": "Putting x=±c gives y²=b⁴/a² and distinct ordinates ±b²/a at either focus. Both are on the original curve.",
+    "sha256": "9c4c9ba2797ffc46f8a83e767d64bcae5219630dccb6ee5de2757af09f2bedcb"
+  },
+  "g12-ch5-ex5.2-q7": {
+    "status": "repaired",
+    "reason": "Direct expansion gives (cx/a∓a)² for the two distances squared. Since |cx/a|≥c>a the absolute difference is 2a on both branches.",
+    "sha256": "d7b3dd2ea7c599eb1c22c2ceb8a3c20bfb5fc80fad1a72fee180ec747e4d12cd"
+  },
+  "g12-ch5-ex5.2-q8-i": {
+    "status": "repaired",
+    "reason": "At (3,21) the distances to (3,12) and (3,−4) are 9 and 25, summing to 34. The directrix offset times 8 is 289.",
+    "sha256": "3be83490f78937387592637cc64b952a3503411f97e169751524385a10c024e6"
+  },
+  "g12-ch5-ex5.2-q8-ii": {
+    "status": "repaired",
+    "reason": "At (9,2) the focal distances are 4 and 16, summing to 20. The directrix offset times 6 is 100.",
+    "sha256": "bfea25c97f749cf6933128043795ede914497cd30e2f2e39577a28e08b51e340"
+  },
+  "g12-ch5-ex5.2-q8-iii": {
+    "status": "repaired",
+    "reason": "At (12,4) the focal distances are 2 and 32, differing by 30. The directrix offset times 17 is 225.",
+    "sha256": "7f97ced39d77b050278e8b4c0c8129925b384bf0628c600494b46ff0d12c05cf"
+  },
+  "g12-ch5-ex5.2-q8-iv": {
+    "status": "repaired",
+    "reason": "At (−1,7) the two distances √41±5 differ by 10. The directrix offset times √41 is 25.",
+    "sha256": "25baf7d2e9268f06c3982b2a887ed6c1a005925bb11ec0ed282f4df86f7efec8"
+  },
+  "g12-ch5-ex5.2-q8-v": {
+    "status": "repaired",
+    "reason": "Expansion returns constant 18·16+12·4−216=120. At X=0 the vertex offsets are ±√18. Directrix offset times √6 is 18.",
+    "sha256": "a40cefa1a373586c7c14f73059dc10d0b1773cef93eef9b61552c4ebb8a7cc9f"
+  },
+  "g12-ch5-ex5.2-q8-vi": {
+    "status": "repaired",
+    "reason": "Expansion returns constant 9·4−9−9=18. Vertices (1,−3) and (3,−3) satisfy the original. Directrix offset times √10 is 1.",
+    "sha256": "f00f7d7f1135577d00929c176332888f006162463ec611cc74c021eadd653719"
+  },
+  "g12-ch5-ex5.3-q1": {
+    "status": "repaired",
+    "reason": "For any y the two real branches have x=±√((7+y²)/2) and cannot meet. The horizontal intercepts are ±√(7/2).",
+    "sha256": "0da7d84282e1161a6175c947012ffa5f4c4bc0877bc5ff7819e16afbc248a44d"
+  },
+  "g12-ch5-ex5.3-q2": {
+    "status": "repaired",
+    "reason": "At (2/3,−1/2) the original expression attains its strictly positive minimum 95/12. The printed circle key describes the form only.",
+    "sha256": "ea8222028c82089feb560b4e682468864d049e8f03189bcc7c3b8ec02167815c"
+  },
+  "g12-ch5-ex5.3-q3": {
+    "status": "repaired",
+    "reason": "Putting x=0 gives y²=7. Putting y=0 gives x²=14/3. Both are positive and unequal.",
+    "sha256": "cd6b61d274809e4708a9f6d55f0cf23f9b81542d64445e4a472c59befc077d27"
+  },
+  "g12-ch5-ex5.3-q4": {
+    "status": "repaired",
+    "reason": "Expansion gives constant 1/4+1/4−1/2=0. Both (0,0) and (−1,1) are on the circle and opposite across its centre.",
+    "sha256": "aa5768fce5931608896909dc434b30990d94cd1da5efcc624f1cfc2ca57e23a9"
+  },
+  "g12-ch5-ex5.3-q5": {
+    "status": "repaired",
+    "reason": "Re-expanding gives constant 44−25−275=−256. The two vertices at y=1 have x=2±5.",
+    "sha256": "7af6950cbff4cbca0b904ceda3c4880673782f1a6324d9f78cc4fddf463f04fa"
+  },
+  "g12-ch5-ex5.3-q6": {
+    "status": "repaired",
+    "reason": "At the vertex (−7/16,−3/2) the original expression vanishes. Every real ordinate forces x≤−7/16.",
+    "sha256": "42d807690f79223f5202a27867373c4094cd074da49a742a64d7b7283258f444"
+  },
+  "g12-ch5-ex5.4-q1": {
+    "status": "repaired",
+    "reason": "Substitution gives double roots x=7/3 and x=−7/13, respectively, with contacts (7/3,−2/3) and (−7/13,18/13). x=5 misses the ellipse.",
+    "sha256": "955192574f6fc1401d5daf9f360264a99edd61417c44780e67e9f7c08e7646e6"
+  },
+  "g12-ch5-ex5.4-q2": {
+    "status": "repaired",
+    "reason": "At (−5,−6) and (5,6) the hyperbola holds and implicit differentiation gives 4x/y=10/3. The two points yield opposite intercepts.",
+    "sha256": "31a40d993f3337dc2d9388bd52db34a5235754b8cc3277bb959247e1f93d9212"
+  },
+  "g12-ch5-ex5.4-q3": {
+    "status": "repaired",
+    "reason": "At (−3,1) the ellipse gradient (−6,6) is parallel to the line normal (1,−1) and the line equation holds.",
+    "sha256": "97c48bb007d1fc73426d3fa596d3e1b8019d9a4bff6e95482d02688c625fe93a"
+  },
+  "g12-ch5-ex5.4-q4": {
+    "status": "repaired",
+    "reason": "Only slope 1 is perpendicular to the given line. With c=4 substitution gives the double root x=4 and contact (4,8).",
+    "sha256": "eb623ab4b5b867809dd411c389658d0e768e98f2a1fc071bb78f04a4f2c1eebd"
+  },
+  "g12-ch5-ex5.4-q5": {
+    "status": "repaired",
+    "reason": "The contact satisfies 8²=8·8. On the tangent y=(x+8)/2 one obtains (x−8)²=0.",
+    "sha256": "4a3478c7e7d3c9123d14d4112c055291ec7d68e4d30c8b64b3b1ebc8bfa9f1a9"
+  },
+  "g12-ch5-ex5.4-q6": {
+    "status": "repaired",
+    "reason": "12·36−9·36=108. Both lines contain (6,6), and the tangent normal (4,−3) is proportional to the gradient (144,−108).",
+    "sha256": "4a32e2876959adc91c7560b6f55c666c8ca54a80bfbf7d6a1942115f348c79b4"
+  },
+  "g12-ch5-ex5.4-q7": {
+    "status": "repaired",
+    "reason": "Substituting the intersection gives tᵢa(t₁+t₂)−at₁t₂=atᵢ² for either i. The coefficient determinant t₁−t₂ is nonzero.",
+    "sha256": "3937b6c0983809fe2143b0de27b5caaa33bb0c532ac96946d3a51d422390febd"
+  },
+  "g12-ch5-ex5.4-q8": {
+    "status": "repaired",
+    "reason": "The intersection polynomial factors as (t−t₁)(t₁t+t₁²+2). At the original root the second factor is 2(t₁²+1)>0. The vertex case leaves only t=0.",
+    "sha256": "d126d86b2f98eafd28f8f8c4e47eae3a18fa039696680f7e05e205f64b2bca52"
+  },
+  "g12-ch5-ex5.5-q1": {
+    "status": "repaired",
+    "reason": "The height drop at x=6 is 10(6/15)²=8/5, giving 42/5 m at either sign.",
+    "sha256": "e2ab46fb6df600da4725b89c11240518f47071c977c511220c7e65683998bf56"
+  },
+  "g12-ch5-ex5.5-q2": {
+    "status": "repaired",
+    "reason": "At a=40/3 the edge gives (3/5)²+(4/5)²=1. Decreasing a increases the first term and prevents y≥4 there.",
+    "sha256": "20a87a1975f25f494e7ec18f78cdbf47b79f0514b699285cef796ac336a289f2"
+  },
+  "g12-ch5-ex5.5-q3": {
+    "status": "repaired",
+    "reason": "At x=0 the height is 4−16/4=0. The rise and fall have symmetric heights of 3 at x=1/4 and 3/4.",
+    "sha256": "32374cad60c06f3c484b3ba3b64ef67599545096ec7f310f3ca13173d204725c"
+  },
+  "g12-ch5-ex5.5-q4-a": {
+    "status": "repaired",
+    "reason": "At x=6/5, y=±12/5 gives equal focus and directrix distances of 12/5.",
+    "sha256": "4c18bad23dc403a87e528a4561af8ba8686718348ca8c8753d96e348600d9751"
+  },
+  "g12-ch5-ex5.5-q4-b": {
+    "status": "repaired",
+    "reason": "Substitution gives (24/5)(125/96)=25/4, hence a rim width of 5/2−(−5/2)=5 m.",
+    "sha256": "d26bf7fae0b9a722a3d066fdc077d2dc37e77114e587d0d76afa70a2b366bc17"
+  },
+  "g12-ch5-ex5.5-q5": {
+    "status": "repaired",
+    "reason": "At 30 m the rise is 13 m. At 1/5 and 2/5 of this distance it is 13/25 and 52/25, so the lengths are exactly 3.52 and 5.08 m.",
+    "sha256": "11857f1b0a42110e1b2ef3eeba6eb76df5ece4191f25d652905e01dcdfdd5af8"
+  },
+  "g12-ch5-ex5.5-q6": {
+    "status": "repaired",
+    "reason": "At y=50 and −100 the squared ratios (D/60)² are 1109/484 and 746/121, giving 90.822686 and 148.980003 m.",
+    "sha256": "cb41432f3230501754c740e6ba9dbb8fe5de56f77eac72c3a476b9d1f106e21b"
+  },
+  "g12-ch5-ex5.5-q7": {
+    "status": "repaired",
+    "reason": "For every ellipse point the endpoints obey (4x/3)²+(4y)²=36/25. Then AP=(1/4)(6/5)=3/10 and e²=1−(3/9)²=8/9.",
+    "sha256": "8a07fcb16348b85c840d76f517def46d7d6530811e2793af6051a802318f8e74"
+  },
+  "g12-ch5-ex5.5-q8": {
+    "status": "repaired",
+    "reason": "The given and final drops computed from the model are 5·9/18=2.5 and 5·27/18=7.5 m. Only the positive root is outward.",
+    "sha256": "4fac0190ccbb00affbd04e425431986d26ff3269f39f88b9f2c64bf6f4682734"
+  },
+  "g12-ch5-ex5.5-q9": {
+    "status": "repaired",
+    "reason": "The path is 4−(x−6)²/9. Its slopes at the endpoints are ±4/3 and the initial direction is acute.",
+    "sha256": "b4500b0893debeb41941d2f81be329cc4ced0d18c44bbc17e26de2baa84cefb5"
+  },
+  "g12-ch5-ex5.5-q10": {
+    "status": "repaired",
+    "reason": "On the left branch PB²=(−5x/3+3)² and PA²=(−5x/3−3)² with both bases positive. Thus PB−PA=6, including x=−3. The other branch reverses the sign.",
+    "sha256": "43766d36b1989ab4d918915bad3c4e607270a3114a2e773988db10c5860291f7"
+  },
+  "g12-ch5-ex5.6-q1": {
+    "status": "repaired",
+    "reason": "At the two points the circle terms are 26−5−30+9 and 17−20−6+9, both zero. Both line terms vanish. Δ=λ(9λ+40).",
+    "sha256": "c89f9b6938dd978b9c04598d1375394b1cd8a3d5a40d706b62e03051ba7d7966"
+  },
+  "g12-ch5-ex5.6-q2": {
+    "status": "repaired",
+    "reason": "With b=4√3, a=12, c=8√3, we have 2b²/a=8, 2b=c and c/a=2/√3.",
+    "sha256": "c1cfb4abf7d2acaded31d62aaef610a232dc894fd50186e927e3bd6e9602c8e4"
+  },
+  "g12-ch5-ex5.6-q3": {
+    "status": "repaired",
+    "reason": "Subtract 10 throughout. The centre lies on the line for m=−10. At both −35 and 15 the distance equals 5.",
+    "sha256": "25f2210f476e93e5758adaa589a131970a4bc6fa1b08472959ab9ef83f33c27c"
+  },
+  "g12-ch5-ex5.6-q4": {
+    "status": "repaired",
+    "reason": "The second distance squared is 1+(4/3)²=25/9. Twice the positive square root is 10/3.",
+    "sha256": "e69dd8a88df0cbd165b99f736e2d4a6df85b10fbbc1db2f980dc02b69bf416dd"
+  },
+  "g12-ch5-ex5.6-q5": {
+    "status": "repaired",
+    "reason": "With b=3 the normalized equation has centre (−2,3), squared radius 4+9−3=10>0.",
+    "sha256": "52a3e81bfe57dec1799cb0d06ad433b0e2e58407507fbbc69016eb18194f48df"
+  },
+  "g12-ch5-ex5.6-q7": {
+    "status": "repaired",
+    "reason": "The line goes through the centre and its direction (2,−1) is perpendicular to the original coefficient vector (2,4).",
+    "sha256": "d5e67e19f2d0d9ff83c3addff5df4593a921a62b50473d242544e0e24e7319b7"
+  },
+  "g12-ch5-ex5.6-q8": {
+    "status": "repaired",
+    "reason": "At (0,4) the two distances are both √(3²+4²)=5, so the sum is 10.",
+    "sha256": "8bd581b713abbeabfcf8ea82beaa908b8006c92e799bdbbe055b9ea04d791b6b"
+  },
+  "g12-ch5-ex5.6-q9": {
+    "status": "repaired",
+    "reason": "8−2=6 and 8−4=4 verify both diameters. Radius √20 is 2√5.",
+    "sha256": "b7e2ff15bde9bfaccbacf1ca17dbafbabdf6272158bbe4830b182d74c6b55e29"
+  },
+  "g12-ch5-ex5.6-q10": {
+    "status": "repaired",
+    "reason": "Each of four right triangles has area c²/2. Their combined area is 2(a²+b²).",
+    "sha256": "2e2bdba8d1da7d785f4dd199954c38c32a925097f9ca4ea6f35affb3996b5c9c"
+  },
+  "g12-ch5-ex5.6-q11": {
+    "status": "repaired",
+    "reason": "At (3,−2) both line equations have residuals of absolute value 2. Squared distance to either is 4/(1+1)=2.",
+    "sha256": "c52281c3544b935a5f9c32c2788e806ac614effd1cc9c37835f642427fe64ea2"
+  },
+  "g12-ch5-ex5.6-q12": {
+    "status": "repaired",
+    "reason": "The point (3,6) lies on y²=12x. Its tangent slope is 12/(2·6)=1, and the normal through it is x+y=9.",
+    "sha256": "8d8de2f68ebfd2509fe16a5e2846865a2fd41e3d76a2c5f9c3c5b7335da1c153"
+  },
+  "g12-ch5-ex5.6-q13": {
+    "status": "repaired",
+    "reason": "Opposite corner differences eliminate B,D,E. At (0,4) the vertical denominator is 16. At (3,2) the horizontal denominator must be 12.",
+    "sha256": "11d75cdb98f847ad0cfcadd9f0dd611ec85f9559c8daad89421808caa165446c"
+  },
+  "g12-ch5-ex5.6-q14": {
+    "status": "repaired",
+    "reason": "Linked signs follow from y=2x/9. The positive pair gives 9/8−1/8=1 and slope 2. The Tamil word for ellipse disagrees with the equation.",
+    "sha256": "4acf6048ee2f20228d5bfc63a5b928c464efc60336467e2d1f56642c786cdd6a"
+  },
+  "g12-ch5-ex5.6-q16": {
+    "status": "repaired",
+    "reason": "The negative branch leads to contradiction. At y=1/4 the centre distance is √(1+9/16)=5/4, equal to 1+r.",
+    "sha256": "abaa9ef9371d97ffc8955071fd28f9de94a20d04f1c02ea98cd4446ff8d469c9"
+  },
+  "g12-ch5-ex5.6-q17": {
+    "status": "repaired",
+    "reason": "The four right triangles at the centre each have area 5·4/2=10, so the total is 40.",
+    "sha256": "7b9f0298ef31d9b164e8ddf6a4dd5fcccdbad5642eea30ce9c3538f0a36e9cd2"
+  },
+  "g12-ch5-ex5.6-q18": {
+    "status": "repaired",
+    "reason": "The scaled area is at most 2 by the diameter product. Independent signs give four corners forming an axis-parallel rectangle of area √2a·√2b=2ab.",
+    "sha256": "df98ade2859e36ea951abf33f483f925acec382daf5b2b50ccc6a183489461e5"
+  },
+  "g12-ch5-ex5.6-q19": {
+    "status": "repaired",
+    "reason": "In triangle BOF, normalizing OB=OF=1 gives BF=√2=a and c/a=1/√2.",
+    "sha256": "9b9499efb9125c1806f603b391ba9f5bd104712237f31746afaebf947c0355ce"
+  },
+  "g12-ch5-ex5.6-q20": {
+    "status": "repaired",
+    "reason": "The normalized equation has centre (3,9/2) and semiaxes 3/2,√2. Focal distance √(9/4−2)=1/2 gives e=1/3.",
+    "sha256": "471555cc83ea8e11fdb6c3601c56480a55fd55260d3aa0b97bee8c2896449f2f"
+  },
+  "g12-ch5-ex5.6-q21": {
+    "status": "repaired",
+    "reason": "The quadratic root product is x. The slope product is 1/x. At x=−1 both roots are nonzero, distinct and real for every y.",
+    "sha256": "7ef9391c1e2c8daf2e60221924f3affd670c84b465617d7bbff7199fa902eb1f"
+  },
+  "g12-ch5-ex5.6-q22": {
+    "status": "repaired",
+    "reason": "The line y=−2 cuts the circle at x=3±2, giving both (1,−2) and (5,−2).",
+    "sha256": "3b918dc4f385a7d6819003cfc6e95b7129217d23e11321d74492fced710a80b3"
+  },
+  "g12-ch5-ex5.6-q23": {
+    "status": "repaired",
+    "reason": "Normalizing gives x²/9+y²/5=1, with c=2, e=2/3 and left directrix x=−9/2.",
+    "sha256": "3c73b78cf3be0c90e5a6e9b2cf32cea06885c1df3526c53397f83bf8548780e4"
+  },
+  "g12-ch5-ex5.6-q24": {
+    "status": "repaired",
+    "reason": "At ±2 the discriminant vanishes and leading coefficient is −20. Their sum is zero and product −4, giving x²−4.",
+    "sha256": "638a6929ac881a7a28fe73f2081c8b1f747ef03b56a8cdb2519d49ef10f05d48"
+  },
+  "g12-ch5-ex5.6-q25": {
+    "status": "repaired",
+    "reason": "Both endpoints are seven units from (4,2), and either gives c=−29.",
+    "sha256": "a3fbb3da9bc7c075047c6c1adf0e9d313f36dd066a00333c81f7466798463a8a"
+  },
+  "g12-ch5-example-5.1": {
+    "status": "repaired",
+    "reason": "Completing the squares recovers radius squared 9+16−16=9.",
+    "sha256": "f25f8f87d37b77ebc74c64f74a3280154cbc496c6a2f413551aecd813c2375e6"
+  },
+  "g12-ch5-example-5.2": {
+    "status": "repaired",
+    "reason": "Chord midpoint (−3/2,−1/2) is the new centre and 16−5/2=27/2 is the new squared radius.",
+    "sha256": "961df7651b3f7693ddbae5b0c3f5671a2155eb4aa5a1d57095ae0aebd0588c4e"
+  },
+  "g12-ch5-example-5.3": {
+    "status": "repaired",
+    "reason": "Every line through (3,−2) meets the locus twice exactly for c<13.",
+    "sha256": "3ec61bf800579af3102e94f578f93a849495bc57a625e4b9a5e76ffc71c050f5"
+  },
+  "g12-ch5-example-5.4": {
+    "status": "repaired",
+    "reason": "Midpoint (−3/2,−1/2), radius squared 34/4; both endpoints give zero.",
+    "sha256": "01b1254ae60825fdd6d58cdc1c8903c88d2b7054e63c965c83f1f3957c431b31"
+  },
+  "g12-ch5-example-5.5": {
+    "status": "repaired",
+    "reason": "The squared distance 1+1 is below 13, confirming S=−11.",
+    "sha256": "5f64d5a4421e2642577b5af1bad2dcf6155e2dbbfd9529b1be6a89caba0ed4b9"
+  },
+  "g12-ch5-example-5.6": {
+    "status": "repaired",
+    "reason": "Squared radius (16+9)/4 and centre (2,3/2) give zero constant.",
+    "sha256": "314fdc9ad47a865d47a2ae57f77d2670910fd7a727c5819833f0064539f106f8"
+  },
+  "g12-ch5-example-5.7": {
+    "status": "repaired",
+    "reason": "2√(25−16)=6 recovers the chord length.",
+    "sha256": "18db303b3a29e67edffe3c805c2e2ca9c40aabcb41a34b125e4a6b773caf2d8b"
+  },
+  "g12-ch5-example-5.8": {
+    "status": "repaired",
+    "reason": "Every signed centre is three units from both axes. Four independent pairs exhaust the choices.",
+    "sha256": "133b69fa8d0f96d15c56d763c72adb623352cf54f32ee59f0ca841faa008f86d"
+  },
+  "g12-ch5-example-5.9": {
+    "status": "repaired",
+    "reason": "The squared radius 5/4 is positive and expansion restores the constant 6 after scaling.",
+    "sha256": "a0abaf9e2b913c733e073a55a6f07fb6013a086ed1d025acfd61633c4cad4419"
+  },
+  "g12-ch5-example-5.10": {
+    "status": "repaired",
+    "reason": "Side vectors (1,−2),(2,1) have determinant 5. All three substitutions vanish, proving uniqueness.",
+    "sha256": "b710b4dbf9dac6cdeb33c8c4da8798f01fb16554462d33a5dfea314ad31997f1"
+  },
+  "g12-ch5-example-5.11": {
+    "status": "repaired",
+    "reason": "Both lines contain (−3,4). Their normals have dot product 12−12=0.",
+    "sha256": "c8dbf65c7e1053fb8d2286062ccf58b724b9f9767a3a22e49bba4a9fd78b0697"
+  },
+  "g12-ch5-example-5.12": {
+    "status": "repaired",
+    "reason": "The substituted quadratic has discriminant 64c²−68(c²−9)=0 for both signs.",
+    "sha256": "2ddf470e13b0ceba0337a7120d720f9a925dabfc9c01904de98f699e1a4ca30b"
+  },
+  "g12-ch5-example-5.13": {
+    "status": "repaired",
+    "reason": "Intercept pairs (2,22) and (24,44) give two spans of 20 separated by 2 metres.",
+    "sha256": "ab7979be350472da7e9a6a5876590745e49818ede1570ef5c0bd76e6c3355408"
+  },
+  "g12-ch5-example-5.14": {
+    "status": "repaired",
+    "reason": "At x=a both signed ordinates square to 4a². Their difference is 4a.",
+    "sha256": "9b2ba2818e38a07ca32965deb22c8af95ddfcb0ed7aa53f53f90cfd4ae2d173a"
+  },
+  "g12-ch5-example-5.15": {
+    "status": "repaired",
+    "reason": "Substitution gives e²+b²/a²=1. Axis exchange gives 2a²/b and equality gives the diameter.",
+    "sha256": "7024a0fcb73b59300264d9b6ee099452a950259e59cc841c2cacb4403233b79b"
+  },
+  "g12-ch5-example-5.16": {
+    "status": "repaired",
+    "reason": "Subtracting the squared distances gives y²+4√2x=0, forcing x≤0.",
+    "sha256": "176f91cae040dd29e2042ad970910c9e2df5a3a6a54aa8aa19c98f01482685f6"
+  },
+  "g12-ch5-example-5.17": {
+    "status": "repaired",
+    "reason": "The translated focus (−3,0) maps back to (2,−2).",
+    "sha256": "cc0d5cdd71575440d3c1f9bcfcf6172186a4b39e2eda46fd85d79bf5b9cd7bd3"
+  },
+  "g12-ch5-example-5.18": {
+    "status": "repaired",
+    "reason": "At (3,6), 9+6−12−3=0; completing the square restores the vertex.",
+    "sha256": "9f1933fb3ab934898d56a31237e0335884b11dc17690f1cc52a4c7496c0976e0"
+  },
+  "g12-ch5-example-5.19": {
+    "status": "repaired",
+    "reason": "Halfway between y=1/4 and −9/4 is y=−1. At focus level (x−2)²=25/4.",
+    "sha256": "ddaa26e11c657c7b7c80089d349010a29f4b31866d3d3e42d64fe08077ec2fed"
+  },
+  "g12-ch5-example-5.20": {
+    "status": "repaired",
+    "reason": "Distances from (3,0) to the foci are 1 and 5, summing to 6.",
+    "sha256": "462fc638ac084cf3a1f48edbd9d6bc35765465ae07e832c44afae4dfb88034dc"
+  },
+  "g12-ch5-example-5.21": {
+    "status": "repaired",
+    "reason": "Right focus 1/3+5/3=2 and directrix 1/3+20/3=7. Both recovered from the axes.",
+    "sha256": "22ef6c942e2fa3f2b4a2264ed6c522411440e67929fc845469bfb46c52ecd2a9"
+  },
+  "g12-ch5-example-5.22": {
+    "status": "repaired",
+    "reason": "The squared focal distance is 36−4=32. The endpoints at y=4 differ by 12.",
+    "sha256": "ae078b8a7ad85b3be2cdc0837a21a71d02c057ed4b910bb5e69cc96260fdfb07"
+  },
+  "g12-ch5-example-5.23": {
+    "status": "repaired",
+    "reason": "At either focal ordinate, (x+3)²/4=1−12/16=1/4, giving chord length 2.",
+    "sha256": "c460fd8c2acdcf0adae226840d9a015821ca05fc4446e4e4de382740d8bbb25b"
+  },
+  "g12-ch5-example-5.24": {
+    "status": "repaired",
+    "reason": "On x=0, y=±4 and the focal distance is √(16+20)=6.",
+    "sha256": "156832cdb529672e1ee08cf0d7f70dad5ee658b223c52795b90ea540a7c57e0e"
+  },
+  "g12-ch5-example-5.25": {
+    "status": "repaired",
+    "reason": "At y=0 the two roots are ±4 and c²=25.",
+    "sha256": "1d869b959da0053f65ab1d1e19153b79c4318c3d2cf2218779d22c3a839318e0"
+  },
+  "g12-ch5-example-5.26": {
+    "status": "repaired",
+    "reason": "The foci have midpoint (2,1); half their separation gives 6, greater than 5.",
+    "sha256": "7f64293048dfe08c5322e919fba620cb4ac462d8ff52d97c807afa14e02514b6"
+  },
+  "g12-ch5-example-5.27": {
+    "status": "repaired",
+    "reason": "Using full lengths gives √(1−(9.12/36.18)²)=0.96770823.",
+    "sha256": "dc5ba356da343888541d137d488d6e0b939e1b2b317a66f24af876ffb1a9c45e"
+  },
+  "g12-ch5-example-5.28": {
+    "status": "repaired",
+    "reason": "Nonzero axes in (1),(4), r²=33/4 in (2), and a nonzero y coefficient in (3) exclude degeneracy.",
+    "sha256": "e95eb14a636241b1602d1b74f4261a0513a94b625c9f6c69a5655cc4f68c7225"
+  },
+  "g12-ch5-example-5.29": {
+    "status": "repaired",
+    "reason": "Substituting y=−2x−1 produces (x−1)²=0. Normal slope 1/2 gives product −1.",
+    "sha256": "9db135e0a2a556e637b3627eca81b78f22ac42b8dc070cae97981d7b85f0a498"
+  },
+  "g12-ch5-example-5.30": {
+    "status": "repaired",
+    "reason": "At (4,2) the gradient (8,16) is parallel to (1,2); normal line direction (1,2) is perpendicular to tangent.",
+    "sha256": "c762be16400c970f040bbcd4cd2986baae64cb0a61eb2d41147ab8894e0d2f18"
+  },
+  "g12-ch5-example-5.31": {
+    "status": "repaired",
+    "reason": "Edge clearance holds exactly since 135/16>2.7².",
+    "sha256": "f7d533905d33d55aff95856fc3fb16b162b8137c4062861ee42318653374af96"
+  },
+  "g12-ch5-example-5.32": {
+    "status": "repaired",
+    "reason": "Using the printed distances in millions gives a=123.25 and c=28.75.",
+    "sha256": "bfb66e0aef75d5f2db3dd622c2dd17d098b809ca6af7e612703cd94762a1b2a8"
+  },
+  "g12-ch5-example-5.33": {
+    "status": "repaired",
+    "reason": "Both endpoints satisfy 3·400=−80(−15); y≤0 with equality only at x=0.",
+    "sha256": "76209ced6f8a703f3d0c6a9e8803e6923187c7ecb02aa1d0da9be4f8d7c65afc"
+  },
+  "g12-ch5-example-5.34": {
+    "status": "repaired",
+    "reason": "Edge separation is 2√6−(−2√6)=4√6 metres.",
+    "sha256": "39e4b3d5143832c39e882e7ca51b014d49288999a68f7a1d92c42c2cfaf603e1"
+  },
+  "g12-ch5-example-5.35": {
+    "status": "repaired",
+    "reason": "At y=8 the cross section x=±16 gives focal chord 32, four times the height.",
+    "sha256": "5e7ccdcdd7fab2c6a354d8ec7b8dba9b7f826f92fdb3d269d3b7fa382c05feee"
+  },
+  "g12-ch5-example-5.36": {
+    "status": "repaired",
+    "reason": "With a=10/3 the rim at depth 30 has y²=400, recovering width 40 cm.",
+    "sha256": "f3c6c8b459f7555acc3c0459560b896440ec99d58b6f0c306712f37594c7539f"
+  },
+  "g12-ch5-example-5.37": {
+    "status": "repaired",
+    "reason": "Parabolic coefficient divided by four equals the positive elliptical focal distance √7.",
+    "sha256": "fffcb2580e7e7b5051c949b1d87492e1c4be1de011c51b038884c5aba368b4ae"
+  },
+  "g12-ch5-example-5.38": {
+    "status": "repaired",
+    "reason": "Each focus is 17−15=2 metres from its nearer end.",
+    "sha256": "946e844af70bacfd1aab689b10158c7f7775cf26e498d07b87de3240cc042ef5"
+  },
+  "g12-ch5-example-5.39": {
+    "status": "repaired",
+    "reason": "20.5²=420.25 exceeds 420. The coordinates round to −9 and 31; the central distance rounds to 20.",
+    "sha256": "662a31e0d4b96cbc0c1b3ca97d1c1d27df3fd1081bd736810dacb3bc0c836e30"
+  },
+  "g12-ch5-example-5.40": {
+    "status": "repaired",
+    "reason": "At (0,400), 400−200=200. The other vertex yields −200, excluding that branch.",
+    "sha256": "95566d02043053e357c1736c6bd5331e71e9fbdad194d3b37570fb4e12fc517d"
+  },
+  "g12-ch5-example-5.41": {
+    "status": "repaired",
+    "reason": "At the upper vertex focal distances are 1 and 11, differing by 10=2a.",
+    "sha256": "d23184e521e8ddd80694b8c8666208063a465f81ff1e35e8e2ce8874bc6f753d"
   }
 }
