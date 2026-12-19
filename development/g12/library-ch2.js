@@ -553,11 +553,11 @@ window.ChapterTwoLibrary = (() => {
       section.append(el('h2', translate(part)), ...part.blocks.map(b =>
         imaginary && part.en === 'A quarter-turn' && b.tex?.startsWith(String.raw`\begin{array}{ccccc}`)
           ? eurekaQuarterTurn() : block(b)));
-      article.append(section);
       if (imaginary && part.en === 'Definition') {
         const video = eurekaImaginaryVideo();
         if (video) article.append(video);
       }
+      article.append(section);
     }
     const linksNode = problemLinks(item.links);
     if (linksNode) {
