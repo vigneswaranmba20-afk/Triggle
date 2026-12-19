@@ -449,7 +449,96 @@ def verify_adversarial_negative_tests():
     print("PASS MathGuard adversarial & negative tests (wrong signs, wrong quadrant, zero inverse, wrong MCQ).")
 
 
+
+def verify_zen_equilibrium():
+    """Check the approved exam-only overlay, without changing canonical solutions."""
+    from copy import deepcopy
+    from edition2025.ch2_exam_revision import revisions, attach_revision, PROFILES
+    from socrates_inventory import load_data
+
+    source = load_data(HERE / 'web/socrates-ch6-data.js')
+    working = revisions()
+    assert len(working) == 39
+    assert len({re.sub(r'-[iv]+
+    verify_ex2_1()
+    verify_ex2_2()
+    verify_ex2_3()
+    verify_ex2_4()
+    verify_ex2_5()
+    verify_ex2_6()
+    verify_ex2_7()
+    verify_ex2_8()
+    verify_ex2_9()
+    verify_adversarial_negative_tests()
+    assert len(passed) == 112, len(passed)
+    print("PASS 112/112 Chapter 2 Complex Numbers verification checks.")
+, '', rid) for rid in working}) == 29
+    baseline = content()
+    revised = deepcopy(baseline)
+    attach_revision(revised)
+    changed = set()
+    for original, candidate in zip(baseline, revised, strict=True):
+        rid = original['id']
+        exam = candidate.pop('examSteps', None)
+        profiles = candidate.pop('examProfiles', None)
+        assert candidate == original, rid
+        if exam is None:
+            assert profiles is None and rid not in working, rid
+            continue
+        changed.add(rid)
+        assert original['chapter'] == 2 and exam == working[rid], rid
+        assert 1 <= len(exam) <= 5
+        assert sum(s['m'] for s in exam) == sum(s['m'] for s in source[rid]['steps']), rid
+        for step in exam:
+            assert set(step) == {'m', 'en', 'ta', 'math'}, rid
+            assert type(step['m']) is int and step['m'] > 0
+            assert re.search('[a-zA-Z]', step['en']) and re.search('[஀-௿]', step['ta'])
+            assert step['math'] and all(tex.strip() for tex in step['math'])
+        expected_profiles = PROFILES.get(rid.removeprefix('g12-ch2-'))
+        assert profiles == expected_profiles
+        if profiles:
+            assert sum(int(n.rstrip('*')) for n in profiles[0][3].split('+')) == sum(s['m'] for s in exam)
+            assert all(page > 0 for _, _, page, _ in profiles)
+    assert changed == set(working)
+
+    # Explicit method harmony: keep the original factorisation and conjugate methods.
+    tex = lambda key: ' '.join(t for step in working['g12-ch2-' + key] for t in step['math'])
+    assert r'(z^2-2z+2)(z^2+2z+2)' in tex('ex2.5-q9')
+    assert r'\bar z=\bar u^{10}+u^{10}=z' in tex('example-2.8')
+    assert r'\bar w=(2-3i)^{15}-(2+3i)^{15}=-w' in tex('example-2.8')
+    assert r'z_j=\frac{r^2}{\bar z_j}' in tex('example-2.15')
+    # The two intentional exam-only improvements use general angle conditions.
+    assert r'\sin\frac{n\pi}6=0' in tex('ex2.4-q6-i')
+    assert r'\cos\frac{n\pi}6=0' in tex('ex2.4-q6-ii')
+    centre = 2-I
+    point = centre + 2*centre/sqrt(5)
+    assert simplify(Abs(point-centre)) == 2 and simplify(Abs(point)-(sqrt(5)+2)) == 0
+    for n, component in [(6, Im), (3, Re)]:
+        assert [k for k in range(1, n+1) if component(exp(I*k*pi/6)) == 0] == [n]
+    for z, root in [(4+3*I, (3+I)/sqrt(2)), (-6+8*I, sqrt(2)*(1+2*I)),
+                    (-5-12*I, 2-3*I), (6-8*I, sqrt(2)*(2-I))]:
+        assert all(expand((sign*root)**2) == z for sign in (-1, 1))
+    roots = {a+b*I for a in (-1, 1) for b in (-1, 1)} | {sp.Integer(0)}
+    assert len(roots) == 5 and all(expand(z**3+2*conj(z)) == 0 for z in roots)
+    z = sp.Symbol('z')
+    assert expand((z**2-2*z+2)*(z**2+2*z+2)) == z**4+4
+    for z in (sqrt(3)-I, 2*I, -sqrt(3)-I):
+        assert expand(z**3) == -8*I
+    for k in (1, 13, 25):
+        assert simplify(sp.expand_complex(2*exp(I*k*pi/6))) == sqrt(3)+I
+    x, y = sp.symbols('x y', real=True)
+    z = x+I*y
+    for numerator, denominator, real, imag in [
+        (z-1, z+1, x*x+y*y-1, 2*y),
+        (z-I, z+2, x*x+2*x+y*y-y, 2*y-x-2),
+        (2*z+1, I*z+1, 2*x+1-y, 2*y*(1-y)-x*(2*x+1)),
+    ]:
+        assert expand(numerator*conj(denominator)-real-I*imag) == 0
+    print('PASS Zen Equilibrium: 39 exam-only routes, bilingual schema, preserved totals, method harmony, roots and loci.')
+
+
 if __name__ == '__main__':
+    verify_zen_equilibrium()
     verify_inventory()
     verify_ex2_1()
     verify_ex2_2()
