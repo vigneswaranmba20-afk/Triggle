@@ -31,7 +31,7 @@ window.ChapterTwoBook = (() => {
     links
   });
 
-  const theoremEntry = (id, kindEn, kindTa, refEn, refTa, en, ta, statement, examProof, guruProof, helps, links = []) => ({
+  const theoremEntry = (id, kindEn, kindTa, refEn, refTa, en, ta, statement, examProof, guruProof, helps, links = [], insight = null) => ({
     id,
     kind: pair(kindEn, kindTa),
     ref: pair(refEn, refTa),
@@ -41,7 +41,8 @@ window.ChapterTwoBook = (() => {
     examProof,
     guruProof,
     helps,
-    links
+    links,
+    ...(insight ? {insight} : {})
   });
 
   const guruPart = (en, ta, ...blocks) => ({...pair(en, ta), blocks});
@@ -175,7 +176,10 @@ window.ChapterTwoBook = (() => {
         section('Geometric view', 'வடிவியல் படம்',
           fig('conjugate',
             'Geometrically, z̄ = x − iy is the mirror reflection of z = x + iy across the real axis.',
-            'வடிவியலாக, z̄ = x − iy என்பது மெய் அச்சைப் பொறுத்த z = x + iy-இன் பிரதிபலிப்பு ஆகும்.')),
+            'வடிவியலாக, z̄ = x − iy என்பது மெய் அச்சைப் பொறுத்த z = x + iy-இன் பிரதிபலிப்பு ஆகும்.'),
+          p('Conjugation changes only the imaginary sign; negation reverses both coordinate signs.', 'இணைக் கலப்பெண்ணைக் காணும்போது கற்பனைப் பகுதியின் குறி மட்டும் மாறும்; எதிர்மத்தைக் காணும்போது இரு ஆயங்களின் குறிகளும் மாறும்.'),
+          eq(m`\begin{aligned}\overline{3+4i}&=3-4i\\-(3+4i)&=-3-4i\end{aligned}`),
+          p('Conjugate and negative agree exactly on the imaginary axis, including zero. Real numbers are unchanged by conjugation.', 'ஆதிப்புள்ளி உட்படக் கற்பனை அச்சில் மட்டுமே இணைக் கலப்பெண்ணும் எதிர்மமும் சமம். மெய் எண்களின் இணைக் கலப்பெண் அதே எண்ணாகும்.')),
         section('Symbols & conditions', 'குறியீடுகளும் நிபந்தனைகளும்',
           p('Reflecting twice restores the point, so @0. To divide by a non-zero number @1, multiply the numerator and denominator by @2 to make the denominator real.',
             'இருமுறை பிரதிபலித்தால் அதே புள்ளி கிடைப்பதால் @0. பூஜ்ஜியமற்ற @1-ஆல் வகுக்க, தொகுதியையும் பகுதியையும் @2-ஆல் பெருக்குக. பகுதி மெய் எண்ணாகும்.',
@@ -202,6 +206,10 @@ window.ChapterTwoBook = (() => {
           fig('modulus',
             'The length of the hypotenuse OP is the distance from the origin to P(x, y).',
             'செங்கோண முக்கோணத்தின் கர்ணம் OP-இன் நீளம் ஆதியிலிருந்து P(x, y) வரையிலான தொலைவாகும்.')),
+        section('Same distance, different numbers', 'ஒரே தொலைவு, வெவ்வேறு எண்கள்',
+          fig('equal-modulus', 'Four distinct points on the circle of radius 5 centred at the origin have the same modulus.', 'ஆதியை மையமாகக் கொண்ட ஆரம் 5 உள்ள வட்டத்தின் நான்கு வெவ்வேறு புள்ளிகளும் ஒரே மட்டு மதிப்பைப் பெற்றுள்ளன.'),
+          eq(m`\begin{aligned}|3+4i|=|-3+4i|&=5\\|3-4i|=|-3-4i|&=5\end{aligned}`),
+          p('Modulus measures length, not direction. For @0, @1 is the modulus; @2 is its square.', '@0-இன் மட்டு மதிப்பு திசையைக் குறிக்காமல் நீளத்தைக் குறிக்கிறது. @1 அதன் மட்டு மதிப்பு; @2 அதன் வர்க்கம்.', 'z=3+4i', '|z|=5', '|z|^2=25')),
         section('Symbols & conditions', 'குறியீடுகளும் நிபந்தனைகளும்',
           p('Pythagoras gives @0. A distance is non-negative and is zero only at the origin. On the real axis the modulus is ordinary absolute value.',
             'பிதாகரஸ் தேற்றத்தால் @0. தொலைவு குறையற்றது. ஆதியில் மட்டுமே அது பூஜ்ஜியம். மெய் அச்சில் மட்டு மதிப்பு என்பது தனிமதிப்பே.',
@@ -420,6 +428,7 @@ window.ChapterTwoBook = (() => {
           '@0 எனில் கழிக்கும்போது @1 கிடைக்கும். @2-ஆல் வகுத்தால் @3 கிடைக்கும்.',
           'z=1-2i',m`z-\overline z=-4i`,'2i',m`\operatorname{Im}(z)=-2`),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
+          p('Do not confuse @0 with @1: reflection in the real axis differs from reversing both coordinate signs.', 'மெய் அச்சைப் பொறுத்த பிரதிபலிப்பான @0-ஐ இரு ஆயங்களின் குறிகளையும் மாற்றும் @1 உடன் குழப்ப வேண்டாம்.', m`\overline z`, '-z'),
           p('In (9), @0 is the imaginary axis, including the origin.', '(9)-இல் @0 என்பது ஆதிப்புள்ளியையும் உள்ளடக்கிய கற்பனை அச்சு.', m`i\mathbb R`),
           p('In (4), @0 is required. In (7), @1 is an integer (with @2 whenever @3). Remember that @4 satisfies both (8) and (9) simultaneously; also @5 links conjugate to modulus.',
             '(4)-இல் @0 கட்டாயம். (7)-இல் @1 ஒரு முழு எண் (@3 எனில் @2). @4 ஆனது (8), (9) இரண்டையும் ஒரே நேரத்தில் நிறைவு செய்யும். மேலும் @5 என்பது இணைக்கும் மட்டுக்கும் உள்ள தொடர்பு.',
@@ -455,6 +464,7 @@ window.ChapterTwoBook = (() => {
           eq(m`(7)\ \operatorname{Re}(z)\le |z|,\qquad (8)\ \operatorname{Im}(z)\le |z|`),
           eq(m`\big|\,|z_1|-|z_2|\,\big|\le |z_1\pm z_2|\le |z_1|+|z_2|`)),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
+          p('The modulus is a non-negative real length, not its square. The lower and upper triangle bounds need not equal the actual length.', 'மட்டு மதிப்பு ஒரு குறையற்ற மெய் நீளம்; அது அதன் வர்க்கம் அல்ல. முக்கோணச் சமனிலியின் கீழ் மற்றும் மேல் எல்லைகள் உண்மையான நீளத்திற்குச் சமமாக இருக்க வேண்டியதில்லை.'),
           p('For (5), @0. For (6), @1 must hold whenever @2. Distance is always non-negative.',
             '(5)-இல் @0 தேவை. (6)-இல் @2 எனில் @1 கட்டாயம். தொலைவு எப்போதும் குறையற்றது.', m`z_2\ne0`,m`z\ne0`,m`n\le0`),
           why('Why the triangle bounds work for both sums and differences', 'கூட்டல், கழித்தல் இரண்டிற்கும் முக்கோண எல்லைகள் ஏன் பொருந்துகின்றன?',
@@ -890,7 +900,14 @@ window.ChapterTwoBook = (() => {
       [
         linkRef('g12-ch2-ex2.5-q4', 'Exercise 2.5 Q4', 'பயிற்சி 2.5 வினா 4'),
         linkRef('g12-ch2-example-2.13', 'Example 2.13', 'எடுத்துக்காட்டு 2.13')
-      ]
+      ],
+      section('When is equality attained?', 'எப்போது சமம் ஏற்படும்?',
+        p('The modulus of a sum is a direct displacement length; the sum of moduli is the length of the two-step path.', 'கூடுதலின் மட்டு மதிப்பு நேரடி இடப்பெயர்ச்சியின் நீளம்; மட்டு மதிப்புகளின் கூடுதல் இரண்டு தொடர் இடப்பெயர்ச்சிகளின் மொத்த நீளம்.'),
+        p('If either number is zero, the lower and upper bounds are equal.', 'இரு கலப்பெண்களில் ஏதேனும் ஒன்று பூஜ்ஜியம் எனில் கீழ் மற்றும் மேல் எல்லைகள் சமம்.'),
+        p('For nonzero numbers, the sum reaches the upper bound and the difference reaches the lower bound exactly when they lie on the same ray from the origin: @0 with @1.', 'பூஜ்ஜியமற்ற இரு எண்கள் ஆதியிலிருந்து ஒரே கதிரில் அமைந்தால், அமைந்தால் மட்டுமே கூடுதல் மேல் எல்லையையும் கழித்தல் கீழ் எல்லையையும் அடையும்: @0, @1.', 'z_1=tz_2', 't>0'),
+        p('The sum reaches the lower bound and the difference reaches the upper bound exactly when the nonzero numbers lie on opposite rays: @0 with @1.', 'பூஜ்ஜியமற்ற இரு எண்கள் எதிரெதிர் கதிர்களில் அமைந்தால், அமைந்தால் மட்டுமே கூடுதல் கீழ் எல்லையையும் கழித்தல் மேல் எல்லையையும் அடையும்: @0, @1.', 'z_1=-tz_2', 't>0'),
+        eq(m`\begin{aligned}|3+4i|&=5<3+4\\|(3+4i)-3|&=4>5-3\end{aligned}`),
+        p('In the first example the displacements are 3 and 4i. In the second, the points 3+4i and 3 have distances 5 and 3 from the origin but are 4 units apart.', 'முதல் எடுத்துக்காட்டில் 3 மற்றும் 4i ஆகிய இடப்பெயர்ச்சிகள் கூட்டப்படுகின்றன. இரண்டாவதில் 3+4i, 3 ஆகிய புள்ளிகளின் ஆதியிலிருந்து தொலைவுகள் 5, 3; அவற்றின் இடைத்தொலைவு 4.'))
     ),
 
     theoremEntry(
