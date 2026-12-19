@@ -3,6 +3,8 @@
 
 module.exports = {
   math: [
+    'node development/g12/test_library_content.cjs',
+    'node development/g12/test_library_ch2_content.cjs',
     "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'",
     'python development/g12/test_math.py',
     'python development/g12/test_ch2_math.py',
@@ -88,6 +90,8 @@ module.exports = {
     'python docs/exam-intelligence/v3-1/test_v31_regression.py',
   ],
   student: [
+    'python site/tools/ci/library-browser.py development/g12/test_library.py',
+    'python site/tools/ci/library-browser.py development/g12/test_library_ch2.py',
     'python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots',
     'python development/g12/test_ch3_browser.py /tmp/samacheer-release/site/g12-preview',
     'python development/g12/test_ch4_browser.py /tmp/samacheer-release/site/g12-preview',

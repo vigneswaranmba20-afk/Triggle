@@ -132,12 +132,11 @@ function scenarios({includeHistorical = true} = {}) {
       ['development/g12/web/reader.js', 'development/g12/web/reader.css', 'development/g12/test_neon_browser.py'],
       [...G12_CORE, G12_BROWSER, 'python development/g12/test_cache.py "$G12_STAGE"/site/g12-preview'],
       {
-        expectedStrategy: 'targeted',
-        mustExclude: ['node site/tools/test_g10_ch2_trace_browser.cjs', 'npm run test:security'],
+        full: true,
       }),
     make('g12-infinity', 'Grade 12 INFINITY', ['development/g12/infinity/infinity.js'],
       [...G12_CORE, 'node development/g12/infinity/test_models.cjs', 'bash site/tools/ci/tasks.sh infinity-chromium', 'bash site/tools/ci/tasks.sh infinity-webkit'],
-      {expectedStrategy: 'targeted'}),
+      {full: true}),
     make('exam-papers', 'Exam archive and withdrawn Grade 12 404 safeguards', ['site/exam-papers/index.html'],
       [...G12_CORE, 'node site/tools/test_exam_papers.cjs', 'node site/tools/test_exam_papers_browser.cjs',
         'node site/tools/test_g12_exam_browser.cjs', 'node site/tools/test_echo_browser.cjs'],
@@ -195,6 +194,21 @@ function scenarios({includeHistorical = true} = {}) {
   ];
 
   if (includeHistorical) {
+    for (const [id, candidate, label, expectedStrategy] of [
+      ['pr719', '3537b0d0afec61797729f020d01b48aed79127ab', 'MCQ Practice route', 'targeted'],
+      ['pr718', '15e7400d372bccf6416eb82ae1274b4e14deb1b1', 'Exam Mode plus build and review policy', 'full'],
+      ['pr716', 'd108b17f65ab8a8c7a85e26a44e7a5ce4c3ebe91', 'Media plus release gate', 'full'],
+      ['spacing', '3a5162ea184eac0a62b1fa18cb6fef01f67987da', 'Chapter 2 Detailed answer spacing', 'targeted'],
+    ]) {
+      const base = git(['rev-parse', candidate + '^1']).toString().trim();
+      rows.push(make(id, label, [], [...G12_CORE, G12_BROWSER,
+        'python site/tools/ci/library-browser.py development/g12/test_library_ch2.py',
+        'node development/g12/test_library_ch2_content.cjs', 'bash site/tools/ci/tasks.sh infinity-webkit',
+        ...(id === 'pr719' ? ['npm run test:security'] : [])], {
+        evidenceKind: 'historical-git-blob-replay', replay: {base, candidate},
+        changes: diff(base, candidate), readFile: readGitFile, expectedStrategy, full: expectedStrategy === 'full',
+      }));
+    }
     const base = git(['rev-parse', ORIGINAL + '^1']).toString().trim();
     const changes = diff(base, ORIGINAL);
     assert(changes.some(c => c.paths.includes('development/g12/build.py')), 'Original replay lost build change');
@@ -279,15 +293,28 @@ function runValidation({includeHistorical = true, history = null, candidateSha =
         }
         const options = {
           diffChanges: () => { if (row.badDiff) throw Error('Unsupported diff fixture'); return row.changes; },
-          readFile: row.readFile || (() => { throw Error('No synthetic content proof'); }),
+          readFile: row.readFile || ((rev, file) => {
+            if (/ch6_(ex6_1|examples)\.py$/.test(file)) return 'b("' + rev + '")';
+            throw Error('No synthetic content proof');
+          }),
           readTextbook: () => { throw Error('No synthetic textbook proof'); },
           readSocrates: () => { throw Error('No synthetic SOCRATES proof'); },
           readDifficulty: row.readDifficulty || (() => { throw Error('No synthetic difficulty proof'); }),
           resolveTree: () => TREE, toolchainFingerprint: fingerprint, forceFull: Boolean(row.forceFull),
         };
         const mode = row.mode || 'web';
+        // Report both alternatives without changing the live plan or accepting
+        // any synthetic history for publication.
+        if (row.evidenceKind === 'historical-git-blob-replay') {
+          const shadow = createPlan(ctx, provenance, mode, {...options, precision: 'shadow'});
+          verifyPlan(shadow, ctx, {precision: 'shadow', readFile: options.readFile});
+          assert.equal(shadow.strategy, 'full');
+          output.fullTasks = taskIds(shadow).length;
+          output.fullLanes = shadow.lanes.length;
+          options.precision = 'enforce';
+        }
         const plan = createPlan(ctx, provenance, mode, options);
-        verifyPlan(plan, ctx, {forceFull: Boolean(row.forceFull), readFile: options.readFile});
+        verifyPlan(plan, ctx, {forceFull: Boolean(row.forceFull), readFile: options.readFile, precision: options.precision});
         const selected = new Set(taskIds(plan));
         const must = unique([
           ...SMOKE_CORE,

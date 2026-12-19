@@ -260,6 +260,7 @@ test('FI-02: Grade 10 mathematical solutions trigger chapter math, browser, and 
 test('FI-03: Grade 12 chapter content triggers chapter SymPy math, browser, chapter-scoped SOCRATES preflight, and auth without unaffected chapters', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('development/g12/edition2025/ch6_ex6_1.py')],
+    readFile: rev => 'b("' + rev + '")',
     resolveTree: () => TREE_SHA,
   });
   assert.equal(plan.strategy, 'targeted');

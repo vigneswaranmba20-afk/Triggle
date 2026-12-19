@@ -50,6 +50,19 @@ function inspectTaskSources(tasks, root) {
     try {
       const definitions = new Map();
       const sources = commandSources(task.command, [], definitions);
+      // Dynamic imports and shell entry points are part of the test version.
+      if (sources.has('development/g12/test_auth_security.mjs')) {
+        sources.add('development/g12/test_review.mjs');
+        sources.add('development/g12/test_live_reader.mjs');
+      }
+      if (sources.has('development/g12/test_browser.py') || sources.has('development/g12/socrates_preflight.py')) {
+        sources.add('development/g12/test_matrix_spacing.py');
+      }
+      if (task.id.endsWith(' fusion-chromium')) {
+        for (const file of ['test_ch2_browser.py', 'prism_fusion/test_math.py', 'prism_fusion/test_browser.py',
+          'socrates/test_math.py', 'socrates/test_browser.py']) sources.add('development/g12/' + file);
+      }
+      if (/ infinity-(chromium|webkit)$/.test(task.id)) sources.add('development/g12/infinity/test_release_browser.cjs');
       if (!sources.size) throw Error('No inspectable command source');
       // Bind imported test/tool helpers too, without binding application inputs:
       // editing a lesson must not invalidate an otherwise unchanged test audit.
@@ -71,6 +84,8 @@ function inspectTaskSources(tasks, root) {
       })));
       for (const file of ordered) {
         const source = read(file);
+        if (!consumers.has(file)) consumers.set(file, new Set());
+        consumers.get(file).add(task.id);
         const literals = /['"`]([^'"`\n\r]*\.(?:js|cjs|mjs|css|json|md|txt|py|sh|html|svg))['"`]/g;
         for (const match of source.matchAll(literals)) {
           const value = match[1];

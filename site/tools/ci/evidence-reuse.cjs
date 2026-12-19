@@ -10,6 +10,7 @@
 // ALWAYS execute fresh on main.
 
 const fs = require('node:fs');
+const {execFileSync} = require('node:child_process');
 const path = require('node:path');
 const {createHash} = require('node:crypto');
 const {root, digest, byId} = require('./registry.cjs');
@@ -135,10 +136,18 @@ function resolveTreeSha(commitSha, runGit = git) {
   }
 }
 
+// Hosted Chrome is supplied by the runner image. Bind the actual version
+// as well as the pinned Playwright engines before reusing any results.
+const libraryChrome = process.env.CHROMIUM_PATH || '/usr/bin/google-chrome';
+const libraryChromeVersion = fs.existsSync(libraryChrome)
+  ? execFileSync(libraryChrome, ['--version'], {encoding: 'utf8', timeout: 10000}).trim()
+  : 'unavailable';
+
 function computeToolchainFingerprint(overrides = {}) {
   const payload = {
     version: 3,
     toolchain: PINNED_TOOLCHAIN,
+    libraryChromeVersion,
     registryDigest: digest,
     graphDigest,
     packageJsonSha: sha256File('package.json'),
@@ -172,6 +181,7 @@ function evaluateReuseCandidate({
   candidateTree,
   toolchainFingerprint,
   requiredTaskIds,
+  expectedDifficultyIds = [],
   expectedSocratesScope = {chapters: [], ids: []},
   candidateRecord,
   nowMs = Date.now(),
@@ -269,6 +279,17 @@ function evaluateReuseCandidate({
   }
   if (prHistory.sha !== prPlan.sha || String(prHistory.runId) !== String(run.id) || prHistory.attempt !== run.run_attempt) {
     return reject('Pre-merge history artifact does not match trusted workflow run');
+  }
+
+  // Scope changes can alter the work inside an otherwise identical test ID.
+  if (!Array.isArray(prPlan.changedDifficultyIds) ||
+      JSON.stringify(prPlan.changedDifficultyIds) !== JSON.stringify(expectedDifficultyIds)) {
+    return reject('Grade 12 difficulty verification inputs differ');
+  }
+  if (!Array.isArray(prPlan.socratesChapters) || !Array.isArray(prPlan.changedSocratesIds) ||
+      (!reusableRequired.includes('socrates-preflight') &&
+        (prPlan.socratesChapters.length || prPlan.changedSocratesIds.length))) {
+    return reject('Invalid or unexpected pre-merge SOCRATES scope');
   }
 
   // If scoped socrates-preflight is required, verify identical SOCRATES scope inputs.

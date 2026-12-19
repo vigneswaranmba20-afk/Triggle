@@ -404,7 +404,7 @@ const EXPLICIT = {
     domains: ['g12-auth', 'g12-build', 'g12-all'],
     grades: [12], chapters: ALL_G12,
     shared: ['g12-auth', 'cloudflare-worker'], security: true, math: false,
-    directDeps: ['development/g12/review_gate.py', 'development/g12/review_registry.json', 'development/g12/review.js', 'development/g12/review.sql', 'development/g12/seal.mjs', 'development/g12/test_review.mjs', 'development/g12/cloudflare_worker.js', 'development/g12/cloudflare_routes.json', 'development/g12/production.env', 'site/tools/adapt_cloudflare_release.py'],
+    directDeps: ['development/g12/review_gate.py', 'development/g12/review_registry.json', 'development/g12/review.js', 'development/g12/review.sql', 'development/g12/seal.mjs', 'development/g12/test_review.mjs', 'development/g12/test_live_reader.mjs', 'development/g12/cloudflare_worker.js', 'development/g12/cloudflare_routes.json', 'development/g12/production.env', 'site/tools/adapt_cloudflare_release.py'],
     transitiveDeps: ['development/g12/build.py'],
   },
   'g12-staged': {
@@ -467,6 +467,23 @@ function calibratedSeconds(task) {
 }
 
 function classifyG12(task) {
+  if (/^(?:node development\/g12\/test_library(?:_ch2)?_content\.cjs|python site\/tools\/ci\/library-browser\.py development\/g12\/test_library(?:_ch2)?\.py)$/.test(task.id)) {
+    const second = task.id.includes('test_library_ch2');
+    const chapter = second ? 'g12-ch2' : 'g12-ch1';
+    const prefix = 'development/g12/library' + (second ? '-ch2' : '');
+    const browser = task.id.includes('library-browser.py');
+    return {
+      purpose: browser ? 'Public bilingual library routes, proofs, mobile layouts and teacher lock'
+        : 'Library register, bilingual math slots, KaTeX and reference integrity',
+      domains: [chapter, chapter + '-library', ...(browser ? ['g12-reader'] : [])],
+      grades: [12], chapters: browser && second ? ['g12-ch1', 'g12-ch2'] : [chapter],
+      shared: browser ? ['bilingual', 'mobile', 'diagrams', 'katex'] : ['bilingual', 'katex'],
+      security: browser, math: true,
+      directDeps: [prefix + '-data.js', ...(browser ? [prefix + '.js', 'development/g12/library.css'] : [])],
+      transitiveDeps: ['development/g12/review_gate.py', 'development/g12/review_registry.json',
+        'development/g12/web/reader.js', 'site/assets/vendor/katex/'],
+    };
+  }
   const id = task.id;
   if (id === 'socrates-preflight' || /^socrates-preflight-\d+$/.test(id)) {
     return {
@@ -504,7 +521,7 @@ function classifyG12(task) {
       domains: ['g12-ch2'],
       grades: [12], chapters: ['g12-ch2'],
       shared: ['sympy-math'], security: false, math: true,
-      directDeps: ['development/g12/test_ch2_math.py', 'development/g12/edition2025/complex_exam.py', 'development/g12/web/socrates-ch6-data.js', 'development/g12/edition2025/ch2_ex2_1_to_2_4.py', 'development/g12/edition2025/ch2_ex2_5_to_2_7.py', 'development/g12/edition2025/ch2_ex2_8_to_2_9.py'],
+      directDeps: ['development/g12/test_ch2_math.py', 'development/g12/edition2025/ch2_exam_revision.py', 'development/g12/edition2025/complex_exam.py', 'development/g12/web/socrates-ch6-data.js', 'development/g12/edition2025/ch2_ex2_1_to_2_4.py', 'development/g12/edition2025/ch2_ex2_5_to_2_7.py', 'development/g12/edition2025/ch2_ex2_8_to_2_9.py'],
       transitiveDeps: ['development/g12/edition2025/'],
     };
   }

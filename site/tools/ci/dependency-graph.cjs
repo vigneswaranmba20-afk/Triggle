@@ -18,6 +18,7 @@ const {createHash} = require('node:crypto');
 const fs = require('node:fs');
 const {tasks} = require('./registry.cjs');
 const {ALL_G10, ALL_G12, inventory, inventoryById, inventoryDigest, sourceEvidence} = require('./inventory.cjs');
+const {classifyPrecision, chapterLiterals, impact} = require('./precision.cjs');
 const {dataPath} = require('./socrates-scope.cjs');
 const {sourceChapter, validTextbookProof} = require('./textbook-scope.cjs');
 
@@ -115,15 +116,24 @@ function detectG10Chapter(file) {
 }
 
 function detectG12Chapter(file) {
-  const m = /^development\/g12\/edition2025\/ch(1[0-2]|[1-9])_(?:ex|examples)/.exec(file);
-  if (m) return 'g12-ch' + m[1];
-  if (/^development\/g12\/edition2025\/(?:legacy|systems|mcq|ch1_equations)\.py$|^development\/g12\/edition2025\/ch1_detail\.json$/.test(file)) return 'g12-ch1';
-  if (/^development\/g12\/edition2025\/(?:ch2_glossary\.json|complex_exam\.py)$/.test(file)) return 'g12-ch2';
+  const m = /^development\/g12\/edition2025\/ch(1[0-2]|[1-9])_(examples|ex(\d+)_(\d+)(?:_to_(\d+)_(\d+))?)\.py$/.exec(file);
+  if (m) {
+    const chapter = Number(m[1]);
+    if (m[2] === 'examples') return 'g12-ch' + chapter;
+    const counts = [0, 0, 0, 7, 6, 5, 10, 10, 8, 10, 10, 6, 3];
+    const grouped = ['ex2_1_to_2_4', 'ex2_5_to_2_7', 'ex2_8_to_2_9'];
+    if ((chapter === 2 && grouped.includes(m[2])) ||
+        (!m[5] && m[1] === m[3] && /^[1-9]\d?$/.test(m[4]) && Number(m[4]) <= counts[chapter])) return 'g12-ch' + chapter;
+  }
+  if (/^development\/g12\/edition2025\/(?:(?:legacy|systems|mcq|mcq_checks|neon_ch1|ch1_(?:equations|homogeneous|review|supplement))\.py|ch1_detail\.json)$/.test(file)) return 'g12-ch1';
+  if (/^development\/g12\/edition2025\/(?:ch2_(?:glossary|inventory)\.json|(?:complex_(?:conditions|exam|reasoning)|guru_complex)\.py)$/.test(file)) return 'g12-ch2';
   return null;
 }
 
 function classifySingleFile(change, file, ctx) {
   const {base, candidate, readFile, textbookProof} = ctx;
+  const semantic = classifyPrecision(change, file, ctx, inventory);
+  if (semantic) return semantic;
 
   // =========================================================================
   // 1. HARD FULL VALIDATION — CI/CD, security, auth, core architecture,
@@ -410,43 +420,24 @@ function classifySingleFile(change, file, ctx) {
   const g12Ch = detectG12Chapter(file) || (validTextbookProof(textbookProof, ctx.changes) && sourceChapter(file) ? 'g12-ch' + sourceChapter(file) : null);
   if (g12Ch && !change.binary) {
     const chNum = Number(g12Ch.slice(6));
-    const isExamples = file.includes('_examples.py') || file.includes('g12-euclid-examples');
-    const domains = ['smoke', 'g12-build', 'g12-auth', g12Ch];
-    const explicitTaskIds = ['python development/g12/audit_sources.py'];
-    if (isExamples) domains.push('g12-examples');
-    return {
-      ruleId: 'targeted-g12-chapter-math',
-      strategy: 'targeted',
-      domains,
-      explicitTaskIds,
-      g12Chapter: chNum,
-      useScopedSocrates: true,
-      reason: 'Grade 12 Chapter ' + chNum + ' mathematical content/solutions; runs chapter SymPy proofs, chapter browser, chapter-scoped SOCRATES preflight, stage, and auth checks without unaffected chapters.',
-      transitiveConsumers: ['development/g12/build.py', g12Ch, 'socrates-preflight'],
-    };
+    const result = impact('chapter-math', chNum, inventory);
+    if (result && change.status === 'M' && change.binary === false && change.paths.length === 1) {
+      if (validTextbookProof(textbookProof, ctx.changes) && sourceChapter(file)) return result;
+      const before = readBlobSafe(readFile, base, file), after = readBlobSafe(readFile, candidate, file);
+      try {
+        if (before && after && before !== after && before.length <= 2097152 && after.length <= 2097152) {
+          if (file.endsWith('.py') && chapterLiterals(before, after)) return result;
+          if (file.endsWith('.json') && JSON.parse(before) && JSON.parse(after)) return result;
+        }
+      } catch { /* Unreadable or unparseable chapter input requires Full. */ }
+    }
+    return {ruleId: 'full-chapter-unproven', strategy: 'full', unresolved: 'Missing chapter proof or dependency: ' + file};
   }
 
-  // Grade 12 reader UI, INFINITY, PRISM Fusion, SOCRATES UI, or Grade 12 reader tests
-  if (/^development\/g12\/(?:web\/|infinity\/|prism_fusion\/|socrates\/|independent-practice\/|revision\/|edition2025\/(?:guru\.py|glossary\.json)|exam-papers\/|test_neon_browser\.py$|test_live_reader\.mjs$|test_examprep_browser\.mjs$)/.test(file) && !change.binary) {
-    const isInfinityOnly = /^development\/g12\/infinity\//.test(file);
-    const isFusionOnly = /^development\/g12\/(?:prism_fusion|socrates)\//.test(file);
-    const domains = isInfinityOnly
-      ? ['smoke', 'g12-build', 'g12-auth', 'g12-infinity']
-      : isFusionOnly
-        ? ['smoke', 'g12-build', 'g12-auth', 'g12-ch2', 'g12-infinity']
-        : ['smoke', 'g12-build', 'g12-auth', 'g12-reader', 'g12-offline', 'g12-infinity', 'g12-all'];
-    const explicitTaskIds = [];
-    if (!isInfinityOnly && !isFusionOnly) {
-      explicitTaskIds.push('python development/g12/test_browser.py "$G12_STAGE"/site/g12-preview "$G12_SCREENSHOTS"');
-    }
-    return {
-      ruleId: 'targeted-g12-reader-subsystem',
-      strategy: 'targeted',
-      domains,
-      explicitTaskIds,
-      reason: 'Grade 12 reader UI, INFINITY, PRISM Fusion, or reader test update; runs affected Grade 12 checks without unrelated Grade 10 suites.',
-      transitiveConsumers: ['development/g12/build.py', 'g12-preview'],
-    };
+  // Shared reader engines, tests, and unrecognised files under known folders
+  // must not inherit a scoped classification from the directory name.
+  if (file.startsWith('development/g12/')) {
+    return {ruleId: 'full-g12-unproven', strategy: 'full', unresolved: 'Shared or unknown Grade 12 change: ' + file};
   }
   if (/^(?:docs\/curriculum\/grade-12\/|docs\/infinity\/|site\/data\/textbook-fidelity\/g12-)/.test(file) && !change.binary) {
     return {
@@ -537,6 +528,9 @@ function classifyChanges(changes, options = {}) {
     if (!entry.audited) unresolved.add('Registered test lacks an explicit inventory classification: ' + entry.id);
   }
   if (fallback) unresolved.add(fallback);
+  if (sourceEvidence.unavailable.length) unresolved.add('Incomplete task-source audit');
+  if (changes?.length > 1 && changes.some(change => change.paths.includes(dataPath)) &&
+      !validTextbookProof(textbookProof, changes)) unresolved.add('Ambiguous mixed SOCRATES scope');
   if (!Array.isArray(changes) || !changes.length) {
     unresolved.add('No changed paths to classify');
   } else if (changes.length > MAX_SCOPED_FILES) {
@@ -569,6 +563,10 @@ function classifyChanges(changes, options = {}) {
         unresolved: res.unresolved || null,
       });
     }
+  }
+
+  for (const id of explicitTaskIds) {
+    if (!inventoryById.get(id)?.audited) unresolved.add('Missing audited task: ' + id);
   }
 
   // On push to main, ALWAYS include pages-staged so deploy.yml and cloudflare-direct.yml
@@ -676,6 +674,8 @@ function classifyChanges(changes, options = {}) {
 const graphDigest = createHash('sha256')
   .update(inventoryDigest)
   .update(sourceEvidence.digest)
+  .update(fs.readFileSync(require.resolve('./precision.cjs')))
+  .update(fs.readFileSync(require.resolve('./chapter-scope.py')))
   .update(fs.readFileSync(__filename))
   .digest('hex');
 
