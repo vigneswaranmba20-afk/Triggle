@@ -177,7 +177,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
             with bundle.open('a', encoding='utf-8') as stream:
                 stream.write("\n" + client.replace("/* FRESH_SCRIPT */ ''", repr(script)))
     files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
-    precache_files=[p for p in files if p.suffix.lower()!='.pdf' and out/'teacher' not in p.parents]
+    precache_files=[p for p in files if p.suffix.lower() not in ('.pdf', '.mp4') and out/'teacher' not in p.parents]
     digest=hashlib.sha256()
     for p in files:
         digest.update(str(p.relative_to(out)).encode()+b'\0'+p.read_bytes())

@@ -463,6 +463,84 @@ window.ChapterTwoLibrary = (() => {
     return article;
   }
 
+
+  // EUREKA: replace only the imaginary-unit arrow array in the renderer.
+  // The authored TeX is retained as the original nonvisual reference.
+  function eurekaQuarterTurn() {
+    const figure = el('figure', '', 'glee-figure glee-quarter-turn');
+    const caption = T('Every multiplication by i turns 90° anticlockwise about 0. Four quarter-turns return to 1.',
+      'ஒவ்வொரு முறையும் i-ஆல் பெருக்கும்போது 0-ஐ மையமாகக் கொண்டு கடிகாரச் சுழற்சிக்கு எதிராக 90° சுழலும். நான்கு கால் சுற்றுகளுக்குப் பிறகு 1-ஐ மீண்டும் அடையும்.');
+    const origin = [180,155], radius = 92;
+    const point = a => polarPoint(origin, radius, a);
+    const steps = [0,1,2,3].map(j => {
+      const start = j*Math.PI/2+.09, end = (j+1)*Math.PI/2-.09;
+      const [x,y] = point(end), [a,b] = point(start);
+      const tip = [x,y];
+      const tangent = [-Math.sin(end),-Math.cos(end)];
+      const normal = [-tangent[1],tangent[0]];
+      const wings = [1,-1].map(sign => [x-9*tangent[0]+sign*4*normal[0],y-9*tangent[1]+sign*4*normal[1]]);
+      const middle = (j+.5)*Math.PI/2;
+      return `<path class="eureka-arc" d="M ${a} ${b} A92 92 0 0 0 ${x} ${y}" fill="none" stroke="#216b59" stroke-width="2.8" stroke-linecap="round"/>
+        <polygon points="${[tip,...wings].map(p=>p.join(',')).join(' ')}" fill="#216b59"/>
+        <text x="${180+60*Math.cos(middle)}" y="${159-60*Math.sin(middle)}" font-size="15" font-weight="600" fill="#216b59" text-anchor="middle">× i</text>`;
+    }).join('');
+    figure.innerHTML = `<svg class="glee-quarter-turn-svg" viewBox="0 0 360 310" role="img" font-family="system-ui,Tamil,sans-serif">
+      <rect width="360" height="310" rx="14" fill="#fafcf9"/>
+      <g fill="none" stroke="#9eaea6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M28 155H331m-7-4 7 4-7 4M180 282V28m-4 7 4-7 4 7"/>
+        <circle cx="180" cy="155" r="92" stroke="#dce5de" stroke-dasharray="2 4"/>
+      </g>
+      <g fill="#52665d" font-size="13">
+        <text x="191" y="25">${T('Imaginary','கற்பனை அச்சு')}</text>
+        <text x="331" y="140" text-anchor="end">${T('Real','மெய் அச்சு')}</text>
+        <text x="190" y="175">0</text>
+      </g>
+      ${steps}
+      <path d="M180 139H196V155" fill="none" stroke="#216b59" stroke-width="1.3"/>
+      <text x="200" y="137" fill="#216b59" font-size="12">90°</text>
+      <g fill="#216b59" stroke="#fafcf9" stroke-width="1.4">
+        ${[0,1,2,3].map(j=>{const [x,y]=point(j*Math.PI/2);return `<circle cx="${x}" cy="${y}" r="4.5"/>`;}).join('')}
+      </g>
+      <circle cx="180" cy="155" r="2.8" fill="#183f35"/>
+      <g fill="#183f35" font-family="serif" font-size="21">
+        <text x="285" y="178">1</text><text x="193" y="55" font-style="italic">i</text>
+        <text x="76" y="178" text-anchor="end">−1</text><text x="192" y="272" font-style="italic">−i</text>
+      </g>
+    </svg>`;
+    figure.firstElementChild.setAttribute('aria-label', caption + ' 1 → i → −1 → −i → 1.');
+    const note = el('figcaption', caption);
+    note.append(math(String.raw`1\xrightarrow{\times i}i\xrightarrow{\times i}-1`),
+      math(String.raw`-1\xrightarrow{\times i}-i\xrightarrow{\times i}1`));
+    figure.append(note);
+    return figure;
+  }
+
+  // Public, owner-approved English pilot. Independent of the old video library.
+  function eurekaImaginaryVideo() {
+    if (lang !== 'en' || window.G12Release?.eurekaImaginaryUnit !== true) return null;
+    const details = el('details', '', 'glee-eureka-video');
+    const summary = el('summary');
+    const play = el('span', '▶', 'glee-eureka-play');
+    play.setAttribute('aria-hidden','true');
+    const text = el('span', '', 'glee-eureka-title');
+    text.append(el('strong','The Mystery of −1'),el('small','Silent Mathematics · 2:31'));
+    summary.append(play,text);
+    const video = el('video');
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = 'none';
+    video.setAttribute('aria-label','The Mystery of −1 — silent mathematics animation in English');
+    const error = el('p','Video unavailable. Please try reopening the lesson.','glee-eureka-error');
+    error.hidden = true;
+    video.addEventListener('error',()=>{error.hidden=false;});
+    details.append(summary,video,error);
+    details.addEventListener('toggle',()=>{
+      if (details.open && !video.hasAttribute('src')) video.src = 'imaginary-unit-v5.mp4';
+      if (!details.open) video.pause();
+    });
+    return details;
+  }
+
   function renderEntryPaper(group, item) {
     if (group === 'theorems') return renderTheoremPaper(item);
     const article = el('article', '', 'book-paper glee-paper glee-paper-' + group);
@@ -471,8 +549,15 @@ window.ChapterTwoLibrary = (() => {
     if (meta.childNodes.length) article.append(meta);
     for (const part of item.sections) {
       const section = el('section');
-      section.append(el('h2', translate(part)), ...part.blocks.map(block));
+      const imaginary = group === 'definitions' && item.id === 'imaginary-unit';
+      section.append(el('h2', translate(part)), ...part.blocks.map(b =>
+        imaginary && part.en === 'A quarter-turn' && b.tex?.startsWith(String.raw`\begin{array}{ccccc}`)
+          ? eurekaQuarterTurn() : block(b)));
       article.append(section);
+      if (imaginary && part.en === 'Definition') {
+        const video = eurekaImaginaryVideo();
+        if (video) article.append(video);
+      }
     }
     const linksNode = problemLinks(item.links);
     if (linksNode) {
@@ -524,6 +609,7 @@ window.ChapterTwoLibrary = (() => {
   }
 
   function leave() {
+    root.querySelector('.glee-eureka-video video')?.pause();
     if (root.querySelector('.glee-shell')) document.title = originalTitle;
   }
 

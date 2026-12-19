@@ -275,6 +275,40 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href') == '#' + start
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
+                    # Public English-only EUREKA pilot; never preload the MP4.
+                    card = page.locator('.glee-eureka-video')
+                    expected_video = route == 'library-2/definitions/imaginary-unit' and lang == 'en'
+                    expect(card).to_have_count(int(expected_video))
+                    if expected_video:
+                        video = card.locator('video')
+                        assert video.get_attribute('src') is None
+                        assert video.get_attribute('autoplay') is None
+                        assert video.get_attribute('preload') == 'none'
+                        assert video.get_attribute('controls') is not None
+                        assert video.get_attribute('playsinline') is not None
+                        card.locator('summary').tap()
+                        expect(video).to_have_attribute('src', 'imaginary-unit-v5.mp4')
+                        # Verify the exact asset is served, including real bytes.
+                        asset = page.request.get(video.evaluate('v => v.src'))
+                        assert asset.ok
+                        import hashlib
+                        assert hashlib.sha256(asset.body()).hexdigest() == 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b'
+                        card.locator('summary').tap()
+                        assert video.evaluate('v => v.paused')
+                    if route == 'library-2/definitions/imaginary-unit':
+                        wheel = page.locator('.glee-quarter-turn-svg')
+                        expect(wheel).to_be_visible()
+                        expect(wheel.locator('.eureka-arc')).to_have_count(4)
+                        labels = wheel.locator('text').all_text_contents()
+                        assert labels.count('× i') == 4
+                        assert {'1', 'i', '−1', '−i', '0', '90°'} <= set(labels)
+                        assert wheel.evaluate("""svg => [...svg.querySelectorAll('.eureka-arc')].every(p => {
+                          const a = p.getPointAtLength(0);
+                          const b = p.getPointAtLength(p.getTotalLength());
+                          return (a.x-180)*(155-b.y)-(155-a.y)*(b.x-180)>0;
+                        })"""), 'Quarter-turn direction must be anticlockwise'
+                        assert wheel.evaluate('svg => svg.getBoundingClientRect().width <= svg.parentElement.clientWidth')
+
 
                     if group == 'formulas':
                         details = page.locator('.glee-why').first
