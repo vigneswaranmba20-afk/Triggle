@@ -19,18 +19,20 @@ def bilingual(line):
 def chapter(n, rows):
     items = []
     ids = {q['id'] for q in rows if q['chapter'] == n and q.get('kind') == 'textbook-example'}
+    exercises = {str(q['exercise']) for q in rows if q['chapter'] == n and not q.get('options')
+                 and q.get('kind') != 'textbook-example'}
     for raw in (HERE / f'{n}.txt').read_text().strip().split('\n\n'):
         header, title, *lines = raw.strip().splitlines()
-        flags, slug, en, ta, example, *diagram = header.split()
+        flags, slug, en, ta, example, exercise, *diagram = header.split()
         link = f'g12-ch{n}-example-{n}.{example}'
-        if link not in ids or any(x['id'] == slug for x in items):
+        if exercise not in exercises or link not in ids or any(x['id'] == slug for x in items):
             raise ValueError(header)
         for i, pages in enumerate((en, ta)):
             if not all(PAGES[n][i] <= int(p) < PAGES[n+1][i] for p in pages.split('-')):
                 raise ValueError(header)
         groups = {GROUPS[g]: number for g, number in re.findall(r'([DFT])(\d*)', flags)}
         item = dict(id=slug, groups=groups, title=bilingual(title), pages=dict(en=en, ta=ta),
-                    example=link, diagram=diagram[0] if diagram else None)
+                    example=link, exercise=exercise, diagram=diagram[0] if diagram else None)
         mode = 'main'
         for line in lines:
             if line.startswith('='):

@@ -2,7 +2,7 @@
 
 ## Source ledger
 
-[sources.csv](sources.csv) lists every bilingual route with its textbook label where applicable, printed pages, one-based PDF pages, diagram key and related textbook example. A blank label identifies an unnumbered entry. The newly written applications and proof expansions draw on the stated topics. The explanation of existence in 3.1 explicitly uses an extension beyond the prescribed proof work. Chapter 4 uses the ten Roman-numbered properties. No additional numbered corollary was identified. A common statement, diagram or application may serve several sections. Only theorem routes expose the two proof modes.
+[sources.csv](sources.csv) lists every bilingual route with its textbook label where applicable, printed pages, one-based PDF pages, diagram key and related textbook example and exercise set. A blank label identifies an unnumbered entry. The newly written applications and proof expansions draw on the stated topics. The explanation of existence in 3.1 explicitly uses an extension beyond the prescribed proof work. Chapter 4 uses the ten Roman-numbered properties. No additional numbered corollary was identified. A common statement, diagram or application may serve several sections. Only theorem routes expose the two proof modes.
 
 Both prescribed Mathematics Volume I books carry the 2025 reprint. File identities agree with the [2025 textbook manifest](../../../reference-library/2025-user-textbook-manifest.json). Front matter adds eight PDF pages in each language. The sources stay in the owner's library.
 

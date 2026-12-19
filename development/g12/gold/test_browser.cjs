@@ -80,6 +80,18 @@ async function check(browser, origin, live) {
               const b=curve.getBBox();
               if(b.x<0||b.y<0||b.x+b.width>300||b.y+b.height>212) problems.push([route,'curve outside viewBox']);
             }
+            for(const svg of root.querySelectorAll('svg.glee-svg')) {
+              const lines=[];
+              for(const g of svg.querySelectorAll('polyline,ellipse,circle[stroke]')){
+                const length=g.getTotalLength();
+                for(let i=0;i<=length;i++)lines.push(g.getPointAtLength(i));
+              }
+              for(const label of svg.querySelectorAll('text')){
+                const {x,y,width,height}=label.getBBox();
+                if(lines.some(p=>p.x>=x-1&&p.x<=x+width+1&&p.y>=y&&p.y<=y+height))
+                  problems.push([route,'label touches line',label.textContent]);
+              }
+            }
             const boxes=Array.from(root.querySelectorAll('svg.glee-svg text'),el=>el.getBoundingClientRect());
             const svg=root.querySelector('svg.glee-svg')?.getBoundingClientRect();
             boxes.forEach((a,i)=>{

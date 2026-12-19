@@ -1,5 +1,5 @@
 'use strict';
-// Equal scales for both axes. Separate paths across every discontinuity.
+// Use equal axis scales unless stated in the caption. Separate paths across every discontinuity.
 function goldFigure(id) {
   const figure = el('figure','','glee-figure');
   const ns = 'http://www.w3.org/2000/svg';
@@ -61,7 +61,7 @@ function goldFigure(id) {
     const scale=['asin','acos'].includes(id)?48:29;
     const cy=positive?106+half*scale:106;
     const xy=(x,y)=>[150+x*scale,cy-y*scale];
-    const edge=4.2;
+    const edge=4.0;
     axes(150,cy);
     if (id==='asin'||id==='acos') {
       const f=id==='asin'?Math.asin:Math.acos;
@@ -75,7 +75,7 @@ function goldFigure(id) {
       if (!positive) guide(106+half*scale,'−π/2');
       curve(-edge,edge,x=>xy(x,positive?half-Math.atan(x):Math.atan(x)));
       dot(150,106);
-      label(128,positive?95:120,positive?'π/2':'0');
+      label(123,positive?112:117,positive?'π/2':'0');
     } else {
       if(positive) guide(106,'π/2');
       for(const sign of [-1,1]) {
@@ -84,8 +84,8 @@ function goldFigure(id) {
         dot(...f(sign));
         label(150+sign*scale,cy+13,sign===1?'1':'−1');
       }
-      label(163,60,positive?'π':'π/2');
-      if(!positive) label(180,152,'−π/2');
+      label(162,49,positive?'π':'π/2');
+      if(!positive) label(195,152,'−π/2');
     }
     description=({
       asin:T('Sine reversed on its increasing branch. Both endpoints belong.','ஏறும் கிளையின் நேர்மாறு சைன். இரு முனைகளும் அடங்கும்.'),
@@ -100,7 +100,7 @@ function goldFigure(id) {
     stroke([[145,108],[199,36]],plum);
     stroke([[145,108],[199,108],[199,36]],ink,true);
     dot(145,108); dot(199,36); label(123,121,'C (1, 1)'); label(233,28,'P (4, 5)');
-    label(169,120,'3'); label(211,77,'4'); label(160,71,'5');
+    label(169,120,'3'); label(211,77,'4'); label(155,68,'5');
     description=T('The radius is the hypotenuse of a three-four-five triangle.','மூன்று, நான்கு, ஐந்து பக்கமுள்ள முக்கோணத்தின் கர்ணம் ஆரம்.');
   } else if(id==='parabola') {
     axes(101,106);
@@ -110,7 +110,7 @@ function goldFigure(id) {
     stroke([[141,106],[141,186]],ink,true);
     dot(101,106); dot(141,106); dot(141,26);
     label(35,16,'x = −2'); label(93,119,'O'); label(169,119,'F (2, 0)'); label(177,27,'P (2, 4)');
-    label(100,16,'4'); label(155,65,'4');
+    label(83,15,'4'); label(155,65,'4');
     description=T('The horizontal distance to the directrix equals the vertical distance to the focus.','இயக்குவரைக்குக் கிடைத் தொலைவும் குவியத்துக்குச் செங்குத்துத் தொலைவும் சமம்.');
   } else if(id==='ellipse'||id==='hyperbola') {
     axes(150,106);
@@ -124,11 +124,11 @@ function goldFigure(id) {
       for(const s of [-1,1]){
         stroke([[78,106-96*s],[222,106+96*s]],grey,true,1.3);
         curve(-1.16,1.16,t=>[150+s*48*Math.cosh(t),106+64*Math.sinh(t)]);
-        dot(150+s*48,106); label(150+s*48,92,s>0?'3':'−3');
+        dot(150+s*48,106); label(150+s*63,90,s>0?'3':'−3');
       }
     }
     dot(150-c,106); dot(150+c,106);
-    label(150-c,122,ellipse?'(−4, 0)':'(−5, 0)'); label(150+c,122,ellipse?'(4, 0)':'(5, 0)');
+    label(ellipse?84:150-c,122,ellipse?'(−4, 0)':'(−5, 0)'); label(ellipse?216:150+c,122,ellipse?'(4, 0)':'(5, 0)');
     description=ellipse?T('Both focal distances are five at the upper vertex.','மேல் முனையில் இரு குவியத் தொலைவுகளும் ஐந்து.'):
       T('The foci lie outside the vertices. Dashed lines show the two asymptotes.','குவியங்கள் முனைகளுக்கு வெளியே உள்ளன. கோடிட்ட வரிகள் அணுகுகோடுகள்.');
   } else if (id==='projection') {
@@ -155,7 +155,7 @@ function goldFigure(id) {
     stroke([[35,131],[85,81],[265,81],[215,131],[35,131]],green);
     stroke([[150,26],[150,186]],plum,true);
     for(const [y,name] of [[26,'u'],[106,'H'],[186,'v']]) { dot(150,y); label(135,y,name); }
-    label(168,58,'2'); label(168,157,'2');label(228,100,'z = 1');
+    label(168,58,'2'); label(168,157,'2');label(209,104,'z = 1');
     description=T('Oblique view. The plane bisects the perpendicular joining the point and its image.','சாய்வுக் காட்சி. புள்ளியையும் பிம்பத்தையும் இணைக்கும் செங்குத்தைத் தளம் சமமாகப் பிரிக்கும்.');
   } else throw Error('Unknown diagram '+id);
   svg.setAttribute('aria-label',description);

@@ -1,4 +1,4 @@
-D polynomial 99 105-106 1
+D polynomial 99 105-106 1 3.1
 Polynomial and degree|பல்லுறுப்புக்கோவையும் படியும்
 A polynomial in x is a finite sum of nonnegative integer powers of x with constant coefficients.|x இன் எதிரற்ற முழு எண் அடுக்குகளையும் மாறிலிக் கெழுக்களையும் கொண்ட உறுப்புகளின் முடிவுறு கூடுதல் பல்லுறுப்புக்கோவை.
 =P(x)=\sum_{j=0}^n a_j x^j\quad a_n\ne0
@@ -6,11 +6,12 @@ Here j counts powers. The highest power n is the degree. The leading coefficient
 +Degrees two, three and four give quadratic, cubic and quartic polynomials. The missing linear term below has coefficient zero.|படி இரண்டு, மூன்று, நான்கு எனில் முறையே இருபடி, முப்படி, நாற்படிக் கோவைகள். கீழே x இன் கெழு பூச்சியம்.
 =x^3-5=x^3+0x^2+0x-5
 
-DFT multiplicity 99-102 105-110 16 roots
+DFT multiplicity 99-102 105-110 16 3.1 roots
 Zeros, factors and multiplicity|பூச்சியங்கள், காரணிகள், மூலங்களின் மடங்கெண்
 A zero r of a nonzero polynomial P is a root of its equation. Its multiplicity m is the largest integer for which the indicated factor divides P.|பூச்சியமற்ற P கோவையின் பூச்சியம் r அதன் சமன்பாட்டின் மூலம். காட்டிய காரணி P ஐ மீதியின்றி வகுக்கும் மிகப்பெரிய முழு எண் m மூலத்தின் மடங்கெண்.
 =P(r)=0\iff (x-r)\mid P(x)
 =P(x)=(x-r)^m Q(x);;m\ge1,\quad Q(r)\ne0
+The vertical bar means “divides”. The remaining polynomial Q has no further factor for r.|செங்குத்துக் குறிக்கு “வகுக்கிறது” என்று பொருள். மீதமுள்ள பல்லுறுப்புக்கோவை Q இல் r க்குரிய காரணி இனி இல்லை.
 !Divide by the linear factor. The constant remainder is P evaluated at r. Repeat while the remainder vanishes.|நேரிய காரணியால் வகுக்க, மாறிலி மீதி P இல் r ஐப் பிரதியிட்ட மதிப்பு. மீதி பூச்சியமாக உள்ளவரை தொடர்க.
 >A first division gives a quotient S and constant remainder R because the divisor has degree one.|வகுப்பியின் படி ஒன்று என்பதால் முதல் வகுத்தலில் ஈவு S, மாறிலி மீதி R கிடைக்கும்.
 =P(x)=(x-r)S(x)+R;;P(r)=R
@@ -18,7 +19,7 @@ A zero r of a nonzero polynomial P is a root of its equation. Its multiplicity m
 +The curve touches the axis at the double root −1 and crosses at the simple root 2.|இரட்டை மூலம் −1 இல் வரைபடம் அச்சைத் தொட்டுத் திரும்பும். எளிய மூலம் 2 இல் கடக்கும்.
 =P(x)=(x+1)^2(x-2)
 
-D coefficients 99-100 105-107 8
+D coefficients 99-100 105-107 8 3.2
 Coefficient sets and monic form|கெழுக் கணங்களும் தலை ஒற்றை வடிவமும்
 A polynomial over a set has all its coefficients in that set. Integer, rational, real and complex coefficients are denoted respectively by the following sets.|ஒரு கணத்தின் மீதான பல்லுறுப்புக்கோவையின் எல்லாக் கெழுக்களும் அக்கணத்தில் இருக்க வேண்டும். முழு, விகிதமுறு, மெய், கலப்பெண் கணங்கள் முறையே கீழே.
 =\mathbb Z\subset\mathbb Q\subset\mathbb R\subset\mathbb C
@@ -26,7 +27,7 @@ A monic polynomial has leading coefficient one. Dividing by the leading coeffici
 +Both equations share their only root.|இரு சமன்பாடுகளின் ஒரே மூலமும் ஒன்றுதான்.
 =2x-1=0\iff x-\dfrac12=0
 
-FT vieta 100-105 107-113 3
+FT vieta 100-105 107-113 3 3.1
 Vieta’s formulas and formation|வியட்டாவின் சூத்திரங்களும் சமன்பாடு அமைத்தலும்
 For degree n, let the coefficient of the jth power be a with index j. Let S with index k sum the products of k different root positions, counting repeated roots separately.|படி n என்க. j ஆம் அடுக்கின் கெழுவை j குறியீட்டுடன் a என்க. k வெவ்வேறு இடங்களின் மூலங்களைப் பெருக்கிக் கூட்டிய மதிப்பு k குறியீட்டுடன் S. சம மூலங்களையும் தனித்தனியே எண்ணுக.
 =S_k=(-1)^k\dfrac{a_{n-k}}{a_n},\quad 1\le k\le n
@@ -40,7 +41,7 @@ For a quadratic and then a cubic in descending coefficients a, b, c, d with a no
 +The pair sum includes all three products.|இரண்டிரண்டு பெருக்கல்களின் கூடுதலில் மூன்றும் அடங்கும்.
 =(x-1)(x-2)(x-3);;=x^3-6x^2+11x-6
 
-FT discriminant 100-101 107-108 7
+FT discriminant 100-101 107-108 7 3.2
 Discriminant and real roots|பண்புகாட்டியும் மெய் மூலங்களும்
 For a real quadratic with leading coefficient a nonzero, the discriminant D separates two distinct real roots, a double root and a conjugate nonreal pair as D is positive, zero or negative.|மெய்க்கெழு இருபடியில் தலைமைக் கெழு a பூச்சியமல்ல. பண்புகாட்டி D நேர்மம், பூச்சியம், எதிர்மம் எனில் முறையே இரு வெவ்வேறு மெய் மூலங்கள், இரட்டை மூலம், மெய்யற்ற இணை மூலங்கள் கிடைக்கும்.
 =ax^2+bx+c=0;;D=b^2-4ac,\quad x=\dfrac{-b\pm\sqrt D}{2a}
@@ -51,7 +52,7 @@ For a real quadratic with leading coefficient a nonzero, the discriminant D sepa
 +The repeated root lies halfway between two merging solutions.|இரு தீர்வுகளும் ஒன்றாகும்போது இரட்டை மூலம் கிடைக்கும்.
 =x^2-6x+9=0\implies D=0,\ x=3
 
-FT1 complete 102 109-110 15
+FT1 complete 102 109-110 15 3.2
 Fundamental theorem of algebra|இயற்கணிதத்தின் அடிப்படைத் தேற்றம்
 Every nonconstant complex polynomial P of degree n has a complex zero. Repeated division then gives exactly n roots counted with multiplicity. Here a is the leading coefficient.|படி n உடைய மாறிலியல்லாத ஒவ்வொரு கலப்பெண் கோவைக்கும் ஒரு கலப்பெண் மூலம் உண்டு. தொடர்ந்து வகுக்க, மடங்கெண்களுடன் சரியாக n மூலங்கள் கிடைக்கும். a தலைமைக் கெழு.
 =P(x)=a\prod_{j=1}^n(x-r_j),\quad a\ne0
@@ -64,7 +65,7 @@ Every nonconstant complex polynomial P of degree n has a complex zero. Repeated 
 +Two distinct roots can account for all four places.|இரு வெவ்வேறு மூலங்களே நான்கு இடங்களையும் நிரப்பலாம்.
 =(x^2+1)^2=(x-i)^2(x+i)^2
 
-F transform 104-106 112-114 6
+F transform 104-106 112-114 6 3.1
 Changing the roots|மூலங்களை மாற்றுதல்
 To send each root r of a degree n polynomial P to y, first express the old variable in terms of the new one. For scaling take a nonzero k and for translation use a constant h.|படி n உடைய P இன் ஒவ்வொரு மூலத்தையும் y ஆக மாற்றப் பழைய மாறியைப் புதிய மாறியால் எழுதுக. அளவுமாற்றத்துக்கு பூச்சியமற்ற k, இடப்பெயர்ச்சிக்கு மாறிலி h எடுக்க.
 =y=kr+h\implies P\left(\dfrac{y-h}k\right)=0
@@ -75,7 +76,7 @@ For reciprocals require a nonzero constant term. For squared quadratic roots use
 +Roots 2 and 3 become 4 and 9. Their sum is 13, their product 36.|2, 3 ஆகியவை 4, 9 ஆகின்றன. கூடுதல் 13, பெருக்கல் 36.
 =y^2-13y+36=0
 
-FT2 conjugate 107-108 115-116 8 conjugate
+FT2 conjugate 107-108 115-116 8 3.2 conjugate
 Complex conjugate roots|இணைக் கலப்பெண் மூலங்கள்
 For real coefficients, each root z has its conjugate as a root with equal multiplicity. Conjugation reverses the imaginary part.|மெய்க்கெழுக்கள் எனில் ஒவ்வொரு மூலம் z இன் இணையும் அதே மடங்கெண்ணுள்ள மூலம். இணை எடுக்கக் கற்பனைப் பகுதியின் குறி மாறும்.
 =P(\bar z)=\overline{P(z)};;z=u+iv,\quad\bar z=u-iv,\quad u,v\in\mathbb R
@@ -87,14 +88,14 @@ For real coefficients, each root z has its conjugate as a root with equal multip
 +Reflect across the real axis to find the second root.|மெய் அச்சில் பிரதிபலித்தால் மற்ற மூலம் கிடைக்கும்.
 =(x-2-i)(x-2+i)=x^2-4x+5
 
-D surds 108-110 117-119 9
+D surds 108-110 117-119 9 3.2
 Surds and irrational roots|கரணிகளும் விகிதமுறா மூலங்களும்
 An irrational real root cannot be a quotient of integers. A quadratic surd here has rational part p and an irrational square root of a positive rational q, added or subtracted.|விகிதமுறா மெய் மூலத்தை முழு எண்களின் விகிதமாக எழுத முடியாது. இங்கு இருபடிக் கரணியில் விகிதமுறு பகுதி p உடன் நேர்ம விகிதமுறு q இன் விகிதமுறா வர்க்கமூலத்தைக் கூட்டவோ கழிக்கவோ செய்கிறோம்.
 =p\pm\sqrt q,\quad p,q\in\mathbb Q,\quad\sqrt q\notin\mathbb Q
 +The sign-pair rule for square roots does not extend to every irrational root. The negative cube root below fails.|வர்க்கமூலங்களின் குறிச் சோடி விதி எல்லா விகிதமுறா மூலங்களுக்கும் பொருந்தாது. கீழே எதிர்ம கனமூலம் பொருந்தவில்லை.
 =P(x)=x^3-2;;P(\sqrt[3]2)=0,\quad P(-\sqrt[3]2)=-4
 
-FT3 surd 109 118 9
+FT3 surd 109 118 9 3.2
 Conjugate surds|இணைக் கரணிகள்
 In a rational-coefficient quadratic, a root of the form shown forces the other sign too. Here p and q are rational, q positive and its square root irrational.|விகிதமுறு கெழுக்களுள்ள இருபடியில் காட்டிய வடிவ மூலத்துடன் எதிர்க்குறி மூலமும் உண்டு. p, q விகிதமுறு எண்கள். q நேர்மம், அதன் வர்க்கமூலம் விகிதமுறாதது.
 =P(p+\sqrt q)=0\implies P(p-\sqrt q)=0
@@ -105,7 +106,7 @@ In a rational-coefficient quadratic, a root of the form shown forces the other s
 +Multiplying conjugate factors removes the radical.|இணைக் காரணிகளைப் பெருக்கினால் கரணி நீங்கும்.
 =(x-1)^2-2=0\implies x=1\pm\sqrt2
 
-FT4 radicals 110 119 10
+FT4 radicals 110 119 10 3.2
 Two independent square roots|இரு சார்பற்ற வர்க்கமூலங்கள்
 Let u and v be irrational square roots of positive rationals p and q with irrational ratio. If their sum solves a rational polynomial, all four independent sign choices solve it.|நேர்ம விகிதமுறு p, q இன் விகிதமுறா வர்க்கமூலங்கள் u, v என்க. அவற்றின் விகிதமும் விகிதமுறாதது. அவற்றின் கூடுதல் விகிதமுறு கெழுக் கோவையின் மூலமெனில் நான்கு குறித் தேர்வுகளும் மூலங்களே.
 =u=\sqrt p,\ v=\sqrt q;;P(u+v)=0\implies P(\pm u\pm v)=0
@@ -118,7 +119,7 @@ Let u and v be irrational square roots of positive rationals p and q with irrati
 +Square twice and check all four signs.|இருமுறை வர்க்கப்படுத்தி நான்கு குறிகளையும் சரிபார்க்க.
 =x=\pm\sqrt2\pm\sqrt3;;(x^2-5)^2=24
 
-F structure 111-118 121-129 23
+F structure 111-118 121-129 23 3.4
 Choosing a substitution|பிரதியீட்டைத் தேர்ந்தெடுத்தல்
 Let E and O sum the even and odd power coefficients, including the constant in E. Test both unit roots first.|இரட்டை, ஒற்றை அடுக்குக் கெழுக்களின் கூடுதல்கள் முறையே E, O. மாறிலி E இல் அடங்கும். முதலில் 1, −1 ஐச் சோதிக்க.
 =P(1)=E+O,\quad P(-1)=E-O
@@ -126,7 +127,7 @@ For even powers set y equal to the square of x. Keep both signs when returning, 
 +y appears twice after pairing. The two values of y give four roots.|சோடி சேர்த்தால் y இருமுறை வரும். இரு y மதிப்புகள் நான்கு மூலங்களைத் தரும்.
 =y=x^2-5x;;(x-1)(x-4)(x-2)(x-3);;=(y+4)(y+6)
 
-F geometry 111-112 121-122 14
+F geometry 111-112 121-122 14 3.2
 Line and circle intersections|கோடு வட்டத்தை வெட்டுதல்
 For a circle of radius R centred at the origin, substitute a line of slope m and intercept c. Each real root gives one intersection. For a vertical line fix x instead.|ஆதியை மையமாகவும் R ஐ ஆரமாகவும் கொண்ட வட்டத்தில் சாய்வு m, வெட்டுத்துண்டு c கொண்ட கோட்டைப் பிரதியிடுக. ஒவ்வொரு மெய் மூலமும் ஒரு வெட்டுப்புள்ளி. செங்குத்துக் கோட்டுக்கு x ஐ நிலைநிறுத்துக.
 =x^2+(mx+c)^2=R^2;;(1+m^2)x^2+2mcx+c^2-R^2=0
@@ -134,7 +135,7 @@ For a circle of radius R centred at the origin, substitute a line of slope m and
 +At height three the radius-five circle has two points.|ஐந்து ஆரமுள்ள வட்டத்தில் உயரம் மூன்றில் இரு புள்ளிகள் உண்டு.
 =x^2+9=25\implies x=\pm4
 
-F progressions 115-117 126-128 19
+F progressions 115-117 126-128 19 3.3
 Cubic roots in progression|தொடர்முறையில் முப்படி மூலங்கள்
 Write S for the sum of three roots and B for their product. In arithmetic progression the middle root is the mean. In geometric progression with nonzero terms its cube is B. For harmonic progression use the arithmetic test on reciprocals.|மூன்று மூலங்களின் கூடுதல் S, பெருக்கல் B என்க. கூட்டுத் தொடரில் நடுமூலம் சராசரி. பூச்சியமற்ற பெருக்குத் தொடரில் அதன் கனமே B. இசைத் தொடரில் தலைகீழ்களுக்குக் கூட்டுத் தொடர் சோதனை செய்க.
 =m-d,\ m,\ m+d\implies 3m=S;;\dfrac mt,\ m,\ mt\implies m^3=B
@@ -142,7 +143,7 @@ Here d is the common difference and t the nonzero ratio. Test the candidate m in
 +The middle root 4 works in both the product and ratio tests.|நடுமூலம் 4 பெருக்கல், விகிதச் சோதனைகள் இரண்டுக்கும் பொருந்தும்.
 =2\cdot4\cdot8=4^3,\quad\dfrac42=\dfrac84
 
-FT5 rational 119 130 18
+FT5 rational 119 130 18 3.5
 Rational root test|விகிதமுறு மூலச் சோதனை
 For integer coefficients with nonzero leading and constant terms, write a rational root in lowest terms with positive denominator. The divisibility conditions only give candidates.|முழு எண் கெழுக்களில் தலைமைக் கெழுவும் மாறிலி உறுப்பும் பூச்சியமல்ல என்க. விகிதமுறு மூலத்தை நேர்மப் பகுதியுடன் சுருக்கிய வடிவில் எழுதுக. வகுபடு நிபந்தனைகள் சோதிக்க வேண்டிய மதிப்புகளை மட்டுமே தரும்.
 =P\left(\dfrac pq\right)=0,\quad\gcd(p,q)=1;;p\mid a_0,\quad q\mid a_n
@@ -153,26 +154,28 @@ For integer coefficients with nonzero leading and constant terms, write a ration
 +Both signs are candidates but only one works for this linear polynomial.|இரு குறிகளையும் சோதித்தாலும் இங்கு ஒன்று மட்டுமே பொருந்தும்.
 =2x-3=0\implies x=\dfrac32
 
-D1FT6 reciprocal 120-122 131-133 28
+D1FT6 reciprocal 120-122 131-133 28 3.5
 Reciprocal polynomials|தலைகீழ்ப் பல்லுறுப்புக்கோவைகள்
 For a polynomial P of degree n the reversal equals P in Type I and its negative in Type II. This holds exactly when coefficients at opposite ends match with the same fixed sign ε.|படி n உடைய P ஐத் தலைகீழாக்கினால் வகை I இல் P, வகை II இல் அதன் எதிர்க்கோவை கிடைக்கும். இரு முனைக் கெழுக்களும் ஒரே நிலையான குறி ε உடன் பொருந்துவது இதற்கு அவசியமும் போதுமானதும்.
 =x^nP\left(\dfrac1x\right)=\varepsilon P(x),\quad x\ne0;;a_{n-j}=\varepsilon a_j,\quad\varepsilon=\pm1
+For even degree twice k in Type I, divide by the kth power. Each pair of opposite powers can be calculated from y. Start at indices zero and one.|வகை I இல் படி 2k எனில் k ஆம் அடுக்கால் வகுக்க. எதிர் அடுக்குகளின் ஒவ்வொரு சோடியையும் y மூலம் காணலாம். பூச்சியம், ஒன்று ஆகிய சுட்டுகளில் தொடங்குக.
+=y=x+\dfrac1x,\quad U_j=x^j+x^{-j};;U_0=2,\quad U_1=y;;U_{j+1}=yU_j-U_{j-1}\quad(j\ge1);;x^2-yx+1=0
 !Expand the reversal and equate coefficients. The converse follows by reversing the comparison.|தலைகீழ் வடிவை விரித்துக் கெழுக்களை ஒப்பிடுக. ஒப்பீட்டைத் திருப்ப மறுதலை கிடைக்கும்.
 >The jth power becomes the power n minus j. Thus matching every pair gives the identity. The constant term cannot vanish. Nonzero roots pair with their reciprocals including multiplicities.|j ஆம் அடுக்கு n இலிருந்து j கழித்த அடுக்காகும். எல்லாச் சோடிகளும் பொருந்தினால் முற்றொருமை கிடைக்கும். மாறிலி பூச்சியமாகாது. மூலங்களின் தலைகீழ்களும் அதே மடங்கெண்ணுடன் மூலங்களாகும்.
 >Substitute both unit signs. Odd Type I has root −1. Type II has root 1 and in even degree also −1 and zero middle coefficient. Remove these forced factors first.|1, −1 பிரதியிடுக. ஒற்றைப்படி வகை I இல் −1 மூலம். வகை II இல் 1 மூலம். இரட்டைப்படியெனில் −1 உம் மூலம், நடுக்கெழுவும் பூச்சியம். இக்காரணிகளை முதலில் நீக்குக.
->For even Type I divide by the middle power. Pair opposite powers and use the recurrence below with initial values two and y. Recover x from the quadratic.|இரட்டைப்படி வகை I இல் நடு அடுக்கால் வகுத்து எதிர் அடுக்குகளைச் சேர்க்க. தொடக்க மதிப்புகள் இரண்டு, y கொண்டு கீழுள்ள தொடர்பைப் பயன்படுத்தி இருபடியிலிருந்து x காண்க.
-=y=x+\dfrac1x,\quad U_j=x^j+x^{-j};;U_{j+1}=yU_j-U_{j-1};;x^2-yx+1=0
+>Multiply a pair by y. Two terms have larger absolute exponent and the other two form the preceding pair. Removing that pair proves the recurrence. Solve the quadratic for each y and count multiplicities.|ஒரு சோடியை y ஆல் பெருக்குக. இரு உறுப்புகளின் அடுக்குகளின் தனிமதிப்பு பெருகும். மற்ற இரு உறுப்புகளும் முந்தைய சோடியைத் தரும். அதைக் கழித்தால் தொடருறவு கிடைக்கும். ஒவ்வொரு y க்கும் இருபடிச் சமன்பாட்டைத் தீர்த்து மடங்கெண்ணைக் கணக்கிடுக.
+=yU_j=x^{j+1}+x^{-(j+1)}+U_{j-1}
 +The middle coefficient is unchanged by reversal here.|இங்கு தலைகீழாக்கினாலும் நடுக்கெழு மாறாது.
 =2x^2-5x+2=0\implies x=2,\dfrac12
 
-F constraints 123-124 134-135 29
+F constraints 123-124 134-135 29 3.5
 Returning to the original variable|தொடக்க மாறிக்கு மீளுதல்
 After replacing a trigonometric expression by y, keep the range restriction. A polynomial root is only a candidate for the original equation. Here k is any integer.|முக்கோணவியல் கோவையை y என மாற்றியதும் வீச்சகக் கட்டுப்பாட்டைக் காக்க. பல்லுறுப்புக்கோவை மூலம் தொடக்கச் சமன்பாட்டுக்குச் சோதிக்க வேண்டிய மதிப்பே. k ஏதேனும் முழு எண்.
 =y=\cos x,\quad -1\le y\le1;;x=2k\pi\pm\cos^{-1}y,\quad k\in\mathbb Z
 +Reject the second factor's impossible value. Keep the solutions inside any specified interval.|இரண்டாம் காரணியின் இயலாத மதிப்பை நீக்குக. இடைவெளி கொடுத்திருந்தால் அதிலுள்ள தீர்வுகளை மட்டும் எடுக்க.
 =(2y-1)(y-3)=0;;x=2k\pi\pm\dfrac\pi3
 
-D2FT7 signs 124-126 135-138 30
+D2FT7 signs 124-126 135-138 30 3.6
 Sign changes and Descartes’ rule|குறி மாற்றங்களும் டெஸ்கார்ட்டே விதியும்
 A sign change occurs between consecutive nonzero coefficients of opposite signs in descending powers. For a nonzero real polynomial let s count changes and p count positive roots with multiplicity.|இறங்கு அடுக்கு வரிசையில் பூச்சியக் கெழுக்களை நீக்கியபின் அடுத்தடுத்த கெழுக்கள் எதிர்க்குறி எனில் ஒரு குறி மாற்றம். பூச்சியமற்ற மெய்க்கோவைக்கு மாற்றங்கள் s, மடங்கெண்ணுடன் நேர்ம மூலங்களின் எண்ணிக்கை p என்க.
 =s-p=2k,\quad k\in\{0,1,2,\ldots\}

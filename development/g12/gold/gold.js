@@ -122,6 +122,7 @@ window.GoldLibrary = (() => {
     blocks(use,item.apply);
     const links = el('div','','glee-links');
     links.append(link(T('Example ','எடுத்துக்காட்டு ')+item.example.split('-').at(-1),item.example,'glee-link-pill'));
+    links.append(link(T('Exercise ','பயிற்சி ')+item.exercise,'ex-'+item.exercise,'glee-link-pill'));
     for (const g of Object.keys(item.groups)) {
       if (g !== group) links.append(link(title(g),'library-'+n+'/'+g+'/'+item.id,'glee-link-pill'));
     }
