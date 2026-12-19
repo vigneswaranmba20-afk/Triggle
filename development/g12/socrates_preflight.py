@@ -218,10 +218,11 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         else:
             choices.nth(correct[0]-1).tap()
             expect(choices.nth(correct[0]-1)).to_have_class("good")
-    marks = [s["m"] for s in item["steps"]]
+    exam_steps = row.get("examSteps", item["steps"])
+    marks = [s["m"] for s in exam_steps]
     assert int(work.get_attribute("data-total")) == sum(marks)
     assert [int(m.get_attribute("data-marks")) for m in work.locator(".vp-mark").all()] == marks
-    for number, (stage, step) in enumerate(zip(work.locator(".vp-stage").all(), item["steps"], strict=True), 1):
+    for number, (stage, step) in enumerate(zip(work.locator(".vp-stage").all(), exam_steps, strict=True), 1):
         heading = stage.locator("h3")
         parts = re.split(r'«([^»]+)»', step[language])
         if len(parts) == 1:
@@ -234,6 +235,9 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         assert stage.locator(":scope > .formula annotation[encoding='application/x-tex']").all_text_contents() == expected_tex, (rid, number)
     if item.get("key"):
         assert panel.locator(".vp-key-note a").get_attribute("href") == item["key"]["url"]
+    elif row.get("examProfiles"):
+        for _, question, _, split in row["examProfiles"]:
+            expect(panel.locator(".vp-key-note")).to_contain_text(split)
     elif item.get("historical"):
         expect(panel.locator(".vp-key-note")).to_contain_text("suggested study guide" if language == "en" else "கற்றல் வழிகாட்டி")
     else:

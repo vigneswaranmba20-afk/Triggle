@@ -260,7 +260,9 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     queueFormulaLayout();
   }
   function showSolution(q,item,panel,exam){
-    const total=item.steps.reduce((sum,s)=>sum+s.m,0);
+    const steps=exam && q.examSteps ? q.examSteps : item.steps;
+    panel.classList.toggle('ch2-revision', Boolean(exam && q.examSteps));
+    const total=steps.reduce((sum,s)=>sum+s.m,0);
     panel.dataset.total=String(total);
     const echelon=!exam&&method===1&&rankMethod;
     const walk=echelon?echelon.steps:!exam&&q.walkthroughs?.[method];
@@ -285,7 +287,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
         section.append(paragraph(step));
         panel.append(section);
       });
-    }else item.steps.forEach((s,i)=>{
+    }else steps.forEach((s,i)=>{
       if(!exam&&scoped&&q.rankCases&&i>=(q.caseParent?.includes('ex1.6-')?2:1))return;
       const step=exam ? s : {...s,...q.detailedSteps?.[i+1]};
       stage(q,item,panel,step[lang]||step.en,step,i+1,exam,slot===i+1);
@@ -313,7 +315,14 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       panel.append(check);
     }else if(!parts.length||q===parts.at(-1)){
       const note=el('aside','','vp-key-note');
-      if(item.key){
+      if(q.examProfiles){
+        const starred=q.examProfiles.some(profile=>profile[3].includes('*'));
+        for(const [slug,number,page,split] of q.examProfiles){
+          const session=window.TriggleEchoIndex.sessions['12/'+slug];
+          note.append(el('p',T(session[1]+' · Q'+number+' · p. '+page,session[2]+' · வினா '+number+' · ப. '+page)+' · '+split));
+        }
+        if(starred)note.append(el('p',T('* A correct formula can earn partial credit.','* சரியான வாய்பாட்டிற்குப் பகுதி மதிப்பெண் கிடைக்கலாம்.')));
+      }else if(item.key){
         note.append(el('p',T('Published March 2024 marking scheme · Q33 · page 4. Equivalent rigorous solutions may receive full credit.','வெளியிடப்பட்ட மார்ச் 2024 மதிப்பீட்டு வழிகாட்டி · வினா 33 · பக்கம் 4. சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
         const a=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));a.href=item.key.url;a.target='_blank';a.rel='noopener noreferrer';note.append(a);
       }else if(item.historical){
@@ -321,7 +330,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       }else{
         note.append(el('p',T('Suggested practice marks and step allocation, not an official marking scheme or prediction.','பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்; அதிகாரப்பூர்வ மதிப்பீட்டு வழிகாட்டியோ கணிப்போ அல்ல.')));
       }
-      if(/-q\d+-[a-z0-9-]+$/.test(q.id))note.append(el('p',T('Practice allocation for this subpart only; the combined printed question may have different total marks.','இந்த உட்பிரிவுக்கான பயிற்சி ஒதுக்கீடு மட்டும்; முழு அச்சு வினாவிற்கு வேறு மொத்த மதிப்பெண்கள் இருக்கலாம்.')));
+      if(!q.examProfiles && /-q\d+-[a-z0-9-]+$/.test(q.id))note.append(el('p',T('Practice allocation for this subpart only; the combined printed question may have different total marks.','இந்த உட்பிரிவுக்கான பயிற்சி ஒதுக்கீடு மட்டும்; முழு அச்சு வினாவிற்கு வேறு மொத்த மதிப்பெண்கள் இருக்கலாம்.')));
       panel.append(note);
     }
   }

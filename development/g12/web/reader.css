@@ -617,3 +617,11 @@ main[data-route^="g12-ch1-"] .answer .katex-display>.katex>.katex-html{white-spa
 .complex-part+.complex-part{margin-top:1.2rem;border-top:2px solid var(--bond-border);padding-top:.8rem}
 .answer [data-part]{display:flex;align-items:center;gap:.6rem}
 .answer [data-part] .step{flex:1;min-width:0}
+
+/* Keep scored working compact without shrinking equations or changing Detailed Mode. */
+.ch2-revision .vp-stage{padding:.32rem 0}
+.ch2-revision .vp-stage-heading h3{flex-basis:0;margin:0;min-width:0}
+.ch2-revision .vp-stage .formula{margin:.12rem 0;padding-block:.15rem}
+.ch2-revision .vp-exam-heading h2{flex-basis:0}
+.ch2-revision .vp-key-note{padding-top:.35rem}
+.ch2-revision .vp-key-note p{margin:.12rem 0}

@@ -449,7 +449,60 @@ def verify_adversarial_negative_tests():
     print("PASS MathGuard adversarial & negative tests (wrong signs, wrong quadrant, zero inverse, wrong MCQ).")
 
 
+def verify_exam_revision():
+    from edition2025.ch2_exam_revision import revisions, PROFILES
+    from socrates_inventory import load_data
+
+    source = load_data(HERE/'web/socrates-ch6-data.js')
+    working = revisions()
+    groups = {re.sub(r'-[iv]+$', '', rid) for rid in working}
+    assert len(working) == 39 and len(groups) == 29
+    echo = json.loads((HERE.parents[1]/'site/exam-papers/echo-index.js').read_text()
+                      .removeprefix('window.TriggleEchoIndex=').strip().removesuffix(';'))
+    for rid, steps in working.items():
+        assert rid.startswith('g12-ch2-') and 1 <= len(steps) <= 5
+        for step in steps:
+            assert set(step) == {'en', 'ta', 'm', 'math'}
+            assert re.search('[a-zA-Z]', step['en']) and re.search('[஀-௿]', step['ta'])
+            assert step['math'] and all(tex.strip() for tex in step['math'])
+            assert type(step['m']) is int and step['m'] > 0
+        assert sum(s['m'] for s in steps) == sum(s['m'] for s in source[rid]['steps'])
+    for key, profiles in PROFILES.items():
+        rid = 'g12-ch2-' + key
+        for index, (session, number, page, split) in enumerate(profiles):
+            marks = [int(n.rstrip('*')) for n in split.split('+')]
+            assert page > 0 and any(row[1:6] == [session, 'EXACT', number, '', sum(marks)]
+                                    for row in echo['byItem'][rid]), (rid, session)
+            if not index:
+                assert marks == [s['m'] for s in working[rid]], rid
+
+    centre = 2-I
+    point = centre + 2*centre/sqrt(5)
+    assert simplify(Abs(point-centre)) == 2 and simplify(Abs(point)-(sqrt(5)+2)) == 0
+    for n, component in [(6, Im), (3, Re)]:
+        assert [k for k in range(1, n+1) if component(exp(I*k*pi/6)) == 0] == [n]
+    for z, root in [(4+3*I, (3+I)/sqrt(2)), (-6+8*I, sqrt(2)*(1+2*I)),
+                    (-5-12*I, 2-3*I), (6-8*I, sqrt(2)*(2-I))]:
+        assert all(expand((s*root)**2) == z for s in (-1, 1))
+    roots = {a+b*I for a in (-1, 1) for b in (-1, 1)} | {sp.Integer(0)}
+    assert len(roots) == 5 and all(expand(z**3+2*conj(z)) == 0 for z in roots)
+    for z in (sqrt(3)-I, 2*I, -sqrt(3)-I):
+        assert expand(z**3) == -8*I
+    for k in (1, 13, 25):
+        assert simplify(sp.expand_complex(2*exp(I*k*pi/6))) == sqrt(3)+I
+    x, y = sp.symbols('x y', real=True)
+    z = x+I*y
+    for numerator, denominator, real, imag in [
+        (z-1, z+1, x*x+y*y-1, 2*y),
+        (z-I, z+2, x*x+2*x+y*y-y, 2*y-x-2),
+        (2*z+1, I*z+1, 2*x+1-y, 2*y*(1-y)-x*(2*x+1)),
+    ]:
+        assert expand(numerator*conj(denominator)-real-I*imag) == 0
+    print('PASS Chapter 2 Exam Mode schema, session totals, extrema, roots and loci.')
+
+
 if __name__ == '__main__':
+    verify_exam_revision()
     verify_inventory()
     verify_ex2_1()
     verify_ex2_2()

@@ -443,6 +443,20 @@
       "answerRoutes": 46
     },
     {
+      "paper": "tn-dge-g12-2022-jul-supp-maths",
+      "grade": 12,
+      "sitting": "tn-dge-g12-2022-jul-supp",
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2022",
+        "ta": "ஜூலை 2022"
+      },
+      "year": 2022,
+      "examType": "supplementary",
+      "questionRecords": 3,
+      "answerRoutes": 0
+    },
+    {
       "paper": "tn-dge-g12-2022-may-maths",
       "grade": 12,
       "sitting": "tn-dge-g12-2022-may",
@@ -454,6 +468,20 @@
       "year": 2022,
       "examType": "regular",
       "questionRecords": 54,
+      "answerRoutes": 0
+    },
+    {
+      "paper": "tn-dge-g12-2023-jun-supp-maths",
+      "grade": 12,
+      "sitting": "tn-dge-g12-2023-jun-supp",
+      "session": {
+        "code": "JUN-SUPP",
+        "en": "June 2023",
+        "ta": "ஜூன் 2023"
+      },
+      "year": 2023,
+      "examType": "supplementary",
+      "questionRecords": 4,
       "answerRoutes": 0
     },
     {
