@@ -71,6 +71,8 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     from edition2025.guru import methods, alternative_plans, extra_steps
     from edition2025.ch1_equations import prepare_reader
     from edition2025.ch1_review import align_work
+    from edition2025.ch2_exam_revision import attach_revision
+    attach_revision(rows)
     prepare_reader(rows)
     walkthroughs = methods()
     derivations = extra_steps()
