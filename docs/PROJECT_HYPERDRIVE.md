@@ -1,5 +1,7 @@
 # Hyperdrive CI rollout
 
+> Historical rollout notes: the V2.0 architecture below predates HYPERDRIVE LEAN, introduced by [PR #704](https://github.com/vigneswaranmba20-afk/Triggle/pull/704).
+
 > **HYPERDRIVE V2.0 (Intelligent Dependency-Aware CI/CD Optimisation):** See [`docs/hyperdrive/v2/README.md`](./hyperdrive/v2/README.md) for the V2.0 architecture audit, 420-task test inventory, dependency coverage matrix, cryptographic evidence-reuse design, 20-scenario failure-injection ledger, before/after benchmarks, and shadow-mode rollout instructions (`HYPERDRIVE_V2_MODE` defaults to `shadow`).
 
 The **Triggle quality gate** remains the required GitHub Actions check. It verifies the candidate revision, an immutable plan, every expected job conclusion, and test-by-test evidence for the current run attempt. A missing plan, unexpected skip or failed check blocks publishing. The Android build is explicitly inapplicable to ordinary web runs. Android release audits invoke the existing Android workflow and preserve signing, package inspection and artifact checksums.
