@@ -424,7 +424,7 @@ function generalRoots(order) {
         'n-ஆம் அடுக்கிற்கு உயர்த்தினால் ஆரம் r கிடைக்கும். கோணம் முழுச் சுற்றுகளால் மட்டுமே வேறுபடும்.'));
   }
   controls.addEventListener('input',update);
-  order.addEventListener('change',update);
+  order.addEventListener('input',update);
   update();
   return details;
 }
@@ -439,8 +439,7 @@ function polygon(box, lab, unityFigure) {
     (lab.open ? box : home).append(figure);
     queueFormulaLayout();
   });
-  const order = figure.querySelector('select');
-  order.name = 'order';
+  const order = figure.querySelector('input[name=order]');
   const explore = generalRoots(order);
   return (ask,result,show) => {
     const n = +order.value;
@@ -491,9 +490,9 @@ export function mount(lab, id, unityFigure) {
   });
   const reset = button(T('Reset','மீட்டமை'), () => {
     show = true;
-    for (const input of box.querySelectorAll('input,select')) {
+    for (const input of box.querySelectorAll('input')) {
       input.value = input.dataset.initial;
-      if (input.tagName === 'SELECT') input.dispatchEvent(new Event('change'));
+      if (input.closest('.zen-integer')) input.dispatchEvent(new Event('input'));
     }
     for (const input of result.querySelectorAll('input')) input.value = input.dataset.initial;
     result.querySelector('input[name="radius"]')?.dispatchEvent(new Event('input',{bubbles:true}));
@@ -514,7 +513,7 @@ export function mount(lab, id, unityFigure) {
     result.replaceChildren();
     let invalid = false;
     for (const input of box.querySelectorAll('input')) {
-      if (input.type === 'range') input.previousElementSibling.value = input.value;
+      if (input.type === 'range' && !input.closest('.zen-integer')) input.previousElementSibling.value = input.value;
       const bad = !input.validity.valid || !Number.isFinite(input.valueAsNumber);
       input.setAttribute('aria-invalid', String(bad));
       invalid ||= bad;
@@ -554,9 +553,8 @@ export function mount(lab, id, unityFigure) {
     }
     queueFormulaLayout();
   }
-  for (const input of box.querySelectorAll('input,select')) {
-    if (input.tagName === 'SELECT') input.dataset.initial = '3';
-    input.addEventListener(input.tagName === 'SELECT' ? 'change' : 'input',update);
+  for (const input of box.querySelectorAll('input')) {
+    input.addEventListener('input',update);
   }
   update();
 }

@@ -40,3 +40,7 @@ Keys refer to the last part of the route in the ledger. Page totals count entrie
 | Knowledge Extractor | Bilingual page citations and the summary crosswalk trace the material to Volume I. |
 
 From the repository root, run `python3 development/g12/gold/test_math.py` to exercise independent numerical cases. The production build compiles the paired sources, validates the numbering, checks links and renders every formula through the bundled KaTeX. Use `node development/g12/gold/test_browser.cjs "$G12_STAGE"` against the full staging root for both languages, six destinations, protected chapters, holds and layouts at 360, 390, 412, 430, 1280 and 360 at 150% root font size. The live version accepts the production origin and checks student navigation with fresh sessions. The existing authentication suite separately exercises service worker migration, logout, the sealed teacher reader and access controls. These checks do not certify teaching quality or constitute teacher approval.
+
+## 637408 · Interface for new chapters
+
+Follow the [inline number control standard](../../../engineering/zen-micro-v2.md#637408--inline-number-controls) for interactive parameters. The reference activity is Chapter 2 → Definitions → Roots of unity → Explore. Register each new activity for the bilingual mobile audit before release. This interface guidance leaves the source ledger and release decisions unchanged.

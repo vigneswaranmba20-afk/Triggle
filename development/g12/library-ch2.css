@@ -300,15 +300,55 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   }
 }
 
-.glee-figure select {
-  min-width: 4rem;
-  min-height: 44px;
-  font: inherit;
-  color: inherit;
-  background: inherit;
-  border: 1px solid var(--book-line);
-  border-radius: .45rem;
+.zen-integer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem;
+  padding: .25rem;
+  margin: 0 auto .4rem;
+  max-width: 23rem;
+  background: var(--glee-tint);
+  border-radius: 1rem;
+  color: var(--glee-accent);
+  font-weight: 650;
+  line-height: 1.4;
 }
+.zen-integer span { padding-inline-start: .3rem; }
+.glee-figure .zen-integer output {
+  margin: 0;
+  min-width: 2ch;
+  padding: .16rem .36rem;
+  color: white;
+  background: var(--glee-accent);
+  border-radius: .55rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+}
+.calm-reference .glee-figure .zen-integer button {
+  flex: 0 0 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--glee-border);
+  background: white;
+  border-radius: 50%;
+  font: inherit;
+  font-size: 1.2rem;
+  color: inherit;
+  cursor: pointer;
+}
+.zen-integer button[aria-disabled=true] { opacity: .45; cursor: default; }
+.calm-reference .glee-figure .zen-integer button[aria-disabled=false]:active { background: var(--glee-accent); color: white; }
+.glee-figure .zen-integer input {
+  flex: 1 1 5rem;
+  min-width: 5rem;
+  height: 44px;
+  margin: 0;
+  accent-color: var(--glee-accent);
+  cursor: pointer;
+}
+.zen-integer :focus-visible { outline: 3px solid #165e9c; outline-offset: 1px; }
 
 /* Allow room for italic glyph overhangs before measuring inline math. */
 .glee-paper .formula-inline {
@@ -376,7 +416,7 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
 .discovery-recall { padding: .75rem 0 0; }
 .discovery-plot { padding: .5rem; margin-block: .6rem; background: #fff; border-radius: .6rem; }
 .discovery-plot small { display: block; line-height: 1.55; }
-.glee-lab .predicting > :not(label) { display: none; }
+.glee-lab .predicting > :not(.zen-integer) { display: none; }
 .glee-lab .glee-figure { padding: .25rem; }
 .glee-lab summary::after {
   content: '+';
@@ -624,8 +664,14 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
 .zen-instrument .zen-parameters:has([name=s]) { margin-top:.3rem; }
 .zen-instrument .discovery-result p { margin:.2rem 0; line-height:1.45; }
 .zen-instrument .glee-figure { margin:0; }
-.zen-instrument .glee-figure label { margin:0; }
-.zen-instrument .glee-figure select { min-width:4rem; }
+.calm-reference .glee-lab > summary { scroll-margin-block-start: .75rem; }
+.zen-instrument[data-lesson="13"] { scroll-margin-block-start: .75rem; }
+.zen-instrument[data-lesson="13"] .glee-svg polygon ~ text { font-size: 12px; }
+.zen-instrument[data-lesson="13"] .zen-answer {
+  background: var(--glee-tint);
+  border-radius: .75rem;
+  text-align: center;
+}
 @media (max-width: 34rem) {
   .zen-instrument:not(:has([name=r])) { --plot:clamp(10.5rem,27dvh,14rem); }
   .zen-instrument .discovery-controls > details .discovery-buttons { gap:.2rem; }
