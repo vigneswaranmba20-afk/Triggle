@@ -1,4 +1,32 @@
-# EUREKA Gold — Chapter 2, videos 01–08
+# EUREKA Gold — Chapter 2 preserved sources
+
+## Current delivery policy — 20 December 2026
+
+The owner has retired all 13 generated Chapter 2 videos from the student
+chapter. The production reader publishes no EUREKA or GOLD Chapter 2 MP4s and
+sets `eurekaVideos` and `eurekaImaginaryUnit` to `false`. The five existing
+bilingual discovery activities remain available as optional Explore panels;
+their 15 route bindings use lab-only metadata without video URLs, durations or
+checksums. Normal builds do not open the media archives.
+
+Original source videos, upload archives, their validation helper and the
+historical provenance below are retained for possible future reuse. The build
+removes the 13 exact former output filenames from reused student and teacher
+reader directories before copying or generating release files. It does not
+delete originals or change other chapters' media, the global Learn Through
+Visuals hold, chapter access, mathematical content or teacher review gates.
+
+Release verification must check that the retired files and player elements are
+absent and no video requests occur on Chapter 2 reference routes. Keep the
+existing bilingual lab arithmetic, controls, accessibility and layout checks.
+
+## Historical publication register — superseded by the policy above
+
+The following sections record the earlier approved video releases. Their
+playback and placement instructions describe that historical release and do
+not authorize video publication under the current policy.
+
+### EUREKA Gold — videos 01–08
 
 Original approved imaginary-unit pilot remains unchanged. Four newly approved videos arrive in the source-only archive `EUREKA-02-05-UPLOAD.zip`. Upload this exact file here. The production build reads only the known archive members, verifies each SHA-256 and writes the individual original MP4 bytes. The ZIP is not served to students. Videos 06–08 are provided in the separate source-only archive `EUREKA-06-08-UPLOAD.zip`. Both archives are independently member-checked and all eight original MP4 files are SHA-256 verified.
 

@@ -1,42 +1,64 @@
 """Run against a production-mode staged student reader on localhost."""
 import argparse
 import json
-from io import BytesIO
 from math import cos, sin, tau
 from os import getenv
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from playwright.sync_api import sync_playwright, expect
 
-from warnings import catch_warnings, simplefilter
-from zipfile import ZipFile
+from discovery import discovery_labs
 
-from discovery import ARCHIVE, discovery_assets
+# Explore activities must remain available independently of retired video files.
+LABS = discovery_labs()
+LAB_ROUTES = {
+    9: ('library-2/formulas/square-root', 'library-2/theorems/square-root-derivation'),
+    10: ('library-2/definitions/argument', 'library-2/formulas/principal-argument'),
+    11: ('library-2/definitions/polar-form', 'library-2/formulas/polar-euler',
+         'library-2/formulas/polar-operations', 'library-2/theorems/polar-property-1',
+         'library-2/theorems/polar-property-2', 'library-2/theorems/polar-property-3'),
+    12: ('library-2/formulas/de-moivre-powers', 'library-2/theorems/de-moivre'),
+    13: ('library-2/definitions/roots-of-unity', 'library-2/formulas/roots-and-unity',
+         'library-2/theorems/nth-roots-and-unity'),
+}
+assert {item['id']: tuple(item['routes']) for item in LABS} == LAB_ROUTES
+DISCOVERY = {route: item for item in LABS for route in item['routes']}
+assert len(LABS) == 5 and len(DISCOVERY) == 15
 
-with ZipFile(ARCHIVE) as source:
-    GOLD = json.loads(source.read('manifest.json'))['assets']
-DISCOVERY = {route: item for item in GOLD for route in item['routes']}
-assert len(GOLD) == 5 and len(DISCOVERY) == 15
+
+def no_video(page):
+    expect(page.locator('main video, main source[type^="video/"], .glee-eureka-video')).to_have_count(0)
+    assert not page.locator('main [src], main a[href]').evaluate_all(r"""elements => elements
+      .map(e => e.getAttribute('src') || e.getAttribute('href'))
+      .filter(value => /\.(?:mp4|webm|m4v|mov)(?:[?#]|$)/i.test(value))""")
 
 
-def reject_bad_media():
-    with ZipFile(ARCHIVE) as source:
-        files = {name: source.read(name) for name in source.namelist()}
-    name = GOLD[0]['archive_member']
-    clip = files.pop(name)
-    for changes in [[], [(name, clip[:-1])], [(name, b'!' + clip[1:])],
-                    [(name, clip), (name, clip)], [(name, clip), ('../escape', b'')]]:
-        data = BytesIO()
-        with ZipFile(data, 'w') as pack, catch_warnings():
-            simplefilter('ignore', UserWarning)  # Deliberately duplicate a member.
-            for key, value in [*files.items(), *changes]:
-                pack.writestr(key, value)
-        try:
-            list(discovery_assets(data))
-        except ValueError:
-            continue
-        raise AssertionError('Accepted invalid discovery archive')
-    print('PASS GOLD missing, size, corruption, duplicate and traversal rejection')
+def calm_navigation(page, group, ids, index, lang):
+    shell = page.locator('.glee-shell.calm-reference')
+    expect(shell).to_have_count(1)
+    nav = shell.locator('.calm-top-nav')
+    expect(nav).to_be_visible()
+    assert nav.get_attribute('aria-label')
+    assert nav.evaluate("""nav => !!(nav.compareDocumentPosition(
+        nav.closest('.glee-shell').querySelector('article')) & Node.DOCUMENT_POSITION_FOLLOWING)""")
+    for rel, offset, text in [
+        ('prev', -1, 'Previous' if lang == 'en' else 'முந்தையது'),
+        ('next', 1, 'Next' if lang == 'en' else 'அடுத்து'),
+    ]:
+        target = index + offset
+        link = nav.locator(f'a[rel="{rel}"]')
+        expect(link).to_have_count(int(0 <= target < len(ids)))
+        if 0 <= target < len(ids):
+            assert link.get_attribute('href') == f'#library-2/{group}/{ids[target]}'
+            assert text in link.inner_text()
+
+    # Exercise the actual controls at both category boundaries, not just hrefs.
+    if index in (0, len(ids) - 1):
+        outgoing, returning, target = ('next', 'prev', 1) if index == 0 else ('prev', 'next', index - 1)
+        nav.locator(f'a[rel="{outgoing}"]').tap()
+        expect(page.locator('main')).to_have_attribute('data-route', f'library-2/{group}/{ids[target]}')
+        page.locator(f'.calm-top-nav a[rel="{returning}"]').tap()
+        expect(page.locator('main')).to_have_attribute('data-route', f'library-2/{group}/{ids[index]}')
 
 
 def test_lab(page, route, lang, shots):
@@ -49,14 +71,12 @@ def test_lab(page, route, lang, shots):
     assert lab.get_attribute('data-lesson') == str(lesson)
     assert lab.get_attribute('open') is None
     assert lab.evaluate("""lab => {
-        let previous = lab.previousElementSibling;
-        if (previous.matches('.glee-eureka-video')) previous = previous.previousElementSibling;
-        return lab.closest('.glee-paper-theorems')
-          ? lab.parentElement === lab.closest('article').querySelector('section') && !lab.nextElementSibling
-          : previous === lab.closest('article').querySelector('.book-key');
+        const key = lab.closest('article').querySelector('.book-key');
+        return !!lab.closest('.calm-reference') && !lab.contains(key) &&
+          !!(key.compareDocumentPosition(lab) & Node.DOCUMENT_POSITION_FOLLOWING);
     }""")
     summary = lab.locator(':scope > summary')
-    assert summary.inner_text() == ('Try it yourself' if lang == 'en' else 'நீங்களே முயலுங்கள்')
+    assert summary.inner_text() == ('Explore' if lang == 'en' else 'ஆராய்ந்து பாருங்கள்')
     summary.press('Enter')
     reveal = lab.locator('button[aria-expanded]')
     expect(reveal).to_have_attribute('aria-expanded', 'false')
@@ -64,6 +84,7 @@ def test_lab(page, route, lang, shots):
     reveal.press('Space')
     expect(lab.locator('.glee-svg:visible').first).to_be_visible()
     assert lab.locator('.discovery-result').inner_text()
+    no_video(page)
     if route == asset['routes'][0]:
         controls(page, lab, lesson, lang, shots)
     summary.press('Enter')
@@ -85,8 +106,6 @@ def controls(page, lab, lesson, lang, shots):
 
     reveal = lab.locator('button[aria-expanded]')
     lab.locator('details').evaluate_all('ds=>ds.forEach(d=>d.open=true)')
-    if lang == 'en':
-        page.locator('.glee-eureka-video summary').click()
     assert page.evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches")
     for width, height in WIDTHS + [(320, 800)]:
         page.set_viewport_size(dict(width=width, height=height))
@@ -98,7 +117,7 @@ def controls(page, lab, lesson, lang, shots):
           await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
           const bad = [];
           if (document.documentElement.scrollWidth > innerWidth+1) bad.push('page');
-          for(const el of lab.closest('article').querySelectorAll('.glee-eureka-video,video,.glee-lab,.glee-lab :is(button,summary,input,select,.formula,p)')){
+          for(const el of lab.closest('article').querySelectorAll('.glee-lab,.glee-lab :is(button,summary,input,select,.formula,p)')){
             const rect = el.getBoundingClientRect();
             if (!rect.width) continue;
             if(rect.left < -1 || rect.right > innerWidth+1) bad.push(el.tagName);
@@ -122,8 +141,6 @@ def controls(page, lab, lesson, lang, shots):
             page.evaluate("document.documentElement.style.removeProperty('font-size')")
     page.set_viewport_size(dict(width=390, height=844))
     lab.screenshot(path=shots / f'gold-{lang}-{lesson}.png', style='body>header{position:static!important}')
-    if lang == 'en':
-        page.locator('.glee-eureka-video summary').click()
     before, prev = drawing(), output()
     name, value = {9:('a',3),10:('x',1),11:('theta',-180),12:('n',8),13:('order',12)}[lesson]
     set_value(name, value)
@@ -191,7 +208,21 @@ def goto(page, route):
     expect(page.locator('main')).to_have_attribute('data-route', route)
 
 
+def open_explanations(page):
+    # Explore is exercised separately with Reveal. Opening it blindly moves
+    # the unity diagram into its prediction state, which intentionally hides
+    # the answer. Keep the reference figure in its ordinary explanation here.
+    page.locator('.glee-lab').evaluate_all('items => items.forEach(d => d.open = false)')
+    page.locator('.calm-detail:not(.glee-lab):not(.glee-proof-section)').evaluate_all(
+        'items => items.forEach(d => d.open = true)')
+
+
 def select_proof(page, mode):
+    proof = page.locator('details.glee-proof-section')
+    expect(proof).to_have_count(1)
+    if proof.get_attribute('open') is None:
+        proof.locator(':scope > summary').press('Enter')
+    expect(proof).to_have_attribute('open', '')
     button = page.locator(f'[data-proof-mode="{mode}"]')
     button.evaluate("e => e.scrollIntoView({block:'center', behavior:'instant'})")
     # Older Blink builds sometimes hit a zero-height KaTeX vlist span
@@ -239,24 +270,32 @@ def audit(page, label, shots, capture=False):
       }
       const normalSize = parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16;
       if (root.dataset.route.endsWith('/roots-and-unity')) {
-        const key = root.querySelector('.book-key');
-        const ops = [...key.querySelectorAll('.katex-html .mop')].filter(e => ['cos','sin'].includes(e.textContent));
-        if (ops.length !== 2 || key.querySelectorAll('.katex-html .mfrac').length !== 2)
-          bad.push('nth-root structure');
-        // The two terms fit together at standard size. With enlarged text,
-        // they may stack inside a single pair of parentheses.
-        if (normalSize && ops.length === 2 &&
-            Math.abs(ops[0].getBoundingClientRect().top - ops[1].getBoundingClientRect().top) > 1)
-          bad.push('unnecessary nth-root break');
+        const key = [...root.querySelectorAll('.book-key')].find(e =>
+          e.querySelector('annotation')?.textContent.startsWith(String.raw`w_k=\sqrt[n]{r}`));
+        if (!key) bad.push('nth-root missing');
+        // Calm first introduces roots of unity. The unchanged general-root
+        // formula is checked geometrically when its explanation is expanded.
+        if (key && !key.closest('details:not([open])')) {
+          const ops = [...key.querySelectorAll('.katex-html .mop')].filter(e => ['cos','sin'].includes(e.textContent));
+          if (ops.length !== 2 || key.querySelectorAll('.katex-html .mfrac').length !== 2)
+            bad.push('nth-root structure');
+          // The two terms fit together at standard size. With enlarged text,
+          // they may stack inside a single pair of parentheses.
+          if (normalSize && ops.length === 2 &&
+              Math.abs(ops[0].getBoundingClientRect().top - ops[1].getBoundingClientRect().top) > 1)
+            bad.push('unnecessary nth-root break');
+        }
       }
       if (root.querySelectorAll('h1').length !== 1) bad.push('heading-count');
       if (root.querySelector('.katex-error,.math-fallback,[role=tab],.review-dialog')) bad.push('katex-or-ui-error');
-      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn,.glee-figure select,.glee-why summary')) {
+      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn,.glee-figure select,.glee-why summary,.calm-detail>summary,.glee-proof-section>summary,.glee-lab>summary')) {
         const r = a.getBoundingClientRect();
         if (r.width === 0 && r.height === 0) continue;
         if (r.height < 43.9 || r.left < -1 || r.right > innerWidth + 1) {
           bad.push('target:' + (a.getAttribute('href') || a.textContent.trim().slice(0, 20)) + ':' + Math.round(r.height));
         }
+        if (a.matches('.calm-detail>summary,.glee-lab>summary') && a.scrollWidth > a.clientWidth + 1)
+          bad.push('summary-overflow:' + a.textContent.trim().slice(0, 40));
       }
       for (const e of root.querySelectorAll('.book-paper .formula,.book-paper .formula-inline')) {
         if (e.closest('[hidden]') || (e.closest('details') && !e.closest('details').open)) continue;
@@ -308,6 +347,9 @@ def audit_diagram(page, name, lang, width, shots):
     figures = page.locator('.glee-figure')
     expect(figures).to_have_count(2 if name in ('modulus', 'equal-modulus') else 1)
     figure = figures.nth(1 if name == 'equal-modulus' else 0)
+    expect(figure).to_be_visible()
+    figure.scroll_into_view_if_needed()
+    expect(figure.locator('svg.glee-svg')).to_be_visible()
     control = figure.locator('select')
     if name == 'roots-of-unity':
         expect(control).to_have_value('3')
@@ -410,9 +452,8 @@ def audit_diagram(page, name, lang, width, shots):
 
 
 def run(url, shots):
-    reject_bad_media()
     shots.mkdir(exist_ok=True, parents=True)
-    errors, evidence, math_tokens = [], {}, {}
+    errors, media_requests, evidence, math_tokens = [], [], {}, {}
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=getenv('CHROMIUM_PATH') or None, args=['--no-sandbox'])
         for lang in ['en', 'ta']:
@@ -431,11 +472,20 @@ def run(url, shots):
 
             page.on('console', on_console)
             page.on('response', lambda r: errors.append(r.url) if r.status >= 400 and not r.url.endswith('/favicon.ico') and '/__auth/status' not in r.url else None)
-            page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((url, 'data:', 'blob:')) else None)
+            def on_request(request):
+                if not request.url.startswith((url, 'data:', 'blob:')):
+                    errors.append(request.url)
+                if request.resource_type == 'media' or Path(urlsplit(request.url).path).suffix.lower() in ('.mp4', '.webm', '.m4v', '.mov'):
+                    media_requests.append(request.url)
+
+            page.on('request', on_request)
 
             # The hub opens interactive practice; Exercise 2.9 retains the textbook index.
             page.goto(url + '?keep=1&lang=' + lang + '#chapter-2')
             expect(page.locator('.glee-tile')).to_have_count(3)
+            assert page.evaluate('window.G12Release.eurekaVideos') is False
+            assert page.evaluate('window.G12Release.eurekaImaginaryUnit') is False
+            assert page.evaluate('window.G12Release.discovery') == LABS
             assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
                 '#library-2/definitions', '#library-2/formulas', '#library-2/theorems',
                 '#examples-2', '#library-2/exercises', '#practice/2'
@@ -484,58 +534,16 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href') == '#' + start
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
-                    # Public English-only EUREKA Gold, loaded only on demand.
-                    cards = page.locator('.glee-eureka-video')
-                    expected = {
-                        'library-2/definitions/imaginary-unit': [('imaginary-unit-v5.mp4', 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b')],
-                        'library-2/definitions/rectangular-form': [('eureka-02-rectangular-form.mp4', '6265e89402f41f98768f8af349850d796a32e1b3df4c327e5958896f548310ef')],
-                        'library-2/definitions/argand-plane': [('eureka-02-rectangular-form.mp4', '6265e89402f41f98768f8af349850d796a32e1b3df4c327e5958896f548310ef')],
-                        'library-2/definitions/equality': [('eureka-03-equality-gold.mp4', 'e94577a129fb9990c426e6e006326eafb3ee83d623152e093a6f0f553ed0d96e')],
-                        'library-2/formulas/complex-arithmetic': [('eureka-04-addition-subtraction-revised.mp4', 'eee3acbb7cfc7829da2a4598ea704e6de10fe636c8d85b19e04922e4f5e20876'), ('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
-                        'library-2/theorems/multiplicative-inverse': [('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
-                        'library-2/definitions/conjugate': [('eureka-06-conjugate.mp4', '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1')],
-                        'library-2/formulas/conjugation': [('eureka-06-conjugate.mp4', '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1')],
-                        'library-2/theorems/conjugate-real-imaginary': [('eureka-06-conjugate.mp4', '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1')],
-                        'library-2/definitions/modulus': [('eureka-07-modulus.mp4', '89ff123f917b25fc88ebd9e45ef12246123c7cfb70efedc80144e41a7fbfdc4e')],
-                        'library-2/formulas/modulus': [('eureka-07-modulus.mp4', '89ff123f917b25fc88ebd9e45ef12246123c7cfb70efedc80144e41a7fbfdc4e'), ('eureka-08-triangle-inequalities.mp4', 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33')],
-                        'library-2/theorems/triangle-inequality': [('eureka-08-triangle-inequalities.mp4', 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33')],
-                    }.get(route, []) if lang == 'en' else []
-                    if lang == 'en' and route in DISCOVERY:
-                        asset = DISCOVERY[route]
-                        expected = [(asset['public_filename'], asset['sha256'])]
-                    expect(cards).to_have_count(len(expected))
-                    for ci, (filename, checksum) in enumerate(expected):
-                        card = cards.nth(ci)
-                        assert card.evaluate("""card => {
-                          const section = card.closest('section');
-                          if (!section) return false;
-                          const previous = card.previousElementSibling;
-                          return !!previous && previous.tagName !== 'H2';
-                        }"""), 'Video must follow the key formula within the section'
-                        if route == 'library-2/formulas/modulus':
-                            expected_heading = ['Modulus & distance', 'Summary properties (1)–(8)'][ci]
-                            assert card.evaluate("card => card.closest('section').querySelector('h2').textContent") == expected_heading
-                        if route == 'library-2/theorems/triangle-inequality':
-                            assert card.evaluate("card => card.closest('section').nextElementSibling.querySelector('h2').textContent") == 'When is equality attained?'
-                        video = card.locator('video')
-                        assert video.get_attribute('src') is None
-                        assert video.get_attribute('autoplay') is None
-                        assert video.get_attribute('preload') == 'none'
-                        assert video.get_attribute('controls') is not None
-                        assert video.get_attribute('playsinline') is not None
-                        card.locator('summary').tap()
-                        expect(video).to_have_attribute('src', filename)
-                        asset = page.request.get(video.evaluate('v => v.src'))
-                        assert asset.ok
-                        import hashlib
-                        assert hashlib.sha256(asset.body()).hexdigest() == checksum
-                        # Actual H.264 decode and exact new-clip metadata are required
-                        # by the separate full Chrome playback gate in library-browser.py.
-                        # The pinned layout browser still verifies every route, exact
-                        # bytes, lazy source, controls, and close/pause behaviour.
-                        card.locator('summary').tap()
-                        assert video.evaluate('v => v.paused')
+                    no_video(page)
+                    calm_navigation(page, group, ids, i, lang)
+                    # The first encounter is quiet; explanations and proofs are
+                    # native, keyboard-operable disclosures rather than overlays.
+                    for detail in page.locator('.calm-detail, details.glee-proof-section').all():
+                        assert detail.get_attribute('open') is None, route
+                        expect(detail.locator(':scope > summary')).to_be_visible()
+                    evidence[f'{lang}-initial-{group}-{ids[i]}'] = audit(page, f'{lang}-initial-{group}-{ids[i]}', shots)
                     test_lab(page, route, lang, shots)
+                    open_explanations(page)
                     if route == 'library-2/definitions/imaginary-unit':
                         wheel = page.locator('.glee-quarter-turn-svg')
                         expect(wheel).to_be_visible()
@@ -558,6 +566,16 @@ def run(url, shots):
                             expect(details).to_have_attribute('open', '')
 
                     if group == 'theorems':
+                        proof = page.locator('details.glee-proof-section')
+                        expect(proof).to_have_count(1)
+                        summary = proof.locator(':scope > summary')
+                        if lang == 'en':
+                            assert summary.inner_text() == 'Why it works'
+                        else:
+                            assert any('அ' <= c <= '௿' for c in summary.inner_text())
+                        expect(page.locator('.glee-proof-head')).not_to_be_visible()
+                        summary.press('Enter')
+                        expect(proof).to_have_attribute('open', '')
                         exam_btn = page.locator('.glee-mode-btn[data-proof-mode="exam"]')
                         guru_btn = page.locator('.glee-mode-btn[data-proof-mode="detailed"]')
                         expect(exam_btn).to_have_attribute('aria-pressed', 'true')
@@ -569,6 +587,7 @@ def run(url, shots):
                         exam_btn.tap()
                         expect(exam_btn).to_have_attribute('aria-pressed', 'true')
 
+                    no_video(page)
                     tokens = page.locator('main annotation').all_text_contents()
                     if lang == 'en':
                         math_tokens[route] = tokens
@@ -584,16 +603,18 @@ def run(url, shots):
 
             # 3. Verify non-invasive link from De Moivre's Theorem to existing Exercise 2.8 Q1
             goto(page, 'library-2/theorems/de-moivre')
+            open_explanations(page)
             page.locator('.glee-link-pill[href="#g12-ch2-ex2.8-q1"]').tap()
             expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch2-ex2.8-q1')
             expect(page.locator('.answer')).to_be_visible()
 
             # 4. Verify in-place language toggle on theorem Detailed Mode
             goto(page, 'library-2/theorems/triangle-inequality')
-            page.locator('.glee-mode-btn[data-proof-mode="detailed"]').tap()
+            select_proof(page, 'detailed')
             page.locator('#language').tap()
             expect(page.locator('html')).to_have_attribute('lang', 'ta' if lang == 'en' else 'en')
             expect(page.locator('.glee-mode-btn[data-proof-mode="detailed"]')).to_have_attribute('aria-pressed', 'true')
+            expect(page.locator('details.glee-proof-section')).to_have_attribute('open', '')
             expect(page.locator('.glee-guru-panel')).to_be_visible()
             page.locator('#language').tap()
 
@@ -606,16 +627,20 @@ def run(url, shots):
             page.goto(url + '?lang=' + lang + '#chapter-2')
             expect(page.locator('main')).to_have_attribute('data-route', 'chapter-2')
 
-            # 6. Reflow an actual long identity in place and restore its original
-            # rendering when it fits. The first condition in the same entry fits throughout.
+            # 6. Reflow an actual long identity with enlarged phone text and
+            # restore its original rendering when it fits. Calm's wider plain
+            # paper fits this identity at 320px with standard-size text.
+            # The first condition in the same entry fits throughout.
             goto(page, 'library-2/formulas/de-moivre-powers')
             key = page.locator('.book-key').first
             original = key.locator('annotation').text_content()
-            for width in (320, 768, 320):
+            for width, enlarged in ((320, True), (768, False), (320, True)):
                 page.set_viewport_size({'width': width, 'height': 800})
-                expect(key.locator('.glee-stacked')).to_have_count(int(width == 320))
+                page.evaluate("enlarged => enlarged ? document.documentElement.style.setProperty('font-size','200%','important') : document.documentElement.style.removeProperty('font-size')", enlarged)
+                expect(key.locator('.glee-stacked')).to_have_count(int(enlarged))
                 expect(key.locator('annotation')).to_have_text(original)
                 expect(page.locator('.glee-paper .formula').first.locator('.glee-stacked')).to_have_count(0)
+            page.evaluate("document.documentElement.style.removeProperty('font-size')")
 
             # All entries at phone widths, plus desktop samples and enlarged text.
             sample_routes = [
@@ -639,6 +664,7 @@ def run(url, shots):
                 for route in routes:
                     goto(page, route)
                     label = size + '-' + route.replace('/', '-')
+                    open_explanations(page)
                     if route.startswith('library-2/theorems/'):
                         select_proof(page, 'exam')
                         evidence[label + '-exam'] = audit(page, label + '-exam', shots)
@@ -673,7 +699,8 @@ def run(url, shots):
     (shots.parent / 'ch2-widths.json').write_text(json.dumps(evidence, indent=1))
     (shots.parent / 'ch2-equations.json').write_text(json.dumps(math_tokens, indent=1))
     assert not errors, errors
-    print('PASS Chapter 2 GLEE library: both languages, hub order, 32 entries, Exam+GURU proofs, SVGs, auth lock, Chapter 1 untouched, and', len(evidence), 'layouts')
+    assert not media_requests, media_requests
+    print('PASS Chapter 2 Calm library: both languages, top navigation, 32 entries, optional Explore and guided proofs, zero video requests, SVGs, auth lock, Chapter 1 untouched, and', len(evidence), 'layouts')
 
 
 if __name__ == '__main__':
