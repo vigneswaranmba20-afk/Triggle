@@ -115,8 +115,22 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   const { source, target, response, hints, givenFigure } = pair;
   const tag = `${target} ${lang}`;
   await open(page, route(base, target, lang));
-  const norm = html => html.replace(/ tabindex="0" role="group" aria-label="[^"]*"/g, '');
-  const canonicalPrompt = norm(await page.locator('#questionText').innerHTML());
+  // Compare all prompt content, notation, options and semantics, not the
+  // responsive grid's transient column count (which depends on available space).
+  // Strip only that single layout property on MCQ containers; all other styles,
+  // attributes and content are still compared as before.
+  const readPrompt = async () => {
+    const html = await page.locator('#questionText').evaluate(node => {
+      const copy = node.cloneNode(true);
+      for (const grid of copy.querySelectorAll('.triggle-mcq-choices')) {
+        grid.style.removeProperty('grid-template-columns');
+        if (!grid.getAttribute('style')?.trim()) grid.removeAttribute('style');
+      }
+      return copy.innerHTML;
+    });
+    return html.replace(/ tabindex="0" role="group" aria-label="[^"]*"/g, '');
+  };
+  const canonicalPrompt = await readPrompt();
   const canonicalSolution = await solution(page);
   assert.ok(canonicalSolution.final.trim() && canonicalSolution.math.length, tag);
   if (lang === 'ta') assert.match(await page.locator('#questionText').textContent(), tamil, tag);
@@ -134,7 +148,7 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   assert.equal(href.searchParams.get('question'), target);
   await entry.click();
   assert.equal(new URL(page.url()).searchParams.get('practiceFrom'), source);
-  assert.equal(norm(await page.locator('#questionText').innerHTML()), canonicalPrompt, `${tag} canonical prompt`);
+  assert.equal(await readPrompt(), canonicalPrompt, `${tag} canonical prompt`);
   if (target === 'c10-8-ex8-2-q8') {
     const table = page.locator('#questionText table');
     await table.waitFor();

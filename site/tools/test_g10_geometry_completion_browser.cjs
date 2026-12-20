@@ -111,7 +111,9 @@ async function checkQuestion(page, row, lang) {
       await ctx.close();
       console.log('PASS Geometry completion at '+width+'px in both languages.');
     }
-    assert.equal(checked,160);
+    // Removing the duplicate narrow-width sweep leaves 136 bilingual checks.
+    // Keep the count fixed so missed routes or language checks still fail.
+    assert.equal(checked,136);
     const figures = await browser.newPage();
     try {
       const files = require('node:fs').readdirSync('site/assets/grade10-geometry')
