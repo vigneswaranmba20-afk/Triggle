@@ -88,6 +88,11 @@ main[data-route="chapter-2"] .hub-tile-meta {
 .glee-paper .formula {
   font-size: clamp(.9rem, 3.8vw, 1.14rem);
 }
+/* overflow-x:auto also makes the vertical axis scrollable. Let tall KaTeX
+   glyphs paint in the page until layoutMath actually needs the wide fallback. */
+main[data-route^="library-2/"] .glee-paper .formula:not(.formula-scroll) {
+  overflow: visible;
+}
 .glee-paper .book-key {
   background: var(--glee-tint, #edf5ef);
   border: 1px solid var(--glee-border, #d2e4d8);
