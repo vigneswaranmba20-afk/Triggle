@@ -60,6 +60,13 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
   for(const tex of formulas)check(rendered.includes(localizeTex(tex)),'missing '+tex);
   check(!main.querySelector('.katex-error,.math-fallback'),'fallback');
   check(main.querySelector('.answer')?.clientHeight>0,'answer');
+  const rasipuram=/^g12-ch2-example-2\.(1|3|4|5|7|9|13|14|16|18|23|24|25|26|32|33|34|35|36)$/.test(id);
+  if(rasipuram) {
+    const answer=section.querySelector('.answer');
+    const why=answer?.nextElementSibling?.querySelector('h3')?.textContent;
+    check(section.querySelectorAll('.answer').length===1,'Rasipuram single final answer');
+    check(why===T('Why this works','இம்முறை ஏன் பொருந்தும்?'),'Rasipuram answer immediately above rationale');
+  }
   check(document.documentElement.scrollWidth<=innerWidth+1,'overflow');
   for(const element of main.querySelectorAll('.formula')){
     if(!element.clientWidth)continue;

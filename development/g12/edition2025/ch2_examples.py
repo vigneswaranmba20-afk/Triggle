@@ -269,8 +269,8 @@ def ex(n, prompt, quick, deep, answer, **extra):
     )
 
 
-def records():
-    return [
+def records(*, refinements=True):
+    rows = [
         # Example 2.1
         ex(1,
            [b("Simplify the following: (i) «i^7» (ii) «i^{1729}» (iii) «i^{-1924} + i^{2018}» (iv) «\\sum_{n=1}^{102} i^n» (v) «i\\, i^2\\, i^3 \\cdots i^{40}».",
@@ -963,3 +963,7 @@ def records():
                       "Rotating z₁ = 1+i√3 by 2π/3 and 4π/3 gives z₂ = -2 and z₃ = 1-i√3.",
                       "z₁ = 1+i√3-ஐ 2π/3 மற்றும் 4π/3 சுழற்ற z₂ = -2 மற்றும் z₃ = 1-i√3 கிடைக்கின்றன.")),
     ]
+    if refinements:
+        from edition2025.rasipuram_ch2_examples import refine_rows
+        refine_rows(rows)
+    return rows
