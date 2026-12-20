@@ -577,7 +577,7 @@ body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
   .study-legacy-scene :is(.g10ch4-readout,.g10ch3-math-box) :is(.triggle-tex-display,.katex-display) {
     padding-block:.08rem; margin-block:.08rem;
   }
-  .study-legacy-scene :is(.g10ch4-svg,.g10ch3-plot svg,.g10ch3-svg-card svg,.g9-investigation-diagram svg) {
+  .study-legacy-scene :is(.g10ch4-svg,.g10ch3-plot svg,.g10ch3-svg-card svg,.g9-investigation-diagram svg):not(.diagramguard-svg) {
     display:block; max-height:var(--zen-plot); width:auto; height:auto; max-width:100%; margin:.15rem auto;
   }
   .study-legacy-scene .diagramguard-coordinate-key { margin-block:.15rem; }
@@ -608,13 +608,18 @@ body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
 }
 @media (max-width:40rem) and (max-height:44rem) {
   .study-legacy-scene .g10ch4-lab:has(.g10ch4-readout) { --zen-plot:10.4rem; }
-  .study-legacy-scene .g10ch3-stage :is(.g10ch3-subprompt,.g10ch3-op-row,.g10ch3-op-lbl) { margin-block:.15rem; }
+  .study-legacy-scene .g10ch3-stage :is(.g10ch3-plot,.g10ch3-subprompt,.g10ch3-op-row,.g10ch3-op-lbl) { margin-block:.15rem; }
 }
 .study-legacy-scene [data-drag-handle]:focus-visible circle:last-child {
   stroke:#111; stroke-width:3; stroke-dasharray:5 2;
 }
 @media (max-width:40rem) {
-  .study-workspace-dialog[open] .study-legacy-scene :is(.g10ch4-svg,[data-dg-plot]) { max-block-size:var(--zen-plot); }
+  .study-workspace-dialog[open] .study-legacy-scene :is(.g10ch4-svg,[data-dg-plot]):not(.diagramguard-svg) { max-block-size:var(--zen-plot); }
+  /* DiagramGuard measures its viewport and places full-size labels. Size
+     the containing column, never squeeze the resulting SVG vertically. */
+  .study-workspace-dialog[open] .study-legacy-scene .diagramguard-svg { max-block-size:none; }
+  .study-legacy-scene .g10ch3-plot .diagramguard-figure { max-inline-size:clamp(15rem,38dvh,100%); }
+  .study-legacy-scene .g10ch4-svg.diagramguard-svg:not([data-dg-scene]) { max-inline-size:clamp(16rem,41dvh,100%); }
   .study-legacy-scene .g10ch4-chips:has(> button:nth-child(2):last-child) {
     display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
   }

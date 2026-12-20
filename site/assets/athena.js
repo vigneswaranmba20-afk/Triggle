@@ -108,6 +108,8 @@
       <button>${t('Check','சரிபார்')}</button> <button type="button">${t('Hint','குறிப்பு')}</button>
       <div role="status"></div></form>`;
     const ranges=[...box.querySelectorAll('[type=range],select')];
+    // A preceding output is itself labelable, so it can consume the implicit label.
+    ranges.forEach((input,i)=>input.setAttribute('aria-label',model.controls[i][0]));
     function update(){
       const [drawing,height,equation]=model.draw(...ranges.map(input=>{
         if(input.previousElementSibling)input.previousElementSibling.value=input.value;

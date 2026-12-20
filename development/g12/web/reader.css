@@ -530,7 +530,7 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .vp-figure figcaption{font-size:.78rem;color:var(--text-secondary);line-height:1.5;text-align:center}
 .vp-controls{display:grid;gap:.6rem;padding:.6rem .25rem 0}
 .vp-slider-label{display:grid;grid-template-columns:1fr auto;gap:.3rem .5rem;font-size:.85rem;font-weight:700;min-width:0}
-.vp-slider-label input{grid-column:1/-1;width:100%;min-width:0;margin:0;accent-color:#166353;height:32px}
+.vp-slider-label input{grid-column:1/-1;width:100%;min-width:0;margin:0;accent-color:#166353;min-height:44px}
 .vp-check{border:1px solid var(--bond-border);border-radius:9px;background:var(--surface-correct);padding:.65rem;margin:.5rem 0}
 .vp-key-note{border-top:1px solid var(--bond-border);padding:.65rem 0 .1rem;color:var(--text-secondary)}
 .vp-key-note p,.vp-key-note a{font-size:.79rem;line-height:1.5}

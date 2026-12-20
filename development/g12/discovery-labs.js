@@ -106,6 +106,8 @@ function field(parent, name, title, initial, min, max, step = 1) {
   label.append(el('span',title));
   const input = el('input');
   Object.assign(input, {type:step === 'any' ? 'number' : 'range', name, min, max, step, value:initial});
+  // The adjacent output also accepts a label. Name the input explicitly.
+  input.setAttribute('aria-label',title);
   input.dataset.initial = initial;
   if (step === 'any') input.required = true;
   else label.append(el('output'));
@@ -278,10 +280,28 @@ function polar(box, lab) {
     }
   }
   operations.open = ['polar-operations','polar-property-2','polar-property-3'].includes(lab.dataset.topic);
+  operations.addEventListener('toggle', () => {
+    if (operations.open) { calculate(); queueFormulaLayout(); }
+  });
+  box.addEventListener('reset', () => { second.value = second.dataset.initial; });
   second.addEventListener('input', () => { second.previousElementSibling.value = second.value; calculate(); });
+  // Keep static reasoning and recall intact between redraws. Prediction still
+  // detaches all three answer regions from the document.
+  const explanation = T('The dashed circle keeps r fixed. The projections give x and y.',
+          'இடைக்கோட்டு வட்டத்தில் ஆரம் மாறாது. அச்சுகளின் மீதான வீழல்கள் x, y தரும்.');
+  const reasoning = why(
+      el('small',explanation),
+      eq(tex`\operatorname{cis}\theta=\cos\theta+i\sin\theta`),
+      p('For nonzero factors multiply radii and add angles. For division divide radii and subtract angles. A reciprocal must give product 1.',
+        'பூஜ்ஜியமற்ற எண்களுக்குப் பெருக்கலில் ஆரங்களைப் பெருக்கி, கோணங்களைக் கூட்டுக. வகுத்தலில் ஆரங்களை வகுத்து, கோணங்களைக் கழிக்கவும். நேர்மாறுடன் பெருக்கினால் 1 கிடைக்க வேண்டும்.'),
+      eq(tex`z^{-1}=\dfrac1r\operatorname{cis}(-\theta)`),eq('r>0'),
+      p('Adjust by whole turns for the principal value. The opposite angle may need adjustment too.',
+        'முதன்மை வீச்சைக் காண முழுச் சுற்றுகளைக் கூட்டுக அல்லது கழிக்கவும். குறி மாற்றிய கோணத்திற்கும் இது தேவைப்படலாம்.'));
+  const recall = challenge(eq('z='+cis(2,120)),eq(tex`x=2\left(-\dfrac12\right)=-1`),
+        eq(tex`y=2\cdot\dfrac{\sqrt3}2=\sqrt3`),eq(tex`z=-1+i\sqrt3`));
   return (ask, result, show) => {
     const r = +radius.value, t = +angle.value;
-    if (!show) ask.append(p('Which changes, length or direction?', 'எது மாறும், நீளமா, திசையா?'));
+    if (!show) ask.append(p('Use r and θ to predict the real and imaginary parts.', 'r, θ கொண்டு மெய்ப் பகுதியையும் கற்பனைப் பகுதியையும் ஊகிக்கவும்.'));
     if (!show) return;
     const [x,y] = rectangular(r,t*rad).map(v => Math.abs(v)<1e-12 ? 0 : v);
     const end = pos([x,y],16);
@@ -294,9 +314,7 @@ function polar(box, lab) {
     const sign = t<0 ? '-' : '+';
     const yi = special ? (t<0?'-':'')+surd : number(y);
     const z = special ? number(x)+sign+surd+'i' : complex(x,y);
-    const description = r
-      ? T('The dashed circle keeps r fixed. The projections give x and y.',
-          'இடைக்கோட்டு வட்டத்தில் ஆரம் மாறாது. அச்சுகளின் மீதான வீழல்கள் x, y தரும்.')
+    const description = r ? explanation
       : T('Zero has no argument. The angle is a slider setting.',
           'பூஜ்ஜியத்திற்கு வீச்சு இல்லை. கோணம் நகர்த்தியின் அமைப்பு மட்டுமே.');
     const graph = plane(r ? ring(16*r)+
@@ -315,17 +333,8 @@ function polar(box, lab) {
     if (r && lab.dataset.topic==='polar-property-1')
       values.append(eq(tex`z^{-1}=\dfrac1{${r}}\operatorname{cis}(${-t}^\circ)`));
     second.previousElementSibling.value = second.value;
-    calculate();
-    result.append(operations,why(
-      ...(r ? [legend] : []),
-      eq(tex`\operatorname{cis}\theta=\cos\theta+i\sin\theta`),
-      p('For nonzero factors multiply radii and add angles. For division divide radii and subtract angles. A reciprocal must give product 1.',
-        'பூஜ்ஜியமற்ற எண்களுக்குப் பெருக்கலில் ஆரங்களைப் பெருக்கி, கோணங்களைக் கூட்டுக. வகுத்தலில் ஆரங்களை வகுத்து, கோணங்களைக் கழிக்கவும். நேர்மாறுடன் பெருக்கினால் 1 கிடைக்க வேண்டும்.'),
-      eq(tex`z^{-1}=\dfrac1r\operatorname{cis}(-\theta)`),eq('r>0'),
-      p('Adjust by whole turns for the principal value. The opposite angle may need adjustment too.',
-        'முதன்மை வீச்சைக் காண முழுச் சுற்றுகளைக் கூட்டுக அல்லது கழிக்கவும். குறி மாற்றிய கோணத்திற்கும் இது தேவைப்படலாம்.')),
-      challenge(eq('z='+cis(2,120)),eq(tex`x=2\left(-\dfrac12\right)=-1`),
-        eq(tex`y=2\cdot\dfrac{\sqrt3}2=\sqrt3`),eq(tex`z=-1+i\sqrt3`)));
+    if (operations.open) calculate();
+    result.append(operations,reasoning,recall);
   };
 }
 

@@ -604,9 +604,9 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
 .zen-instrument:has(.zen-parameters) > .discovery-result { display:contents; }
 .zen-instrument > .discovery-controls > .zen-parameters { order:2; }
 .zen-instrument > .discovery-result > :is(details,.discovery-recall) { order:3; }
-.zen-instrument .zen-polar-output { min-height:calc(var(--plot) + 6.9rem); }
+
 .zen-instrument.zen-predict:has([name=r]) .zen-question {
-  display:grid; align-content:center; min-height:calc(var(--plot) + 6.9rem);
+  display:grid; align-content:center; min-height:calc(var(--plot) + 7.25rem);
 }
 .zen-instrument .zen-parameters:has([name=s]) { margin-top:.3rem; }
 .zen-instrument .discovery-result p { margin:.2rem 0; line-height:1.45; }
@@ -647,7 +647,7 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   }
   .calm-reference .glee-lab .zen-instrument[data-lesson="10"] .discovery-controls > .discovery-buttons button { min-width:0; padding-inline:0; }
 }
-.zen-instrument:has(.zen-operations) .zen-polar-output { min-height:calc(var(--plot) + 5.75rem); }
+.zen-instrument .zen-polar-output { min-height:calc(var(--plot) + 7.25rem); }
 .zen-instrument:has(details[open] .zen-operations) .zen-polar-output { min-height:0; }
 .zen-instrument:has(details[open] .zen-operations) .zen-values,
 .zen-instrument:has(details[open] .zen-operations) .zen-operations { column-gap:.4rem; }

@@ -197,6 +197,14 @@ async function run() {
               if (document.documentElement.scrollWidth > w + 1) issues.add('page width');
               const fields = controls();
               for (const field of fields) {
+                if (
+                  field.matches('input,select') &&
+                  !field.labels?.length &&
+                  !field.getAttribute('aria-label') &&
+                  !field.getAttribute('aria-labelledby')
+                ) {
+                  issues.add('unnamed ' + (field.name || field.type));
+                }
                 const r = rect(target(field));
                 if (r.x < -1 || r.right > w + 1 || r.top < top - 1 || r.bottom > bottom + 1 || !hit(field))
                   issues.add('blocked ' + (field.name || field.textContent.trim() || field.type).slice(0, 24));
@@ -474,16 +482,14 @@ async function run() {
     if (failures.length)
       throw Error(
         JSON.stringify(
-          failures
-            .slice(0, 8)
-            .map(({ route, scene, focused, width, height, issues }) => ({
-              route,
-              scene,
-              focused,
-              width,
-              height,
-              issues,
-            })),
+          failures.slice(0, 8).map(({ route, scene, focused, width, height, issues }) => ({
+            route,
+            scene,
+            focused,
+            width,
+            height,
+            issues,
+          })),
         ),
       );
   } finally {

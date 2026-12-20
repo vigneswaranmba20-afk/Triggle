@@ -17,6 +17,14 @@ async function check(p, lang, ops) {
   const ranges = lab.locator('.discovery-controls input');
   const radius = ranges.first(),
     angle = ranges.last();
+  assert.equal(
+    await lab.getByRole('slider', { name: lang === 'ta' ? 'ஆரம் r' : 'Radius r', exact: true }).count(),
+    1,
+  );
+  assert.equal(
+    await lab.getByRole('slider', { name: lang === 'ta' ? 'கோணம் θ (°)' : 'Angle θ (°)', exact: true }).count(),
+    1,
+  );
   const read = () =>
     lab.evaluate(async (node) => {
       await document.fonts.ready;
