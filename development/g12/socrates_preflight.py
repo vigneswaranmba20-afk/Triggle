@@ -100,6 +100,25 @@ def check_figure(page, row, item, mode, language):
         expect(figures).to_have_count(0)
         return None
 
+    if row["chapter"] in (3, 4, 5, 6):
+        # Check the mode from a separate list of exam figures, never from
+        # the builder's decision. All teaching figures are required in detail.
+        key = row["id"][8:]
+        expected_exam = key in {
+            "ex3.2-q5", "ex3.6-q2", "ex4.1-q3", "ex4.5-q2-i", "ex4.5-q2-ii", "ex4.5-q2-iii",
+            "example-5.13", "example-5.27", "example-5.31", "example-5.38", "example-5.41",
+            "ex5.5-q1", "ex5.5-q3", "ex5.5-q5", "ex5.5-q6", "ex5.5-q8",
+            "example-6.1", "example-6.2", "example-6.3", "example-6.4", "example-6.5",
+            "example-6.6", "example-6.7", "example-6.8", "example-6.11",
+            "ex6.1-q1", "ex6.1-q2", "ex6.1-q3", "ex6.1-q4", "ex6.1-q6", "ex6.1-q7",
+            "ex6.1-q8", "ex6.1-q10", "ex6.2-q5", "ex6.2-q10", "ex6.3-q6",
+        }
+        if source:
+            assert bool(source.get("detailOnly")) != expected_exam, key
+        if not expected_exam and mode == "exam":
+            assert (source or {}).get("placement") != "prompt"
+            expect(figures).to_have_count(0)
+            return None
     placement = item.get("diagramPlacement", {})
     if placement.get("prompt") or (source or {}).get("placement") == "prompt":
         slot = page.locator(".prompt")
@@ -125,7 +144,8 @@ def check_figure(page, row, item, mode, language):
         expect(visual).to_have_attribute("alt", source["alt"][language])
         assert visual.get_attribute("src").split("?")[0] == source["src"], row["id"]
         assert visual.evaluate("img => img.decode().then(() => img.naturalWidth > 0)"), row["id"]
-        assert caption.text_content() == page.evaluate("b => paragraph(b).textContent", source["caption"]), row["id"]
+        text = source["examCaption"] if mode == "exam" and row["id"] == "g12-ch5-example-5.31" else source["caption"]
+        assert caption.text_content() == page.evaluate("b => paragraph(b).textContent", text), row["id"]
     else:
         assert caption.text_content().strip() == visual.get_attribute("aria-label"), row["id"]
         assert visual.locator("text").count(), row["id"]

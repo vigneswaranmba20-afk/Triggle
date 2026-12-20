@@ -27,7 +27,7 @@ function socratesFigurePlacement(question,item){
   return {exam:override.examStep??1,detailed:override.detailedStep??'plan'};
 }
 
-function socratesAuthoredDiagram(kind){
+function socratesAuthoredDiagram(kind,id){
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 320 220');svg.setAttribute('role','img');
   const ink='#3D4546',gold='#936324',jade='#166353',wine='#792D40';
   const node=(tag,attrs={},value='')=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(value)n.textContent=value;svg.append(n);return n;};
@@ -77,7 +77,29 @@ function socratesAuthoredDiagram(kind){
     text([119,88],'α',gold);text([125,140],'β',jade);text([207,93],'α + β',wine);point(O,'O',[-13,17]);point(a,'u',[10,-10]);point(b,'v',[10,17]);text([305,105],'x');text([65,15],'y');
     capEn='Unit vectors at angles α and −β. The directed turn from v to u is α + β.';capTa='α, −β கோணங்களில் அலகு வெக்டர்கள். v-இலிருந்து u-விற்கான திசையுள்ள சுழற்சி α + β.';
   }else if(kind==='solid'){
-    const O=[45,174],B=[180,174],C=[95,125],BC=[230,125],A=[79,78],AB=[214,78],AC=[129,29],ABC=[264,29];poly([O,B,BC,C],jade,'#E4F0E9');poly([A,AB,ABC,AC],ink,'#F3EFE7');for(const [p,q] of [[O,A],[B,AB],[C,AC],[BC,ABC]])line(p,q,ink,true);vector(O,A,gold);vector(O,B,jade);vector(O,C,wine);text([56,120],'a',gold);text([112,193],'b',jade);text([59,143],'c',wine);point(O,'O',[-10,18]);capEn='Schematic parallelepiped: a, b and c meet at O. The shaded face is the base spanned by b and c.';capTa='இணைகரத் திண்ம வரைபடம்: a,b,c ஆகியவை O-வில் சந்திக்கின்றன. நிறமிட்ட முகம் b,c உருவாக்கும் அடிப்பரப்பு.';
+    const altitude=id==='g12-ch6-ex6.2-q5';
+    const O=[45,174],B=[180,174],C=[95,125],BC=[230,125],A=[79,78],AB=[214,78],AC=[129,29],ABC=[264,29];poly([O,B,BC,C],jade,'#E4F0E9');poly([A,AB,ABC,AC],ink,'#F3EFE7');for(const [p,q] of [[O,A],[B,AB],[C,AC],[BC,ABC]])line(p,q,ink,true);vector(O,A,gold);vector(O,B,jade);vector(O,C,wine);text([56,120],'a',gold);text([112,193],'b',jade);text(altitude?[106,145]:[59,143],'c',wine);point(O,'O',[-10,18]);capEn='Schematic parallelepiped: a, b and c meet at O. The shaded face is the base spanned by b and c.';capTa='இணைகரத் திண்ம வரைபடம்: a,b,c ஆகியவை O-வில் சந்திக்கின்றன. நிறமிட்ட முகம் b,c உருவாக்கும் அடிப்பரப்பு.';
+    if(altitude){
+      const H=[79,174];
+      line(A,H,wine,true,2);
+      node('path',{d:'M 79 165 h 9 v 9',fill:'none',stroke:wine});
+      text([92,101],'h',wine);
+      point(H,'H',[0,21]);
+      capEn='Schematic projection. The altitude h is perpendicular to the base spanned by b and c.';
+      capTa='விளக்கப்படம். உயரம் h என்பது b, c அமைக்கும் அடித்தளத்திற்குச் செங்குத்து.';
+    }
+  }else if(kind==='normal'&&id==='g12-ch6-ex6.2-q10'){
+    const O=[64,159];
+    vector(O,[240,159],gold);
+    vector(O,[64+156*Math.cos(Math.PI/6),81],jade);
+    node('path',{d:'M 115 159 A 51 51 0 0 0 108.167 133.5',fill:'none',stroke:wine,'stroke-width':1.7});
+    text([256,164],'a',gold);
+    text([212,76],'b',jade);
+    text([148,144],'30°',wine);
+    text([154,37],'⊙ c   /   ⊗ c',wine);
+    point(O,'O',[-10,18]);
+    capEn='The angle is 30°. The unit normal c can face out of or into the page.';
+    capTa='கோணம் 30°. அலகுச் செங்குத்து வெக்டர் c தாளிலிருந்து வெளியே அல்லது உள்ளே நோக்கலாம்.';
   }else if(kind==='normal'||kind==='normals'){
     poly([[38,155],[222,155],[282,93],[98,93]],ink,'#E4F0E9');
     const O=[155,132];vector(O,[240,128],gold);vector(O,[205,101],wine);vector(O,[155,30],jade);
@@ -89,7 +111,7 @@ function socratesAuthoredDiagram(kind){
   return [svg,el('figcaption',caption)];
 }
 
-function renderSocratesFigure(q,item){
+function renderSocratesFigure(q,item,exam=false){
   const figure=el('figure','','vp-figure socrates-figure '+(q.figure?'question-figure':'sc6-figure'));
   figure.dataset.figureSource=q.figure?'textbook':'authored';
   let visual,caption;
@@ -98,9 +120,9 @@ function renderSocratesFigure(q,item){
     visual.src=releaseAsset(q.figure.src);
     visual.alt=q.figure.alt[lang];
     caption=el('figcaption');
-    caption.append(paragraph(q.figure.caption));
+    caption.append(paragraph(exam && q.figure.examCaption || q.figure.caption));
   }else{
-    [visual,caption]=socratesAuthoredDiagram(item.diagram);
+    [visual,caption]=socratesAuthoredDiagram(item.diagram,q.id);
   }
   appendEnlargeableFigure(figure,visual,caption,q.id);
   return figure;
@@ -207,7 +229,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     if(exam){const mark=el('span',markLabel(step.m),'vp-mark');mark.dataset.marks=String(step.m);head.append(mark);}
     block.dataset.solutionStep=String(number);
     block.append(head);
-    if(withFigure)block.append(renderSocratesFigure(q,item));
+    if(withFigure)block.append(renderSocratesFigure(q,item,exam));
     // An insertion belongs at a particular transition in the short solution.
     // Only Detailed Mode can replace compact equations with expanded working.
     const notes=exam ? [] : (q.derivations?.[number] || []);
@@ -284,18 +306,23 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     queueFormulaLayout();
   }
   function showSolution(q,item,panel,exam){
+    const gold=exam && hasRasipuramDetail(q) && Array.isArray(q.examSteps);
     const zen=exam && q.id.startsWith('g12-ch2-') && Array.isArray(q.examSteps);
-    const steps=zen ? q.examSteps : item.steps;
+    const steps=zen||gold ? q.examSteps : item.steps;
     panel.classList.toggle('ch2-revision', Boolean(zen));
+    panel.classList.toggle('gold-exam',gold);
     const total=steps.reduce((sum,s)=>sum+s.m,0);
     panel.dataset.total=String(total);
     const echelon=!exam&&method===1&&rankMethod;
     const walk=echelon?echelon.steps:!exam&&q.walkthroughs?.[method];
     if(!exam&&(rankMethod||q.walkthroughs?.length===2))methodTabs();
-    const slot=placement?.[vectorProofMode];
+    // Volume by determinant needs no generic solid. The altitude proof needs its foot.
+    const studyFigure=q.figure?.detailOnly || (item.diagram==='solid' && q.id!=='g12-ch6-ex6.2-q5');
+    const slot=gold && studyFigure ? null : placement?.[vectorProofMode];
     const heading=el('div','','vp-exam-heading');heading.append(el('h2',exam?T('Exam-ready solution','தேர்வுக்கான தீர்வு'):T('Understand the solution','தீர்வைப் புரிந்துகொள்க')));
     if(parts.length)heading.firstChild.prepend('('+q.key.split('-')[1]+') ');
-    if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+(total===1?' mark':' marks'),(item.key||item.historical?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
+    const reported=!gold && (item.key||item.historical);
+    if(exam)heading.append(el('span',T((reported?'':'Suggested: ')+total+(total===1?' mark':' marks'),(reported?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
     panel.append(heading);
     if(!exam){
       if(q.detailCorrection)panel.append(textbookCorrection(q.detailCorrection));
@@ -344,7 +371,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       panel.append(check);
     }else if(!parts.length||q===parts.at(-1)){
       const note=el('aside','','vp-key-note');
-      if(zen && q.examProfiles){
+      if((zen||gold) && q.examProfiles){
         note.append(el('p',T('Reported examination references; the displayed step marks are suggested practice allocations.','குறிப்பிடப்பட்ட தேர்வுத் தகவல்கள்; காட்டப்படும் படிநிலை மதிப்பெண்கள் பரிந்துரைக்கப்பட்ட பயிற்சி ஒதுக்கீடுகள்.')));
         const months={'mar':['March','மார்ச்'],'jul':['July','ஜூலை']};
         for(const [slug,number,page,split] of q.examProfiles){
@@ -355,6 +382,15 @@ function renderSocratesQuestion(q,prompt,parts=[]){
           note.append(el('p',T(labelEn+' · Q'+number+' · p. '+page,labelTa+' · வினா '+number+' · ப. '+page)+' · '+split));
         }
         if(q.examProfiles.some(profile=>profile[3].includes('*')))note.append(el('p',T('* The comparison reports possible partial credit for a correct formula.','* சரியான வாய்பாட்டிற்குப் பகுதி மதிப்பெண் கிடைக்கலாம் என ஒப்பீடு குறிப்பிடுகிறது.')));
+      }else if(gold){
+        note.append(el('p',T('Marks are a suggested study guide.','மதிப்பெண்கள் பரிந்துரைக்கப்பட்ட கற்றல் வழிகாட்டி மட்டுமே.')));
+        if(item.key){
+          const source=el('a',T('Reference key · March 2024 · Q33','ஒப்பீட்டு விடைக்குறிப்பு · மார்ச் 2024 · வினா 33'));
+          source.href=item.key.url;
+          source.target='_blank';
+          source.rel='noopener noreferrer';
+          note.append(source);
+        }
       }else if(item.key){
         note.append(el('p',T('Published March 2024 marking scheme · Q33 · page 4. Equivalent rigorous solutions may receive full credit.','வெளியிடப்பட்ட மார்ச் 2024 மதிப்பீட்டு வழிகாட்டி · வினா 33 · பக்கம் 4. சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
         const a=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));a.href=item.key.url;a.target='_blank';a.rel='noopener noreferrer';note.append(a);
