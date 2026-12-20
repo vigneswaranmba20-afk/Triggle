@@ -85,8 +85,11 @@
     const sideBySide=width>=24*rem;
     const slot=sideBySide?width/2:width;
     const rim=Math.min(rem*2.35,slot*.28);
+    // On a narrow phone, budget space for both stacked triangles and their
+    // labels. Keep one common drawing scale for every corresponding side.
+    const heightLimit=!sideBySide && rem<=20 ? 110 : 165;
     const scale=Math.min((slot-2*rim)/(largeBox.x1-largeBox.x0),
-      Math.min(165,width*.56)/(largeBox.y1-largeBox.y0));
+      Math.min(heightLimit,width*.56)/(largeBox.y1-largeBox.y0));
     const sidesHeight=[vertices,large].map(points=>{
       const b=bounds(points);
       return (b.y1-b.y0)*scale;
@@ -182,7 +185,7 @@
     }));
     return {svg,key,observe:()=>guard.responsive(svg,(width,rem)=>{
       const {base,scaled,k,isCongruent}=getScale();
-      const sideBySide=width>=22*rem;
+      const sideBySide=width>=18*rem;
       const slot=sideBySide?width/2:width;
       const rim=Math.min(rem*2,slot*.24);
       const scale=Math.min((slot-2*rim)/(maxFactor*base[1]),width*.48/(maxFactor*base[0]));

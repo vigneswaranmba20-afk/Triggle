@@ -82,7 +82,11 @@ def test_lab(page, route, lang, shots):
     expect(reveal).to_have_attribute('aria-expanded', 'true')
     expect(lab.locator('.glee-svg:visible').first).to_be_visible()
     expect(lab.locator('.discovery-recall details')).not_to_have_attribute('open', '')
-    assert not lab.locator('input:visible').count()
+    inline = lab.locator('input:visible').evaluate_all("els=>els.map(e=>[e.name,e.min,e.max,e.step])")
+    expected = [['r','0','5','0.1'],['theta','-180','180','1']] if lesson == 11 else []
+    if route.split('/')[-1] in ('polar-operations','polar-property-2','polar-property-3'):
+        expected.append(['s','0','5','1'])
+    assert inline == expected, (route, inline)
     if lesson == 10:
         choices = lab.locator('.discovery-controls > .discovery-buttons button')
         expect(choices).to_have_count(4)
@@ -239,7 +243,7 @@ def controls(page, lab, lesson, lang, shots):
             assert f'S={int(n==1)},\\quad P={(-1)**(n-1)}' in lab.locator('annotation').all_text_contents()
         set_value('radius', 0)
         assert 'w=0' in lab.locator('annotation').all_text_contents()
-    lab.locator('.discovery-buttons button').last.click()
+    lab.locator('.zen-actions button').last.click()
     expect(reveal).to_have_attribute('aria-expanded', 'true')
     assert drawing() == before
     reveal.click()

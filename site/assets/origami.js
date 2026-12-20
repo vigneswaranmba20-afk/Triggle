@@ -98,6 +98,10 @@
     let scrollPosition;
     expand.onclick = () => {
       scrollPosition = [window.scrollX, window.scrollY, scrollRoot?.scrollTop];
+      // Explore may move the scene away from its original (now hidden) card.
+      // Keep the dialog and return point beside the current scene.
+      workspace.after(dialog);
+      dialog.classList.remove('study-away');
       expand.hidden = true;
       dialog.append(workspace);
       dialog.showModal();
@@ -118,6 +122,18 @@
     for (const scene of panel.querySelectorAll('[data-g10ch4-visual], [data-g10ch2-visual], .g9-investigation-activity')) {
       if (!scene.childElementCount) continue;
       scene.classList.add('study-legacy-scene');
+      // Some labs rebuild a stage from scratch on each choice. If the last
+      // card shrinks, browsers clamp scrollTop even before its replacement
+      // has been measured. Reserve only the portion above the viewport end.
+      const reserve = () => {
+        const lesson = scene.closest('.lesson-container');
+        if (!lesson || scene.closest('dialog') || lesson.clientWidth > 640) return;
+        const room = lesson.scrollHeight - lesson.clientHeight - lesson.scrollTop;
+        const occupied = Math.max(0, Math.ceil(scene.offsetHeight - Math.max(0,room - 44)));
+        if (occupied) scene.style.minBlockSize = occupied + 'px';
+      };
+      scene.addEventListener('click',reserve,true);
+      scene.addEventListener('input',reserve,true);
       // Expand only the spatial or multi-input workspaces that need extra room.
       if (!scene.querySelector('svg') ||
           (!scene.closest('.g10ch4-studio') && scene.querySelectorAll('input[type=range]').length < 2)) continue;

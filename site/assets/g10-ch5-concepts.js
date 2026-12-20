@@ -200,7 +200,26 @@
     return [160,104];
   }
 
-  function attachMultiDrag(svg,findActive,onDrag){
+  function attachMultiDrag(svg,pl,findActive,onDrag){
+    // The same snapping, domain guards and redraw apply to keyboard and touch.
+    // The SVG survives redraws even when its point groups are replaced.
+    const ta=document.documentElement.lang.startsWith('ta');
+    svg.setAttribute('role','group');
+    const instructions=ta?'புள்ளியைத் தேர்ந்தெடுக்க தாவல் விசையையும், நகர்த்த அம்பு விசைகளையும் பயன்படுத்துக.':
+      'Tab to a point. Use the arrow keys to move it.';
+    svg.setAttribute('aria-description',instructions);
+    svg.addEventListener('keydown',event=>{
+      const handle=event.target.closest('[data-drag-handle]');
+      const direction={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[event.key];
+      if(!handle||!direction)return;
+      event.preventDefault();
+      const dot=handle.querySelector('circle'),id=handle.dataset.handle;
+      const x=pl.mx(+dot.getAttribute('cx')),y=pl.my(+dot.getAttribute('cy'));
+      // A zero intercept is excluded. Step across it instead of trapping the point.
+      const next=(value,delta)=>['a','b'].includes(id)&&Math.abs(value+delta)<1e-6?delta:value+delta;
+      onDrag(id,[pl.sx(next(x,direction[0])),pl.sy(next(y,direction[1]))]);
+      svg.querySelector('[data-drag-handle][data-handle="'+id+'"]')?.focus({preventScroll:true});
+    });
     let activeId=null;
     svg.addEventListener('pointerdown',evt=>{
       const target=evt.target.closest('[data-handle]');
@@ -233,7 +252,8 @@
   }
 
   function drawHandle(g,x,y,color,handleId){
-    const wrap=svgEl('g',{'data-drag-handle':'true','data-handle':handleId,style:'cursor:grab'});
+    const wrap=svgEl('g',{tabindex:0,role:'group','aria-label':(document.documentElement.lang.startsWith('ta')?'புள்ளி ':'Point ')+handleId,
+      'aria-keyshortcuts':'ArrowUp ArrowDown ArrowLeft ArrowRight','data-drag-handle':'true','data-handle':handleId,style:'cursor:grab'});
     wrap.append(
       svgEl('circle',{cx:x,cy:y,r:14,fill:'transparent'}),
       svgEl('circle',{cx:x,cy:y,r:6.2,fill:color,stroke:'#FFFFFF','stroke-width':2})
@@ -324,7 +344,7 @@
     ],()=>{},ta?'முன்னமைவுகள்':'Grid presets');
     host.append(tabs.bar,ratioRow.row,svg);
     const annotation=interactivePointLabels(svg,sceneG,pl,lang,paint);
-    host.append(annotation.key,annotation.scale,note,readout,chips);
+    host.append(annotation.key,annotation.scale,readout,chips,note);
 
     function paint(){
       sceneG.replaceChildren();
@@ -356,7 +376,7 @@
       annotation.layout([...vertices,derived]);
     }
 
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       const pts=mode===2?{A,B,C}:{A,B};
       let best=null,bestD=28;
       for(const [k,v] of Object.entries(pts)){
@@ -395,7 +415,7 @@
     ],()=>{},ta?'வரிசை சோதனை':'Order presets');
     host.append(tabs.bar,svg);
     const annotation=interactivePointLabels(svg,sceneG,pl,lang,paint);
-    host.append(annotation.key,annotation.scale,note,readout,chips);
+    host.append(annotation.key,annotation.scale,readout,chips,note);
 
     function paint(){
       sceneG.replaceChildren();
@@ -416,7 +436,7 @@
       tex(readout,`\\begin{aligned}\\text{Signed }\\Delta&=${fmt(res.signed,2)}\\;(\\text{${ord}})\\\\\\text{Area}&=|\\Delta|=${fmt(res.area,2)}\\text{ sq. units}\\end{aligned}`,`Signed Δ = ${fmt(res.signed)} (${ordFallback}), Area = ${fmt(res.area)} sq. units`);
     }
 
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       let best=null,bestD=28;
       for(const [k,v] of Object.entries({A,B,C})){
         const d=Math.hypot(pt[0]-pl.sx(v[0]),pt[1]-pl.sy(v[1]));
@@ -448,7 +468,7 @@
     ],()=>{},ta?'சோதனைகள்':'Test cases');
     host.append(svg);
     const annotation=interactivePointLabels(svg,sceneG,pl,lang,paint);
-    host.append(annotation.key,annotation.scale,note,readout,chips);
+    host.append(annotation.key,annotation.scale,readout,chips,note);
 
     function paint(){
       sceneG.replaceChildren();
@@ -465,7 +485,7 @@
       const tag=res.collinear?(ta?'ஒரே நேர்க்கோடு!':'Collinear!'):(ta?'நேர்க்கோடு அல்ல':'Not collinear');
       tex(readout,`\\begin{aligned}\\operatorname{Area}(\\triangle ABC)&=${fmt(res.area,2)}\\;(\\text{${tag}})\\\\m_{AB}&=${m1},\\quad m_{BC}=${m2}\\end{aligned}`,`Area = ${fmt(res.area)}, m(AB)=${m1}, m(BC)=${m2}`);
     }
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       let best=null,bestD=28;
       for(const [k,v] of Object.entries({A,B,C})){
         const d=Math.hypot(pt[0]-pl.sx(v[0]),pt[1]-pl.sy(v[1]));
@@ -529,7 +549,7 @@
       }
       annotation.layout(vertices);
     }
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       let best=null,bestD=28;
       for(const [k,v] of Object.entries({A,B,C,D})){
         const d=Math.hypot(pt[0]-pl.sx(v[0]),pt[1]-pl.sy(v[1]));
@@ -561,7 +581,7 @@
       {label:'θ = 90°',action:()=>{A=[1,-2];B=[1,3];paint();}},
       {label:'θ = 135°',action:()=>{A=[-1,2];B=[2,-1];paint();}}
     ],()=>{},ta?'சிறப்புக் கோணங்கள்':'Angle presets');
-    host.append(annotation.key,annotation.scale,note,readout,chips);
+    host.append(annotation.key,annotation.scale,readout,chips,note);
 
     function paint(){
       sceneG.replaceChildren();
@@ -581,7 +601,7 @@
         tex(readout,`\\begin{aligned}m&=\\dfrac{${s.dy}}{${s.dx}}=${fmt(s.m,2)}\\\\\\theta&\\approx ${fmt(s.angleDeg,1)}^\\circ\\end{aligned}`,`m = ${fmt(s.m,2)}, θ ≈ ${fmt(s.angleDeg,1)}°`);
       }
     }
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       let best=null,bestD=28;
       for(const [k,v] of Object.entries({A,B})){
         const d=Math.hypot(pt[0]-pl.sx(v[0]),pt[1]-pl.sy(v[1]));
@@ -651,7 +671,7 @@
           `m₁ = ${fmt(m1,2)}, m₂ = ${fmt(m2,2)}`);
       }
     }
-    attachMultiDrag(svg,()=>'P',(_,pt)=>{
+    attachMultiDrag(svg,pl,()=>'P',(_,pt)=>{
       const g=pl.clampSnap(pl.mx(pt[0]),pl.my(pt[1]),1);
       if((g[0]===0&&g[1]===0)||(g[0]===P[0]&&g[1]===P[1]))return;
       P=g;paint();
@@ -779,7 +799,7 @@
       for(const {id,x,y,color} of points)drawHandle(sceneG,pl.sx(x),pl.sy(y),color,id);
       annotation.layout(points);
     }
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       const pts=mode===1?{A,B}:{A};
       let best=null,bestD=28;
       for(const [k,v] of Object.entries(pts)){
@@ -824,7 +844,7 @@
       const area=0.5*Math.abs(a*b);
       tex(readout,`\\begin{aligned}\\dfrac{x}{${a}}+\\dfrac{y}{${b}}&=1\\\\\\text{Area with axes}&=\\dfrac{1}{2}|ab|=${fmt(area,1)}\\end{aligned}`,`x/${a} + y/${b} = 1, Area = ${fmt(area,1)}`);
     }
-    attachMultiDrag(svg,pt=>{
+    attachMultiDrag(svg,pl,pt=>{
       const da=Math.hypot(pt[0]-pl.sx(a),pt[1]-pl.sy(0)),db=Math.hypot(pt[0]-pl.sx(0),pt[1]-pl.sy(b));
       return da<=db?'a':'b';
     },(id,pt)=>{

@@ -542,3 +542,136 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
 /* Keep full-size glyphs. Tighten only the inter-operator glue on wrapped lines. */
 .calm-reference .glee-rows .mspace { margin-right: .075em !important; }
 .calm-reference .book-key:has(.glee-rows) { padding-inline: .1rem; }
+
+/* ZEN MICRO • the instrument ends before the optional reasoning and recall. */
+.zen-instrument {
+  --plot: clamp(11rem, 30vh, 16rem);
+  --plot: clamp(11rem, 30dvh, 16rem);
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  gap: .25rem;
+  scroll-margin-block-start: 4.25rem;
+  font-variant-numeric: tabular-nums;
+}
+.zen-instrument .zen-actions { order: -2; align-items: center; }
+.zen-actions strong { margin-inline-end: auto; color: var(--glee-accent); }
+.zen-instrument .discovery-buttons { margin: 0; gap: .25rem; }
+.zen-instrument .discovery-buttons button {
+  padding: .25rem .45rem;
+  font-size: .9rem;
+  line-height: 1.4;
+  flex: 1 1 auto;
+}
+.zen-instrument .zen-actions button { flex: 0 1 auto; }
+.zen-instrument .discovery-plot { margin: 0; padding: .1rem; }
+.zen-instrument .discovery-plot small { text-align: center; font-size: .86rem; }
+.zen-instrument .glee-svg { height: var(--plot); width: 100%; }
+.zen-instrument .discovery-plot .glee-svg text { font-size: 12px; }
+.zen-instrument :is(.zen-question,.discovery-status):empty { display:none; }
+.zen-instrument :is(.discovery-controls,.discovery-result) { min-inline-size: 0; }
+.calm-reference .zen-instrument .formula { margin-block: 0; padding-block: .12rem; }
+.calm-reference .zen-instrument .discovery-controls > details {
+  padding: 0; margin: 0; border: 0; background: transparent;
+}
+.zen-instrument details > summary { padding-block: .25rem; }
+.zen-instrument :is(.zen-parameters,.discovery-controls) label:has(input) {
+  display: grid;
+  grid-template-columns: minmax(4rem,31%) 1fr 3.25rem;
+  align-items: center;
+  gap: .25rem;
+  font-size:.88rem;
+  line-height:1.35;
+  margin:0;
+}
+.zen-instrument label input { min-width:0; grid-area:1/2; }
+.zen-instrument label output { text-align:end; margin:0; }
+.zen-instrument label:has(input[type=number]) { grid-template-columns: 1fr 1fr; }
+.zen-instrument :is(.zen-values,.zen-operations) {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  column-gap:.7rem;
+  padding:.3rem;
+  border-radius:.5rem;
+  background:var(--glee-tint);
+}
+.zen-values > .formula { max-inline-size:100%; width:auto; flex:1 1 auto; }
+.zen-values > .formula:nth-child(-n+2) { flex-basis:100%; }
+.zen-values > .formula:nth-child(2) { color:var(--glee-accent); font-size:1.12em; }
+.zen-operations .formula { width:auto; max-width:100%; }
+.zen-instrument .discovery-controls:has(.zen-parameters),
+.zen-instrument:has(.zen-parameters) > .discovery-result { display:contents; }
+.zen-instrument > .discovery-controls > .zen-parameters { order:2; }
+.zen-instrument > .discovery-result > :is(details,.discovery-recall) { order:3; }
+
+.zen-instrument.zen-predict:has([name=r]) .zen-question {
+  display:grid; align-content:center; min-height:calc(var(--plot) + 7.25rem);
+}
+.zen-instrument .zen-parameters:has([name=s]) { margin-top:.3rem; }
+.zen-instrument .discovery-result p { margin:.2rem 0; line-height:1.45; }
+.zen-instrument .glee-figure { margin:0; }
+.zen-instrument .glee-figure label { margin:0; }
+.zen-instrument .glee-figure select { min-width:4rem; }
+@media (max-width: 34rem) {
+  .zen-instrument:not(:has([name=r])) { --plot:clamp(10.5rem,27dvh,14rem); }
+  .zen-instrument .discovery-controls > details .discovery-buttons { gap:.2rem; }
+  .zen-instrument .discovery-controls > details .discovery-buttons button { padding-inline:.2rem; }
+}
+@media (min-height: 35rem) and (max-height: 44rem) {
+  .zen-instrument { --plot:11.5rem; }
+}
+.zen-instrument .zen-answer, .zen-instrument .zen-target {
+  display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
+  column-gap:.6rem; color:var(--glee-accent);
+}
+.zen-instrument :is(.zen-answer,.zen-target) > .formula { width:auto; max-width:100%; }
+.zen-instrument .zen-target .discovery-plot { width:100%; }
+.zen-instrument .zen-parameters label:has(input) { grid-template-columns:minmax(4rem,34%) minmax(0,1fr) auto; }
+.zen-instrument .zen-parameters output { min-width:2.7rem; }
+.zen-instrument .zen-parameters input { width:100%; }
+.zen-instrument .discovery-controls > .discovery-buttons button { padding-inline:.15rem; }
+.zen-instrument .discovery-controls > details > summary { line-height:1.3; min-height:44px; }
+.zen-instrument .discovery-result > details:has(.zen-operations) { margin:0; padding:0; }
+.zen-instrument .discovery-result > details:has(.zen-operations) summary { min-height:44px; padding:.25rem; }
+.zen-instrument .discovery-result > details:has(.zen-operations) .zen-parameters { margin:0; }
+.zen-instrument:has(details[open] .zen-operations) { --plot:clamp(10rem,24dvh,14rem); }
+.zen-instrument .zen-operations { gap:0 .5rem; padding:.1rem; }
+@media (max-width:34rem) {
+  .zen-instrument .zen-actions strong { flex:1; line-height:1.25; }
+  .zen-instrument .discovery-controls > .discovery-buttons button { font-size:.86rem; }
+}
+@media (max-width:34rem) {
+  .calm-reference .glee-lab .zen-instrument[data-lesson="10"] .discovery-controls > .discovery-buttons {
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.1rem;
+  }
+  .calm-reference .glee-lab .zen-instrument[data-lesson="10"] .discovery-controls > .discovery-buttons button { min-width:0; padding-inline:0; }
+}
+.zen-instrument .zen-polar-output { min-height:calc(var(--plot) + 7.25rem); }
+.zen-instrument:has(details[open] .zen-operations) .zen-polar-output { min-height:0; }
+.zen-instrument:has(details[open] .zen-operations) .zen-values,
+.zen-instrument:has(details[open] .zen-operations) .zen-operations { column-gap:.4rem; }
+.zen-instrument:has(details[open] .zen-operations) .zen-values > .formula:first-child,
+.zen-instrument:has(details[open] .zen-operations) .zen-values > .formula:nth-child(2) { flex-basis:auto; }
+/* Keep the target's symbolic root beside the moving points. */
+.zen-target .discovery-plot { display:contents; }
+.zen-target .discovery-plot small { order:2; }
+.zen-target p { order:3; }
+.zen-target .glee-svg { flex-basis:100%; }
+@media (max-width:34rem) and (max-height:44rem) {
+  .zen-instrument:has(details[open] .zen-operations) {
+    grid-template-columns:auto minmax(0,1fr);
+  }
+  .zen-instrument:has(details[open] .zen-operations) :is(.zen-polar-output,.zen-parameters,.discovery-result > details,.discovery-recall,.zen-question) {
+    grid-column:1 / -1;
+  }
+  .zen-instrument:has(details[open] .zen-operations) .zen-actions strong { display:none; }
+  .zen-instrument:has(details[open] .zen-operations) .discovery-buttons button { padding-inline:.15rem; }
+  .zen-instrument:has(details[open] .zen-operations) .discovery-controls > .discovery-buttons { order:-1; }
+}
+.zen-instrument.zen-predict { align-content:start; }
+/* The reader reserves six rem for focus across routes. Calm's mobile header
+   is shorter. Keep a fully visible top action stationary on keyboard focus. */
+@media (max-width:40rem) {
+  :root:has(.glee-lab[open] .zen-instrument) { scroll-padding-block-start:3.75rem; }
+}

@@ -76,3 +76,7 @@ The handbook is a *living internal working book*, not certification that Grade 9
 **All 2025 textbooks are now represented by direct user-uploaded edition-imprint and contents evidence.** Older Grade 12 Tamil archives remain supplementary historical provenance. Never mark any `terminology.ta` as `verified` or claim 2026–27 edition parity without comparing the prescribed textbook and reviewing complete lesson wording. Two-language source links alone are not full translation review.
 
 **2025 upload update (2026-11-06):** The complete 12-book 2025 PDF audit supersedes older "only ZIP accessible" and "two Tamil books missing" statements. The 2025 revision is confirmed from imprints, but equivalence to 2026–27 prescribed printings and full bilingual lesson accuracy are **not** certified. Avoid changing sourceRefs to an older-edition PDF while claiming the destination is a 2025 file.
+
+## ZEN MICRO V2.0 · Interactive mathematics
+
+Apply [ZEN MICRO V2.0](docs/engineering/zen-micro-v2.md) to every new or changed Grade 10 or Grade 12 interactive workspace. At normal type size a student must be able to change the inputs repeatedly while seeing the graph and live result together. **360 × 802 is a release gate.** Register the component, run the staged bilingual Chromium and WebKit checks at all four mobile profiles and retain the geometry and action evidence before integration. Keep all existing release gates.

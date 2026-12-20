@@ -532,3 +532,96 @@ body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
   font-size:.98rem; line-height:1.35; overflow-wrap:anywhere; text-decoration:none;
 }
 .chapter-hub[data-study="chapter"] .hub-revision-link:hover { border-color:var(--study-forest); }
+
+/* ZEN MICRO V2.0. Keep the chart's intrinsic ratio and the input's hit area.
+   The document owns scrolling when type is enlarged or the keyboard opens. */
+:is(.study-legacy-scene,.study-workspace,.study-model,.mc-stage) {
+  --zen-plot: clamp(11rem, 31vh, 18rem);
+  --zen-plot: clamp(11rem, 31dvh, 18rem);
+  --zen-gap: .2rem;
+  scroll-margin-block: 4.5rem 1rem;
+}
+:is(.study-legacy-scene,.study-workspace,.study-model,.mc-stage) :focus-visible {
+  outline: 3px solid #17634f;
+  outline-offset: 1px;
+}
+@media (max-width: 40rem) {
+  .study-workspace-dialog[open] {
+    box-sizing:border-box; padding:.25rem .45rem;
+    max-block-size:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - .5rem);
+  }
+  .study-workspace-dialog > header { margin:0; }
+  .study-legacy-scene .study-workspace-actions { margin:0; }
+  .study-legacy-scene :is(.g10ch4-lab-title,.g10ch3-lab-title,.g10ch4-hint,.g10ch4-drag-note,.g10ch3-note) {
+    margin-block:var(--zen-gap); line-height:1.4;
+  }
+  .study-legacy-scene :is(.g10ch4-tabs,.g10ch4-chips,.g10ch4-preset-row,.g10ch3-tabs,.g10ch4-step-nav) {
+    margin-block:var(--zen-gap);gap:var(--zen-gap);
+  }
+  .study-legacy-scene :is(.g10ch4-tab,.g10ch4-chip-btn,.g10ch3-tab) {
+    padding:.2rem .35rem; min-height:44px; font-size:.83rem; line-height:1.3;
+  }
+  .study-legacy-scene :is(.g10ch4-slider-row,.g10ch4-metrics,.g10ch4-readout,.g10ch4-status,.g10ch3-math-box) {
+    margin-block:var(--zen-gap); gap:var(--zen-gap);
+  }
+  .study-legacy-scene .g10ch4-slider-row:has(> .g10ch4-slider-label) {
+    grid-template-columns: minmax(0, 34%) minmax(0,1fr) auto; align-items:center;
+  }
+  .study-legacy-scene .g10ch4-slider-row > .g10ch4-slider-label { grid-column:1; line-height:1.35; }
+  .study-legacy-scene .g10ch4-slider { min-width:0; min-height:44px; margin:0; }
+  .study-legacy-scene .g10ch4-metrics { grid-template-columns: repeat(auto-fit,minmax(min(100%, 6rem),1fr)); }
+  .study-legacy-scene :is(.g10ch4-metric,.g10ch4-readout,.g10ch4-status,.g10ch3-math-box) {
+    min-width:0; padding:.2rem .25rem; line-height:1.35;
+  }
+  .study-legacy-scene .g10ch4-metric { overflow-wrap:anywhere; }
+  .study-legacy-scene :is(.g10ch4-readout,.g10ch3-math-box) :is(.triggle-tex-display,.katex-display) {
+    padding-block:.08rem; margin-block:.08rem;
+  }
+  .study-legacy-scene :is(.g10ch4-svg,.g10ch3-plot svg,.g10ch3-svg-card svg,.g9-investigation-diagram svg):not(.diagramguard-svg) {
+    display:block; max-height:var(--zen-plot); width:auto; height:auto; max-width:100%; margin:.15rem auto;
+  }
+  .study-legacy-scene .diagramguard-coordinate-key { margin-block:.15rem; }
+  .study-legacy-scene .g10ch2-discovery-math { padding-block:.18rem; margin-block:.15rem; }
+  .study-legacy-scene .g10ch2-discovery-bridge { margin-block:.3rem; padding-block:.15rem; }
+  .study-legacy-scene .g10ch2-discovery-subnote { margin-block:.2rem; line-height:1.4; }
+  .study-legacy-scene.g9-investigation-activity .sp2-answers {
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr)); gap:.25rem;
+  }
+  .study-legacy-scene.g9-investigation-activity .sp2-answers button { min-block-size:44px; }
+  .study-model:has(> .study-observation) > .study-actions {
+    display:grid; grid-template-columns:1fr; gap:0; margin:0;
+  }
+  .study-model > .study-actions > label:has(input[type=range]) { margin:0; }
+  .study-model > .study-observation > svg { max-height:var(--zen-plot); }
+  .study-model > .study-observation :is(.study-equation,.katex-display,.triggle-tex-display) { margin-block:.1rem; }
+  .study-model .study-factors .study-actions { display:grid; grid-template-columns:1fr 1fr; gap:0 .55rem; margin:0; }
+  .study-model .study-factors .study-actions label { min-width:0; margin:0; }
+  .study-model .study-factors input { width:100%; display:block; }
+  .study-model .study-factors .study-product > * { margin-block:.1rem; }
+}
+@media (max-width:40rem) {
+  .study-legacy-scene .g10ch4-metrics:has(> :nth-child(4):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .study-legacy-scene .g10ch4-metrics:has(> :nth-child(4):last-child) .g10ch4-metric {
+    flex-direction:row; justify-content:space-between; align-items:center; gap:.25rem;
+  }
+  .study-legacy-scene .g10ch4-metric span { font-size:.8rem; }
+}
+@media (max-width:40rem) and (max-height:44rem) {
+  .study-legacy-scene .g10ch4-lab:has(.g10ch4-readout) { --zen-plot:10.4rem; }
+  .study-legacy-scene .g10ch3-stage :is(.g10ch3-plot,.g10ch3-subprompt,.g10ch3-op-row,.g10ch3-op-lbl) { margin-block:.15rem; }
+}
+.study-legacy-scene [data-drag-handle]:focus-visible circle:last-child {
+  stroke:#111; stroke-width:3; stroke-dasharray:5 2;
+}
+@media (max-width:40rem) {
+  .study-workspace-dialog[open] .study-legacy-scene :is(.g10ch4-svg,[data-dg-plot]):not(.diagramguard-svg) { max-block-size:var(--zen-plot); }
+  /* DiagramGuard measures its viewport and places full-size labels. Size
+     the containing column, never squeeze the resulting SVG vertically. */
+  .study-workspace-dialog[open] .study-legacy-scene .diagramguard-svg { max-block-size:none; }
+  .study-legacy-scene .g10ch3-plot .diagramguard-figure { max-inline-size:clamp(15rem,38dvh,100%); }
+  .study-legacy-scene .g10ch4-svg.diagramguard-svg:not([data-dg-scene]) { max-inline-size:clamp(16rem,41dvh,100%); }
+  .study-legacy-scene .g10ch4-chips:has(> button:nth-child(2):last-child) {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .study-legacy-scene .g10ch4-chips .g10ch4-chip-btn { white-space:normal; min-width:0; }
+}
