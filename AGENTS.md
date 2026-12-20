@@ -20,6 +20,14 @@ Public access to the existing reader does not certify curriculum completeness. P
 
 For Detailed Mode and mathematics UI changes, follow the [GURU teaching standard and review register](docs/curriculum/guru/README.md). Keep its per-language decisions and route evidence current.
 
+## Permanent PROJECT GOLD methodology — owner directive, 21 December 2026
+
+**Before generating, reviewing or validating a mathematics solution, follow [PROJECT GOLD — Rajeswaran’s Mathematical Teaching Methodology](docs/curriculum/gold/README.md).** Its GOLD-01–GOLD-17 standards are permanent additions to the existing requirements. Academic contributor: **Rajeswaran**; source: **PROJECT GURU — Mathematics Teacher Review**. Preserve the original 45 GURU principles, six deeper patterns and existing GOLD standards.
+
+For the maintained Class 12 reader, this owner directive supersedes the older no-Exam/Detailed-mode and no-Worked-Examples clauses below and in the master prompt. Preserve Exam Mode, Detailed Mode and the corresponding worked examples under their existing routes and release rules. `rasipuram` remains reserved for Detailed Mode, with the final Answer immediately above “How it works”. `223995` governs concise Exam Mode working and evidence-backed marking alignment; `637408` retains its EUREKA scope. Use the canonical GOLD scope rules when applying the new methodology across them.
+
+Keep teacher-prescribed methods and independently added mathematical safeguards separately attributed in the correction evidence. Inspect corresponding worked examples when an exercise method improves. The [Exercise 2.6–2.7 reference-case register](docs/curriculum/guru/RAJESWARAN_CH2_EX2_6_2_7_REFERENCE_CASES.md) links the 19 cases identified in the owner-supplied batch; keep it distinct from the earlier 19-example refinement batch. The owner clarified that this implementation strengthens GOLD documentation and reusable workflows only; it does not direct new mathematics content revisions or deployment of that correction batch. These instructions grant no new teacher certification or access change. Existing source, bilingual, notation, testing and release gates remain mandatory.
+
 ## Temporary visual lesson hold — 15 December 2026
 
 Keep `window.TriggleFeatureFlags.learnThroughVisuals` disabled in `site/assets/media-language-policy.js` until the owner explicitly approves reactivation following his father's review. This is a single product-wide presentation flag, not a media publication or deletion decision. Preserve all video assets, manifests, playback logic, video completion storage, mathematical diagrams, interactive labs and existing grade restrictions. Never bypass this hold with a query parameter, language switch or scheduled release.

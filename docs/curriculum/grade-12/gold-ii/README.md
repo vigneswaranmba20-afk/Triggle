@@ -1,5 +1,9 @@
 # EUREKA Gold II · Grade 12 · VER labs
 
+## Permanent GOLD methodology
+
+Read [PROJECT GOLD — Rajeswaran’s Mathematical Teaching Methodology](../../gold/README.md) before generating, reviewing or validating mathematical solution work. Its 17 standards supplement the existing GOLD requirements with attributed teacher methods, corresponding worked-example checks and separately recorded independent safeguards. Preserve the `637408` EUREKA standards and the scope of each learning surface. `rasipuram` remains the Detailed Mode framework; do not impose its full solution structure on every definition, visual concept or video. The source ledger, existing validation and release decisions below remain in force, and this addition confers no new teacher certification.
+
 ## Source ledger
 
 [sources.csv](sources.csv) lists every bilingual route with its textbook label where applicable, printed pages, one-based PDF pages, diagram key and related textbook example and exercise set. A blank label identifies an unnumbered entry. The newly written applications and proof expansions draw on the stated topics. The explanation of existence in 3.1 explicitly uses an extension beyond the prescribed proof work. Chapter 4 uses the ten Roman-numbered properties. No additional numbered corollary was identified. A common statement, diagram or application may serve several sections. Only theorem routes expose the two proof modes.

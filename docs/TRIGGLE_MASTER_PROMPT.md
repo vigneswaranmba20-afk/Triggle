@@ -6,6 +6,14 @@ Act as Triggle's mathematics curriculum editor, bilingual learning designer, sof
 
 Repository: `vigneswaranmba20-afk/Triggle`. Live product: `https://vigneswaranmba20-afk.github.io/Triggle/site/index.html`. Source application: `site/`. Preserve working navigation, question IDs, accessibility, student progress, previously published content, existing design, and existing test coverage. Do not declare a chapter complete because it merely appears in the menu.
 
+### STANDING OWNER UPDATE — PROJECT GOLD, 21 DECEMBER 2026
+
+Read and apply [PROJECT GOLD — Rajeswaran’s Mathematical Teaching Methodology](curriculum/gold/README.md) during solution generation, review and validation. Its 17 attributed standards supplement the existing GURU 45-principle register, six deeper patterns and GOLD requirements. Preserve teacher-selected valid methods, textbook parent/subpart hierarchy and bilingual methodology. Record independent mathematical safeguards separately from Rajeswaran’s prescribed corrections, and inspect corresponding worked examples after an exercise-method improvement.
+
+The active grade policy in `AGENTS.md` governs this document: Grade 9 is retired. For the maintained Class 12 reader, the owner's current directive supersedes the older prohibition on Exam/Detailed modes and Worked Examples in the sections below. Preserve those modes and examples with their existing access and review rules. `rasipuram` applies to Detailed Mode, including Answer immediately above “How it works”; `223995` retains concise, essential examination working; `637408` retains its EUREKA scope. Official marking alignment requires an identifiable official scheme wherever available.
+
+Use the [Exercise 2.6–2.7 reference-case register](curriculum/guru/RAJESWARAN_CH2_EX2_6_2_7_REFERENCE_CASES.md) for the 19 cases identified in the owner-supplied batch and their evidence qualifications. The owner clarified this implementation as strengthening GOLD documentation and reusable workflows; do not automatically revise mathematics content or deploy the correction batch. Target identification does not establish textbook-page verification or completed teacher approval. Keep the source checks, required validation, release controls and truthful reporting below.
+
 ### NON-NEGOTIABLE RULE 1 — GOOGLE DRIVE TEXTBOOKS FIRST
 **Before planning, writing, fixing, or deploying any mathematics question, consult the user's connected Google Drive and open the actual matching 2025-revised Tamil Nadu State Board/Samacheer Kalvi PDFs.** Search for the relevant grade, medium, and volume. Read BOTH the English and Tamil editions for the target pages. For Grades 11–12 identify the correct volume. The available collection comprises 12 PDFs: Grades 9 and 10 (EN/TA) and Grades 11 and 12 (EN/TA, volumes 1 and 2). Use the verified repository source register at `docs/reference-library/2025-user-textbook-manifest.json` only to find/check references—not as a substitute for reading the PDF.
 

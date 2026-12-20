@@ -1,5 +1,13 @@
 # GURU teaching standard and review register
 
+## Permanent GOLD integration — 21 December 2026
+
+Follow [PROJECT GOLD — Rajeswaran’s Mathematical Teaching Methodology](../gold/README.md) for future solution generation, review and validation. Academic contributor: **Rajeswaran**; source: **PROJECT GURU — Mathematics Teacher Review**. GOLD-01–GOLD-17 add to the original 45 GURU principles and six deeper patterns. Keep `rasipuram` reserved for Detailed Mode and place its final Answer immediately above “How it works”. Exam Mode continues under `223995`, with essential steps and evidence-backed official marking alignment; `637408` retains its EUREKA scope.
+
+Record teacher-prescribed methods separately from independent mathematical safeguards, preserve valid teacher-selected alternatives under the same question, and inspect corresponding worked examples when an exercise method changes. The [Exercise 2.6–2.7 reference-case register](RAJESWARAN_CH2_EX2_6_2_7_REFERENCE_CASES.md) identifies the 19 cases from the owner-supplied batch and records their evidence qualifications. Keep the separate 19-example refinement batch distinct. This implementation strengthens the standards and workflow documentation; it does not automatically revise mathematics content, certify the source pages or deploy those corrections.
+
+The active scope is Grade 10 and Class 12 under `AGENTS.md`; the Grade 9 instructions and evidence retained below are historical and must not trigger Grade 9 development or testing. Existing source, bilingual, notation, assessment, review and release requirements remain in force. This addition does not change any recorded teacher approval.
+
 Applies to published mathematics in Grades 9, 10 and 12 in both languages. Read the repository source policy and notation standard first. Compare the actual prompt, figures and answer with both prescribed editions before editing. Record the route ID, volume, PDF page, language and any edition conflict. Never infer a sign, key or missing premise from a proposed answer. Preserve assessment holds and keep source diagnostics visible.
 
 ## Authoring Detailed Mode
