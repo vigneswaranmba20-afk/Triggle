@@ -320,39 +320,6 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   height: auto;
   margin: 0 auto;
 }
-.glee-eureka-video {
-  margin: .75rem 0;
-  border: 1px solid var(--glee-border, var(--book-line));
-  border-radius: .75rem;
-  background: #fafaf6;
-  min-width: 0;
-}
-.glee-eureka-video summary {
-  display: flex;
-  align-items: center;
-  gap: .7rem;
-  min-height: 44px;
-  padding: .75rem;
-  color: var(--glee-accent, var(--book-green));
-  cursor: pointer;
-  list-style: none;
-}
-.glee-eureka-video summary::-webkit-details-marker { display: none; }
-.glee-eureka-video summary:focus-visible { outline: 3px solid var(--text-navigation); outline-offset: -3px; }
-.glee-eureka-play { flex: none; font-size: 1.15rem; }
-.glee-eureka-title { display: grid; gap: .2rem; min-width: 0; }
-.glee-eureka-title small { color: var(--text-secondary); font-size: .78rem; }
-.glee-eureka-video video {
-  display: block;
-  width: min(100%, 20rem);
-  aspect-ratio: 9 / 16;
-  object-fit: contain;
-  margin: 0 auto .75rem;
-  background: #fafaf6;
-}
-.glee-eureka-video:not([open]) video { display: none; }
-.glee-eureka-error { padding: .5rem .75rem; }
-
 /* GOLD discovery activities inherit the current reference section's palette. */
 .glee-lab {
   margin: .75rem 0;
@@ -404,3 +371,160 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   padding-inline-start: .45rem;
 }
 .glee-lab[open] > summary::after, .glee-lab details[open] > summary::after { content: '−'; }
+
+/* Calm is the Chapter 2 reference layout. Other readers retain their styles. */
+.calm-reference {
+  --glee-accent: #245842;
+  --glee-tint: #eef4eb;
+  --glee-border: #dbe5d7;
+  --book-line: #dfe5dc;
+  max-width: 42rem;
+}
+.calm-reference .book-top { border-bottom: 0; }
+.calm-reference .calm-top-nav {
+  margin: 0;
+  padding: .25rem 0 .7rem;
+  border-bottom: 1px solid var(--book-line);
+  gap: .75rem;
+}
+.calm-reference .calm-top-nav .book-page {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .45rem .8rem;
+  border: 1px solid var(--glee-border);
+  border-radius: .65rem;
+  background: var(--surface-content);
+  color: var(--glee-accent);
+  box-sizing: border-box;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.calm-top-nav .book-page[rel=next] { justify-content: flex-end; }
+.calm-reference .calm-heading { margin: 1.45rem 0 1.1rem; }
+.calm-heading .calm-kicker {
+  margin: 0 0 .55rem;
+  color: var(--glee-accent);
+  font-size: .73rem;
+  line-height: 1.6;
+  font-weight: 650;
+  letter-spacing: .055em;
+}
+.calm-reference h1 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.85rem, 6.5vw, 2.65rem);
+  font-weight: 400;
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  color: var(--text-primary);
+}
+.calm-reference .book-paper {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: 1.75;
+}
+.calm-reference .book-paper p { font-size: .98rem; }
+.calm-reference .book-paper .calm-lead {
+  margin: 0 0 1.35rem;
+  color: var(--text-explanation);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.calm-reference .book-paper h2 {
+  font-size: .84rem;
+  font-weight: 650;
+  line-height: 1.65;
+  margin: 0 0 .65rem;
+  color: var(--glee-accent);
+}
+.calm-reference .book-paper section + section {
+  margin-top: 1.4rem;
+  padding-top: 1.2rem;
+}
+.calm-reference .calm-core { margin-bottom: 1.3rem; }
+.calm-reference .book-key {
+  border: 0;
+  padding: .9rem .35rem;
+  margin-block: .65rem;
+  border-radius: .8rem;
+  background: var(--glee-tint);
+}
+.calm-reference .calm-example {
+  margin: 1.35rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--book-line);
+}
+.calm-reference .calm-example > p { margin-bottom: .4rem; }
+.calm-reference .calm-detail {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--book-line);
+  border-radius: 0;
+  background: transparent;
+  min-width: 0;
+}
+.calm-reference .calm-detail > summary {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: .8rem .15rem;
+  list-style: none;
+  cursor: pointer;
+  color: var(--glee-accent);
+  font-weight: 650;
+  font-size: .92rem;
+  line-height: 1.65;
+}
+.calm-reference .calm-detail > summary::-webkit-details-marker { display: none; }
+.calm-reference .calm-detail > summary::after {
+  content: '+';
+  margin-inline-start: auto;
+  padding-inline: .3rem;
+  font-size: 1.25rem;
+  font-weight: 400;
+  flex: none;
+}
+.calm-reference .calm-detail[open] > summary::after { content: '−'; }
+.calm-reference .calm-detail > summary:focus-visible {
+  outline: 3px solid var(--text-navigation);
+  outline-offset: -3px;
+  border-radius: .35rem;
+}
+.calm-reference .calm-detail-body,
+.calm-reference .glee-proof-panel { padding: .25rem .15rem 1rem; }
+.calm-reference .glee-proof-head { padding-top: .25rem; }
+.calm-reference .glee-proof-head h2 { margin: 0; }
+.calm-reference .glee-helps > .glee-links { padding: 0 .15rem 1rem; margin-top: 0; }
+.calm-reference .glee-lab[open] { padding-bottom: 1rem; }
+.calm-reference .glee-lab .formula { padding-block: .4rem; }
+.calm-reference .glee-figure { border: 0; border-radius: .75rem; }
+.calm-reference .glee-ref {
+  padding-top: 1rem;
+  margin-top: 1rem;
+  border-top: 1px solid var(--book-line);
+  font-size: .75rem !important;
+}
+.calm-reference .glee-review-note {
+  margin: .65rem 0 1.1rem;
+  font-size: .75rem;
+}
+.calm-reference:lang(ta) h1 {
+  font-family: inherit;
+  font-size: clamp(1.45rem, 5.5vw, 2rem);
+  line-height: 1.65;
+  letter-spacing: normal;
+  font-weight: 600;
+}
+.calm-reference:lang(ta) .calm-kicker { letter-spacing: normal; }
+.calm-reference:lang(ta) :is(.calm-lead, .book-paper) { line-height: 1.9; }
+@media (max-width: 355px) {
+  .calm-reference .calm-top-nav .book-page { padding-inline: .55rem; }
+  .calm-reference .calm-heading { margin-top: 1.2rem; }
+}

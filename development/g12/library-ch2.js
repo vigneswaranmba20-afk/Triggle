@@ -4,6 +4,7 @@ window.ChapterTwoLibrary = (() => {
   const originalTitle = document.title;
   const positions = new Map();
   const proofModes = new Map();
+  const disclosureStates = new Map();
 
   const groups = {
     definitions: [
@@ -414,30 +415,40 @@ window.ChapterTwoLibrary = (() => {
     return list;
   }
 
-  function adjacent(group, entries, i) {
-    const nav = el('nav', '', 'book-pages');
-    nav.setAttribute('aria-label', T('Adjacent entries', 'அடுத்தடுத்த பகுதிகள்'));
+  function adjacent(group, entries, i, top = false) {
+    const nav = el('nav', '', 'book-pages' + (top ? ' calm-top-nav' : ''));
+    nav.setAttribute('aria-label', top
+      ? T('Previous and next topic', 'முந்தைய மற்றும் அடுத்த தலைப்பு')
+      : T('Adjacent entries', 'அடுத்தடுத்த பகுதிகள்'));
     for (const offset of [-1, 1]) {
       const item = entries[i + offset];
       if (!item) continue;
       const next = offset === 1;
       const a = link('', url(group, item), 'book-page');
       a.rel = next ? 'next' : 'prev';
-      a.append(el('small', next ? T('Next →', 'அடுத்து →') : T('← Previous', '← முந்தையது')), translate(item));
+      const direction = next ? T('Next →', 'அடுத்து →') : T('← Previous', '← முந்தையது');
+      a.setAttribute('aria-label', direction + ': ' + translate(item));
+      if (top) a.append(direction);
+      else a.append(el('small', direction), translate(item));
       nav.append(a);
     }
     return nav;
   }
 
+  function disclosure(key, title, className = '') {
+    const details = el('details', '', 'calm-detail ' + className);
+    details.append(el('summary', title));
+    details.open = disclosureStates.get(key) || false;
+    details.addEventListener('toggle', () => {
+      if (details.isConnected) disclosureStates.set(key, details.open);
+    });
+    return details;
+  }
+
   function renderTheoremPaper(item) {
     const article = el('article', '', 'book-paper glee-paper glee-paper-theorems');
-    const meta = el('div', '', 'glee-meta');
-    meta.append(el('span', translate(item.kind), 'glee-badge glee-badge-theorem'));
-    article.append(meta);
-
-    const stmt = el('section');
+    const stmt = el('section', '', 'calm-core');
     stmt.append(el('h2', T('Statement', 'கூற்று')), ...item.statement.map(block));
-    stmt.append(...eurekaCards('theorems', item));
     article.append(stmt);
     if (item.insight) {
       const insight = el('section');
@@ -445,15 +456,23 @@ window.ChapterTwoLibrary = (() => {
       article.append(insight);
     }
 
-    const proofSec = el('section', '', 'glee-proof-section');
+    if (item.helps) {
+      const example = el('section', '', 'calm-example');
+      example.append(el('h2', T('A small example', 'ஓர் எளிய எடுத்துக்காட்டு')), block(item.helps));
+      article.append(example);
+    }
+    article.append(...exploreCards('theorems', item));
+
+    const proofSec = disclosure('proof/' + item.id,
+      T('Why it works', 'ஏன் இது சரி?'), 'glee-proof-section');
     const head = el('div', '', 'glee-proof-head');
     head.append(el('h2', T('Proof', 'நிரூபணம்')));
     const mode = proofModes.get(item.id) || 'exam';
     const switcher = el('div', '', 'glee-mode-switch');
     switcher.setAttribute('role', 'group');
     switcher.setAttribute('aria-label', T('Proof mode', 'நிரூபண முறை'));
-    const examBtn = el('button', T('Exam Mode', 'தேர்வு முறை'), 'glee-mode-btn');
-    const guruBtn = el('button', T('Detailed Mode', 'விரிவான முறை'), 'glee-mode-btn');
+    const examBtn = el('button', T('Short proof', 'சுருக்கமான நிரூபணம்'), 'glee-mode-btn');
+    const guruBtn = el('button', T('Guided steps', 'படிப்படியான விளக்கம்'), 'glee-mode-btn');
     examBtn.type = 'button';
     guruBtn.type = 'button';
     examBtn.dataset.proofMode = 'exam';
@@ -488,12 +507,12 @@ window.ChapterTwoLibrary = (() => {
     proofSec.append(head, examPanel, guruPanel);
     article.append(proofSec);
 
-    if (item.helps) {
-      const helpsSec = el('section', '', 'glee-helps');
-      helpsSec.append(el('h2', T('Where it helps', 'எங்கு பயன்படும்?')), block(item.helps));
-      const linksNode = problemLinks(item.links);
-      if (linksNode) helpsSec.append(linksNode);
-      article.append(helpsSec);
+    const linksNode = problemLinks(item.links);
+    if (linksNode) {
+      const practice = disclosure('links/theorems/' + item.id,
+        T('Apply in Chapter 2', 'அத்தியாயம் 2-இல் பயன்படுத்துக'), 'glee-helps');
+      practice.append(linksNode);
+      article.append(practice);
     }
     article.append(el('p', translate(item.ref), 'glee-ref'));
     return article;
@@ -551,112 +570,14 @@ window.ChapterTwoLibrary = (() => {
     return figure;
   }
 
-  // EUREKA: a single source file can support more than one relevant route.
-  // English on-screen content; do not mislabel it as Tamil.
-  const eurekaAssets = [
-    {
-      "src": "imaginary-unit-v5.mp4",
-      "title": "The Mystery of −1",
-      "duration": "2:31"
-    },
-    {
-      "src": "eureka-02-rectangular-form.mp4",
-      "title": "Rectangular Form & Argand Plane",
-      "duration": "3:18"
-    },
-    {
-      "src": "eureka-03-equality-gold.mp4",
-      "title": "Equality of Complex Numbers",
-      "duration": "3:23"
-    },
-    {
-      "src": "eureka-04-addition-subtraction-revised.mp4",
-      "title": "Complex Addition & Subtraction",
-      "duration": "3:51"
-    },
-    {
-      "src": "eureka-05-multiplication-division-inverse.mp4",
-      "title": "Complex Multiplication, Division & Inverse",
-      "duration": "5:34"
-    },
-    {
-      "src": "eureka-06-conjugate.mp4",
-      "title": "Conjugate — The Mirror Effect",
-      "duration": "3:23"
-    },
-    {
-      "src": "eureka-07-modulus.mp4",
-      "title": "Modulus — The Distance from Zero",
-      "duration": "3:30"
-    },
-    {
-      "src": "eureka-08-triangle-inequalities.mp4",
-      "title": "Triangle & Reverse Triangle Inequalities",
-      "duration": "3:35"
-    }
-  ];
-  const eurekaRoutes = {
-    "definitions/imaginary-unit": [
-      0
-    ],
-    "definitions/rectangular-form": [
-      1
-    ],
-    "definitions/argand-plane": [
-      1
-    ],
-    "definitions/equality": [
-      2
-    ],
-    "formulas/complex-arithmetic": [
-      3,
-      4
-    ],
-    "theorems/multiplicative-inverse": [
-      4
-    ],
-    "definitions/conjugate": [5],
-    "formulas/conjugation": [5],
-    "theorems/conjugate-real-imaginary": [5],
-    "definitions/modulus": [6],
-    "formulas/modulus": [6,7],
-    "theorems/triangle-inequality": [7]
-  };
+  // Explore activities have their own release registry; videos are retired.
+  function exploreCards(group, item) {
+    const route = base + group + '/' + item.id;
+    const asset = window.G12Release?.discovery?.find(a => a.routes.includes(route));
+    if (!asset) return [];
 
-  function eurekaVideo(asset) {
-    const details = el('details', '', 'glee-eureka-video');
-    const summary = el('summary');
-    const play = el('span', '▶', 'glee-eureka-play');
-    play.setAttribute('aria-hidden','true');
-    const text = el('span', '', 'glee-eureka-title');
-    text.append(el('strong',asset.title),el('small','Silent Mathematics · '+asset.duration));
-    summary.append(play,text);
-    const video = el('video');
-    video.controls = true;
-    video.playsInline = true;
-    video.preload = 'none';
-    video.setAttribute('aria-label',asset.title+' — silent mathematics animation in English');
-    const error = el('p','Video unavailable. Please try reopening the lesson.','glee-eureka-error');
-    error.hidden = true;
-    video.addEventListener('error',()=>{error.hidden=false;});
-    details.append(summary,video,error);
-    details.addEventListener('toggle',()=>{
-      if (details.open && !video.hasAttribute('src')) video.src = asset.src;
-      if (!details.open) video.pause();
-    });
-    return details;
-  }
-
-  function eurekaCards(group, item) {
-    if (window.G12Release?.eurekaVideos !== true) return [];
-    const route = group + '/' + item.id;
-    const asset = G12Release.discovery?.find(a => a.routes.includes(base + route));
-    if (!asset) return lang === 'en'
-      ? (eurekaRoutes[route] || []).map(i => eurekaVideo(eurekaAssets[i])) : [];
-
-    const lab = el('details', '', 'glee-lab');
+    const lab = disclosure('explore/' + route, T('Explore', 'ஆராய்ந்து பாருங்கள்'), 'glee-lab');
     lab.dataset.lesson = asset.id;
-    lab.append(el('summary', T('Try it yourself', 'நீங்களே முயலுங்கள்')));
     lab.addEventListener('toggle', async () => {
       if (!lab.open || lab.childElementCount > 1) return;
       try {
@@ -670,40 +591,135 @@ window.ChapterTwoLibrary = (() => {
         console.error(error);
       }
     });
-    return lang === 'en' ? [eurekaVideo(asset), lab] : [lab];
+    return [lab];
   }
+
+  // Presentation references only: the authored bilingual blocks and TeX stay
+  // in library-ch2-data.js. A number selects a whole section; [s, b, ...]
+  // selects complete blocks. Each original block is rendered exactly once.
+  // Conditions travel with the formula they qualify, never into a footnote.
+  const calmPlans = {
+    definitions: {
+      'imaginary-unit': {lead:[0,1], core:[0], details:[[1,2],[3]]},
+      'rectangular-form': {core:[0,1], example:2},
+      equality: {core:[0], example:2, details:[[1]]},
+      'argand-plane': {lead:[0,1], core:[0,2], example:3, details:[[1]]},
+      conjugate: {lead:[0,1], core:[0], example:3, details:[[1],[2]]},
+      modulus: {lead:[0,1], core:[0,3], example:4, details:[[1],[2]]},
+      'circle-locus': {lead:[0,1], core:[0,2], example:3, details:[[1]]},
+      'polar-form': {lead:[0,1], core:[0,1], example:2},
+      argument: {lead:[0,1], core:[0,2], example:3, details:[[1]]},
+      'roots-of-unity': {core:[0,2], example:3, details:[[1]]}
+    },
+    formulas: {
+      'powers-of-i': {
+        core:[[0,0,1],[2,0],[0,2,3]], example:1,
+        details:[[[0,4],[2,1]]], why:[[2,2]],
+        titles:{0:['Four consecutive powers','தொடர்ச்சியான நான்கு அடுக்குகள்']}
+      },
+      'complex-arithmetic': {
+        core:[[0,0,1,2,3]], example:1,
+        details:[[[0,4,5],[3,2]],[2],[[3,0,1]]],
+        titles:{0:['Inverse and division','நேர்மாறும் வகுத்தலும்'],
+          2:['Arithmetic properties','கணிதச் செயல்களின் பண்புகள்']}
+      },
+      conjugation: {
+        definition:'conjugate', context:['rectangular-form',1,0], core:[[0,1]], example:1,
+        details:[[[0,0,2,3],2]],
+        titles:{0:['More conjugate properties','இணைக் கலப்பெண்ணின் கூடுதல் பண்புகள்']}
+      },
+      modulus: {
+        lead:[0,1], core:[0,[3,0]], example:1,
+        details:[[2,[3,1,2]]]
+      },
+      'square-root': {core:[0,[2,0,1]], example:1, why:[[2,2]]},
+      'principal-argument': {
+        core:[0,[1,0,1],[3,0]], example:2,
+        details:[[[1,2,3]]], why:[[3,1]],
+        titles:{0:['Argument laws','வீச்சின் விதிகள்']}
+      },
+      'polar-euler': {
+        lead:[2,0], core:[[0,0,1,2,4],[2,0]], example:1,
+        details:[[[0,3],[2,1]]],
+        titles:{0:['Euler’s formula and conjugation','ஆய்லர் சூத்திரமும் இணைக் கலப்பெண்ணும்']}
+      },
+      'polar-operations': {lead:[2,0], core:[0,[2,0]], example:1, why:[[2,1]]},
+      'de-moivre-powers': {
+        core:[[0,0,1,2,3],[3,0]], example:1,
+        details:[[[0,4]],[2]], why:[[3,1]],
+        titles:{0:['Rational powers','விகிதமுறு அடுக்குகள்']}
+      },
+      'roots-and-unity': {
+        core:[[0,0],1,[4,0]], example:2,
+        details:[[[0,1,2,3]],[3]], why:[[4,1]]
+      }
+    }
+  };
 
   function renderEntryPaper(group, item) {
     if (group === 'theorems') return renderTheoremPaper(item);
     const article = el('article', '', 'book-paper glee-paper glee-paper-' + group);
-    const meta = el('div', '', 'glee-meta');
-    if (item.badge) meta.append(el('span', translate(item.badge), 'glee-badge glee-badge-' + group));
-    if (meta.childNodes.length) article.append(meta);
-    let placed = false;
-    const cards = eurekaCards(group,item);
-    // Video 08 belongs with the combined bounds, not the modulus definition.
-    const boundsCards = group === 'formulas' && item.id === 'modulus' ? cards.splice(1) : [];
-    for (const part of item.sections) {
-      const section = el('section');
-      const imaginary = group === 'definitions' && item.id === 'imaginary-unit';
-      section.append(el('h2', translate(part)));
-      for (const b of part.blocks) {
-        section.append(imaginary && part.en === 'A quarter-turn' && b.tex?.startsWith(String.raw`\begin{array}{ccccc}`)
-          ? eurekaQuarterTurn() : block(b));
-        // Definition/key formula → discovery video → explanation.
-        if (!placed && b.primary && cards.length) {
-          section.append(...cards);
-          placed = true;
+    const plan = calmPlans[group][item.id];
+    const lead = plan.lead && item.sections[plan.lead[0]].blocks[plan.lead[1]];
+    const addParts = (parent, refs) => {
+      for (const ref of refs) {
+        const sectionIndex = Array.isArray(ref) ? ref[0] : ref;
+        const part = item.sections[sectionIndex];
+        const blocks = Array.isArray(ref) ? ref.slice(1).map(i => part.blocks[i]) : part.blocks;
+        for (const b of blocks) {
+          if (b === lead) continue;
+          parent.append(group === 'definitions' && item.id === 'imaginary-unit'
+            && sectionIndex === 3 && b === part.blocks[1] ? eurekaQuarterTurn() : block(b));
         }
-        if (boundsCards.length && part.en === 'Summary properties (1)–(8)' && b === part.blocks[part.blocks.length-1]) section.append(...boundsCards);
       }
-      article.append(section);
+    };
+    if (lead) {
+      const intro = block(lead);
+      intro.classList.add('calm-lead');
+      article.append(intro);
     }
+    const core = el('section', '', 'calm-core');
+    core.append(el('h2', group === 'definitions'
+      ? translate(item.sections[0]) : T('The rule', 'சூத்திரம்')));
+    if (plan.definition) {
+      const definition = ChapterTwoBook.definitions.find(d => d.id === plan.definition);
+      const intro = block(definition.sections[0].blocks[1]);
+      intro.classList.add('calm-lead');
+      article.prepend(intro);
+      core.append(block(definition.sections[0].blocks[0]));
+    }
+    if (plan.context) {
+      const [id, section, index] = plan.context;
+      const definition = ChapterTwoBook.definitions.find(d => d.id === id);
+      core.append(block(definition.sections[section].blocks[index]));
+    }
+    addParts(core, plan.core);
+    article.append(core);
+    if (plan.example !== undefined) {
+      const example = el('section', '', 'calm-example');
+      example.append(el('h2', T('A small example', 'ஓர் எளிய எடுத்துக்காட்டு')));
+      addParts(example, [plan.example]);
+      article.append(example);
+    }
+    article.append(...exploreCards(group, item));
+    (plan.details || []).forEach((refs, i) => {
+      const first = refs[0];
+      const section = item.sections[Array.isArray(first) ? first[0] : first];
+      const title = plan.titles?.[i];
+      const detail = disclosure(group + '/' + item.id + '/' + i,
+        title ? T(...title) : translate(section));
+      const body = el('div', '', 'calm-detail-body');
+      addParts(body, refs);
+      detail.append(body);
+      article.append(detail);
+    });
+    addParts(article, plan.why || []);
     const linksNode = problemLinks(item.links);
     if (linksNode) {
-      const sec = el('section', '', 'glee-helps');
-      sec.append(el('h2', T('Apply in Chapter 2', 'அத்தியாயம் 2-இல் பயன்படுத்துக')), linksNode);
-      article.append(sec);
+      const practice = disclosure('links/' + group + '/' + item.id,
+        T('Apply in Chapter 2', 'அத்தியாயம் 2-இல் பயன்படுத்துக'), 'glee-helps');
+      practice.append(linksNode);
+      article.append(practice);
     }
     article.append(el('p', translate(item.ref), 'glee-ref'));
     return article;
@@ -724,16 +740,20 @@ window.ChapterTwoLibrary = (() => {
     const i = entries.findIndex(item => item.id === id);
     const item = entries[i];
     const heading = item ? translate(item) : label(group);
-    const shell = el('div', '', 'book-shell glee-shell glee-group-' + group);
+    const shell = el('div', '', 'book-shell glee-shell glee-group-' + group + (item ? ' calm-reference' : ''));
     const top = el('div', '', 'book-top');
     const back = item ? T(groups[group][2], groups[group][3]) : T('Chapter 2', 'அத்தியாயம் 2');
     top.append(link('← ' + back, item ? url(group) : 'chapter-2', 'book-back'));
     if (item) top.append(el('span', (i + 1) + ' / ' + entries.length, 'book-number'));
-    shell.append(top, el('h1', heading), reviewNotice());
+    shell.append(top);
     if (item) {
-      shell.append(renderEntryPaper(group, item), adjacent(group, entries, i));
+      shell.append(adjacent(group, entries, i, true));
+      const title = el('header', '', 'calm-heading');
+      title.append(el('p', item.badge || item.kind ? translate(item.badge || item.kind) : label(group), 'calm-kicker'),
+        el('h1', heading));
+      shell.append(title, renderEntryPaper(group, item), reviewNotice(), adjacent(group, entries, i));
     } else {
-      shell.append(index(group, entries));
+      shell.append(el('h1', heading), index(group, entries), reviewNotice());
     }
     root.append(shell);
     document.title = heading + ' · ' + T('Chapter 2', 'அத்தியாயம் 2') + ' · Samacheer Maths';
@@ -749,7 +769,6 @@ window.ChapterTwoLibrary = (() => {
   }
 
   function leave() {
-    root.querySelectorAll('.glee-eureka-video video').forEach(video=>video.pause());
     if (root.querySelector('.glee-shell')) document.title = originalTitle;
   }
 

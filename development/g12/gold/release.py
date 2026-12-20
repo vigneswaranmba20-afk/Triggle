@@ -68,12 +68,14 @@ def videos(out, books, keep):
         (out / filename).write_bytes(data)
         keep.add(filename)
         routes[route] = dict(src=filename, title=title, duration=duration)
-    # Use the exact native, click-to-load player without altering Chapter 2.
-    source = (out / 'library-ch2.js').read_text()
-    player = source[source.index('  function eurekaVideo('):source.index('  function eurekaCards(')]
+    # Keep the exact native, click-to-load player independent of Chapter 2.
+    # Its script and styles are emitted only for an approved nonempty manifest.
+    player = (HERE / 'video-player.js').read_text()
     script = ("'use strict';\nwindow.GoldVideo=(()=>{\n" + player +
               'const clips=' + json.dumps(routes) + ';\n' +
               "return (route,lang)=>lang==='en' && clips[route] ? eurekaVideo(clips[route]) : null;\n})();")
     (out / 'gold-video.js').write_text(script)
     keep.add('gold-video.js')
-    return '<script src="gold-video.js"></script>'
+    shutil.copyfile(HERE / 'video-player.css', out / 'gold-video.css')
+    keep.add('gold-video.css')
+    return '<link rel="stylesheet" href="gold-video.css"><script src="gold-video.js"></script>'

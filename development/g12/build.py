@@ -62,6 +62,10 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     review_marker = out / '.infinity-review'
     if review_marker.exists() and not (infinity_review or prism_fusion_review or socrates):
         raise ValueError('Use a separate output directory for the standard Grade 12 build')
+    # A reused output must not carry retired Chapter 2 clips into either
+    # reader tree. Original source videos and archives remain untouched.
+    from discovery import remove_retired_chapter_two_media
+    remove_retired_chapter_two_media(out)
     for p in (HERE/'web').iterdir():
         shutil.copyfile(p,out/p.name)
     shutil.copyfile(REPO/'site/assets/media-language-policy.js', out/'media-language-policy.js')
