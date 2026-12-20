@@ -65,7 +65,8 @@ window.ChapterTwoBook = (() => {
             'மெய் எண்ணின் வர்க்கம் @0-க்குக் குறையாது. எனவே @1-க்கு மெய்யெண் தீர்வு இல்லை. வர்க்கம் @3 ஆக உள்ள @2 என்ற கற்பனை அலகை அறிமுகப்படுத்துகிறோம்.', '0','x^2+1=0','i','-1'),
           p('The principal square root of @0 is @1, above zero on the imaginary axis. Since @2 too, the equation has two solutions, @1 and @3.',
             '@0-இன் முதன்மை வர்க்கமூலம் கற்பனை அச்சில் ஆதிக்கு மேலுள்ள @1. @2 என்பதால் சமன்பாட்டின் இரு தீர்வுகள் @1 மற்றும் @3.', '-1','i','(-i)^2=-1','-i'),
-          eq(m`x^2=-1\iff x=\pm i`)),
+          eq(m`x^2=-1\iff x=\pm i`),
+          eq(m`(3i)^2=9i^2=-9`)),
         section('Powers of i', 'i-இன் அடுக்குகள்',
           eq(m`i^0=1,\quad i^1=i,\quad i^2=-1,\quad i^3=-i`),
           p('Multiply @0 by @1 to get @2. Since @3, the cycle repeats every four steps. Divide any integer exponent @4 by @5 with quotient @6 and non-negative remainder @7.',
@@ -108,7 +109,12 @@ window.ChapterTwoBook = (() => {
             'y=0', m`y\ne0`, 'x=0','0=0+i0')),
         section('Example', 'எளிய எடுத்துக்காட்டு',
           p('For @0, the real and imaginary parts are:', '@0 என்ற கலப்பெண்ணின் மெய் மற்றும் கற்பனைப் பகுதிகள்:', m`z=5-7i`),
-          eq(m`\operatorname{Re}(5-7i)=5,\qquad \operatorname{Im}(5-7i)=-7`))
+          eq(m`\operatorname{Re}(5-7i)=5,\qquad \operatorname{Im}(5-7i)=-7`)),
+        section('Why is the imaginary part real?', 'கற்பனைப் பகுதி ஏன் மெய்யெண்?',
+          p('The two coordinates are real numbers. Multiply the second by @0 just once to recover the imaginary term.',
+            'இரு ஆயங்களும் மெய்யெண்கள். கற்பனை உறுப்பைப் பெற இரண்டாவது ஆயத்தை @0-ஆல் ஒருமுறை பெருக்குக.', 'i'),
+          eq(m`z=\operatorname{Re}(z)+i\operatorname{Im}(z)`),
+          eq(m`5+i(-7)=5-7i`))
       ]
     ),
 
@@ -465,8 +471,8 @@ window.ChapterTwoBook = (() => {
           eq(m`\big|\,|z_1|-|z_2|\,\big|\le |z_1\pm z_2|\le |z_1|+|z_2|`)),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
           p('The modulus is a non-negative real length, not its square. The lower and upper triangle bounds need not equal the actual length.', 'மட்டு மதிப்பு ஒரு குறையற்ற மெய் நீளம்; அது அதன் வர்க்கம் அல்ல. முக்கோணச் சமனிலியின் கீழ் மற்றும் மேல் எல்லைகள் உண்மையான நீளத்திற்குச் சமமாக இருக்க வேண்டியதில்லை.'),
-          p('For (5), @0. For (6), @1 must hold whenever @2. Distance is always non-negative.',
-            '(5)-இல் @0 தேவை. (6)-இல் @2 எனில் @1 கட்டாயம். தொலைவு எப்போதும் குறையற்றது.', m`z_2\ne0`,m`z\ne0`,m`n\le0`),
+          p('A divisor must satisfy @0. For integer powers require @1 whenever @2. Distance is always non-negative.',
+            'வகுத்தலில் @0 தேவை. முழு எண் அடுக்குகளுக்கு @2 எனில் @1 கட்டாயம். தொலைவு எப்போதும் குறையற்றது.', m`z_2\ne0`,m`z\ne0`,m`n\le0`),
           why('Why the triangle bounds work for both sums and differences', 'கூட்டல், கழித்தல் இரண்டிற்கும் முக்கோண எல்லைகள் ஏன் பொருந்துகின்றன?',
             p('Replacing @0 by @1 keeps @2 unchanged, so the upper and lower bounds apply symmetrically to both @3 and @4.',
               '@0-க்குப் பதிலாக @1 எனப் பிரதியிட @2 மாறாது; எனவே மேல் மற்றும் கீழ் எல்லைகள் @3, @4 இரண்டிற்கும் ஒரே மாதிரி பொருந்தும்.',
@@ -518,8 +524,9 @@ window.ChapterTwoBook = (() => {
       [
         section('Reference angle & quadrant rules', 'குறுங்கோணமும் கால்பகுதி விதிகளும்',
           eq(m`z=x+iy\ne0,\quad \theta=\operatorname{Arg}(z)`),
-          p('For a non-zero point on an axis use the axis values below. Otherwise @0 is the acute angle found using inverse tangent, in radians.',
-            'ஆதி தவிர அச்சுகளில் உள்ள புள்ளிகளுக்குக் கீழே உள்ள அச்சு மதிப்புகளைப் பயன்படுத்துக. இல்லையெனில் நேர்மாறு டேன்ஜென்ட் சார்பால் ரேடியனில் கிடைக்கும் குறுங்கோணம் @0.',m`\alpha`),
+          p('Measure @3 from the positive real axis in radians, positive anticlockwise. Choose @0. At @1 the argument is undefined. Off the axes, @2 is the acute angle with the real axis.',
+            'மிகை மெய் அச்சிலிருந்து @3-ஐ ரேடியனில் அளக்கவும். கடிகார எதிர்த்திசை மிகை. @0 எனத் தேர்வு செய்க. @1 எனில் வீச்சு வரையறுக்கப்படாது. அச்சுகளில் இல்லாத புள்ளிக்கு மெய் அச்சுடன் அதன் கதிர் அமைக்கும் குறுங்கோணம் @2.',
+            m`-\pi<\theta\le\pi`, 'z=0',m`\alpha`,m`\theta`),
           eq(m`\alpha=\tan^{-1}\!\left|\dfrac{y}{x}\right|\quad(x\ne0,\ y\ne0)`),
           key(m`\begin{aligned}\mathrm{I}\ (x>0,y>0)&:\ \theta=\alpha\\\mathrm{II}\ (x<0,y>0)&:\ \theta=\pi-\alpha\\\mathrm{III}\ (x<0,y<0)&:\ \theta=\alpha-\pi\\\mathrm{IV}\ (x>0,y<0)&:\ \theta=-\alpha\end{aligned}`)),
         section('Axis values & general argument', 'அச்சு மதிப்புகளும் பொது வீச்சும்',
@@ -531,13 +538,17 @@ window.ChapterTwoBook = (() => {
           '@0-க்கு @1 என்ற கோணத்திலிருந்து @3-ஐக் கழித்தால் முதன்மை வீச்சு @2 கிடைக்கும்.',
           'i^{11}',m`\dfrac{11\pi}{2}`,m`-\dfrac{\pi}{2}`,m`6\pi`),
         section('Principal value', 'முதன்மை வீச்சு',
-          p('@0 has no argument. Writing @1 means that @6 and @7 differ by whole turns. Add or subtract multiples of @2 to reach @3. Replace @4 by @5.',
-            '@0-க்கு வீச்சு இல்லை. @1 எனில் @6, @7 ஆகிய கோணங்களின் வேறுபாடு முழுச் சுற்றுகளாக அமையும். @3-ஐ அடைய @2-இன் முழு எண் மடங்குகளைக் கூட்டுக அல்லது கழிக்கவும். @4 கிடைத்தால் @5 என எழுதவும்.',
-            'z=0',m`A\equiv B\pmod{2\pi}`,m`2\pi`,m`(-\pi,\pi]`,m`-\pi`,m`\pi`,'A','B'),
-          why('Why tan⁻¹(y/x) alone is not enough', 'tan⁻¹(y/x) மட்டும் ஏன் போதாது?',
+          p('Writing @0 means that @5 and @6 differ by whole turns. Add or subtract multiples of @1 to reach @2. Replace @3 by @4.',
+            '@0 எனில் @5, @6 ஆகிய கோணங்களின் வேறுபாடு முழுச் சுற்றுகளாக அமையும். @2-ஐ அடைய @1-இன் முழு எண் மடங்குகளைக் கூட்டுக அல்லது கழிக்கவும். @3 கிடைத்தால் @4 என எழுதவும்.',
+            m`A\equiv B\pmod{2\pi}`,m`2\pi`,m`(-\pi,\pi]`,m`-\pi`,m`\pi`,'A','B'),
+          why('Why check the quadrant?', 'கால்பகுதியை ஏன் பார்க்க வேண்டும்?',
             p('The function @0 outputs only angles in @1, which covers quadrants I and IV; points in quadrants II and III have the same ratio @2 as their opposite quadrant, so @3 must be added or subtracted.',
               '@0 சார்பு @1-இல் உள்ள கோணங்களை மட்டுமே தரும் (I, IV கால்பகுதிகள்); II மற்றும் III கால்பகுதிப் புள்ளிகளுக்கும் அதே விகிதம் @2 வருவதால் @3 கூட்டவோ கழிக்கவோ வேண்டும்.',
-              m`\tan^{-1}`, m`(-\pi/2,\pi/2)`, m`\dfrac{y}{x}`, m`\pi`)))
+              m`\tan^{-1}`, m`(-\pi/2,\pi/2)`, m`\dfrac{y}{x}`, m`\pi`),
+            p('Both slopes are @0. Reversing the ray changes the angle by half a turn.',
+              'இரு சாய்வுகளும் @0. கதிரின் திசையை எதிர்த்திசையாக்கினால் கோணம் அரைச் சுற்று மாறும்.', '1'),
+            eq(m`\operatorname{Arg}(1+i)=\dfrac\pi4`),
+            eq(m`\operatorname{Arg}(-1-i)=-\dfrac{3\pi}4`)))
       ],
       [
         linkRef('g12-ch2-example-2.22', 'Example 2.22', 'எடுத்துக்காட்டு 2.22'),
@@ -765,7 +776,7 @@ window.ChapterTwoBook = (() => {
         key(m`\begin{aligned}\overline{z_1+z_2}&=\overline{z_1}+\overline{z_2}\\\overline{z_1z_2}&=\overline{z_1}\,\overline{z_2}\end{aligned}`)
       ],
       [
-        p('Let @0 and @1 with @2.', '@2 மெய் எண்களாகக் கொண்ட @0 மற்றும் @1 என்க.', 'z_1=x_1+iy_1', 'z_2=x_2+iy_2', m`x_1,y_1,x_2,y_2,x,y\in\mathbb{R}`),
+        p('Let @0 and @1 with @2.', '@2 மெய் எண்களாகக் கொண்ட @0 மற்றும் @1 என்க.', 'z_1=x_1+iy_1', 'z_2=x_2+iy_2', m`x_1,y_1,x_2,y_2\in\mathbb{R}`),
         eq(m`\begin{aligned}\overline{z_1+z_2}&=\overline{(x_1+x_2)+i(y_1+y_2)}\\&=(x_1+x_2)-i(y_1+y_2)\\&=(x_1-iy_1)+(x_2-iy_2)\\&=\overline{z_1}+\overline{z_2}\end{aligned}`),
         p('For the product, @0, so:', 'பெருக்கலுக்கு @0 என்பதால்:', 'z_1z_2=(x_1x_2-y_1y_2)+i(x_1y_2+x_2y_1)'),
         eq(m`\begin{aligned}\overline{z_1z_2}&=(x_1x_2-y_1y_2)-i(x_1y_2+x_2y_1)\\\overline{z_1}\,\overline{z_2}&=(x_1-iy_1)(x_2-iy_2)\\&=(x_1x_2-y_1y_2)-i(x_1y_2+x_2y_1)\end{aligned}`),
@@ -837,9 +848,9 @@ window.ChapterTwoBook = (() => {
         guruPart('Conclusion', 'முடிவு',
           key(m`\begin{aligned}z\in\mathbb{R}&\iff z=\overline{z}\\z\in i\mathbb{R}&\iff z=-\overline{z}\end{aligned}`))
       ],
-      p('Test @0 without expanding. Its conjugate is @1, so @2 is purely imaginary.',
-        '@0-ஐ விரிவாக்காமல் சோதிக்கலாம். அதன் இணைக் கலப்பெண் @1 என்பதால் @2 முழுவதும் கற்பனை எண்.',
-        m`u=z-\overline z`,m`\overline z-z=-u`,'u'),
+      p('Test @0 without expanding. Its conjugate is @1, so @2 is purely imaginary. For @3 this gives @4.',
+        '@0-ஐ விரிவாக்காமல் சோதிக்கலாம். அதன் இணைக் கலப்பெண் @1 என்பதால் @2 முழுவதும் கற்பனை எண். @3 எனில் @4.',
+        m`u=z-\overline z`,m`\overline z-z=-u`,'u','z=2+3i','u=(2+3i)-(2-3i)=6i'),
       [
         linkRef('g12-ch2-ex2.4-q7-i', 'Exercise 2.4 Q7(i)', 'பயிற்சி 2.4 வினா 7(i)'),
         linkRef('g12-ch2-example-2.8', 'Example 2.8', 'எடுத்துக்காட்டு 2.8')

@@ -79,8 +79,26 @@ def test_lab(page, route, lang, shots):
     assert summary.inner_text() == ('Explore' if lang == 'en' else 'ஆராய்ந்து பாருங்கள்')
     summary.press('Enter')
     reveal = lab.locator('button[aria-expanded]')
+    expect(reveal).to_have_attribute('aria-expanded', 'true')
+    expect(lab.locator('.glee-svg:visible').first).to_be_visible()
+    expect(lab.locator('.discovery-recall details')).not_to_have_attribute('open', '')
+    assert not lab.locator('input:visible').count()
+    if lesson == 10:
+        choices = lab.locator('.discovery-controls > .discovery-buttons button')
+        expect(choices).to_have_count(4)
+        for index, (angle, coords) in enumerate([
+                (r'\dfrac{\pi}{4}', '1, 1'), (r'\dfrac{3\pi}{4}', '-1, 1'),
+                (r'-\dfrac{3\pi}{4}', '-1, -1'), (r'-\dfrac{\pi}{4}', '1, -1')]):
+            choices.nth(index).tap()
+            expect(choices.nth(index)).to_have_attribute('aria-pressed', 'true')
+            assert coords in lab.locator('svg.glee-svg').text_content()
+            assert r'\operatorname{Arg}(z)=' + angle + '=' in ''.join(lab.locator('annotation').all_text_contents())
+        choices.nth(1).tap()
+    reveal.press('Space')
     expect(reveal).to_have_attribute('aria-expanded', 'false')
     assert not lab.locator('.glee-svg:visible').count()
+    if lesson == 9:
+        assert lab.locator('.discovery-grid .formula').count() == 4
     reveal.press('Space')
     expect(lab.locator('.glee-svg:visible').first).to_be_visible()
     assert lab.locator('.discovery-result').inner_text()
@@ -146,7 +164,9 @@ def controls(page, lab, lesson, lang, shots):
     set_value(name, value)
     assert drawing() != before and output() != prev, lesson
     if lesson == 9:
+        reveal.click()
         assert lab.locator('.discovery-grid .formula').count() == 4
+        reveal.click()
         for val in [101, '', 'Infinity']:
             set_value('a', val)
             assert reveal.is_disabled() and lab.locator('[role=status]').inner_text()
@@ -154,6 +174,10 @@ def controls(page, lab, lesson, lang, shots):
         set_value('b', 0)
         assert lab.locator('.glee-svg circle').count() == 1 and not lab.locator('.discovery-grid').count()
     elif lesson == 10:
+        for x, y, angle in [(1,0,'0'), (-1,0,r'\pi'), (0,1,r'\dfrac{\pi}{2}'), (0,-1,r'-\dfrac{\pi}{2}')]:
+            set_value('x', x)
+            set_value('y', y)
+            assert r'\operatorname{Arg}(z)=' + angle + '=' in ''.join(lab.locator('annotation').all_text_contents())
         set_value('x', 0)
         set_value('y', 0)
         assert lab.locator('.glee-svg path').count() == 1  # Axes alone.
@@ -177,6 +201,9 @@ def controls(page, lab, lesson, lang, shots):
         set_value('radius', 0)
         assert 'w=0' in lab.locator('annotation').all_text_contents()
     lab.locator('.discovery-buttons button').last.click()
+    expect(reveal).to_have_attribute('aria-expanded', 'true')
+    assert drawing() == before
+    reveal.click()
     expect(reveal).to_have_attribute('aria-expanded', 'false')
     assert not lab.locator('.glee-svg:visible').count()
     reveal.click()
@@ -209,9 +236,7 @@ def goto(page, route):
 
 
 def open_explanations(page):
-    # Explore is exercised separately with Reveal. Opening it blindly moves
-    # the unity diagram into its prediction state, which intentionally hides
-    # the answer. Keep the reference figure in its ordinary explanation here.
+    # Keep the shared unity diagram in its reference location for geometry checks.
     page.locator('.glee-lab').evaluate_all('items => items.forEach(d => d.open = false)')
     page.locator('.calm-detail:not(.glee-lab):not(.glee-proof-section)').evaluate_all(
         'items => items.forEach(d => d.open = true)')
@@ -311,12 +336,26 @@ def audit(page, label, shots, capture=False):
             const copy = node.querySelector('.katex-html').cloneNode(true);
             // KaTeX draws extra-tall parentheses using SVG paths.
             for (const paren of copy.querySelectorAll('.mopen,.mclose')) {
-              if (paren.querySelector('.delimsizing.mult svg'))
-                paren.textContent = paren.matches('.mopen') ? '(' : ')';
+              const path = paren.querySelector('.delimsizing.mult svg path');
+              if (path) {
+                // Tall square brackets have straight horizontal and vertical
+                // strokes. Round parentheses include curves in this KaTeX build.
+                const square = /^[MmHhVvZz\d.\s-]+$/.test(path.getAttribute('d'));
+                paren.textContent = (square ? '[]' : '()')[Number(paren.matches('.mclose'))];
+              }
             }
             return copy.textContent.replace(/[\s\u200b]/g, '');
           };
-          if (symbols(e) !== symbols(original) ||
+          // KaTeX serializes aligned HTML by column. For a single-column
+          // reflow independently serialize the source in reading order.
+          let visual = original;
+          if (glyphs.classList.contains('glee-rows') && tex.startsWith('\\begin{aligned}')) {
+            visual = document.createElement('span');
+            const rows = tex.replace('\\begin{aligned}', '\\begin{gathered}')
+              .replace('\\end{aligned}', '\\end{gathered}').replaceAll('&', ' ');
+            katex.render(rows, visual, {displayMode:true, strict:'ignore'});
+          }
+          if (symbols(e) !== symbols(visual) ||
               e.querySelector('math').outerHTML !== original.querySelector('math').outerHTML)
             bad.push('changed-expression:' + tex);
           if (!glyphs.querySelector('.mtable')) bad.push('missing-rows:' + tex);
@@ -542,6 +581,20 @@ def run(url, shots):
                         assert detail.get_attribute('open') is None, route
                         expect(detail.locator(':scope > summary')).to_be_visible()
                     evidence[f'{lang}-initial-{group}-{ids[i]}'] = audit(page, f'{lang}-initial-{group}-{ids[i]}', shots)
+                    article = page.locator('.glee-paper')
+                    expect(article.locator('.calm-example')).to_be_visible()
+                    expect(article.locator('.calm-core .book-key').first).to_be_visible()
+                    if group == 'formulas':
+                        visible = '\n'.join(article.locator('.calm-core annotation, .calm-example annotation').all_text_contents())
+                        for token in {
+                            'principal-argument': [r'-\pi<\theta\le\pi', 'z=0', r'\alpha-\pi', r'\operatorname{Arg}(-1-i)', r'-\dfrac{3\pi}{4}'],
+                            'roots-and-unity': ['w_k=', 'w=0', 'z=0', r'n\ge 2', 'n-1'],
+                            'complex-arithmetic': [r'z_2\ne 0', '0^0'],
+                            'conjugation': [r'z_2\ne 0', r'n\le0'],
+                            'modulus': [r'z_2\ne0', r'n\le0'],
+                            'de-moivre-powers': ['q>0', '0^0'],
+                        }.get(ids[i], []):
+                            assert token in visible, (route, token)
                     test_lab(page, route, lang, shots)
                     open_explanations(page)
                     if route == 'library-2/definitions/imaginary-unit':

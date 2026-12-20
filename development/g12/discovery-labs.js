@@ -115,34 +115,48 @@ function field(parent, name, title, initial, min, max, step = 1) {
 
 function presets(parent, x, y, values) {
   const bar = el('div', '', 'discovery-buttons');
+  const group = parent.closest('.discovery-controls') || parent;
   for (const [label, a, b] of values) {
-    bar.append(button(label, () => {
+    const choice = button(label, () => {
       x.value = a;
-      y.value = b;
+      if (y) y.value = b;
       x.dispatchEvent(new Event('input', {bubbles:true}));
-    }));
+    });
+    const mark = () => choice.setAttribute('aria-pressed', String(x.valueAsNumber === a && (!y || y.valueAsNumber === b)));
+    group.addEventListener('input', mark);
+    group.addEventListener('reset', mark);
+    mark();
+    bar.append(choice);
   }
   parent.append(bar);
 }
 
+function freeControls(box) {
+  const controls = fold(T('Explore freely', 'விருப்பப்படி மாற்றிப் பாருங்கள்'));
+  box.append(controls);
+  return controls;
+}
+
 function twoRoots(box) {
-  const a = field(box, 'a', T('Real part a', 'மெய்ப் பகுதி a'), -3, -100, 100, 'any');
-  const b = field(box, 'b', T('Imaginary part b', 'கற்பனைப் பகுதி b'), -4, -100, 100, 'any');
+  const free = freeControls(box);
+  const a = field(free, 'a', T('Real part a', 'மெய்ப் பகுதி a'), -3, -100, 100, 'any');
+  const b = field(free, 'b', T('Imaginary part b', 'கற்பனைப் பகுதி b'), -4, -100, 100, 'any');
   presets(box, a, b, [['−3−4i',-3,-4], ['3+4i',3,4], ['−9',-9,0], ['9',9,0], ['0',0,0]]);
   return (ask, result, show) => {
     const A = a.valueAsNumber, B = b.valueAsNumber;
     const pairs = squareRoots(A, B);
     const [x,y] = pairs[0];
     const relation = Number.isInteger(x) && Number.isInteger(y) ? '=' : tex`\approx`;
-    ask.append(eq(`w^2=z=${complex(A,B)}`));
-    if (B) {
+    const rounded = [A,B].some(v => Number(v.toPrecision(5)) !== v);
+    ask.append(eq(tex`w^2=z${rounded ? '\\approx' : '='}${complex(A,B)}`));
+    if (!show && B) {
       ask.append(p('Which two sign pairs work?', 'எந்த இரு குறி இணைகள் பொருந்தும்?'));
       const grid = el('div', '', 'discovery-grid');
       for (const u of [x,-x]) for (const v of [Math.abs(y),-Math.abs(y)]) {
         grid.append(eq(complex(u,v)));
       }
       ask.append(grid);
-    } else ask.append(p('How many different roots? On which axis?', 'எத்தனை வெவ்வேறு மூலங்கள்? எந்த அச்சில் அமையும்?'));
+    } else if (!show) ask.append(p('How many different roots? On which axis?', 'எத்தனை வெவ்வேறு மூலங்கள்? எந்த அச்சில் அமையும்?'));
     if (!show) return;
     if (pairs.length === 1) {
       result.append(plane(point([120,104]), T('One distinct root at the origin.', 'ஆதியில் ஒரே ஒரு மூலம்.')),
@@ -157,7 +171,7 @@ function twoRoots(box) {
         eq(tex`\sqrt z${relation} ${complex(x,y)}`));
       if (B) result.append(p(B < 0 ? 'Opposite signs give a negative product.' : 'Like signs give a positive product.',
         B < 0 ? 'வெவ்வேறு குறிகள் குறைப் பெருக்கற்பலனைத் தரும்.' : 'ஒரே குறிகள் மிகைப் பெருக்கற்பலனைத் தரும்.'),
-        eq(`2xy=${number(B)}`));
+        eq(tex`2xy${rounded ? '\\approx' : '='}${number(B)}`));
       else result.append(p(A < 0 ? 'A negative real number needs imaginary roots since i² = −1.' : 'A positive real number has two real roots.',
         A < 0 ? 'i² = −1 என்பதால் குறை மெய்யெண்ணின் மூலங்கள் கற்பனை எண்கள்.' : 'மிகை மெய்யெண்ணிற்கு இரு மெய் மூலங்கள் உள்ளன.'));
       for (const [s,t] of pairs) {
@@ -177,31 +191,55 @@ function twoRoots(box) {
 }
 
 
+// These are the exact multiples of π/4 on the integer grid.
+export function exactAngle(a,b) {
+  if ((!a && !b) || (a && b && Math.abs(a)!==Math.abs(b))) return null;
+  const eighths = Math.round(argument(a,b)*4/pi);
+  const value = ['0',tex`\dfrac{\pi}{4}`,tex`\dfrac{\pi}{2}`,tex`\dfrac{3\pi}{4}`,tex`\pi`];
+  return (eighths<0 ? '-' : '') + value[Math.abs(eighths)];
+}
+
 function compass(box) {
-  const x = field(box, 'x', 'x', -1, -5, 5);
-  const y = field(box, 'y', 'y', 1, -5, 5);
-  presets(box,x,y,[['I',1,1],['II',-1,1],['III',-1,-1],['IV',1,-1],
-    ['+x',1,0],['−x',-1,0],['+y',0,1],['−y',0,-1],['O',0,0]]);
+  const free = freeControls(box);
+  const x = field(free, 'x', T('Real part x','மெய்ப் பகுதி x'), -1, -5, 5);
+  const y = field(free, 'y', T('Imaginary part y','கற்பனைப் பகுதி y'), 1, -5, 5);
+  presets(box,x,y,[['I · 1+i',1,1],['II · −1+i',-1,1],['III · −1−i',-1,-1],['IV · 1−i',1,-1]]);
+  presets(free,x,y,[['+x',1,0],['−x',-1,0],['+y',0,1],['−y',0,-1],['O',0,0]]);
   return (ask, result, show) => {
     const a = +x.value, b = +y.value, theta = argument(a,b);
-    ask.append(eq(`z=${complex(a,b)}`), p('From the positive real axis, which way would you turn for the principal angle?',
-      'முதன்மை வீச்சைக் காண மிகை மெய் அச்சிலிருந்து எந்தத் திசையில் திரும்புவீர்கள்?'));
-    if (!show) return;
-    if (theta === null) result.append(plane(point([120,104]),
+    ask.append(eq(`z=${complex(a,b)}`));
+    if (!show) {
+      ask.append(p('From the positive real axis, which way would you turn for the principal angle?',
+        'முதன்மை வீச்சைக் காண மிகை மெய் அச்சிலிருந்து எந்தத் திசையில் திரும்புவீர்கள்?'));
+      return;
+    }
+    if (theta === null) result.append(plane(point([120,104])+'<text x="98" y="119">O (0,0)</text>',
       T('The origin has no direction. Its argument is undefined.', 'ஆதிக்குத் திசை இல்லை. அதன் வீச்சு வரையறுக்கப்படாது.')));
     else {
-      const end = pos([a,b], 11);
+      // A common scale on both axes, fitted to the selected vector.
+      const end = pos([a,b], 74/Math.hypot(a,b));
       const ref = a && b ? Math.atan(Math.abs(b/a)) : null;
       const start = a < 0 ? Math.sign(b)*pi : 0;
       const direction = theta < 0 ? T('Clockwise', 'கடிகாரத் திசை') :
         theta > 0 ? T('Anticlockwise', 'கடிகார எதிர்த்திசை') : T('No turn', 'சுழற்சி இல்லை');
-      result.append(plane(line([120,104], pos(rectangular(81,theta),1)) + point(end) +
-        arc(0,theta,38) + (ref ? arc(start,theta-start,58,true) : ''),
-        direction + (ref ? T(' · Dashed arc gives α.', ' · இடைக்கோட்டு வில் α-ஐக் காட்டுகிறது.') : '')),
-        eq(tex`\operatorname{Arg}(z)\approx ${number(theta/rad)}^\circ`),
-        eq(tex`\theta\approx ${number(theta)}\ \mathrm{rad}`));
-      if (ref) result.append(eq(tex`\alpha=\tan^{-1}\left|\dfrac yx\right|`),
-        eq(tex`\alpha\approx ${number(ref/rad)}^\circ`));
+      const right = a > 0 || (!a && b < 0);
+      const labelX = right ? 203 : 37;
+      const labelY = b>0 ? Math.min(end[1]-14,72) : b<0 ? Math.max(end[1]+14,136) : 83;
+      const labels = `<text class="glee-key" x="${labelX}" y="${labelY}">z (${a}, ${b})</text>
+        <text x="${a<0 ? 131 : 109}" y="${b<0 ? 93 : 115}">O</text>`;
+      const exact = exactAngle(a,b);
+      result.append(plane(line([120,104],end) + point(end) + labels +
+        arc(0,theta,34) + (ref ? arc(start,theta-start,53,true) : ''),
+        direction + (theta ? T(' · Solid arc θ', ' · தொடர்வில் θ') : '') +
+          (ref ? T(' · Dashed arc α', ' · இடைக்கோட்டு வில் α') : '')),
+        eq(exact ? tex`\operatorname{Arg}(z)=${exact}=${Math.round(theta/rad)}^\circ`
+          : tex`\operatorname{Arg}(z)\approx ${number(theta/rad)}^\circ`));
+      if (!exact) result.append(eq(tex`\theta\approx ${number(theta)}\ \mathrm{rad}`));
+      if (ref) {
+        const rule = a>0 ? (b>0 ? '\\alpha' : '-\\alpha') : (b>0 ? '\\pi-\\alpha' : '\\alpha-\\pi');
+        result.append(eq(tex`\alpha=\tan^{-1}\dfrac{${Math.abs(b)}}{${Math.abs(a)}}${exact ? '=\\dfrac{\\pi}{4}' : '\\approx '+number(ref/rad)+'^\\circ'}`),
+          eq(tex`\theta=${rule}`));
+      }
     }
     result.append(why(eq(tex`-\pi<\theta\le\pi`), eq(tex`\arg z=\theta+2k\pi`), eq(tex`k\in\mathbb Z,\ z\ne0`),
       p('Use the quadrant off the axes. On an axis read the direction directly.', 'அச்சுகளில் இல்லாதபோது கால்பகுதியைப் பயன்படுத்துக. அச்சில் திசையை நேராகக் காண்க.'),
@@ -213,14 +251,16 @@ function compass(box) {
   };
 }
 
-function polar(box) {
-  const radius = field(box,'r',T('Radius r','ஆரம் r'),2,0,5,.5);
-  const angle = field(box,'theta',T('Angle θ (°)','கோணம் θ (°)'),60,-180,180,5);
+function polar(box, lab) {
+  const free = freeControls(box);
+  const radius = field(free,'r',T('Radius r','ஆரம் r'),2,0,5,.5);
+  const angle = field(free,'theta',T('Angle θ (°)','கோணம் θ (°)'),60,-180,180,5);
+  presets(box,radius,angle,[['2 ∠ 60°',2,60],['2 ∠ 120°',2,120],['4 ∠ 60°',4,60]]);
   const experiment = el('div');
   const second = field(experiment,'s',T('Second radius s','இரண்டாம் ஆரம் s'),2,0,5);
   const answers = el('div');
   answers.setAttribute('aria-live', 'polite');
-  const operations = fold(T('Multiply or divide', 'பெருக்கல் அல்லது வகுத்தல்'),experiment,answers);
+  const operations = fold(T('Multiply or divide', 'பெருக்கல் அல்லது வகுத்தல்'),answers,fold(T('Change s','s-ஐ மாற்றுக'),experiment));
   function calculate() {
     const r = +radius.value, t = +angle.value, s = +second.value;
     answers.replaceChildren(eq('u='+cis(s,30)));
@@ -228,18 +268,23 @@ function polar(box) {
       const pair = combine(r,t,s,30,divide);
       if (!pair) answers.append(p('Division by zero is undefined.', 'பூஜ்ஜியத்தால் வகுத்தல் வரையறுக்கப்படாது.'));
       else {
-        answers.append(eq((divide ? tex`\dfrac zu=` : 'zu=')+cis(...pair)));
+        const answer = divide && r && !Number.isInteger(r/s)
+          ? tex`\dfrac{${number(r)}}{${s}}\operatorname{cis}(${pair[1]}^\circ)` : cis(...pair);
+        answers.append(eq((divide ? tex`\dfrac zu=` : 'zu=')+answer));
         if (!pair[0]) answers.append(p('Zero has no argument.', 'பூஜ்ஜியத்திற்கு வீச்சு இல்லை.'));
       }
     }
   }
+  operations.open = ['polar-operations','polar-property-2','polar-property-3'].includes(lab.dataset.topic);
   second.addEventListener('input', () => { second.previousElementSibling.value = second.value; calculate(); });
   return (ask, result, show) => {
     const r = +radius.value, t = +angle.value;
-    ask.append(p('Move one slider. Will the length or the direction change?', 'ஒரு நகர்த்தியை நகர்த்துங்கள். நீளம் மாறுமா, திசை மாறுமா?'));
+    if (!show) ask.append(p('Which changes, length or direction?', 'எது மாறும், நீளமா, திசையா?'));
     if (!show) { second.value = 2; operations.open = false; return; }
     const [x,y] = rectangular(r,t*rad).map(v => Math.abs(v)<1e-12 ? 0 : v);
     const end = pos([x,y],16);
+    const special = (t===60 || t===120) && (r===2 || r===4);
+    const surd = (r===4 ? '2' : '') + '\\sqrt3';
     if (!r) result.append(plane(point([120,104]),T('Only the origin. The slider angle is a setting. Zero has no argument.',
       'ஆதி மட்டும். நகர்த்தியில் உள்ள கோணம் ஓர் அமைப்பே. பூஜ்ஜியத்திற்கு வீச்சு இல்லை.')),eq('z=0'));
     else result.append(plane(ring(16*r)+
@@ -247,8 +292,13 @@ function polar(box) {
       line([120,104],end)+arc(0,t*rad,Math.min(26,r*11))+point(end),
       T('The dashed circle keeps r fixed. The projections give x and y.',
         'இடைக்கோட்டு வட்டத்தில் ஆரம் மாறாது. அச்சுகளின் மீதான வீழல்கள் x, y தரும்.')),
-      eq(tex`x=r\cos\theta\approx ${number(x)}`),eq(tex`y=r\sin\theta\approx ${number(y)}`),
-      eq(tex`z\approx ${complex(x,y)}`),eq('z='+cis(r,t)),eq(tex`\operatorname{Arg}(z)=${t===-180 ? 180 : t}^\circ`));
+      eq('z='+cis(r,t)),
+      eq(tex`x=r\cos\theta${special ? '=' : '\\approx '}${number(x)}`),
+      eq(tex`y=r\sin\theta${special ? '='+surd : '\\approx '+number(y)}`),
+      eq(special ? tex`z=${number(x)}+${surd}i` : tex`z\approx ${complex(x,y)}`),
+      eq(tex`\operatorname{Arg}(z)=${t===-180 ? 180 : t}^\circ`));
+    if (r && lab.dataset.topic==='polar-property-1')
+      result.append(eq(tex`z^{-1}=\dfrac1{${r}}\operatorname{cis}(${-t}^\circ)`));
     second.previousElementSibling.value = second.value;
     calculate();
     result.append(operations,why(
@@ -264,14 +314,15 @@ function polar(box) {
 }
 
 function powers(box) {
-  const input = field(box,'n',T('Integer power n','முழு எண் அடுக்கு n'),2,-4,8);
+  const input = field(freeControls(box),'n',T('Integer power n','முழு எண் அடுக்கு n'),2,-4,8);
+  presets(box,input,null,[['n = −1',-1],['n = 0',0],['n = 2',2],['n = 4',4]]);
   const exact = n => {
     const [a,b,d] = power(n);
     return d===1 ? complex(a,b) : tex`\dfrac{${complex(a,b)}}{${d}}`;
   };
   return (ask, result, show) => {
     const n = +input.value;
-    ask.append(eq(`(1+i)^{${n}}=\\,?`), p('Predict the direction and length.', 'திசையையும் நீளத்தையும் ஊகிக்கவும்.'));
+    if (!show) ask.append(eq(`(1+i)^{${n}}=\\,?`), p('Predict the direction and length.', 'திசையையும் நீளத்தையும் ஊகிக்கவும்.'));
     if (!show) return;
     const steps = Array.from({length:Math.abs(n)+1}, (_,k) => k*Math.sign(n));
     const at = i => pos(rectangular(72,i*pi/4),1);
@@ -281,12 +332,12 @@ function powers(box) {
       T('Unit directions only. Each step turns 45° forward for multiplication or backward for division.',
         'அலகுத் திசைகள் மட்டும். ஒவ்வொரு படியிலும் பெருக்கினால் 45° முன்னும் வகுத்தால் 45° பின்னும் சுழலும்.')),
       eq(`z=1+i`),eq(`z^{${n}}=${exact(n)}`),
-      p('Actual length', 'உண்மையான நீளம்'),eq(tex`(\sqrt2)^{${n}}\approx ${number(Math.SQRT2**n)}`),
+      p('Actual length', 'உண்மையான நீளம்'),eq(tex`(\sqrt2)^{${n}}` + (n%2 ? '' : '='+number(2**(n/2)))),
       p('Total turn and principal angle', 'மொத்தச் சுழற்சியும் முதன்மை வீச்சும்'),
       eq(tex`n\theta=${45*n}^\circ`),eq(tex`\operatorname{Arg}(z^n)=${Math.round(argument(x,y)/rad)}^\circ`),
       p('Start at 1. Multiply by 1 + i for each step up, divide by it for each step down.',
         '1-இல் தொடங்குக. அடுக்கு ஒன்று கூடும்போது 1 + i ஆல் பெருக்குக. ஒன்று குறையும்போது அதனால் வகுக்கவும்.'),
-      ...steps.map(i => eq(`z^{${i}}=${exact(i)}`)),
+      fold(T('Successive powers','அடுத்தடுத்த அடுக்குகள்'), ...steps.map(i => eq(`z^{${i}}=${exact(i)}`))),
       why(eq(tex`z=r\operatorname{cis}\theta`),eq(tex`z^n=r^n(\cos n\theta+i\sin n\theta)`),
         p('For integer n, each factor adds its angle and multiplies the length. Zero accepts positive powers only. Fractional powers may have several values.',
           'முழு எண் அடுக்கில் ஒவ்வொரு காரணியின் கோணமும் கூடும், நீளங்கள் பெருகும். பூஜ்ஜியத்திற்கு மிகை அடுக்குகள் மட்டுமே பொருந்தும். பின்ன அடுக்கிற்குப் பல மதிப்புகள் இருக்கலாம்.'),
@@ -398,18 +449,30 @@ export function mount(lab, id, unityFigure) {
   status.setAttribute('role','status');
   result.setAttribute('aria-live','polite');
   const draw = ({9:twoRoots,10:compass,11:polar,12:powers,13:polygon})[id](box,lab,unityFigure);
-  let show = false;
+  const objectives = {
+    9: ['Compare the signs of the two square roots.', 'இரு வர்க்கமூலங்களின் குறிகளை ஒப்பிடுங்கள்.'],
+    10: ['Compare I and III. Both slopes are 1. How does reversing the ray change the principal angle?', 'I, III கால்பகுதிகளை ஒப்பிடுங்கள். இரு சாய்வுகளும் 1. கதிரின் திசை மாறும்போது முதன்மை வீச்சு எப்படி மாறும்?'],
+    11: ['Change the radius or angle and compare the coordinates.', 'ஆரத்தையோ கோணத்தையோ மாற்றி ஆயங்களை ஒப்பிடுங்கள்.'],
+    12: ['Compare the total turn with the principal angle.', 'மொத்தச் சுழற்சியையும் முதன்மை வீச்சையும் ஒப்பிடுங்கள்.'],
+    13: ['See how the order sets the angle between adjacent roots.', 'படி மாறும்போது அடுத்தடுத்த மூலங்களுக்கு இடையிலான கோணம் எவ்வாறு மாறுகிறது எனப் பாருங்கள்.']
+  };
+  const presets = box.querySelector(':scope > .discovery-buttons');
+  if (presets) box.prepend(presets);
+  let show = true;
   const reveal = button('', () => { show = !show; update(); });
   const reset = button(T('Reset','மீட்டமை'), () => {
-    show = false;
+    show = true;
     for (const input of box.querySelectorAll('input,select')) {
       input.value = input.dataset.initial;
       if (input.tagName === 'SELECT') input.dispatchEvent(new Event('change'));
     }
+    for (const input of result.querySelectorAll('input')) input.value = input.dataset.initial;
+    result.querySelector('input[name="radius"]')?.dispatchEvent(new Event('input',{bubbles:true}));
+    box.dispatchEvent(new Event('reset'));
     update();
   });
   actions.append(reveal,reset);
-  lab.append(box,status,ask,actions,result);
+  lab.append(p(...objectives[id]),box,status,ask,actions,result);
   function update() {
     ask.replaceChildren();
     result.replaceChildren();
@@ -422,9 +485,10 @@ export function mount(lab, id, unityFigure) {
     }
     status.textContent = invalid ? T('Enter numbers from −100 to 100 for a and b.', 'a, b இரண்டிற்கும் −100 முதல் 100 வரை எண்களை உள்ளிடுக.') : '';
     reveal.disabled = invalid;
-    reveal.textContent = show ? T('Predict again','மீண்டும் ஊகிக்கவும்') : T('Reveal','விடையைக் காட்டு');
+    reveal.textContent = show ? T('Hide to predict','மறைத்து ஊகிக்கவும்') : T('Reveal','விடையைக் காட்டு');
     reveal.setAttribute('aria-expanded', String(show && !invalid));
     if (!invalid) draw(ask,result,show);
+    queueFormulaLayout();
   }
   for (const input of box.querySelectorAll('input,select')) {
     if (input.tagName === 'SELECT') input.dataset.initial = '3';

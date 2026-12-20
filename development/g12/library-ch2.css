@@ -528,3 +528,17 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   .calm-reference .calm-top-nav .book-page { padding-inline: .55rem; }
   .calm-reference .calm-heading { margin-top: 1.2rem; }
 }
+
+.calm-reference .discovery-buttons [aria-pressed=true] {
+  background: var(--glee-tint);
+  box-shadow: inset 0 0 0 1px var(--glee-accent);
+}
+.calm-reference .glee-lab[data-lesson="10"] .discovery-controls > .discovery-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+}
+.calm-reference .glee-lab .discovery-controls > details { margin: .25rem 0; }
+.calm-reference .calm-core .formula + h2 { margin-top: .8rem; }
+/* Keep full-size glyphs. Tighten only the inter-operator glue on wrapped lines. */
+.calm-reference .glee-rows .mspace { margin-right: .075em !important; }
+.calm-reference .book-key:has(.glee-rows) { padding-inline: .1rem; }

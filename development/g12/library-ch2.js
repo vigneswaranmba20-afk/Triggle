@@ -327,6 +327,79 @@ window.ChapterTwoLibrary = (() => {
     return stack(rows);
   }
 
+  // At enlarged text sizes an aligned table may be wider than the paper
+  // even after the first two layouts. Read complete equations row by row.
+  // Only break at outer operators. Never split a radical, index or fraction.
+  function narrowRows(source, node) {
+    const raw = String.raw;
+    if (source.includes(raw`\begin`) && !source.startsWith(raw`\begin{aligned}`)) return;
+    const stack = rows => raw`\begin{gathered}${rows.join(raw`\\`)}\end{gathered}`;
+    const probe = el('span');
+    probe.style.cssText = 'position:fixed;visibility:hidden;width:max-content;white-space:nowrap';
+    node.append(probe);
+    const css = getComputedStyle(node);
+    const limit = node.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight) - 2;
+    const fits = row => {
+      katex.render(raw`\displaystyle ${row}`,probe,{output:'html',trust:false});
+      return probe.getBoundingClientRect().width <= limit;
+    };
+    function lines(row) {
+      if (fits(row)) return [row];
+      const breaks = [];
+      let depth = 0;
+      for (const match of row.matchAll(/\\[a-zA-Z]+|\\.|[{}()[\]=,:+-]/g)) {
+        const token = match[0], i = match.index;
+        if (!depth && i && row.startsWith(raw`)(\cos`, i-1)) breaks.push({at:i, penalty:.2});
+        if ('{(['.includes(token)) ++depth;
+        else if ('})]'.includes(token)) --depth;
+        if (depth || !i || /[_^]/.test(row[i-1])) continue;
+        const space = /^\\q?quad$/.test(token) || row.startsWith(raw`\ (n`, i);
+        const relation = /^(?:=|\\(?:equiv|le|ge|iff|implies|longleftrightarrow|times|cdot|pmod|in))$/.test(token);
+        const cut = [',',':'].includes(token) ? i+1 : i;
+        if (space || relation || /^[+,:-]$/.test(token)) {
+          const at = cut;
+          if (at < row.length && row.slice(0,at).trim() && row.slice(at).trim())
+            breaks.push({at, penalty:Math.abs(at/row.length-.5) + (token === ':' ? -1 : space ? -.4 : relation ? 0 : .3)});
+        }
+      }
+      const split = breaks.sort((a,b)=>a.penalty-b.penalty)[0];
+      if (!split) {
+        // Preserve the scope of a bar, radical, power or coefficient when
+        // a sum must wrap inside it. Keep the sign on the continuation.
+        const parts = /\((\\cos\\theta_1\\cos\\theta_2)([+-]\\sin\\theta_1\\sin\\theta_2)\)(\+i)\((\\sin\\theta_1\\cos\\theta_2)([+-]\\cos\\theta_1\\sin\\theta_2)\)/;
+        const inside = row
+          .replace(parts, (_,a,b,i,c,d) => stack([raw`\left(${stack([a,b])}\right)`,raw`${i}\left(${stack([c,d])}\right)`]))
+          .replace(raw`\bigl[`,raw`\left[`).replace(raw`\bigr]`,raw`\right]`)
+          .replace(/(\\(?:overline|sqrt)\{)(\([^()]+\)(?:\^2)?)(\+[i]?\([^()]+\)(?:\^2)?)(\})/g,
+            (_, open, x, y, close) => open + stack([x, y]) + close)
+          .replace(/(?:\\bigl|\\left)?([([])(\\cos(?:[^()=]|\([^()]*\))+?)([+-]i\\sin(?:[^()=]|\([^()]*\))+?)(?:\\bigr|\\right)?([)\]])/g,
+            (_, l, x, y, r) => raw`\left${l}${stack([x, y])}\right${r}`)
+          .replace(/\((n\\in\\mathbb\{Z\},)([^()]+)\)/, (_, a, b) => raw`\left(${stack([a,b])}\right)`)
+          .replace('i^n(1+i+i^2+i^3)',raw`i^n\left(${stack(['1+i','+i^2+i^3'])}\right)`);
+        // A compound polar fraction still needs one shared bar, or one
+        // outer pair of brackets. Use KaTeX's smaller math style only for
+        // an indivisible row that remains too wide after stacking.
+        if (inside.includes('\\cos') && !fits(inside)) {
+          const small = raw`{\small ${inside}}`;
+          if (fits(small)) return [small];
+          const compact = raw`{\footnotesize ${inside}}`;
+          return [fits(compact) ? compact : raw`{\scriptsize ${inside}}`];
+        }
+        return [inside];
+      }
+      const left = row.slice(0,split.at), right = row.slice(split.at).replace(/^\\q?quad\s*/, '');
+      return [...lines(left), ...lines(right)];
+    }
+    try {
+      const rows = source.replace(/^\\begin\{aligned\}/,'').replace(/\\end\{aligned\}/,'')
+        .split(raw`\\`).flatMap(row => row.split(/\s+&\s+(?=[i\\])/).map(part => part.replaceAll('&','')));
+      const result = rows.flatMap(lines);
+      return result.length > 1 ? stack(result) : result[0] !== source ? result[0] : null;
+    } finally {
+      probe.remove();
+    }
+  }
+
   const layouts = new WeakMap();
   function layoutMath() {
     const formulas = root.querySelectorAll('.glee-paper :is(.formula,.formula-inline)');
@@ -337,22 +410,32 @@ window.ChapterTwoLibrary = (() => {
     }
     const overflows = node => node.clientWidth && node.scrollWidth > node.clientWidth + 1;
     let wide = [...formulas].filter(overflows);
-    for (const variant of ['stacked', 'compact']) {
+    for (const variant of ['stacked', 'compact', 'narrow']) {
       for (const node of wide) {
         const saved = layouts.get(node) || {original:node.querySelector('.katex-html')};
+        if (variant === 'narrow') {
+          if (!node.closest('.calm-reference')) continue;
+          const size = node.clientWidth + '/' + getComputedStyle(node).fontSize;
+          if (saved.size !== size) {
+            saved.size = size;
+            delete saved.narrow;
+          }
+        }
         if (!saved[variant]) {
-          const tex = stackedTex(node.querySelector('annotation').textContent, variant === 'compact');
-          if (!tex || tex === saved.tex) continue;
+          const source = node.querySelector('annotation').textContent;
+          const tex = variant === 'narrow' ? narrowRows(source, node) : stackedTex(source, variant === 'compact');
+          if (!tex || (variant === 'compact' && tex === saved.tex)) continue;
           const temp = document.createElement('span');
           katex.render(tex, temp, {displayMode:node.classList.contains('formula'), output:'html', trust:false});
           saved[variant] = temp.querySelector('.katex-html');
           saved[variant].classList.add('glee-stacked');
-          saved.tex = tex;
+          if (variant === 'stacked') saved.tex = tex;
+          if (variant === 'narrow') saved[variant].classList.add('glee-rows');
           layouts.set(node, saved);
         }
         node.querySelector('.katex-html').replaceWith(saved[variant]);
       }
-      if (variant === 'stacked') wide = wide.filter(overflows);
+      if (variant !== 'narrow') wide = wide.filter(overflows);
     }
   }
 
@@ -451,17 +534,19 @@ window.ChapterTwoLibrary = (() => {
     stmt.append(el('h2', T('Statement', 'கூற்று')), ...item.statement.map(block));
     article.append(stmt);
     if (item.insight) {
-      const insight = el('section');
-      insight.append(el('h2', translate(item.insight)), ...item.insight.blocks.map(block));
+      const [meaning, ...conditions] = item.insight.blocks;
+      stmt.append(...conditions.slice(0, 3).map(block));
+      const insight = disclosure('bounds/' + item.id, T('Why can the bounds be strict?', 'சமமின்மை எப்போது கண்டிப்பாக அமையும்?'));
+      insight.append(block(meaning), ...conditions.slice(3).map(block));
       article.append(insight);
     }
 
     if (item.helps) {
       const example = el('section', '', 'calm-example');
       example.append(el('h2', T('A small example', 'ஓர் எளிய எடுத்துக்காட்டு')), block(item.helps));
-      article.append(example);
+      stmt.after(example);
     }
-    article.append(...exploreCards('theorems', item));
+
 
     const proofSec = disclosure('proof/' + item.id,
       T('Why it works', 'ஏன் இது சரி?'), 'glee-proof-section');
@@ -505,7 +590,7 @@ window.ChapterTwoLibrary = (() => {
     switcher.append(examBtn, guruBtn);
     head.append(switcher);
     proofSec.append(head, examPanel, guruPanel);
-    article.append(proofSec);
+    article.append(proofSec, ...exploreCards('theorems', item));
 
     const linksNode = problemLinks(item.links);
     if (linksNode) {
@@ -578,6 +663,7 @@ window.ChapterTwoLibrary = (() => {
 
     const lab = disclosure('explore/' + route, T('Explore', 'ஆராய்ந்து பாருங்கள்'), 'glee-lab');
     lab.dataset.lesson = asset.id;
+    lab.dataset.topic = item.id;
     lab.addEventListener('toggle', async () => {
       if (!lab.open || lab.childElementCount > 1) return;
       try {
@@ -600,16 +686,17 @@ window.ChapterTwoLibrary = (() => {
   // Conditions travel with the formula they qualify, never into a footnote.
   const calmPlans = {
     definitions: {
-      'imaginary-unit': {lead:[0,1], core:[0], details:[[1,2],[3]]},
-      'rectangular-form': {core:[0,1], example:2},
+      'imaginary-unit': {lead:[0,1], core:[[0,0,2,3]], example:[0,4], details:[[1,2],[3]]},
+      'rectangular-form': {core:[0,1], example:2, details:[[3]]},
       equality: {core:[0], example:2, details:[[1]]},
       'argand-plane': {lead:[0,1], core:[0,2], example:3, details:[[1]]},
       conjugate: {lead:[0,1], core:[0], example:3, details:[[1],[2]]},
       modulus: {lead:[0,1], core:[0,3], example:4, details:[[1],[2]]},
       'circle-locus': {lead:[0,1], core:[0,2], example:3, details:[[1]]},
-      'polar-form': {lead:[0,1], core:[0,1], example:2},
+      'polar-form': {lead:[0,1], core:[0,1], example:2, projections:true},
       argument: {lead:[0,1], core:[0,2], example:3, details:[[1]]},
-      'roots-of-unity': {core:[0,2], example:3, details:[[1]]}
+      'roots-of-unity': {core:[0,[2,2,3]], example:3, details:[[[2,0,1],1]],
+        titles:{0:['Why are the roots equally spaced?', 'மூலங்கள் ஏன் சம இடைவெளியில் உள்ளன?']}}
     },
     formulas: {
       'powers-of-i': {
@@ -618,24 +705,22 @@ window.ChapterTwoLibrary = (() => {
         titles:{0:['Four consecutive powers','தொடர்ச்சியான நான்கு அடுக்குகள்']}
       },
       'complex-arithmetic': {
-        core:[[0,0,1,2,3]], example:1,
-        details:[[[0,4,5],[3,2]],[2],[[3,0,1]]],
-        titles:{0:['Inverse and division','நேர்மாறும் வகுத்தலும்'],
-          2:['Arithmetic properties','கணிதச் செயல்களின் பண்புகள்']}
+        core:[0,2], example:1, why:[[3,2]], details:[[[3,0,1]]],
+        titles:{0:['Arithmetic properties','கணிதச் செயல்களின் பண்புகள்']}
       },
       conjugation: {
-        definition:'conjugate', context:['rectangular-form',1,0], core:[[0,1]], example:1,
-        details:[[[0,0,2,3],2]],
-        titles:{0:['More conjugate properties','இணைக் கலப்பெண்ணின் கூடுதல் பண்புகள்']}
+        definition:'conjugate', context:['rectangular-form',1,0], core:[0,[2,1,2]], example:1,
+        details:[[[2,0]]], why:[[2,3]],
+        titles:{0:['Conjugate or negative?', 'இணைக் கலப்பெண்ணா, எதிரெண்ணா?']}
       },
       modulus: {
-        lead:[0,1], core:[0,[3,0]], example:1,
-        details:[[2,[3,1,2]]]
+        lead:[0,1], core:[0,[2,4],[3,0,1]], example:1,
+        details:[[[2,0,1,2,3]]], why:[[3,2]]
       },
       'square-root': {core:[0,[2,0,1]], example:1, why:[[2,2]]},
       'principal-argument': {
-        core:[0,[1,0,1],[3,0]], example:2,
-        details:[[[1,2,3]]], why:[[3,1]],
+        core:[[0,0,1,2],[0,3],[1,0]], quadrantExample:true,
+        details:[[[1,1,2],[3,0],[1,3],2]], why:[[3,1]],
         titles:{0:['Argument laws','வீச்சின் விதிகள்']}
       },
       'polar-euler': {
@@ -645,13 +730,13 @@ window.ChapterTwoLibrary = (() => {
       },
       'polar-operations': {lead:[2,0], core:[0,[2,0]], example:1, why:[[2,1]]},
       'de-moivre-powers': {
-        core:[[0,0,1,2,3],[3,0]], example:1,
-        details:[[[0,4]],[2]], why:[[3,1]],
-        titles:{0:['Rational powers','விகிதமுறு அடுக்குகள்']}
+        core:[0,[3,0]], example:1,
+        details:[[2]], why:[[3,1]]
       },
       'roots-and-unity': {
-        core:[[0,0],1,[4,0]], example:2,
-        details:[[[0,1,2,3]],[3]], why:[[4,1]]
+        core:[0,[1,0,1,2,3],[4,0]], example:2,
+        details:[[[1,4],[3,0,1]]], why:[[4,1]],
+        titles:{0:['Conjugate pairs and cube roots','இணைச் சோடிகளும் மூன்றாம் படிமூலங்களும்']}
       }
     }
   };
@@ -693,15 +778,24 @@ window.ChapterTwoLibrary = (() => {
       const definition = ChapterTwoBook.definitions.find(d => d.id === id);
       core.append(block(definition.sections[section].blocks[index]));
     }
-    addParts(core, plan.core);
+    if (plan.quadrantExample) {
+      addParts(core, [plan.core[0]]);
+      core.append(el('h2', T('Quadrants', 'கால்பகுதிகள்')));
+      addParts(core, [plan.core[1]]);
+      core.append(el('h2', T('On the axes', 'அச்சுகளில்')));
+      addParts(core, [plan.core[2]]);
+    } else addParts(core, plan.core);
     article.append(core);
-    if (plan.example !== undefined) {
+    if (plan.example !== undefined || plan.quadrantExample) {
       const example = el('section', '', 'calm-example');
       example.append(el('h2', T('A small example', 'ஓர் எளிய எடுத்துக்காட்டு')));
-      addParts(example, [plan.example]);
+      if (plan.quadrantExample) {
+        const argument = ChapterTwoBook.definitions.find(d => d.id === 'argument');
+        example.append(...argument.sections[3].blocks.map(block));
+      } else addParts(example, [plan.example]);
+      if (item.id === 'roots-and-unity') addParts(example, [[3,2]]);
       article.append(example);
     }
-    article.append(...exploreCards(group, item));
     (plan.details || []).forEach((refs, i) => {
       const first = refs[0];
       const section = item.sections[Array.isArray(first) ? first[0] : first];
@@ -713,7 +807,12 @@ window.ChapterTwoLibrary = (() => {
       detail.append(body);
       article.append(detail);
     });
+    if (plan.projections) {
+      const polar = ChapterTwoBook.formulas.find(f => f.id === 'polar-euler');
+      article.append(block(polar.sections[2].blocks[1]));
+    }
     addParts(article, plan.why || []);
+    article.append(...exploreCards(group, item));
     const linksNode = problemLinks(item.links);
     if (linksNode) {
       const practice = disclosure('links/' + group + '/' + item.id,
