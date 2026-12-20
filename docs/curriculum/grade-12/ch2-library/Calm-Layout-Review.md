@@ -101,6 +101,23 @@ controls, responsive mathematical reflow, and video absence from both output
 trees and former URLs. The Chapter 2 browser gate now enforces video absence
 instead of playback while retaining the mathematical and interaction checks.
 
+| Local check | Result |
+| --- | --- |
+| Clean production build | Passed, including the existing Gold and release gates |
+| Authored content and numerical lab checks | Passed: 32 entries, 62 source-coverage rows, 3,380 numerical comparisons |
+| Before/after DOM content comparison | Passed on all 64 route/language combinations; only the three explicit conjugation support blocks were added |
+| Complete Chapter 2 browser suite | Passed: 752 layout states, both languages, 320/360/390/412/430/768/1280 px and 200% text |
+| Navigation, proof and Explore controls | Passed, including keyboard operation, reduced motion and language switching |
+| Diagram and notation checks | Passed, including label/stroke geometry and exact mathematical reflow |
+| Video retirement | All 13 former files absent; staged public/teacher URLs return 404; zero video elements, links or media requests |
+| Existing reader safeguards | Teacher/auth locks and Chapter 1 regression checks passed |
+
+Reference-diagram audits open ordinary explanations while keeping Explore
+closed. The separate activity tests open Explore and reveal its result. This
+distinction preserves the prediction interaction and allows each visible
+diagram state to be measured correctly; no SVG or mathematical assertion was
+removed to accommodate the layout.
+
 The repository's normal hosted quality and deployment gates remain required.
 This record is implementation evidence, not a claim that a local build has
 already reached the live site.

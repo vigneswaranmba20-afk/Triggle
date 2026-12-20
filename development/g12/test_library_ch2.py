@@ -208,6 +208,15 @@ def goto(page, route):
     expect(page.locator('main')).to_have_attribute('data-route', route)
 
 
+def open_explanations(page):
+    # Explore is exercised separately with Reveal. Opening it blindly moves
+    # the unity diagram into its prediction state, which intentionally hides
+    # the answer. Keep the reference figure in its ordinary explanation here.
+    page.locator('.glee-lab').evaluate_all('items => items.forEach(d => d.open = false)')
+    page.locator('.calm-detail:not(.glee-lab):not(.glee-proof-section)').evaluate_all(
+        'items => items.forEach(d => d.open = true)')
+
+
 def select_proof(page, mode):
     proof = page.locator('details.glee-proof-section')
     expect(proof).to_have_count(1)
@@ -338,6 +347,9 @@ def audit_diagram(page, name, lang, width, shots):
     figures = page.locator('.glee-figure')
     expect(figures).to_have_count(2 if name in ('modulus', 'equal-modulus') else 1)
     figure = figures.nth(1 if name == 'equal-modulus' else 0)
+    expect(figure).to_be_visible()
+    figure.scroll_into_view_if_needed()
+    expect(figure.locator('svg.glee-svg')).to_be_visible()
     control = figure.locator('select')
     if name == 'roots-of-unity':
         expect(control).to_have_value('3')
@@ -531,7 +543,7 @@ def run(url, shots):
                         expect(detail.locator(':scope > summary')).to_be_visible()
                     evidence[f'{lang}-initial-{group}-{ids[i]}'] = audit(page, f'{lang}-initial-{group}-{ids[i]}', shots)
                     test_lab(page, route, lang, shots)
-                    page.locator('.calm-detail:not(.glee-proof-section)').evaluate_all('items => items.forEach(d => d.open = true)')
+                    open_explanations(page)
                     if route == 'library-2/definitions/imaginary-unit':
                         wheel = page.locator('.glee-quarter-turn-svg')
                         expect(wheel).to_be_visible()
@@ -591,7 +603,7 @@ def run(url, shots):
 
             # 3. Verify non-invasive link from De Moivre's Theorem to existing Exercise 2.8 Q1
             goto(page, 'library-2/theorems/de-moivre')
-            page.locator('.calm-detail').evaluate_all('items => items.forEach(d => d.open = true)')
+            open_explanations(page)
             page.locator('.glee-link-pill[href="#g12-ch2-ex2.8-q1"]').tap()
             expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch2-ex2.8-q1')
             expect(page.locator('.answer')).to_be_visible()
@@ -652,7 +664,7 @@ def run(url, shots):
                 for route in routes:
                     goto(page, route)
                     label = size + '-' + route.replace('/', '-')
-                    page.locator('.calm-detail').evaluate_all('items => items.forEach(d => d.open = true)')
+                    open_explanations(page)
                     if route.startswith('library-2/theorems/'):
                         select_proof(page, 'exam')
                         evidence[label + '-exam'] = audit(page, label + '-exam', shots)
