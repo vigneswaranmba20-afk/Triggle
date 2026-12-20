@@ -224,7 +224,7 @@ function compass(box) {
         theta > 0 ? T('Anticlockwise', 'கடிகார எதிர்த்திசை') : T('No turn', 'சுழற்சி இல்லை');
       const right = a > 0 || (!a && b < 0);
       const labelX = right ? 203 : 37;
-      const labelY = b>0 ? Math.min(end[1]-14,72) : b<0 ? Math.max(end[1]+14,136) : 83;
+      const labelY = b>0 ? Math.min(end[1]-14,72) : b<0 ? Math.max(end[1]+16,146) : 83;
       const labels = `<text class="glee-key" x="${labelX}" y="${labelY}">z (${a}, ${b})</text>
         <text x="${a<0 ? 131 : 109}" y="${b<0 ? 93 : 115}">O</text>`;
       const exact = exactAngle(a,b);

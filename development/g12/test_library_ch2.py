@@ -155,6 +155,45 @@ def controls(page, lab, lesson, lang, shots):
           return bad;
         }""")
         assert not issues, (lesson, lang, width, zoom, issues)
+        if zoom and lesson == 10:
+            # Shallow fourth-quadrant rays put the coordinate label near Re.
+            # Check every position, including axes and origin, at maximum zoom.
+            errors = lab.evaluate("""lab => {
+              const [a,b] = lab.querySelectorAll('input');
+              const saved = [a.value,b.value], bad = [];
+              const set = (x,y) => {
+                a.value=x;
+                b.value=y;
+                a.dispatchEvent(new Event('input',{bubbles:true}));
+              };
+              for (let x=+a.min; x<=+a.max; x++) for (let y=+b.min; y<=+b.max; y++) {
+                set(x,y);
+                const svg = lab.querySelector('.glee-svg');
+                const labels = [...svg.querySelectorAll('text')].map(t=>t.getBBox());
+                for (const [i,u] of labels.entries()) {
+                  if (u.x<0 || u.y<0 || u.x+u.width>240 || u.y+u.height>208) bad.push([x,y,'outside']);
+                  for (const v of labels.slice(0,i))
+                    if (u.x<v.x+v.width && v.x<u.x+u.width && u.y<v.y+v.height && v.y<u.y+u.height)
+                      bad.push([x,y,'overlap']);
+                }
+                const point=svg.querySelector('circle');
+                const t=Math.atan2(y,x), r=(x||y)?74:0;
+                if (Math.hypot(point.cx.baseVal.value-120-r*Math.cos(t),
+                               point.cy.baseVal.value-104+r*Math.sin(t))>.01) bad.push([x,y,'point']);
+                const arcs=svg.querySelectorAll('path[d*=" A"]');
+                if (arcs.length!==Number(!!t)+Number(!!(x*y))) bad.push([x,y,'arcs']);
+                for (const [i,arc] of arcs.entries()) {
+                  const radius=i?53:34, sweep=i?Math.atan(Math.abs(y/x)):Math.abs(t);
+                  const length=arc.getTotalLength(), end=arc.getPointAtLength(length);
+                  if (Math.abs(length-radius*sweep)>.1 ||
+                      Math.hypot(end.x-120-radius*Math.cos(t),end.y-104+radius*Math.sin(t))>.1)
+                    bad.push([x,y,'angle']);
+                }
+              }
+              set(...saved);
+              return bad;
+            }""")
+            assert not errors, (lang, errors)
         if zoom:
             page.evaluate("document.documentElement.style.removeProperty('font-size')")
     page.set_viewport_size(dict(width=390, height=844))
