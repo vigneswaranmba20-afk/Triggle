@@ -618,3 +618,18 @@ main[data-route^="g12-ch1-"] .answer .katex-display>.katex>.katex-html{white-spa
 .complex-part+.complex-part{margin-top:1.2rem;border-top:2px solid var(--bond-border);padding-top:.8rem}
 .answer [data-part]{display:flex;align-items:center;gap:.6rem}
 .answer [data-part] .step{flex:1;min-width:0}
+
+/* The vlist strut does not include all the ink below a fraction or accent.
+   Leave room inside the display, before the horizontal scroll boundary. */
+main:is([data-route^="g12-ch3-"],[data-route^="g12-ch4-"],[data-route^="g12-ch5-"],[data-route^="g12-ch6-"],[data-route^="practice/3"],[data-route^="practice/4"],[data-route^="practice/5"],[data-route^="practice/6"]) {
+  & .formula .katex-display {padding-block:.32em;margin-block:0}
+  & .formula .katex-display > .katex > .katex-html {white-space:normal}
+  & .gold-multiline {display:inline-block;max-width:100%;vertical-align:middle;padding-block:.4em}
+  & .gold-exam .vp-stage {position:relative;padding:.52rem 0}
+  & .gold-exam .vp-stage-heading {align-items:baseline}
+  & .gold-exam .vp-stage-heading h3 {flex-basis:7rem;margin:0;font-weight:600;color:var(--text-secondary)}
+  & .gold-exam .vp-stage .formula {margin-block:0}
+  & .gold-exam .vp-mark {font-weight:500}
+}
+/* Compact the gaps in the four-column discriminant sign table. */
+main[data-route="g12-ch3-example-3.7"] .mtable .arraycolsep{width:.26em!important}

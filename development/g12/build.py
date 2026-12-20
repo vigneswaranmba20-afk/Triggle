@@ -75,6 +75,10 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     from edition2025.rasipuram import attach
     attach(rows)
     attach_revision(rows)
+    from edition2025 import gold_exam
+    gold_exam.attach(rows)
+    from gold import diagrams
+    diagrams.attach(rows, out)
     prepare_reader(rows)
     walkthroughs = methods()
     derivations = extra_steps()

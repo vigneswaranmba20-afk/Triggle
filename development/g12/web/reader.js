@@ -281,12 +281,26 @@ function chapter1MatrixLayout(tex){
   parts.push(tex.slice(last));
   return parts.map(part=>typeof part==='function'?part():part).join('');
 }
+// Keep the literal prompt in MathML. Break at summand boundaries, inside
+// the outer brackets only. KaTeX otherwise treats each pair as a single box.
+function goldPromptLayout(route,source){
+  if(route==='g12-ch4-example-4.18' && source.startsWith(String.raw`\tan\left[\dfrac{1}{2}\sin^{-1}`)){
+    return String.raw`\tan\!\left[\begin{aligned}&\dfrac12\sin^{-1}\!\left(\dfrac{2a}{1+a^2}\right)\\&+\dfrac12\cos^{-1}\!\left(\dfrac{1-a^2}{1+a^2}\right)\end{aligned}\right]`;
+  }
+  if(route==='g12-ch4-example-4.23' && source.startsWith(String.raw`\tan\left[\tan^{-1}`)){
+    return String.raw`\begin{gathered}\tan\!\left[\begin{aligned}&\tan^{-1}\!\left(\dfrac{d}{1+a_1a_2}\right)\\&+\tan^{-1}\!\left(\dfrac{d}{1+a_2a_3}\right)\\&+\dots\\&+\tan^{-1}\!\left(\dfrac{d}{1+a_na_{n-1}}\right)\end{aligned}\right]\\=\dfrac{a_n-a_1}{1+a_1a_n}\end{gathered}`;
+  }
+}
+
 function math(tex,display=true,route=root.dataset.route){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
   const source=localizeTex(tex);
 
-  const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
+  const narrow=goldPromptLayout(route,source);
+  const gold=/^g12-ch[3-6]-/.test(route) && goldLayouts.get(source);
+  if(narrow||(!display&&gold))n.classList.add('gold-multiline');
+  const layout=narrow||gold||display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   let rendered=layout||source;
   // Keep each cosine and sine pair on one line. The outer gathered row
   // for the integer parameter in Q1(i–iii) remains separate.
@@ -991,9 +1005,11 @@ function vectorProofDiagram(interactive){
     const vector=(angle,color,tip,foot)=>{const [x,y]=point(angle,145);line(50,177,x,y,color,{'stroke-width':2.5});const bx=x-10*Math.cos(rad(angle)),by=y+10*Math.sin(rad(angle)),sx=4*Math.sin(rad(angle)),sy=4*Math.cos(rad(angle));node('polygon',{points:`${x},${y} ${bx+sx},${by+sy} ${bx-sx},${by-sy}`,fill:color});line(x,y,x,177,'#929895',{'stroke-dasharray':'4 4'});node('path',{d:`M ${x-7} 177 v -7 h 7`,stroke:'#929895',fill:'none'});label(x+(tip==='B'?9:-4),y-9,tip,color);label(x,195,foot,color,{'text-anchor':'middle'});};
     vector(alpha,'#936324','A','L');vector(beta,'#166353','B','M');
     arc(0,beta,50,'#166353');arc(0,alpha,28,'#936324');arc(beta,alpha,94,'#792D40');
-    const [px,py]=point(alpha/2,39);label(px-6,py-3,'α','#936324');
-    const [qx,qy]=point(beta/2,64);label(qx,qy-3,'β','#166353');
-    const [dx,dy]=point((alpha+beta)/2,114);label(dx,dy,'α − β','#792D40',{'text-anchor':'middle','font-size':13});
+    // Put labels in a separate key so none cross a ray as sliders move.
+    for(const [text,y,r,colour] of [['α',44,28,'#936324'],['β',75,50,'#166353'],['α − β',106,94,'#792D40']]){
+      line(222,y-5,241,y-5,colour,{'stroke-width':2.5});
+      label(248,y,text,colour);
+    }
     if(interactive){
       const lhs=Math.cos(rad(alpha-beta)),rhs=Math.cos(rad(alpha))*Math.cos(rad(beta))+Math.sin(rad(alpha))*Math.sin(rad(beta));
       result.replaceChildren(el('p',T('Angle difference: ','கோண வித்தியாசம்: ')+(alpha-beta)+'°'),
@@ -1038,11 +1054,11 @@ function vectorProofPilot(q){
     if(exam){
       wrap.after(answer);
       const title=el('div','','vp-exam-heading');title.append(el('h2',T('Exam-ready proof','தேர்வுக்கான நிரூபணம்')),el('span',T('5 marks','5 மதிப்பெண்கள்'),'vp-total'));panel.append(title);
-      stage('1. Draw the diagram','1. படம் வரைக',true,B('Let OA and OB represent unit vectors at angles α and β to the positive x-axis.','OA, OB என்பன நேர்ம x அச்சுடன் முறையே α, β கோணங்களை உருவாக்கும் அலகு வெக்டர்கள் என்க.'),figure);
-      stage('2. Write the unit vectors','2. அலகு வெக்டர்களை எழுதுக',true,B('Using the coordinate unit vectors:','ஆய அலகு வெக்டர்களைப் பயன்படுத்தி:',f.a,f.b,f.unit));
+      stage('1. Unit vectors','1. அலகு வெக்டர்கள்',true,B('Let OA and OB represent unit vectors at angles α and β to the positive x-axis.','OA, OB என்பன நேர்ம x அச்சுடன் முறையே α, β கோணங்களை உருவாக்கும் அலகு வெக்டர்கள் என்க.'),figure);
+      stage('2. Components','2. கூறுகள்',true,B('','',f.a,f.b,f.unit));
       stage('3. Dot product by angle','3. கோணம் மூலம் திசையிலிப் பெருக்கல்',true,B('The cosine of the smaller angle θ between them equals cos(α − β).','இரு வெக்டர்களுக்கு இடைப்பட்ட சிறிய கோணம் θ-வின் கொசைன் cos(α − β)-க்குச் சமம்.',f.angle,f.angleOne));
-      stage('4. Dot product by components','4. கூறுகள் மூலம் திசையிலிப் பெருக்கல்',true,B('Multiply corresponding components and add.','ஒத்த கூறுகளைப் பெருக்கிக் கூட்டுக.',f.comp));
-      stage('5. Equate both results','5. இரு முடிவுகளையும் சமப்படுத்துக',true,B('Both expressions give the same scalar product. Hence proved.','இரு கோவைகளும் ஒரே திசையிலிப் பெருக்கலைக் குறிக்கின்றன. எனவே நிறுவப்பட்டது.',f.identity));
+      stage('4. Dot product by components','4. கூறுகள் மூலம் திசையிலிப் பெருக்கல்',true,B('','',f.comp));
+      stage('5. Hence','5. எனவே',true,B('','',f.identity));
       const note=el('aside','','vp-key-note');note.append(el('p',T('March 2025 · Q44(b) · key page 6. Five one-mark stages. Rigorous equivalent solutions can also receive full credit.','மார்ச் 2025 · வினா 44(ஆ) · விடைக்குறிப்பு பக்கம் 6. ஐந்து நிலைகளுக்கு தலா ஒரு மதிப்பெண். சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
       const source=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));source.href='https://padasalai.info/wp-content/uploads/2025/04/12th-Mathematics-EM-Official-Answer-Key-to-Public-Exam-March-2025-Question-Paper-English-Medium-PDF-Download.pdf#page=6';source.target='_blank';source.rel='noopener noreferrer';note.append(source);panel.append(note);
     }else{
@@ -1183,7 +1199,7 @@ function question(q,keepOpen=false){
     root.append(questionNav(q,false,chapterOne(q)&&vectorProofMode==='detailed'),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
     return;
   }
-  const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
+  const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.examDisclosure??q.quick,'card quick');
   root.append(quick);
   const chapterWork=chapterOne(q)&&Boolean(q.detailCheck);
   const answer=answerSection(q.answer);

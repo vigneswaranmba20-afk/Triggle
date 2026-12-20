@@ -18,11 +18,22 @@ from edition2025.ch3_ex3_5 import SOURCE as EX35
 from edition2025.ch3_ex3_6 import SOURCE as EX36
 from edition2025.ch3_ex3_7 import SOURCE as EX37
 from test_browser import Silent, open_detailed_solution
+from edition2025 import gold_exam
+from build import content
 
 _DATA_PREFIX = 'window.SocratesGrade12 = '
 _raw = (Path(__file__).resolve().parent / 'web' / 'socrates-ch6-data.js').read_text(encoding='utf-8')
 assert _raw.startswith(_DATA_PREFIX) and _raw.endswith(';\n')
 SOCRATES_DATA = json.loads(_raw[len(_DATA_PREFIX):-2])
+
+
+def expected_scripts():
+    rows = content()
+    gold_exam.attach(rows)
+    return {row['id']:row['examSteps'] for row in rows if row['chapter'] in (3,4,5,6) and 'examSteps' in row}
+
+
+GOLD_SCRIPTS = expected_scripts()
 
 
 def run(build):
@@ -182,9 +193,19 @@ def check_source(page, source, lang, width, overflows):
             total = int(panel.get_attribute('data-total'))
             marks = [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()]
             assert total in (1, 2, 3, 5) and marks == [s['m'] for s in item['steps']] and sum(marks) == total, (qid,total,marks)
-            for number, (stage, step) in enumerate(zip(panel.locator('.vp-stage').all(), item['steps'], strict=True), 1):
-                expect(stage.locator('h3')).to_have_text(f"{number}. {step[lang]}")
+            expected = GOLD_SCRIPTS[qid] if source['chapter'] in (3,4,5,6) else item['steps']
+            assert marks == [s['m'] for s in expected]
+            for number, (stage, step) in enumerate(zip(panel.locator('.vp-stage').all(), expected, strict=True), 1):
+                title = stage.locator('h3')
+                if '«' in step[lang]:
+                    parts = re.split(r'«([^»]+)»', step[lang])
+                    assert title.locator('annotation').all_text_contents() == parts[1::2]
+                    assert title.evaluate("""e=>{const c=e.cloneNode(true);c.querySelectorAll('.katex').forEach(k=>k.remove());return c.textContent}""") == f"{number}. {''.join(parts[::2])}"
+                else:
+                    expect(title).to_have_text(f"{number}. {step[lang]}")
                 expect(stage.locator(':scope > .formula')).to_have_count(len(step['math']))
+                assert stage.locator(':scope > .formula annotation').all_text_contents() == page.evaluate(
+                    '(forms)=>forms.map(localizeTex)',step['math'])
             if qid == 'g12-ch6-ex6.3-q3':
                 assert [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()] == [2,1]
                 assert panel.locator('.vp-key-note a').get_attribute('href').endswith('#page=4')
