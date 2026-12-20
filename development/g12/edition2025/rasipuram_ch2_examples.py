@@ -4,6 +4,7 @@ Only Detailed Mode additions/overrides and rationale are changed. The original
 question, answer, quick/exam working, source figures and access registry remain
 unchanged. Teacher re-review of changed content is a separate release gate.
 """
+from copy import deepcopy
 from content import block
 
 PREFIX = 'g12-ch2-example-2.'
@@ -19,16 +20,21 @@ assert len(TARGET) == 19 and len(RETAIN) == 13
 def refine_rows(rows):
     """The source record changes are restricted to Detailed Mode fields."""
     by = {int(q['key'].split('.')[1]): q for q in rows}
+    # Some source records reference module-level dictionaries. Never mutate
+    # those dictionaries: a second build must see the same original baseline.
+    for n in (9, 23, 24, 32, 33, 34, 35):
+        if 'detailedSteps' in by[n]:
+            by[n]['detailedSteps'] = deepcopy(by[n]['detailedSteps'])
     by[4]['deep'] = [block(
-        "The second fraction is the reciprocal of the first because both factors are nonzero. The sign of an odd power is preserved; the negative cube of i changes sign.",
-        "இரு காரணிகளும் பூச்சியமற்றவை என்பதால் இரண்டாம் பின்னம் முதல் பின்னத்தின் தலைகீழி. ஒற்றைப்படை அடுக்கில் எதிர்மக் குறி நீங்காது; i இன் கனத்தின் எதிர்மம் குறி மாறுகிறது.",
+        "The second fraction is the reciprocal of the first because both factors are nonzero. An odd power of a negative number keeps its leading minus sign, so the cubes have opposite signs.",
+        "இரு காரணிகளும் பூச்சியமற்றவை என்பதால் இரண்டாம் பின்னம் முதல் பின்னத்தின் தலைகீழி. ஒற்றைப்படை அடுக்கில் முன்னுள்ள எதிர்மக் குறி நீங்காது; எனவே இரு கனங்களும் எதிரெதிர் குறி பெறுகின்றன.",
         r'\frac{1-i}{1+i}=\left(\frac{1+i}{1-i}\right)^{-1}',
         r'\frac1i=\frac{i}{i^2}=-i',
         r'i^3=-i,\quad(-i)^3=i')]
     by[7]['deep'] = [block(
         "Alternative: for nonzero complex numbers a and b, multiplication is commutative. The product of the two reciprocals multiplied by ab is one; hence it is the reciprocal of ab. Apply the conjugate formula to each factor.",
         "மாறுபாட்டுப் பண்பு கொண்ட கலப்பெண் பெருக்கலில், பூச்சியமற்ற a, b ஆகியவற்றின் தலைகீழிகளின் பெருக்கலை ab-ஆல் பெருக்கினால் ஒன்று கிடைக்கும். எனவே அதுவே ab-இன் தலைகீழி. ஒவ்வொரு காரணிக்கும் இணைக் கலப்பெண் சூத்திரத்தைப் பயன்படுத்துக.",
-        r'(ab)(a^{-1}b^{-1})=1',
+        r'(ab)(a^{-1}b^{-1})=(aa^{-1})(bb^{-1})=1',
         r'(ab)^{-1}=a^{-1}b^{-1}',
         r'|2+3i|^2=13>0,\quad |1-i|^2=2>0',
         r'z^{-1}=\frac{2-3i}{13}\cdot\frac{1+i}{2}',
@@ -181,8 +187,8 @@ def refine_work(out):
         r'(r_1\operatorname{cis}\alpha)(r_2\operatorname{cis}\beta)',
         r'=r_1r_2\operatorname{cis}(\alpha+\beta)', before=True)
     insert(26, 1,
-        "Use the polar quotient identity with the same cis notation. Its divisor must have positive radius. Here that radius is four, so the division exists.",
-        "அதே cis குறியீட்டில் துருவ ஈவு முற்றொருமையைப் பயன்படுத்துக. வகுக்கும் எண்ணின் ஆரம் நேர்மமாக வேண்டும். இங்கு அதன் ஆரம் நான்கு; எனவே வகுத்தல் உண்டு.",
+        "Use the polar quotient identity, where cis means cosine plus i times sine. Its divisor must have positive radius. Here that radius is four, so the division exists.",
+        "cis என்பது கோசைனுடன் i மடங்கு சைன் சேர்ந்த வடிவம். துருவ ஈவு முற்றொருமையைப் பயன்படுத்துக. வகுக்கும் எண்ணின் ஆரம் நேர்மமாக வேண்டும். இங்கு அதன் ஆரம் நான்கு; எனவே வகுத்தல் உண்டு.",
         r'\operatorname{cis}t=\cos t+i\sin t',
         r'\frac{r_1\operatorname{cis}\alpha}{r_2\operatorname{cis}\beta}',
         r'=\frac{r_1}{r_2}\operatorname{cis}(\alpha-\beta)',
@@ -200,17 +206,17 @@ def refine_work(out):
         en = ("The target is nonzero, so the unknown root is nonzero. Write it in polar form with positive radius. "
               "By De Moivre's theorem, taking moduli and comparing arguments gives the two equations below. "
               "An arbitrary integer k differs from exactly one of the listed indices by a multiple of the root order. "
-              "Increasing k by that order adds a full turn to the angle; the listed indices therefore give all distinct roots.")
+              "Increasing k by that order adds a full turn to the angle. Two different listed indices differ by less than the order, so their angles cannot differ by a nonzero whole turn. These are exactly all distinct roots.")
         ta = ("இலக்கு பூச்சியமற்றது; எனவே காண வேண்டிய மூலமும் பூச்சியமற்றது. நேர்ம ஆரம் கொண்ட துருவ வடிவில் எழுதுக. "
               "டி மாய்வரின் தேற்றப்படி மட்டு மதிப்புகளையும் வீச்சுகளையும் ஒப்பிட்டால் கீழுள்ள இரு சமன்பாடுகள் கிடைக்கும். "
               "எந்த முழு எண் k-க்கும் கொடுக்கப்பட்ட சுட்டிகளில் ஒன்றிலிருந்து மூலத்தின் படியின் முழு மடங்கு வேறுபாடு இருக்கும். "
-              "அந்தப் படியை k-க்கு கூட்டினால் கோணத்தில் ஒரு முழுச் சுற்று கூடும்; எனவே பட்டியலிட்ட சுட்டிகள் எல்லா வெவ்வேறு மூலங்களையும் தருகின்றன.")
+              "அந்தப் படியை k-க்கு கூட்டினால் கோணத்தில் ஒரு முழுச் சுற்று கூடும். பட்டியலில் வெவ்வேறான இரு சுட்டிகளின் வேறுபாடு அந்தப் படியைவிடக் குறைவு என்பதால் அவற்றின் கோணங்கள் ஒரு முழுச் சுற்றால் வேறுபட முடியாது. எனவே இவையே எல்லா வெவ்வேறு மூலங்கள்.")
         indices = '0,1,2' if power == 3 else '0,1,2,3'
         replace_group(n, 1, note(en, ta,
             r'z=r(\cos\theta+i\sin\theta),\quad r>0',
             rf'z^{power}={target}',
             rf'z^{power}=r^{power}(\cos {power}\theta+i\sin {power}\theta)',
-            rf'r^{power}={radius}\Rightarrow r=\sqrt[{power}]{{{radius}}}',
+            (rf'r^{power}={radius}\Rightarrow r={1 if radius == "1" else 2}' if radius in ('1','8') else rf'r^{power}={radius}\Rightarrow r=\sqrt[{power}]{{{radius}}}'),
             (rf'{power}\theta=2k\pi,\quad k\in\mathbb Z' if angle == '0' else rf'{power}\theta={angle}+2k\pi,\quad k\in\mathbb Z'),
             (rf'\theta=\frac{{2k\pi}}{{{power}}}' if angle == '0' else rf'\theta=\frac{{{angle}+2k\pi}}{{{power}}}'),
             rf'\theta_{{k+{power}}}=\theta_k+2\pi',
@@ -220,20 +226,29 @@ def refine_work(out):
     replace_group(32, 2, note(
         "Evaluate the three angles. Define omega to be the root with positive imaginary part. Squaring it gives the third root, and all three cubes equal one. Adding the three rectangular values gives zero.",
         "மூன்று கோணங்களின் மதிப்புகளைக் காண்க. நேர்ம கற்பனைப் பகுதியுள்ள மூலத்தை ஒமேகா என்க. அதன் வர்க்கம் மூன்றாம் மூலத்தைத் தரும்; மூன்று எண்களின் கனங்களும் ஒன்று. மூன்று செவ்வக வடிவங்களைக் கூட்டினால் பூச்சியம் கிடைக்கும்.",
-        r'k=0:\quad z_0=1',
-        r'k=1:\quad z_1=\omega=\frac{-1+i\sqrt3}{2}',
-        r'k=2:\quad z_2=\frac{-1-i\sqrt3}{2}',
+        r'k=0:\quad\theta_0=0,\ z_0=1',
+        r'k=1:\quad\theta_1=2\pi/3',
+        r'z_1=\cos(2\pi/3)+i\sin(2\pi/3)',
+        r'z_1=\omega=\frac{-1+i\sqrt3}{2}',
+        r'k=2:\quad\theta_2=4\pi/3',
+        r'z_2=\cos(4\pi/3)+i\sin(4\pi/3)',
+        r'z_2=\frac{-1-i\sqrt3}{2}',
         r'\omega^2=\frac{1-2i\sqrt3-3}{4}=z_2',
-        r'1^3=1,\quad\omega^3=1',
+        r'1^3=1',
+        r'\omega^3=\cos(2\pi)+i\sin(2\pi)=1',
         r'(\omega^2)^3=(\omega^3)^2=1',
-        r'1+\omega+\omega^2=1-\frac12-\frac12=0',
+        r'1+\omega+\omega^2',
+        r'=1-\frac12-\frac12+i\frac{\sqrt3-\sqrt3}{2}=0',
         replace=1))
 
     root_intro(33, 4, '1', '0', '1', 1)
     replace_group(33, 2, note(
         "The four angles are separated by a right angle. For this example only, the generating fourth root omega is i. Squaring twice verifies all four roots; they are distinct.",
         "நான்கு கோணங்களுக்கும் இடையே ஒரு செங்கோண இடைவெளி உள்ளது. இந்த எடுத்துக்காட்டில் மட்டும் நான்காம் படி மூலங்களை உருவாக்கும் ஒமேகா என்பது i ஆகும். இருமுறை வர்க்கப்படுத்தி நான்கு வெவ்வேறு மூலங்களையும் சரிபார்க்க.",
-        r'k=0,1,2,3:\quad z_k=1,i,-1,-i',
+        r'k=0:\ \theta_0=0,\quad z_0=1',
+        r'k=1:\ \theta_1=\pi/2,\quad z_1=i',
+        r'k=2:\ \theta_2=\pi,\quad z_2=-1',
+        r'k=3:\ \theta_3=3\pi/2,\quad z_3=-i',
         r'\omega=i,\quad\omega^2=-1,\quad\omega^3=-i',
         r'1^4=(-1)^4=1',
         r'i^4=(-i)^4=(-1)^2=1'))
@@ -277,7 +292,8 @@ def refine_work(out):
         r'z_2=(1+i\sqrt3)w',
         r'=-1/2+i\sqrt3/2-i\sqrt3/2-3/2',
         r'=-2',
-        r'z_3=(-2)w=1-i\sqrt3',
+        r'z_3=(-2)w=(-2)(-1/2+i\sqrt3/2)',
+        r'=1-i\sqrt3',
         r'|z_1|=|z_2|=|z_3|=2',
         r'|z_1-z_2|^2=|3+i\sqrt3|^2=12',
         r'|z_2-z_3|^2=|-3+i\sqrt3|^2=12',

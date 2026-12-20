@@ -23,3 +23,5 @@ python development/g12/test_neon_browser.py /tmp/rasipuram-ch2-review /tmp/rasip
 ## Release hold
 
 The current public Chapter 2 review registry binds each reviewed question and solution to an exact SHA-256. A substantive change to these 19 records requires teacher re-review before the production gate can pass. Do not automatically alter approved hashes or claim teacher approval. The editorial review ledger also needs exact candidate hashes after the candidate is built and independently validated. Do not weaken, skip or bypass the existing gates. This is a review candidate, not an assertion of completed deployment.
+
+Independent core-result audit was rerun locally: 32/32 symbolic/numerical witnesses passed. This validates the mathematical results, not execution of the candidate repository or fresh teacher certification. The candidate uses copied Detailed Mode dictionaries to avoid mutating the original baseline in repeated builds. No production tests have been waived.
