@@ -1,11 +1,171 @@
 """Run against a production-mode staged student reader on localhost."""
 import argparse
 import json
+from io import BytesIO
 from math import cos, sin, tau
 from os import getenv
 from pathlib import Path
 from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright, expect
+
+from warnings import catch_warnings, simplefilter
+from zipfile import ZipFile
+
+from discovery import ARCHIVE, discovery_assets
+
+with ZipFile(ARCHIVE) as source:
+    GOLD = json.loads(source.read('manifest.json'))['assets']
+DISCOVERY = {route: item for item in GOLD for route in item['routes']}
+assert len(GOLD) == 5 and len(DISCOVERY) == 15
+
+
+def reject_bad_media():
+    with ZipFile(ARCHIVE) as source:
+        files = {name: source.read(name) for name in source.namelist()}
+    name = GOLD[0]['archive_member']
+    clip = files.pop(name)
+    for changes in [[], [(name, clip[:-1])], [(name, b'!' + clip[1:])],
+                    [(name, clip), (name, clip)], [(name, clip), ('../escape', b'')]]:
+        data = BytesIO()
+        with ZipFile(data, 'w') as pack, catch_warnings():
+            simplefilter('ignore', UserWarning)  # Deliberately duplicate a member.
+            for key, value in [*files.items(), *changes]:
+                pack.writestr(key, value)
+        try:
+            list(discovery_assets(data))
+        except ValueError:
+            continue
+        raise AssertionError('Accepted invalid discovery archive')
+    print('PASS GOLD missing, size, corruption, duplicate and traversal rejection')
+
+
+def test_lab(page, route, lang, shots):
+    lab = page.locator('.glee-lab')
+    asset = DISCOVERY.get(route)
+    expect(lab).to_have_count(int(bool(asset)))
+    if not asset:
+        return
+    lesson = asset['id']
+    assert lab.get_attribute('data-lesson') == str(lesson)
+    assert lab.get_attribute('open') is None
+    assert lab.evaluate("""lab => {
+        let previous = lab.previousElementSibling;
+        if (previous.matches('.glee-eureka-video')) previous = previous.previousElementSibling;
+        return lab.closest('.glee-paper-theorems')
+          ? lab.parentElement === lab.closest('article').querySelector('section') && !lab.nextElementSibling
+          : previous === lab.closest('article').querySelector('.book-key');
+    }""")
+    summary = lab.locator(':scope > summary')
+    assert summary.inner_text() == ('Try it yourself' if lang == 'en' else 'நீங்களே முயலுங்கள்')
+    summary.press('Enter')
+    reveal = lab.locator('button[aria-expanded]')
+    expect(reveal).to_have_attribute('aria-expanded', 'false')
+    assert not lab.locator('.glee-svg:visible').count()
+    reveal.press('Space')
+    expect(lab.locator('.glee-svg:visible').first).to_be_visible()
+    assert lab.locator('.discovery-result').inner_text()
+    if route == asset['routes'][0]:
+        controls(page, lab, lesson, lang, shots)
+    summary.press('Enter')
+    expect(lab).not_to_have_attribute('open', '')
+
+
+def controls(page, lab, lesson, lang, shots):
+    def set_value(name, value):
+        lab.locator(f'[name="{name}"]').evaluate("""(e,v)=>{
+          e.value=v;
+          e.dispatchEvent(new Event(e.tagName==='SELECT'?'change':'input',{bubbles:true}));
+        }""", str(value))
+
+    def output():
+        return lab.locator('.discovery-result').inner_text()
+
+    def drawing():
+        return lab.locator('svg.glee-svg').first.evaluate('e=>e.innerHTML')
+
+    reveal = lab.locator('button[aria-expanded]')
+    lab.locator('details').evaluate_all('ds=>ds.forEach(d=>d.open=true)')
+    if lang == 'en':
+        page.locator('.glee-eureka-video summary').click()
+    assert page.evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches")
+    for width, height in WIDTHS + [(320, 800)]:
+        page.set_viewport_size(dict(width=width, height=height))
+        zoom = (width, height) == (320, 800)
+        if zoom:
+            page.evaluate("document.documentElement.style.setProperty('font-size','200%','important')")
+        issues = lab.evaluate("""async lab => {
+          await document.fonts.ready;
+          await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+          const bad = [];
+          if (document.documentElement.scrollWidth > innerWidth+1) bad.push('page');
+          for(const el of lab.closest('article').querySelectorAll('.glee-eureka-video,video,.glee-lab,.glee-lab :is(button,summary,input,select,.formula,p)')){
+            const rect = el.getBoundingClientRect();
+            if (!rect.width) continue;
+            if(rect.left < -1 || rect.right > innerWidth+1) bad.push(el.tagName);
+            if(el.matches('button,summary,input,select') && rect.height<43.9) bad.push('touch');
+            if(el.scrollWidth>el.clientWidth+1 && !(el.matches('.formula-scroll') && el.tabIndex===0 && el.ariaLabel))
+              bad.push('overflow '+el.textContent.slice(0,50));
+          }
+          for(const svg of lab.querySelectorAll('svg.glee-svg')) {
+            if(!svg.getAttribute('aria-label')) bad.push('description');
+            const view=svg.viewBox.baseVal, labels=[...svg.querySelectorAll('text')].map(t=>t.getBBox());
+            for(const [i,a] of labels.entries()){
+              if(a.x<0||a.y<0||a.x+a.width>view.width||a.y+a.height>view.height) bad.push('label');
+              for(const b of labels.slice(0,i)) if(a.x<b.x+b.width&&b.x<a.x+a.width&&a.y<b.y+b.height&&b.y<a.y+a.height)
+                bad.push('overlap');
+            }
+          }
+          return bad;
+        }""")
+        assert not issues, (lesson, lang, width, zoom, issues)
+        if zoom:
+            page.evaluate("document.documentElement.style.removeProperty('font-size')")
+    page.set_viewport_size(dict(width=390, height=844))
+    lab.screenshot(path=shots / f'gold-{lang}-{lesson}.png', style='body>header{position:static!important}')
+    if lang == 'en':
+        page.locator('.glee-eureka-video summary').click()
+    before, prev = drawing(), output()
+    name, value = {9:('a',3),10:('x',1),11:('theta',-180),12:('n',8),13:('order',12)}[lesson]
+    set_value(name, value)
+    assert drawing() != before and output() != prev, lesson
+    if lesson == 9:
+        assert lab.locator('.discovery-grid .formula').count() == 4
+        for val in [101, '', 'Infinity']:
+            set_value('a', val)
+            assert reveal.is_disabled() and lab.locator('[role=status]').inner_text()
+        set_value('a', 0)
+        set_value('b', 0)
+        assert lab.locator('.glee-svg circle').count() == 1 and not lab.locator('.discovery-grid').count()
+    elif lesson == 10:
+        set_value('x', 0)
+        set_value('y', 0)
+        assert lab.locator('.glee-svg path').count() == 1  # Axes alone.
+    elif lesson == 11:
+        assert r'\operatorname{Arg}(z)=180^\circ' in lab.locator('annotation').all_text_contents()
+        set_value('r', 0)
+        assert lab.locator('.glee-svg circle').count() == 1
+        set_value('s', 0)
+        assert ('undefined' if lang == 'en' else 'வரையறுக்கப்படாது') in output()
+    elif lesson == 12:
+        assert 'z^{8}=16' in lab.locator('annotation').all_text_contents()
+        for n in (-4, -1, 0, 1):
+            set_value('n', n)
+            assert 'z^{'+str(n)+'}=' in ''.join(lab.locator('annotation').all_text_contents())
+    else:
+        assert page.locator('.glee-figure').count() == 1
+        for n in range(1,13):
+            set_value('order', n)
+            assert lab.locator('.glee-figure svg circle:not(.glee-axes circle)').count() == n+1
+            assert f'S={int(n==1)},\\quad P={(-1)**(n-1)}' in lab.locator('annotation').all_text_contents()
+        set_value('radius', 0)
+        assert 'w=0' in lab.locator('annotation').all_text_contents()
+    lab.locator('.discovery-buttons button').last.click()
+    expect(reveal).to_have_attribute('aria-expanded', 'false')
+    assert not lab.locator('.glee-svg:visible').count()
+    reveal.click()
+    assert drawing() == before
+    print('PASS GOLD', lesson, lang, 'controls, keyboard, reduced motion, 7 widths and zoom', flush=True)
+
 
 GROUPS = {
     'definitions': [
@@ -151,7 +311,7 @@ def audit_diagram(page, name, lang, width, shots):
     control = figure.locator('select')
     if name == 'roots-of-unity':
         expect(control).to_have_value('3')
-        assert control.locator('option').all_text_contents() == ['1', '2', '3', '4']
+        assert control.locator('option').all_text_contents() == [str(i) for i in range(1, 13)]
     for n in ((1, 2, 4, 3) if name == 'roots-of-unity' else (0,)):
         if n:
             control.select_option(str(n))
@@ -250,6 +410,7 @@ def audit_diagram(page, name, lang, width, shots):
 
 
 def run(url, shots):
+    reject_bad_media()
     shots.mkdir(exist_ok=True, parents=True)
     errors, evidence, math_tokens = [], {}, {}
     with sync_playwright() as pw:
@@ -312,6 +473,7 @@ def run(url, shots):
             for group, ids in GROUPS.items():
                 start = 'library-2/' + group
                 page.locator('.glee-' + group).tap()
+                expect(page.locator('.glee-lab,.glee-eureka-video')).to_have_count(0)
                 expect(page.locator('.book-row')).to_have_count(len(ids))
                 links = page.locator('.book-row').evaluate_all('a => a.map(x => x.hash.slice(1))')
                 assert links == [start + '/' + k for k in ids], (group, links)
@@ -338,6 +500,9 @@ def run(url, shots):
                         'library-2/formulas/modulus': [('eureka-07-modulus.mp4', '89ff123f917b25fc88ebd9e45ef12246123c7cfb70efedc80144e41a7fbfdc4e'), ('eureka-08-triangle-inequalities.mp4', 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33')],
                         'library-2/theorems/triangle-inequality': [('eureka-08-triangle-inequalities.mp4', 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33')],
                     }.get(route, []) if lang == 'en' else []
+                    if lang == 'en' and route in DISCOVERY:
+                        asset = DISCOVERY[route]
+                        expected = [(asset['public_filename'], asset['sha256'])]
                     expect(cards).to_have_count(len(expected))
                     for ci, (filename, checksum) in enumerate(expected):
                         card = cards.nth(ci)
@@ -370,6 +535,7 @@ def run(url, shots):
                         # bytes, lazy source, controls, and close/pause behaviour.
                         card.locator('summary').tap()
                         assert video.evaluate('v => v.paused')
+                    test_lab(page, route, lang, shots)
                     if route == 'library-2/definitions/imaginary-unit':
                         wheel = page.locator('.glee-quarter-turn-svg')
                         expect(wheel).to_be_visible()
@@ -412,6 +578,7 @@ def run(url, shots):
 
                 # Check unknown subroute fallback & language switch persistence
                 goto(page, start + '/unknown')
+                expect(page.locator('.glee-lab,.glee-eureka-video')).to_have_count(0)
                 expect(page.locator('.book-row')).to_have_count(len(ids))
                 page.locator('.book-back').tap()
 

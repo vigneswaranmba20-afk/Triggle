@@ -351,3 +351,79 @@ console.log('PASS principal i, integer powers from -100 to 100, signed division,
 console.log('PASS authored branch conventions, signed roots, argument laws, exponent domains and indexed root reconstruction');
 
 console.log(`PASS ${rows.length} ledger rows, 30/30 book-back summary entries, 10 definitions (incl. D2.1–D2.6), 10 formula sets, 12 theorems/properties (Exam + GURU), KaTeX, bilingual slots, and verified links to 148 baseline Ch2 problems`);
+
+// Independent checks use Cartesian multiplication, including for polar operations.
+// Absolute 1e-10 near zero, relative 1e-10 at larger scales. Tiny sign-sensitive
+// components are also checked relative to their own magnitude below.
+async function discoveryChecks() {
+  const {squareRoots, argument, rectangular, combine, power, roots} = await import('./discovery-labs.js');
+  let checks = 0;
+  const near = (a,b) => {
+    checks++;
+    assert.ok(Math.abs(a-b) <= 1e-10*Math.max(1,Math.abs(b)), a+' vs '+b);
+  };
+  const same = ([x,y],[a,b]) => { near(x,a); near(y,b); };
+  const times = ([a,b],[x,y]) => [a*x-b*y,a*y+b*x];
+  const raised = (z,n) => Array.from({length:n}).reduce(w => times(w,z),[1,0]);
+  const pi = Math.PI;
+  for (const a of [-100,-9,-3,0,3,9,100]) for (const b of [-4,-1e-16,0,1e-16,4]) {
+    const solutions = squareRoots(a,b);
+    assert.equal(solutions.length,a || b ? 2 : 1);
+    const [x,y] = solutions[0];
+    assert.ok(x > 0 || (x === 0 && y >= 0));
+    if (b) near(2*x*y/b,1);
+    if (solutions.length === 2) same(solutions[1],[-x,-y]);
+    for (const w of solutions) same(times(w,w),[a,b]);
+  }
+  assert.deepEqual(squareRoots(5,12),[[3,2],[-3,-2]]);
+  assert.equal(argument(0,0),null);
+  assert.ok(Object.is(argument(1,-0),0));
+  assert.equal(argument(-1,-0),pi);
+  assert.ok(argument(-1,-1e-9)<0 && argument(-1,1e-9)>0);
+  for (const [x,y,k] of [[1,0,0],[1,1,1],[0,1,2],[-1,1,3],[-1,0,4],[-1,-1,-3],[0,-1,-2],[1,-1,-1]]) {
+    near(argument(x,y),k*pi/4);
+  }
+  near(argument(-Math.sqrt(3),-1),-5*pi/6);
+  same(rectangular(2,2*pi/3),[-1,Math.sqrt(3)]);
+  for (let j=-12;j<=12;j++) for (const r of [0,.5,2,5]) {
+    const t = j*pi/12, z = rectangular(r,t);
+    near(Math.hypot(...z),r);
+    if (r) same(rectangular(r,argument(...z)),z);
+    for (const s of [0,1,2,5]) {
+      const phi = pi/6, u = rectangular(s,phi);
+      const product = combine(r,t,s,phi), quotient = combine(r,t,s,phi,true);
+      if (!r || !s) assert.deepEqual(product,[0,null]);
+      same(rectangular(...product),times(z,u));
+      if (!s) assert.equal(quotient,null);
+      else {
+        if (!r) assert.deepEqual(quotient,[0,null]);
+        same(times(rectangular(...quotient),u),z);
+      }
+    }
+  }
+  for (let n=-4;n<=8;n++) {
+    const [a,b,d] = power(n);
+    same([a/d,b/d],raised(n<0 ? [.5,-.5] : [1,1],Math.abs(n)));
+    near(Math.hypot(a,b)/d,Math.SQRT2**n);
+  }
+  assert.deepEqual(power(-1),[1,-1,2]);
+  assert.equal(power(4)[0],-4);
+  assert.equal(power(8)[0],16);
+  for (let n=1;n<=12;n++) {
+    assert.deepEqual(roots(0,0,n),[[0,0]]);
+    for (const [r,t] of [[1,0],[8,pi],[.2,-1.37],[47,2.19]]) {
+      const points = roots(r,t,n), shifted = roots(r,t+2*pi,n);
+      assert.equal(points.length,n);
+      points.forEach((w,k) => {
+        same(raised(w,n),rectangular(r,t));
+        same(shifted[k],points[(k+1)%n]);
+        for (const [a,b] of points.slice(0,k)) assert.ok(Math.hypot(a-w[0],b-w[1])>1e-8);
+      });
+      same(points.reduce(times,[1,0]),rectangular(r*(-1)**(n-1),t));
+      same(points.reduce(([a,b],[x,y]) => [x+a,y+b],[0,0]),n===1 ? rectangular(r,t) : [0,0]);
+    }
+  }
+  roots(8,pi,3).forEach((z,k) => same(z,[[1,Math.sqrt(3)],[-2,0],[1,-Math.sqrt(3)]][k]));
+  console.log('PASS GOLD discovery arithmetic:', checks, 'numeric comparisons and five challenges');
+}
+discoveryChecks().catch(error => { console.error(error); process.exitCode = 1; });

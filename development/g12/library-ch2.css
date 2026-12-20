@@ -352,3 +352,55 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
 }
 .glee-eureka-video:not([open]) video { display: none; }
 .glee-eureka-error { padding: .5rem .75rem; }
+
+/* GOLD discovery activities inherit the current reference section's palette. */
+.glee-lab {
+  margin: .75rem 0;
+  padding: 0 .75rem;
+  background: var(--glee-tint);
+  border: 1px solid var(--glee-border);
+  border-radius: .75rem;
+  overflow-wrap: anywhere;
+}
+.glee-lab summary {
+  padding: .7rem 0;
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--glee-accent);
+}
+.glee-lab :is(summary, button, input, select) {
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+}
+.glee-lab :focus-visible { outline: 3px solid #165e9c; outline-offset: 2px; }
+.glee-lab label { display: block; margin-block: .45rem; font-weight: 600; }
+.glee-lab input { display: block; width: 100%; margin: 0; accent-color: var(--glee-accent); }
+.glee-lab output { float: right; margin-left: .3rem; font-variant-numeric: tabular-nums; }
+.glee-lab :is(input[type=number], button) {
+  padding: .4rem .65rem;
+  font: inherit;
+  background: white;
+  border: 1px solid var(--glee-accent);
+  border-radius: .55rem;
+  color: var(--glee-accent);
+}
+.discovery-buttons { display: flex; gap: .4rem; flex-wrap: wrap; margin-block: .65rem; }
+.discovery-buttons button { cursor: pointer; min-width: 44px; font-weight: 600; }
+.discovery-buttons [aria-expanded] { background: var(--glee-accent); color: white; }
+.discovery-buttons button:disabled { cursor: default; opacity: .65; }
+.discovery-status { color: #87243a; }
+.discovery-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,7rem),1fr)); gap: .25rem; }
+.glee-lab .formula { margin: .3rem 0; padding: .32rem .1rem; background: transparent; }
+.glee-lab details, .discovery-recall { border-top: 1px solid var(--glee-border); margin-top: .6rem; }
+.discovery-recall { padding: .75rem 0 0; }
+.discovery-plot { padding: .5rem; margin-block: .6rem; background: #fff; border-radius: .6rem; }
+.discovery-plot small { display: block; line-height: 1.55; }
+.glee-lab .predicting > :not(label) { display: none; }
+.glee-lab .glee-figure { padding: .25rem; }
+.glee-lab summary::after {
+  content: '+';
+  margin-inline-start: auto;
+  padding-inline-start: .45rem;
+}
+.glee-lab[open] > summary::after, .glee-lab details[open] > summary::after { content: '−'; }

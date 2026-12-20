@@ -165,12 +165,25 @@ window.ChapterTwoLibrary = (() => {
         ${labelAt([68,152], 0, 21, 'III · θ = α − π', 'alt')}
         ${labelAt([212,152], 0, 21, 'IV · θ = −α', 'ang')}`, '', 32);
     }
+    if (n > 4) {
+      const vertices = Array.from({length:n}, (_,k) => polarPoint(origin,64,k*turn/n));
+      const tags = vertices.map((v,k) => {
+        const loc = polarPoint(origin,83,k*turn/n);
+        return dot(v,k?'alt':'key') + labelAt(loc,0,0,k?'k='+k:'1','key');
+      });
+      return `<svg viewBox="0 0 280 200" class="glee-svg" role="img">
+        <circle cx="140" cy="100" r="64" fill="none" stroke="#9aa8a1"/>
+        <polygon points="${vertices.join(' ')}" fill="#f2edf8" stroke="#694d85" stroke-width="2"/>
+        <path d="M204 100H140L${vertices[1]}" stroke="#166353" fill="none"/>
+        ${angleArc(origin,30,turn/n,'#6e2933')}${tags.join('')}</svg>`;
+    }
     const labels = {1: ['1'], 2: ['1', '−1'], 3: ['1', 'ω', 'ω²'], 4: ['1', 'i', '−1', '−i']};
     const offsets = {'1': [14,-14], '−1': [-17,-14], i: [31,-7], '−i': [31,7], ω: [-16,-12], 'ω²': [-18,12]};
     const points = labels[n].map((_, k) => polarPoint(origin, 64, k * turn / n));
     const polygon = n >= 3 ? `<polygon points="${points.join(' ')}" fill="#f2edf8" stroke="#694d85" stroke-width="2"/>` : '';
     return svg(origin, `
       <circle cx="140" cy="100" r="64" fill="none" stroke="#9aa8a1" stroke-width="1.4" stroke-dasharray="4 3"/>
+      ${n === 2 ? '<line x1="76" x2="204" y1="100" y2="100" stroke="#694d85" stroke-width="2"/>' : ''}
       ${n === 3 ? `<line x1="140" y1="100" x2="${points[1][0]}" y2="${points[1][1]}" stroke="#166353" stroke-width="1.4" stroke-dasharray="3 2"/>` : ''}
       ${angleArc(origin, n === 3 ? 29 : 34, turn/n, '#6e2933')}
       ${labelAt(origin, 11, -11, 'θ', 'ang')}
@@ -185,12 +198,14 @@ window.ChapterTwoLibrary = (() => {
     plot.firstElementChild.setAttribute('aria-label', description);
   }
 
-  function unityFigure(item) {
+  function unityFigure() {
+    const item = ChapterTwoBook.definitions.find(d => d.id === 'roots-of-unity')
+      .sections.flatMap(section => section.blocks).find(b => b.figure === 'unity');
     const figure = el('figure', '', 'glee-figure');
     const label = el('label', T('Order n ', 'படி n '));
     const select = el('select');
     const angles = ['2\\pi', '\\pi', '\\dfrac{2\\pi}{3}', '\\dfrac{\\pi}{2}'];
-    for (const n of [1, 2, 3, 4]) select.add(new Option(n, n));
+    for (let n = 1; n <= 12; n++) select.add(new Option(n, n));
     select.value = '3';
     label.append(select);
     const plot = el('div');
@@ -204,6 +219,13 @@ window.ChapterTwoLibrary = (() => {
         3: translate(item),
         4: T('A quarter-turn gives ω = i. The four roots form a square.', 'கால் சுற்றில் ω = i கிடைக்கும். நான்கு மூலங்களும் சதுரத்தின் உச்சிகளாக அமையும்.')
       };
+      if (n > 4) {
+        descriptions[n] = T(`Regular polygon with ${n} vertices. Count k anticlockwise from 1.`,
+          `${n} உச்சிகளுள்ள ஒழுங்குப் பலகோணம். 1-இலிருந்து கடிகார எதிர்த்திசையில் k-ஐ எண்ணுக.`);
+        drawDiagram(plot, 'unity', descriptions[n], n);
+        caption.replaceChildren(math(String.raw`\theta=\dfrac{2\pi}{${n}}=\dfrac{360^\circ}{${n}}`), descriptions[n]);
+        return;
+      }
       drawDiagram(plot, 'unity', descriptions[n], n);
       caption.replaceChildren(math(`\\theta = ${angles[n-1]} = ${360/n}^\\circ`), descriptions[n]);
     };
@@ -339,7 +361,7 @@ window.ChapterTwoLibrary = (() => {
       if (item.primary) node.classList.add('book-key');
       return node;
     }
-    if (item.figure === 'unity') return unityFigure(item);
+    if (item.figure === 'unity') return unityFigure();
     if (item.figure) return staticFigure(item);
     if (item.why) {
       const details = el('details', '', 'glee-why');
@@ -626,8 +648,29 @@ window.ChapterTwoLibrary = (() => {
   }
 
   function eurekaCards(group, item) {
-    if (lang !== 'en' || window.G12Release?.eurekaVideos !== true) return [];
-    return (eurekaRoutes[group+'/'+item.id] || []).map(i=>eurekaVideo(eurekaAssets[i]));
+    if (window.G12Release?.eurekaVideos !== true) return [];
+    const route = group + '/' + item.id;
+    const asset = G12Release.discovery?.find(a => a.routes.includes(base + route));
+    if (!asset) return lang === 'en'
+      ? (eurekaRoutes[route] || []).map(i => eurekaVideo(eurekaAssets[i])) : [];
+
+    const lab = el('details', '', 'glee-lab');
+    lab.dataset.lesson = asset.id;
+    lab.append(el('summary', T('Try it yourself', 'நீங்களே முயலுங்கள்')));
+    lab.addEventListener('toggle', async () => {
+      if (!lab.open || lab.childElementCount > 1) return;
+      try {
+        const {mount} = await import(releaseAsset('./discovery-labs.js'));
+        if (lab.isConnected && lab.open && lab.childElementCount === 1) {
+          mount(lab, asset.id, unityFigure);
+        }
+      } catch (error) {
+        lab.append(el('p', T('Lab unavailable. Continue with the explanation below.',
+          'பயிற்சியைத் திறக்க இயலவில்லை. கீழே உள்ள விளக்கத்தைப் படிக்கவும்.')));
+        console.error(error);
+      }
+    });
+    return lang === 'en' ? [eurekaVideo(asset), lab] : [lab];
   }
 
   function renderEntryPaper(group, item) {
