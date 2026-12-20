@@ -2,7 +2,7 @@
 from content import block
 
 
-def additions():
+def additions(*, refinements=True):
     out = {}
 
     def add(key, step, en, ta, *math, at=0, replace=0):
@@ -199,4 +199,7 @@ def additions():
     expand(out)
     from edition2025.complex_conditions import add_conditions
     add_conditions(out)
+    if refinements:
+        from edition2025.rasipuram_ch2_examples import refine_work
+        refine_work(out)
     return out
