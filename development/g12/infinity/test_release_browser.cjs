@@ -121,7 +121,9 @@ async function check(base, engine) {
       // when the viewport changes, without observing content height.
       await page.setViewportSize({width: 360, height: 640});
       await page.evaluate(() => {
-        const formula = math('\\begin{bmatrix}123&456&789&123&456&789&123&456\\\\456&789&123&456&789&123&456&789\\end{bmatrix}');
+        // A 12-column matrix deliberately exceeds the 360px reader, but
+        // fits the desktop reader. Eight columns now fit at mobile width.
+        const formula = math('\\begin{bmatrix}123&456&789&123&456&789&123&456&789&123&456&789\\\\456&789&123&456&789&123&456&789&123&456&789&123\\end{bmatrix}');
         formula.id = 'resize-formula-probe';
         document.querySelector('main').append(formula);
       });
