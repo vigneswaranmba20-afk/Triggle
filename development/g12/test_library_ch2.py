@@ -142,6 +142,8 @@ def controls(page, lab, lesson, lang, shots):
           for(const el of lab.closest('article').querySelectorAll('.glee-lab,.glee-lab :is(button,summary,input,select,.formula,p)')){
             const rect = el.getBoundingClientRect();
             if (!rect.width) continue;
+            if(el.matches('.formula') && el.scrollHeight > el.clientHeight && getComputedStyle(el).overflowY !== 'visible')
+              bad.push('vertical-overflow ' + el.textContent.slice(0,50));
             if(rect.left < -1 || rect.right > innerWidth+1) bad.push(el.tagName);
             if(el.matches('button,summary,input,select') && rect.height<43.9) bad.push('touch');
             if(el.scrollWidth>el.clientWidth+1 && !(el.matches('.formula-scroll') && el.tabIndex===0 && el.ariaLabel))
@@ -403,6 +405,10 @@ def audit(page, label, shots, capture=False):
             bad.push('changed-expression:' + tex);
           if (!glyphs.querySelector('.mtable')) bad.push('missing-rows:' + tex);
         }
+        // A single pixel of KaTeX overhang created a nested Android scrollbar
+        // beside the inverse tangent on definitions/argument. Do not clip it.
+        if (e.clientHeight && e.scrollHeight > e.clientHeight && getComputedStyle(e).overflowY !== 'visible')
+          bad.push('vertical-overflow:' + e.querySelector('annotation').textContent);
         if (e.clientWidth && e.scrollWidth > e.clientWidth + 1) {
           wide.push(e.querySelector('annotation').textContent);
           if (normalSize && innerWidth >= 360 && e.closest('.glee-paper'))
