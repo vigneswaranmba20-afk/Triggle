@@ -147,9 +147,18 @@ def inverse(add):
             p.label(polar(angle),l,c)
         add(key,p,'T is the given direction. P gives the same '+kind+' on the principal arc.',
             'T கொடுக்கப்பட்ட திசை. முதன்மை வில்லில் அதே '+kind+' மதிப்பை P தருகிறது.')
-    p = triangle(1,7,'7','1','5√2')
-    p.line((.35,.32),(-1.6,.86),RED)
-    p.label((-1.6,.86),'θ',RED)
+    # The 1:7 triangle has only 28 drawing units across its base. Reserve
+    # separate space for the arc, the square and the label above both.
+    base_label_y = -.75
+    p = Plot(0, 1, base_label_y / 2, 7 + base_label_y / 2)
+    p.path([O, (1, 0), (1, 7), O])
+    p.arc(O, .38, 0, atan2(7, 1), RED)
+    p.path([(.64, 0), (.64, .36), (1, .36)], INK)
+    p.label((1, 3.5), '7')
+    p.label((.5, 3.5), '5√2')
+    for y_pos, text, color in [(.72, 'θ', RED), (base_label_y, '1', INK)]:
+        x, y = p.pixel((.5, y_pos))
+        p.ink.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="18" fill="{color}">{text}</text>')
     add('4.14',p,'Acute θ with opposite side 7 and adjacent side 1.','குறுங்கோணம் θ இன் எதிர்ப்பக்கம் 7, அடுத்துள்ள பக்கம் 1.')
     for key,axis,name in [('4.11','y','x'),('4.19','x','x'),('4.26','y','x'),
                           ('ex4.5-q2-i','x','1−x'),('ex4.5-q2-ii','tan','3x−1'),
