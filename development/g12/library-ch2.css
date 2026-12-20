@@ -93,6 +93,14 @@ main[data-route="chapter-2"] .hub-tile-meta {
 main[data-route^="library-2/"] .glee-paper .formula:not(.formula-scroll) {
   overflow: visible;
 }
+/* Blink can hit a zero-height KaTeX positioning span over a nearby control.
+   Only the visible children should receive pointer events and text selection. */
+main[data-route^="library-2/"] .glee-paper .formula .katex .vlist > span {
+  pointer-events: none;
+}
+main[data-route^="library-2/"] .glee-paper .formula .katex .vlist > span > span:not(.pstrut) {
+  pointer-events: auto;
+}
 .glee-paper .book-key {
   background: var(--glee-tint, #edf5ef);
   border: 1px solid var(--glee-border, #d2e4d8);
