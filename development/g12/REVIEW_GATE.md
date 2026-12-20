@@ -19,3 +19,11 @@ python3 -c "from review_gate import *; print(json.dumps(snapshot(Path('/tmp/g12-
 ```
 
 Review the ID list and changes to both languages. In review_registry.json set the corresponding chapter's reviewStatus to reviewed, accessStatus to public, reviewedByRole to teacher and reviewedContentVersion to the printed mapping. Leave concepts protected. Never refresh a hash to clear a failing build without approval. Inspect figures, revision and every linked asset, update the explicit expected public set in release tests, run all gates and deploy via the verified workflow. Changing a question, solution or method fails the production build until reviewed. Renderer and stylesheet changes do not change the recorded hashes.
+
+## Owner release for EUREKA Gold II
+
+The owner authorized student publication of Grade 12 Chapters 3–6 only under 637408. The independent teacher registry still verifies Chapters 1 and 2 on every production build. The Gold policy grants access to the enumerated chapter banks without adding any ID to the list of teacher certifications. Unreviewed work remains pending. No password, role, cookie, teacher URL, encryption rule or global release switch changes.
+
+The snapshot in `gold/release.json` binds each chapter to the original bilingual records, both solution modes, linked practice, embedded metadata and figure bytes at the recorded baseline. The build compares counts, ordered hold IDs and SHA-256 digests before installing the library. It retains the 14 individual practice holds and the separate protected teacher tree, including legacy materials. A discrepancy blocks publication. Inspect any changed content and obtain fresh authorization before updating the policy. Never refresh a digest merely to pass CI.
+
+Use [the source ledger and verification notes](../../docs/curriculum/grade-12/gold-ii/README.md) for the separate reference entries. Run the full HYPERDRIVE and Pages gates above. Check anonymous access again after deployment with `node development/g12/gold/test_browser.cjs https://samacheermaths.in` from the root.

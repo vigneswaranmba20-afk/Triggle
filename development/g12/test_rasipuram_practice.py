@@ -15,6 +15,15 @@ from infinity import textbook_holds
 def run(build):
     rows = json.loads((build/'questions.json').read_text())
     holds = textbook_holds(rows)
+    if (build/'release.js').is_file():
+        # The public bank preserves Chapters 1 and 2's existing policy.
+        # Only the owner release adds new practice exclusions here.
+        released = json.loads((build/'release.js').read_text().split('=', 1)[1].rstrip(';\n'))
+        assert released['public'] == [1, 2, 3, 4, 5, 6]
+        owned = [q for q in rows if q['chapter'] in (3, 4, 5, 6)]
+        assert released['ownerReleased'] == sorted(q['id'] for q in owned)
+        holds = textbook_holds(owned)
+        assert len(holds) == 14
     server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Silent, directory=str(build)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     errors = []

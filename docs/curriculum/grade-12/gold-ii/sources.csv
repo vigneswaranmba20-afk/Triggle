@@ -1,0 +1,190 @@
+route,source_label,title_en,title_ta,print_en,print_ta,pdf_en,pdf_ta,worked_example,diagram,exercise_index
+#library-3/definitions/polynomial,,Polynomial and degree,பல்லுறுப்புக்கோவையும் படியும்,99,105-106,107,113-114,g12-ch3-example-3.1,,ex-3.1
+#library-3/definitions/multiplicity,,"Zeros, factors and multiplicity","பூச்சியங்கள், காரணிகள், மூலங்களின் மடங்கெண்",99-102,105-110,107-110,113-118,g12-ch3-example-3.16,roots,ex-3.1
+#library-3/formulas/multiplicity,,"Zeros, factors and multiplicity","பூச்சியங்கள், காரணிகள், மூலங்களின் மடங்கெண்",99-102,105-110,107-110,113-118,g12-ch3-example-3.16,roots,ex-3.1
+#library-3/theorems/multiplicity,,"Zeros, factors and multiplicity","பூச்சியங்கள், காரணிகள், மூலங்களின் மடங்கெண்",99-102,105-110,107-110,113-118,g12-ch3-example-3.16,roots,ex-3.1
+#library-3/definitions/coefficients,,Coefficient sets and monic form,கெழுக் கணங்களும் தலை ஒற்றை வடிவமும்,99-100,105-107,107-108,113-115,g12-ch3-example-3.8,,ex-3.2
+#library-3/formulas/vieta,,Vieta’s formulas and formation,வியட்டாவின் சூத்திரங்களும் சமன்பாடு அமைத்தலும்,100-105,107-113,108-113,115-121,g12-ch3-example-3.3,,ex-3.1
+#library-3/theorems/vieta,,Vieta’s formulas and formation,வியட்டாவின் சூத்திரங்களும் சமன்பாடு அமைத்தலும்,100-105,107-113,108-113,115-121,g12-ch3-example-3.3,,ex-3.1
+#library-3/formulas/discriminant,,Discriminant and real roots,பண்புகாட்டியும் மெய் மூலங்களும்,100-101,107-108,108-109,115-116,g12-ch3-example-3.7,,ex-3.2
+#library-3/theorems/discriminant,,Discriminant and real roots,பண்புகாட்டியும் மெய் மூலங்களும்,100-101,107-108,108-109,115-116,g12-ch3-example-3.7,,ex-3.2
+#library-3/formulas/complete,,Fundamental theorem of algebra,இயற்கணிதத்தின் அடிப்படைத் தேற்றம்,102,109-110,110,117-118,g12-ch3-example-3.15,,ex-3.2
+#library-3/theorems/complete,Theorem 3.1,Fundamental theorem of algebra,இயற்கணிதத்தின் அடிப்படைத் தேற்றம்,102,109-110,110,117-118,g12-ch3-example-3.15,,ex-3.2
+#library-3/formulas/transform,,Changing the roots,மூலங்களை மாற்றுதல்,104-106,112-114,112-114,120-122,g12-ch3-example-3.6,,ex-3.1
+#library-3/formulas/conjugate,,Complex conjugate roots,இணைக் கலப்பெண் மூலங்கள்,107-108,115-116,115-116,123-124,g12-ch3-example-3.8,conjugate,ex-3.2
+#library-3/theorems/conjugate,Theorem 3.2,Complex conjugate roots,இணைக் கலப்பெண் மூலங்கள்,107-108,115-116,115-116,123-124,g12-ch3-example-3.8,conjugate,ex-3.2
+#library-3/definitions/surds,,Surds and irrational roots,கரணிகளும் விகிதமுறா மூலங்களும்,108-110,117-119,116-118,125-127,g12-ch3-example-3.9,,ex-3.2
+#library-3/formulas/surd,,Conjugate surds,இணைக் கரணிகள்,109,118,117,126,g12-ch3-example-3.9,,ex-3.2
+#library-3/theorems/surd,Theorem 3.3,Conjugate surds,இணைக் கரணிகள்,109,118,117,126,g12-ch3-example-3.9,,ex-3.2
+#library-3/formulas/radicals,,Two independent square roots,இரு சார்பற்ற வர்க்கமூலங்கள்,110,119,118,127,g12-ch3-example-3.10,,ex-3.2
+#library-3/theorems/radicals,Theorem 3.4,Two independent square roots,இரு சார்பற்ற வர்க்கமூலங்கள்,110,119,118,127,g12-ch3-example-3.10,,ex-3.2
+#library-3/formulas/structure,,Choosing a substitution,பிரதியீட்டைத் தேர்ந்தெடுத்தல்,111-118,121-129,119-126,129-137,g12-ch3-example-3.23,,ex-3.4
+#library-3/formulas/geometry,,Line and circle intersections,கோடு வட்டத்தை வெட்டுதல்,111-112,121-122,119-120,129-130,g12-ch3-example-3.14,,ex-3.2
+#library-3/formulas/progressions,,Cubic roots in progression,தொடர்முறையில் முப்படி மூலங்கள்,115-117,126-128,123-125,134-136,g12-ch3-example-3.19,,ex-3.3
+#library-3/formulas/rational,,Rational root test,விகிதமுறு மூலச் சோதனை,119,130,127,138,g12-ch3-example-3.18,,ex-3.5
+#library-3/theorems/rational,Theorem 3.5,Rational root test,விகிதமுறு மூலச் சோதனை,119,130,127,138,g12-ch3-example-3.18,,ex-3.5
+#library-3/definitions/reciprocal,Definition 3.1,Reciprocal polynomials,தலைகீழ்ப் பல்லுறுப்புக்கோவைகள்,120-122,131-133,128-130,139-141,g12-ch3-example-3.28,,ex-3.5
+#library-3/formulas/reciprocal,,Reciprocal polynomials,தலைகீழ்ப் பல்லுறுப்புக்கோவைகள்,120-122,131-133,128-130,139-141,g12-ch3-example-3.28,,ex-3.5
+#library-3/theorems/reciprocal,Theorem 3.6,Reciprocal polynomials,தலைகீழ்ப் பல்லுறுப்புக்கோவைகள்,120-122,131-133,128-130,139-141,g12-ch3-example-3.28,,ex-3.5
+#library-3/formulas/constraints,,Returning to the original variable,தொடக்க மாறிக்கு மீளுதல்,123-124,134-135,131-132,142-143,g12-ch3-example-3.29,,ex-3.5
+#library-3/definitions/signs,Definition 3.2,Sign changes and Descartes’ rule,குறி மாற்றங்களும் டெஸ்கார்ட்டே விதியும்,124-126,135-138,132-134,143-146,g12-ch3-example-3.30,,ex-3.6
+#library-3/formulas/signs,,Sign changes and Descartes’ rule,குறி மாற்றங்களும் டெஸ்கார்ட்டே விதியும்,124-126,135-138,132-134,143-146,g12-ch3-example-3.30,,ex-3.6
+#library-3/theorems/signs,Theorem 3.7,Sign changes and Descartes’ rule,குறி மாற்றங்களும் டெஸ்கார்ட்டே விதியும்,124-126,135-138,132-134,143-146,g12-ch3-example-3.30,,ex-3.6
+#library-4/definitions/periodicity,Definition 4.1,Period and amplitude,காலமும் வீச்சும்,130-132,143-145,138-140,151-153,g12-ch4-example-4.17,,ex-4.1
+#library-4/formulas/periodicity,,Period and amplitude,காலமும் வீச்சும்,130-132,143-145,138-140,151-153,g12-ch4-example-4.17,,ex-4.1
+#library-4/definitions/parity,Definition 4.2,Even and odd functions,இரட்டை மற்றும் ஒற்றைச் சார்புகள்,131-132,144-145,139-140,152-153,g12-ch4-example-4.9,,ex-4.1
+#library-4/definitions/inverse,,Inverse function and principal value,நேர்மாறு சார்பும் முதன்மை மதிப்பும்,132-133,145-146,140-141,153-154,g12-ch4-example-4.17,,ex-4.1
+#library-4/definitions/sine,Definition 4.3,Inverse sine,நேர்மாறு சைன்,134-135,147-149,142-143,155-157,g12-ch4-example-4.1,asin,ex-4.1
+#library-4/formulas/sine,,Inverse sine,நேர்மாறு சைன்,134-135,147-149,142-143,155-157,g12-ch4-example-4.1,asin,ex-4.1
+#library-4/definitions/cosine,Definition 4.4,Inverse cosine,நேர்மாறு கொசைன்,140-141,154-155,148-149,162-163,g12-ch4-example-4.6,acos,ex-4.2
+#library-4/formulas/cosine,,Inverse cosine,நேர்மாறு கொசைன்,140-141,154-155,148-149,162-163,g12-ch4-example-4.6,acos,ex-4.2
+#library-4/definitions/tangent,Definition 4.5,Inverse tangent,நேர்மாறு டான்,145-146,159-160,153-154,167-168,g12-ch4-example-4.8,atan,ex-4.3
+#library-4/formulas/tangent,,Inverse tangent,நேர்மாறு டான்,145-146,159-160,153-154,167-168,g12-ch4-example-4.8,atan,ex-4.3
+#library-4/definitions/cosecant,Definition 4.6,Inverse cosecant,நேர்மாறு கொசீகண்ட்,149,164,157,172,g12-ch4-example-4.12,acsc,ex-4.4
+#library-4/formulas/cosecant,,Inverse cosecant,நேர்மாறு கொசீகண்ட்,149,164,157,172,g12-ch4-example-4.12,acsc,ex-4.4
+#library-4/definitions/secant,Definition 4.7,Inverse secant,நேர்மாறு சீகண்ட்,150-151,166-167,158-159,174-175,g12-ch4-example-4.13,asec,ex-4.4
+#library-4/formulas/secant,,Inverse secant,நேர்மாறு சீகண்ட்,150-151,166-167,158-159,174-175,g12-ch4-example-4.13,asec,ex-4.4
+#library-4/definitions/cotangent,Definition 4.8,Inverse cotangent,நேர்மாறு கோடான்ஜெண்ட்,152-153,168-169,160-161,176-177,g12-ch4-example-4.14,acot,ex-4.4
+#library-4/formulas/cotangent,,Inverse cotangent,நேர்மாறு கோடான்ஜெண்ட்,152-153,168-169,160-161,176-177,g12-ch4-example-4.14,acot,ex-4.4
+#library-4/formulas/recover-angle,,Recovering the angle,கோணத்தை மீட்டல்,155,171,163,179,g12-ch4-example-4.17,,ex-4.5
+#library-4/theorems/recover-angle,Property I,Recovering the angle,கோணத்தை மீட்டல்,155,171,163,179,g12-ch4-example-4.17,,ex-4.5
+#library-4/formulas/recover-input,,Recovering the input,உள்ளீட்டை மீட்டல்,155,171,163,179,g12-ch4-example-4.18,,ex-4.5
+#library-4/theorems/recover-input,Property II,Recovering the input,உள்ளீட்டை மீட்டல்,155,171,163,179,g12-ch4-example-4.18,,ex-4.5
+#library-4/formulas/reciprocals,,Reciprocal identities,தலைகீழ் முற்றொருமைகள்,156,172,164,180,g12-ch4-example-4.12,,ex-4.4
+#library-4/theorems/reciprocals,Property III,Reciprocal identities,தலைகீழ் முற்றொருமைகள்,156,172,164,180,g12-ch4-example-4.12,,ex-4.4
+#library-4/formulas/reflection,,Reflection identities,பிரதிபலிப்பு முற்றொருமைகள்,156-157,172-173,164-165,180-181,g12-ch4-example-4.6,,ex-4.5
+#library-4/theorems/reflection,Property IV,Reflection identities,பிரதிபலிப்பு முற்றொருமைகள்,156-157,172-173,164-165,180-181,g12-ch4-example-4.6,,ex-4.5
+#library-4/formulas/complements,,Complementary pairs,நிரப்புக் கோணச் சோடிகள்,157,173,165,181,g12-ch4-example-4.16,,ex-4.5
+#library-4/theorems/complements,Property V,Complementary pairs,நிரப்புக் கோணச் சோடிகள்,157,173,165,181,g12-ch4-example-4.16,,ex-4.5
+#library-4/formulas/sums,,Sums and differences,கூடுதல்களும் வித்தியாசங்களும்,158,174,166,182,g12-ch4-example-4.21,,ex-4.5
+#library-4/theorems/sums,Property VI,Sums and differences,கூடுதல்களும் வித்தியாசங்களும்,158,174,166,182,g12-ch4-example-4.21,,ex-4.5
+#library-4/formulas/twice-tangent,,Twice the inverse tangent,நேர்மாறு டானின் இருமடங்கு,158,175,166,183,g12-ch4-example-4.27,,ex-4.5
+#library-4/theorems/twice-tangent,Property VII,Twice the inverse tangent,நேர்மாறு டானின் இருமடங்கு,158,175,166,183,g12-ch4-example-4.27,,ex-4.5
+#library-4/formulas/twice-sine,,Two branches of a double angle,இரட்டைக் கோணத்தின் இரு கிளைகள்,159,175-176,167,183-184,g12-ch4-example-4.20,,ex-4.5
+#library-4/theorems/twice-sine,Property VIII,Two branches of a double angle,இரட்டைக் கோணத்தின் இரு கிளைகள்,159,175-176,167,183-184,g12-ch4-example-4.20,,ex-4.5
+#library-4/formulas/conversions,,Converting inverse ratios,நேர்மாறு விகிதங்களை மாற்றுதல்,159,176,167,184,g12-ch4-example-4.11,,ex-4.5
+#library-4/theorems/conversions,Property IX,Converting inverse ratios,நேர்மாறு விகிதங்களை மாற்றுதல்,159,176,167,184,g12-ch4-example-4.11,,ex-4.5
+#library-4/formulas/triples,,Triple angles,மும்மடங்குக் கோணங்கள்,159-160,176-177,167-168,184-185,g12-ch4-example-4.20,,ex-4.5
+#library-4/theorems/triples,Property X,Triple angles,மும்மடங்குக் கோணங்கள்,159-160,176-177,167-168,184-185,g12-ch4-example-4.20,,ex-4.5
+#library-5/definitions/circle,Definition 5.1,"Circle, centre and radius","வட்டம், மையம், ஆரம்",173-174,191-192,181-182,199-200,g12-ch5-example-5.1,circle,ex-5.1
+#library-5/formulas/circle,,"Circle, centre and radius","வட்டம், மையம், ஆரம்",173-174,191-192,181-182,199-200,g12-ch5-example-5.1,circle,ex-5.1
+#library-5/theorems/circle,,"Circle, centre and radius","வட்டம், மையம், ஆரம்",173-174,191-192,181-182,199-200,g12-ch5-example-5.1,circle,ex-5.1
+#library-5/formulas/pencil,,Circles through a common chord,பொது நாண் வழிச் செல்லும் வட்டங்கள்,175,192-193,183,200-201,g12-ch5-example-5.2,,ex-5.1
+#library-5/theorems/pencil,Theorem 5.1,Circles through a common chord,பொது நாண் வழிச் செல்லும் வட்டங்கள்,175,192-193,183,200-201,g12-ch5-example-5.2,,ex-5.1
+#library-5/formulas/diameter,,Circle on a diameter,விட்டத்தை அடிப்படையாகக் கொண்ட வட்டம்,176,193,184,201,g12-ch5-example-5.4,,ex-5.1
+#library-5/theorems/diameter,Theorem 5.2,Circle on a diameter,விட்டத்தை அடிப்படையாகக் கொண்ட வட்டம்,176,193,184,201,g12-ch5-example-5.4,,ex-5.1
+#library-5/formulas/position,,"Inside, on or outside","உள்ளே, வட்டத்தின் மீது அல்லது வெளியே",176-177,194,184-185,202,g12-ch5-example-5.5,,ex-5.1
+#library-5/theorems/position,Theorem 5.3,"Inside, on or outside","உள்ளே, வட்டத்தின் மீது அல்லது வெளியே",176-177,194,184-185,202,g12-ch5-example-5.5,,ex-5.1
+#library-5/definitions/tangents,,Tangent and normal to a circle,வட்டத்தின் தொடுகோடும் செங்கோடும்,179-180,196-197,187-188,204-205,g12-ch5-example-5.11,,ex-5.1
+#library-5/formulas/tangents,,Tangent and normal to a circle,வட்டத்தின் தொடுகோடும் செங்கோடும்,179-180,196-197,187-188,204-205,g12-ch5-example-5.11,,ex-5.1
+#library-5/theorems/tangents,,Tangent and normal to a circle,வட்டத்தின் தொடுகோடும் செங்கோடும்,179-180,196-197,187-188,204-205,g12-ch5-example-5.11,,ex-5.1
+#library-5/formulas/outside,,Tangents from an exterior point,வெளிப்புள்ளியிலிருந்து தொடுகோடுகள்,181,198,189,206,g12-ch5-example-5.12,,ex-5.1
+#library-5/theorems/outside,Theorem 5.4,Tangents from an exterior point,வெளிப்புள்ளியிலிருந்து தொடுகோடுகள்,181,198,189,206,g12-ch5-example-5.12,,ex-5.1
+#library-5/definitions/conic,Definition 5.2,"Focus, directrix and eccentricity","குவியம், இயக்குவரை, மையத்தொலைத் தகவு",182-183,200-201,190-191,208-209,g12-ch5-example-5.16,,ex-5.2
+#library-5/formulas/conic,,"Focus, directrix and eccentricity","குவியம், இயக்குவரை, மையத்தொலைத் தகவு",182-183,200-201,190-191,208-209,g12-ch5-example-5.16,,ex-5.2
+#library-5/definitions/parabola,Definition 5.3,Parabola and focal chord,பரவளையமும் குவிய நாணும்,183-185,201-203,191-193,209-211,g12-ch5-example-5.14,parabola,ex-5.2
+#library-5/formulas/parabola,,Parabola and focal chord,பரவளையமும் குவிய நாணும்,183-185,201-203,191-193,209-211,g12-ch5-example-5.14,parabola,ex-5.2
+#library-5/theorems/parabola,,Parabola and focal chord,பரவளையமும் குவிய நாணும்,183-185,201-203,191-193,209-211,g12-ch5-example-5.14,parabola,ex-5.2
+#library-5/definitions/ellipse,Definition 5.4,Ellipse and focal sum,நீள்வட்டமும் குவியத் தொலைவுகளின் கூடுதலும்,186-188,204-206,194-196,212-214,g12-ch5-example-5.20,ellipse,ex-5.2
+#library-5/formulas/ellipse,,Ellipse and focal sum,நீள்வட்டமும் குவியத் தொலைவுகளின் கூடுதலும்,186-188,204-206,194-196,212-214,g12-ch5-example-5.20,ellipse,ex-5.2
+#library-5/theorems/ellipse,Theorem 5.5,Ellipse and focal sum,நீள்வட்டமும் குவியத் தொலைவுகளின் கூடுதலும்,186-188,204-206,194-196,212-214,g12-ch5-example-5.20,ellipse,ex-5.2
+#library-5/formulas/focal-equation,,From directrix to standard equation,இயக்குவரையிலிருந்து திட்டச் சமன்பாடு,186-190,204-208,194-198,212-216,g12-ch5-example-5.23,,ex-5.2
+#library-5/theorems/focal-equation,,From directrix to standard equation,இயக்குவரையிலிருந்து திட்டச் சமன்பாடு,186-190,204-208,194-198,212-216,g12-ch5-example-5.23,,ex-5.2
+#library-5/definitions/hyperbola,Definition 5.5,Hyperbola and asymptotes,அதிபரவளையமும் அணுகுகோடுகளும்,189-191,207-209,197-199,215-217,g12-ch5-example-5.25,hyperbola,ex-5.2
+#library-5/formulas/hyperbola,,Hyperbola and asymptotes,அதிபரவளையமும் அணுகுகோடுகளும்,189-191,207-209,197-199,215-217,g12-ch5-example-5.25,hyperbola,ex-5.2
+#library-5/theorems/hyperbola,,Hyperbola and asymptotes,அதிபரவளையமும் அணுகுகோடுகளும்,189-191,207-209,197-199,215-217,g12-ch5-example-5.25,hyperbola,ex-5.2
+#library-5/definitions/classify,,Plane sections and degeneracy,தள வெட்டுகளும் சிதைந்த வடிவங்களும்,197-199,215-217,205-207,223-225,g12-ch5-example-5.28,,ex-5.3
+#library-5/formulas/classify,,Plane sections and degeneracy,தள வெட்டுகளும் சிதைந்த வடிவங்களும்,197-199,215-217,205-207,223-225,g12-ch5-example-5.28,,ex-5.3
+#library-5/theorems/classify,,Plane sections and degeneracy,தள வெட்டுகளும் சிதைந்த வடிவங்களும்,197-199,215-217,205-207,223-225,g12-ch5-example-5.28,,ex-5.3
+#library-5/definitions/parameters,,Parametric coordinates,துணையலகு ஆயங்கள்,199-200,217-219,207-208,225-227,g12-ch5-example-5.29,,ex-5.4
+#library-5/formulas/parameters,,Parametric coordinates,துணையலகு ஆயங்கள்,199-200,217-219,207-208,225-227,g12-ch5-example-5.29,,ex-5.4
+#library-5/theorems/parameters,,Parametric coordinates,துணையலகு ஆயங்கள்,199-200,217-219,207-208,225-227,g12-ch5-example-5.29,,ex-5.4
+#library-5/formulas/normals,,Parabolic normals and their number,பரவளையச் செங்கோடுகளின் எண்ணிக்கை,201-203,220-221,209-211,228-229,g12-ch5-example-5.29,,ex-5.4
+#library-5/theorems/normals,Theorem 5.6,Parabolic normals and their number,பரவளையச் செங்கோடுகளின் எண்ணிக்கை,201-203,220-221,209-211,228-229,g12-ch5-example-5.29,,ex-5.4
+#library-5/formulas/central,,Ellipse and hyperbola normals,"நீள்வட்ட, அதிபரவளையச் செங்கோடுகள்",203-204,221-222,211-212,229-230,g12-ch5-example-5.30,,ex-5.4
+#library-5/theorems/central,,Ellipse and hyperbola normals,"நீள்வட்ட, அதிபரவளையச் செங்கோடுகள்",203-204,221-222,211-212,229-230,g12-ch5-example-5.30,,ex-5.4
+#library-5/formulas/slope,,Slope and point of contact,சாய்வும் தொடுபுள்ளியும்,204-205,222-223,212-213,230-231,g12-ch5-example-5.12,,ex-5.4
+#library-5/theorems/slope,,Slope and point of contact,சாய்வும் தொடுபுள்ளியும்,204-205,222-223,212-213,230-231,g12-ch5-example-5.12,,ex-5.4
+#library-5/formulas/perpendicular,,Perpendicular tangents,செங்குத்துத் தொடுகோடுகள்,205,223,213,231,g12-ch5-example-5.30,,ex-5.4
+#library-5/theorems/perpendicular,,Perpendicular tangents,செங்குத்துத் தொடுகோடுகள்,205,223,213,231,g12-ch5-example-5.30,,ex-5.4
+#library-5/formulas/contact-count,,How many real contacts?,மெய்த் தொடுபுள்ளிகள் எத்தனை?,205,223,213,231,g12-ch5-example-5.30,,ex-5.4
+#library-5/theorems/contact-count,,How many real contacts?,மெய்த் தொடுபுள்ளிகள் எத்தனை?,205,223,213,231,g12-ch5-example-5.30,,ex-5.4
+#library-5/formulas/reflection,,Reflection at a conic,கூம்பு வளைவில் பிரதிபலிப்பு,210-213,229-232,218-221,237-240,g12-ch5-example-5.38,,ex-5.5
+#library-5/theorems/reflection,,Reflection at a conic,கூம்பு வளைவில் பிரதிபலிப்பு,210-213,229-232,218-221,237-240,g12-ch5-example-5.38,,ex-5.5
+#library-6/definitions/vector,,"Displacement, length and unit direction","இடப்பெயர்ச்சி, நீளம், அலகுத் திசை",222-223,242-243,230-231,250-251,g12-ch6-example-6.24,,ex-6.1
+#library-6/formulas/vector,,"Displacement, length and unit direction","இடப்பெயர்ச்சி, நீளம், அலகுத் திசை",222-223,242-243,230-231,250-251,g12-ch6-example-6.24,,ex-6.1
+#library-6/definitions/products,Definition 6.1,Scalar and vector products,திசையிலி மற்றும் வெக்டர் பெருக்கல்கள்,224-225,244-245,232-233,252-253,g12-ch6-example-6.1,cross,ex-6.1
+#library-6/formulas/products,,Scalar and vector products,திசையிலி மற்றும் வெக்டர் பெருக்கல்கள்,224-225,244-245,232-233,252-253,g12-ch6-example-6.1,cross,ex-6.1
+#library-6/theorems/products,,Scalar and vector products,திசையிலி மற்றும் வெக்டர் பெருக்கல்கள்,224-225,244-245,232-233,252-253,g12-ch6-example-6.1,cross,ex-6.1
+#library-6/definitions/projection,,Projection onto a direction,ஒரு திசையில் வீழல்,224-225,244-245,232-233,252-253,g12-ch6-example-6.9,projection,ex-6.1
+#library-6/formulas/projection,,Projection onto a direction,ஒரு திசையில் வீழல்,224-225,244-245,232-233,252-253,g12-ch6-example-6.9,projection,ex-6.1
+#library-6/formulas/laws,,Product laws,பெருக்கல் விதிகள்,225,245,233,253,g12-ch6-example-6.3,,ex-6.1
+#library-6/theorems/laws,,Product laws,பெருக்கல் விதிகள்,225,245,233,253,g12-ch6-example-6.3,,ex-6.1
+#library-6/formulas/triangle,,Angles and area of a triangle,முக்கோணக் கோணங்களும் பரப்பளவும்,225-228,245-248,233-236,253-256,g12-ch6-example-6.4,,ex-6.1
+#library-6/theorems/triangle,,Angles and area of a triangle,முக்கோணக் கோணங்களும் பரப்பளவும்,225-228,245-248,233-236,253-256,g12-ch6-example-6.4,,ex-6.1
+#library-6/definitions/work,Definition 6.2,Work by a constant force,மாறாத விசை செய்த வேலை,229,249,237,257,g12-ch6-example-6.9,,ex-6.1
+#library-6/formulas/work,,Work by a constant force,மாறாத விசை செய்த வேலை,229,249,237,257,g12-ch6-example-6.9,,ex-6.1
+#library-6/definitions/torque,Definition 6.3,Torque about a point,ஒரு புள்ளியைப் பொறுத்த திருப்புத்திறன்,230,250,238,258,g12-ch6-example-6.11,,ex-6.1
+#library-6/formulas/torque,,Torque about a point,ஒரு புள்ளியைப் பொறுத்த திருப்புத்திறன்,230,250,238,258,g12-ch6-example-6.11,,ex-6.1
+#library-6/definitions/determinant,Definition 6.4,Scalar triple product and volume,திசையிலி முப்பெருக்கலும் கனஅளவும்,231-232,252-253,239-240,260-261,g12-ch6-example-6.12,volume,ex-6.2
+#library-6/formulas/determinant,,Scalar triple product and volume,திசையிலி முப்பெருக்கலும் கனஅளவும்,231-232,252-253,239-240,260-261,g12-ch6-example-6.12,volume,ex-6.2
+#library-6/theorems/determinant,Theorem 6.1,Scalar triple product and volume,திசையிலி முப்பெருக்கலும் கனஅளவும்,231-232,252-253,239-240,260-261,g12-ch6-example-6.12,volume,ex-6.2
+#library-6/formulas/cyclic,,Cyclic order,சுழற்சி வரிசை,232-233,253-254,240-241,261-262,g12-ch6-example-6.13,,ex-6.2
+#library-6/theorems/cyclic,Theorem 6.2,Cyclic order,சுழற்சி வரிசை,232-233,253-254,240-241,261-262,g12-ch6-example-6.13,,ex-6.2
+#library-6/formulas/linear,,Linearity in each position,ஒவ்வோர் இடத்திலும் நேரியல் தன்மை,234,254,242,262,g12-ch6-example-6.17,,ex-6.2
+#library-6/theorems/linear,Theorem 6.3,Linearity in each position,ஒவ்வோர் இடத்திலும் நேரியல் தன்மை,234,254,242,262,g12-ch6-example-6.17,,ex-6.2
+#library-6/formulas/flat,,Zero volume and coplanarity,பூச்சியக் கனஅளவும் ஒருதள அமைவும்,234,255,242,263,g12-ch6-example-6.14,,ex-6.2
+#library-6/theorems/flat,Theorem 6.4,Zero volume and coplanarity,பூச்சியக் கனஅளவும் ஒருதள அமைவும்,234,255,242,263,g12-ch6-example-6.14,,ex-6.2
+#library-6/formulas/dependent,,Linear dependence,நேரியல் சார்பு,234-235,256,242-243,264,g12-ch6-example-6.15,,ex-6.2
+#library-6/theorems/dependent,Theorem 6.5,Linear dependence,நேரியல் சார்பு,234-235,256,242-243,264,g12-ch6-example-6.15,,ex-6.2
+#library-6/formulas/scale,,Changing three edges,மூன்று விளிம்புகளை மாற்றுதல்,235,256,243,264,g12-ch6-example-6.17,,ex-6.2
+#library-6/theorems/scale,Theorem 6.6,Changing three edges,மூன்று விளிம்புகளை மாற்றுதல்,235,256,243,264,g12-ch6-example-6.17,,ex-6.2
+#library-6/definitions/nested,Definition 6.5,Vector triple product,வெக்டர் முப்பெருக்கல்,238,259-260,246,267-268,g12-ch6-example-6.18,,ex-6.3
+#library-6/formulas/nested,,Vector triple product,வெக்டர் முப்பெருக்கல்,238,259-260,246,267-268,g12-ch6-example-6.18,,ex-6.3
+#library-6/theorems/nested,Theorem 6.7,Vector triple product,வெக்டர் முப்பெருக்கல்,238,259-260,246,267-268,g12-ch6-example-6.18,,ex-6.3
+#library-6/formulas/expansion,,Vector triple product expansion,வெக்டர் முப்பெருக்கல் விரிவு,238-239,260-261,246-247,268-269,g12-ch6-example-6.18,,ex-6.3
+#library-6/theorems/expansion,Theorem 6.8,Vector triple product expansion,வெக்டர் முப்பெருக்கல் விரிவு,238-239,260-261,246-247,268-269,g12-ch6-example-6.18,,ex-6.3
+#library-6/formulas/jacobi,,Jacobi’s identity,ஜக்கோபியின் முற்றொருமை,239,261,247,269,g12-ch6-example-6.18,,ex-6.3
+#library-6/theorems/jacobi,Theorem 6.9,Jacobi’s identity,ஜக்கோபியின் முற்றொருமை,239,261,247,269,g12-ch6-example-6.18,,ex-6.3
+#library-6/formulas/lagrange,,Lagrange’s identity,லாக்ராஞ்சியின் முற்றொருமை,240,261-262,248,269-270,g12-ch6-example-6.21,,ex-6.3
+#library-6/theorems/lagrange,Theorem 6.10,Lagrange’s identity,லாக்ராஞ்சியின் முற்றொருமை,240,261-262,248,269-270,g12-ch6-example-6.21,,ex-6.3
+#library-6/definitions/line,,Point and direction of a line,கோட்டின் புள்ளியும் திசையும்,243-244,265-266,251-252,273-274,g12-ch6-example-6.24,,ex-6.4
+#library-6/formulas/line,,Point and direction of a line,கோட்டின் புள்ளியும் திசையும்,243-244,265-266,251-252,273-274,g12-ch6-example-6.24,,ex-6.4
+#library-6/theorems/line,Theorem 6.11,Point and direction of a line,கோட்டின் புள்ளியும் திசையும்,243-244,265-266,251-252,273-274,g12-ch6-example-6.24,,ex-6.4
+#library-6/formulas/two-points,,Line through two points,இரு புள்ளிகள் வழியே கோடு,244-245,266-267,252-253,274-275,g12-ch6-example-6.26,,ex-6.4
+#library-6/theorems/two-points,Theorem 6.12,Line through two points,இரு புள்ளிகள் வழியே கோடு,244-245,266-267,252-253,274-275,g12-ch6-example-6.26,,ex-6.4
+#library-6/formulas/line-angle,,Angle between lines,கோடுகளுக்கு இடைப்பட்ட கோணம்,247,269,255,277,g12-ch6-example-6.29,,ex-6.4
+#library-6/theorems/line-angle,,Angle between lines,கோடுகளுக்கு இடைப்பட்ட கோணம்,247,269,255,277,g12-ch6-example-6.29,,ex-6.4
+#library-6/definitions/coplanar,Definition 6.6,Coplanar lines and intersection,ஒருதளக் கோடுகளும் வெட்டுப்புள்ளியும்,250-265,274-290,258-273,282-298,g12-ch6-example-6.46,,ex-6.8
+#library-6/formulas/coplanar,,Coplanar lines and intersection,ஒருதளக் கோடுகளும் வெட்டுப்புள்ளியும்,250-265,274-290,258-273,282-298,g12-ch6-example-6.46,,ex-6.8
+#library-6/theorems/coplanar,,Coplanar lines and intersection,ஒருதளக் கோடுகளும் வெட்டுப்புள்ளியும்,250-265,274-290,258-273,282-298,g12-ch6-example-6.46,,ex-6.8
+#library-6/formulas/parallel,,Distance between parallel lines,இணைக் கோடுகளுக்கு இடைத்தொலைவு,250-251,274-275,258-259,282-283,g12-ch6-example-6.35,,ex-6.5
+#library-6/theorems/parallel,Theorem 6.13,Distance between parallel lines,இணைக் கோடுகளுக்கு இடைத்தொலைவு,250-251,274-275,258-259,282-283,g12-ch6-example-6.35,,ex-6.5
+#library-6/definitions/skew,Definition 6.7,Skew lines and shortest distance,ஒருதளம் அமையாக் கோடுகளின் மீச்சிறு தொலைவு,250-252,274-276,258-260,282-284,g12-ch6-example-6.36,skew,ex-6.5
+#library-6/formulas/skew,,Skew lines and shortest distance,ஒருதளம் அமையாக் கோடுகளின் மீச்சிறு தொலைவு,250-252,274-276,258-260,282-284,g12-ch6-example-6.36,skew,ex-6.5
+#library-6/theorems/skew,Theorem 6.14,Skew lines and shortest distance,ஒருதளம் அமையாக் கோடுகளின் மீச்சிறு தொலைவு,250-252,274-276,258-260,282-284,g12-ch6-example-6.36,skew,ex-6.5
+#library-6/definitions/normal,Definition 6.8,Unit normal and plane,அலகுச் செங்குத்தும் தளமும்,255-256,279-281,263-264,287-289,g12-ch6-example-6.38,,ex-6.6
+#library-6/formulas/normal,,Unit normal and plane,அலகுச் செங்குத்தும் தளமும்,255-256,279-281,263-264,287-289,g12-ch6-example-6.38,,ex-6.6
+#library-6/theorems/normal,Theorem 6.15,Unit normal and plane,அலகுச் செங்குத்தும் தளமும்,255-256,279-281,263-264,287-289,g12-ch6-example-6.38,,ex-6.6
+#library-6/formulas/cartesian,,Cartesian and intercept forms,கார்டீசியன் மற்றும் வெட்டுத்துண்டு வடிவங்கள்,256-257,281-282,264-265,289-290,g12-ch6-example-6.41,,ex-6.6
+#library-6/theorems/cartesian,Theorem 6.16,Cartesian and intercept forms,கார்டீசியன் மற்றும் வெட்டுத்துண்டு வடிவங்கள்,256-257,281-282,264-265,289-290,g12-ch6-example-6.41,,ex-6.6
+#library-6/formulas/three,,Plane through three points,மூன்று புள்ளிகள் வழிச் செல்லும் தளம்,260-262,284-287,268-270,292-295,g12-ch6-example-6.44,,ex-6.7
+#library-6/theorems/three,Theorem 6.17,Plane through three points,மூன்று புள்ளிகள் வழிச் செல்லும் தளம்,260-262,284-287,268-270,292-295,g12-ch6-example-6.44,,ex-6.7
+#library-6/formulas/contained,,When a line lies in a plane,கோடு தளத்தில் அமையும் நிபந்தனை,263-264,289,271-272,297,g12-ch6-example-6.45,,ex-6.8
+#library-6/theorems/contained,,When a line lies in a plane,கோடு தளத்தில் அமையும் நிபந்தனை,263-264,289,271-272,297,g12-ch6-example-6.45,,ex-6.8
+#library-6/formulas/planes,,Angle between planes,இரு தளங்களின் கோணம்,266,292,274,300,g12-ch6-example-6.47,,ex-6.9
+#library-6/theorems/planes,Theorem 6.18,Angle between planes,இரு தளங்களின் கோணம்,266,292,274,300,g12-ch6-example-6.47,,ex-6.9
+#library-6/formulas/coefficients,,Plane angle from coefficients,கெழுக்களால் தளக் கோணம்,266-267,292-293,274-275,300-301,g12-ch6-example-6.47,,ex-6.9
+#library-6/theorems/coefficients,Theorem 6.19,Plane angle from coefficients,கெழுக்களால் தளக் கோணம்,266-267,292-293,274-275,300-301,g12-ch6-example-6.47,,ex-6.9
+#library-6/formulas/inclination,,Angle of a line with a plane,கோட்டுக்கும் தளத்துக்கும் இடையேயுள்ள கோணம்,267,293-294,275,301-302,g12-ch6-example-6.48,,ex-6.9
+#library-6/theorems/inclination,,Angle of a line with a plane,கோட்டுக்கும் தளத்துக்கும் இடையேயுள்ள கோணம்,267,293-294,275,301-302,g12-ch6-example-6.48,,ex-6.9
+#library-6/formulas/point-plane,,Point to plane distance,புள்ளியிலிருந்து தளத் தொலைவு,268-269,295-296,276-277,303-304,g12-ch6-example-6.49,,ex-6.9
+#library-6/theorems/point-plane,Theorem 6.20,Point to plane distance,புள்ளியிலிருந்து தளத் தொலைவு,268-269,295-296,276-277,303-304,g12-ch6-example-6.49,,ex-6.9
+#library-6/formulas/separation,,Spacing of parallel planes,இணைத் தள இடைவெளி,270,297,278,305,g12-ch6-example-6.51,,ex-6.9
+#library-6/theorems/separation,Theorem 6.21,Spacing of parallel planes,இணைத் தள இடைவெளி,270,297,278,305,g12-ch6-example-6.51,,ex-6.9
+#library-6/formulas/family,,Planes through a common line,பொதுக் கோடு வழிச் செல்லும் தளங்கள்,271-272,298-299,279-280,306-307,g12-ch6-example-6.53,,ex-6.9
+#library-6/theorems/family,Theorem 6.22,Planes through a common line,பொதுக் கோடு வழிச் செல்லும் தளங்கள்,271-272,298-299,279-280,306-307,g12-ch6-example-6.53,,ex-6.9
+#library-6/formulas/mirror,,Reflection in a plane,தளத்தில் பிம்பம்,273-274,300-301,281-282,308-309,g12-ch6-example-6.55,mirror,ex-6.9
+#library-6/theorems/mirror,,Reflection in a plane,தளத்தில் பிம்பம்,273-274,300-301,281-282,308-309,g12-ch6-example-6.55,mirror,ex-6.9
+#library-6/formulas/meeting,,Meeting point of a line and a plane,கோடும் தளமும் சந்திக்கும் புள்ளி,274-275,301-302,282-283,309-310,g12-ch6-example-6.56,,ex-6.9
+#library-6/theorems/meeting,Theorem 6.23,Meeting point of a line and a plane,கோடும் தளமும் சந்திக்கும் புள்ளி,274-275,301-302,282-283,309-310,g12-ch6-example-6.56,,ex-6.9
