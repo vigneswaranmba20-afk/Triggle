@@ -23,6 +23,40 @@ class ComplexReasoning(unittest.TestCase):
         cls.items = json.loads(subprocess.check_output(
             ['node', '-e', script, str(HERE / 'web/socrates-ch6-data.js')]))
 
+    def test_rasipuram_targeted_example_scope(self):
+        from edition2025.ch2_examples import records
+        from edition2025.rasipuram_ch2_examples import TARGET, RETAIN, EXCLUDED, PREFIX
+        old_rows = {r['id']:r for r in records(refinements=False)}
+        new_rows = {r['id']:r for r in records()}
+        old_work = additions(refinements=False)
+        new_work = additions()
+        changed = {rid for rid in old_rows if old_rows[rid] != new_rows[rid]}
+        changed |= {rid for rid in old_work.keys() | new_work.keys()
+                    if old_work.get(rid) != new_work.get(rid)}
+        self.assertEqual(changed, {PREFIX+str(n) for n in TARGET})
+        self.assertEqual(len(changed), 19)
+        self.assertEqual(len(RETAIN), 13)
+        self.assertEqual(len(EXCLUDED), 4)
+        for rid in old_rows:
+            self.assertEqual(
+                {k:v for k,v in old_rows[rid].items() if k not in ('deep','detailedSteps')},
+                {k:v for k,v in new_rows[rid].items() if k not in ('deep','detailedSteps')}, rid)
+        for n in RETAIN | EXCLUDED:
+            rid = PREFIX+str(n)
+            self.assertEqual(old_rows[rid],new_rows[rid],rid)
+            self.assertEqual(old_work.get(rid),new_work.get(rid),rid)
+        for n in (32,33,34,35):
+            rid=PREFIX+str(n)
+            tex=' '.join(new_work[rid][1][0]['math'])
+            self.assertIn(r'r>0',tex)
+            self.assertIn(r'\theta_{k+',tex)
+            self.assertIn(r'k\in\mathbb Z',tex)
+        self.assertIn(r'\operatorname{cis}t=\cos t+i\sin t',new_work[PREFIX+'35'][2][0]['math'])
+        # The independent equal-side verification is specific to the three vertices.
+        a,b,c=1+I*sqrt(3),-2,1-I*sqrt(3)
+        for u,v in ((a,b),(b,c),(c,a)):
+            self.assertEqual(simplify((u-v)*conjugate(u-v)),12)
+
     def test_exam_mode_preserved(self):
         # All 142 Exam Mode overlays with horizontal Exercise 2.7 pairs and original marks.
         import hashlib
