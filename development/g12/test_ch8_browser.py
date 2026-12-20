@@ -26,7 +26,7 @@ def run(build):
     try:
         with sync_playwright() as playwright:
             browser=playwright.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None,args=['--no-sandbox'])
-            for width in (320,390,412):
+            for width in (360,390,412):
                 context=browser.new_context(viewport={'width':width,'height':844},is_mobile=True,has_touch=True)
                 page=context.new_page()
                 page.on('pageerror',lambda error: errors.append(str(error)))
@@ -47,7 +47,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS 94 Exercises 8.1–8.8 routes in English and Tamil at 320/390/412px.')
+    print('PASS 94 Exercises 8.1–8.8 routes in English and Tamil at 360/390/412px.')
 
 
 if __name__=='__main__':

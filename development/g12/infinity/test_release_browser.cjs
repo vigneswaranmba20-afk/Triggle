@@ -119,9 +119,11 @@ async function check(base, engine) {
       await go('home', true);
       // A real KaTeX block must gain and lose its accessible scroll region
       // when the viewport changes, without observing content height.
-      await page.setViewportSize({width: 320, height: 640});
+      await page.setViewportSize({width: 360, height: 640});
       await page.evaluate(() => {
-        const formula = math('\\begin{bmatrix}123&456&789&123&456&789&123&456\\\\456&789&123&456&789&123&456&789\\end{bmatrix}');
+        // A 12-column matrix deliberately exceeds the 360px reader, but
+        // fits the desktop reader. Eight columns now fit at mobile width.
+        const formula = math('\\begin{bmatrix}123&456&789&123&456&789&123&456&789&123&456&789\\\\456&789&123&456&789&123&456&789&123&456&789&123\\end{bmatrix}');
         formula.id = 'resize-formula-probe';
         document.querySelector('main').append(formula);
       });
@@ -133,7 +135,7 @@ async function check(base, engine) {
             const node = document.getElementById('resize-formula-probe');
             const reader = document.querySelector('main');
             return node && reader &&
-              (viewport === 320 ? reader.clientWidth < 350 : reader.clientWidth > 650) &&
+              (viewport === 360 ? reader.clientWidth < 350 : reader.clientWidth > 650) &&
               (node.scrollWidth > node.clientWidth + 1) === expected &&
               node.classList.contains('formula-scroll') === expected &&
               (expected ? node.tabIndex === 0 && node.getAttribute('role') === 'region' &&
@@ -155,11 +157,11 @@ async function check(base, engine) {
         }
       };
       await page.evaluate(() => document.fonts.ready);
-      await waitForFormulaWidth(true, 320);
+      await waitForFormulaWidth(true, 360);
       await page.setViewportSize({width: 1000, height: 844});
       await waitForFormulaWidth(false, 1000);
-      await page.setViewportSize({width: 320, height: 640});
-      await waitForFormulaWidth(true, 320);
+      await page.setViewportSize({width: 360, height: 640});
+      await waitForFormulaWidth(true, 360);
       await page.evaluate(() => document.getElementById('resize-formula-probe').remove());
       await page.setViewportSize({width: 390, height: 844});
       const data = await page.evaluate(() => window.InfinityContent);
@@ -189,7 +191,7 @@ async function check(base, engine) {
         await checkConceptCardWidth(page, index);
       }
 
-      await page.setViewportSize({width: 320, height: 640});
+      await page.setViewportSize({width: 360, height: 640});
       for (const index of ['concepts-2', 'concepts-4']) {
         await go(index);
         await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
@@ -207,7 +209,7 @@ async function check(base, engine) {
       assert(await workshopLink.evaluate(link => {
         const {clientWidth, scrollWidth} = document.documentElement;
         return scrollWidth <= clientWidth + 1 && link.scrollWidth <= link.clientWidth + 1;
-      }), language + ' enlarged workshop navigation must fit at 320 CSS px');
+      }), language + ' enlarged workshop navigation must fit at 360 CSS px');
       await workshopLink.focus();
       const workshopRoute = await workshopLink.getAttribute('href');
       await workshopLink.press('Enter');

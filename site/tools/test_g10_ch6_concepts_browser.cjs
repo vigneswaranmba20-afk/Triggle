@@ -106,8 +106,8 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. All 10 concepts across 320px and 390px in EN + TA */
-    for(const width of [320,390]){
+    /* 2. All 10 concepts across 360px and 390px in EN + TA */
+    for(const width of [360,390]){
       const ctx=await browser.newContext({viewport:{width,height:740},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
@@ -227,7 +227,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 6 Concepts Browser Suite: 10 interactive 6-part labs, 320/360/390/412/430px, EN/TA, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 6 Concepts Browser Suite: 10 interactive 6-part labs, 360/390/412/430px, EN/TA, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     srv.close();

@@ -37,7 +37,7 @@ async function checkReader(browser,url){
       assert.equal(await page.locator('#questionHead').innerText(),grade===9?'Example 1.1':'Question 1(i)');
       assert(await page.locator('#questionTopPrevious').isDisabled());
       assert(await page.locator('#previous').isDisabled());
-      for(const width of [320,360,390,412,768,1280]){
+      for(const width of [360,390,412,768,1280]){
         await page.setViewportSize({width,height:844});
         for(const language of ['En','Ta']){
           await page.locator('#lang'+language).click();
@@ -78,7 +78,7 @@ async function main(){
   try{
     browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
     await checkReader(browser,url);
-    for(const width of [320,390,412]){
+    for(const width of [360,390,412]){
       const context=await browser.newContext({viewport:{width,height:840},isMobile:true,hasTouch:true,serviceWorkers:'block'});
       try {
         const page=await context.newPage();

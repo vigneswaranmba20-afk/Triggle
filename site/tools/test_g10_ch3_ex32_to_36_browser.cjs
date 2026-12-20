@@ -55,7 +55,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    ['c10-3-ex3-6-q7','Pari','2 hrs 24 minutes'],
    ['c10-3-ex3-6-q8','Iniya','30 kgs, 20 kgs']
   ];
-  for(const width of [320,390,412]){
+  for(const width of [360,390,412]){
    const context=await browser.newContext({viewport:{width,height:780},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
@@ -123,6 +123,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'No JS pageerror @'+width);
    await context.close();
   }
-  console.log('PASS Grade 10 Ch 3 Exercises 3.2–3.6 browser release: all 49 parts, textbook-order navigation across exercise boundaries, Tamil fallback, 320/390/412px KaTeX and zero horizontal overflow.');
+  console.log('PASS Grade 10 Ch 3 Exercises 3.2–3.6 browser release: all 49 parts, textbook-order navigation across exercise boundaries, Tamil fallback, 360/390/412px KaTeX and zero horizontal overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

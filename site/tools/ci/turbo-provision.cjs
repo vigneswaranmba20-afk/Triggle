@@ -41,7 +41,7 @@ async function probe(mode) {
   for(const {name,type,options} of targets) {
     const browser=await type.launch({...options,timeout:15000});
     try {
-      const page=await browser.newPage({viewport:{width:320,height:640}});
+      const page=await browser.newPage({viewport:{width:360,height:640}});
       await page.setContent('<main><svg width="80" height="40"><rect width="80" height="40" fill="green"/></svg><p>Mathematics · தமிழ்</p></main>');
       await page.evaluate(()=>document.fonts.ready);
       assert.equal(await page.locator('svg').evaluate(el=>el.getBoundingClientRect().width),80);

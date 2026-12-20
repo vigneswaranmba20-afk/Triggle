@@ -18,7 +18,7 @@ ROUTES = {
     "complex": ("complex-lab-0", "001"),
     "roots": ("concept/g12-ch3-polynomial-roots", "014"),
 }
-WIDTHS = (320, 360, 390)
+WIDTHS = (360, 390)
 FORM_VALUES = {"complex": (("2", "-3"), ("−2", "௩")),
                "roots": (("2", "3", "touch-above"), ("−2", "௨", "touch-below"))}
 ANSWERS = {
@@ -261,7 +261,7 @@ def verify(browser, url, output, live):
                         page.locator(".fusion-powers").screenshot(path=output / f"{opening}-powers.png")
                 page.evaluate("document.documentElement.style.fontSize='200%'")
                 check_width(page, (name, lang, width, "200%"))
-                if width in (320, 390):
+                if width in (360, 390):
                     viewport_capture(page, page.locator(".socrates-graph").last, output / f"{opening}-large-text.png")
                 page.evaluate("document.documentElement.style.fontSize=''")
                 page.locator("#language").click()

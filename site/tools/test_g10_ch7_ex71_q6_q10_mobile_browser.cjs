@@ -23,7 +23,7 @@ async function checkQ10Figure(page,width,lang){
  const app=await server();let browser;
  try {
   browser=await chromium.launch(launchOptions());
-  for(const width of [320,390,412]){
+  for(const width of [360,390,412]){
    const context=await browser.newContext({viewport:{width,height:820},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage();
    const pageErrors=[];const missingAssets=[];
@@ -108,6 +108,6 @@ async function checkQ10Figure(page,width,lang){
    assert.deepEqual(missingAssets,[],'HTTP errors at '+width+'px: '+missingAssets.join('; '));
    await context.close();
   }
-  console.log('PASS G10 Mensuration 7.1 Q6–Q10 mobile: all 5 questions at 320/390/412px, KaTeX, SVG legibility, modal, Q5/Q6 and Q10/Q9 navigation, Tamil prompt, quantities and numbered explanations, dock clearance, zero overflow/errors.');
+  console.log('PASS G10 Mensuration 7.1 Q6–Q10 mobile: all 5 questions at 360/390/412px, KaTeX, SVG legibility, modal, Q5/Q6 and Q10/Q9 navigation, Tamil prompt, quantities and numbered explanations, dock clearance, zero overflow/errors.');
  }finally{if(browser)await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

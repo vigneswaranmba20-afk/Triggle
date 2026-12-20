@@ -47,7 +47,7 @@ def run(build):
             browser = playwright.chromium.launch(
                 executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'],
             )
-            for width in (320, 390, 412):
+            for width in (360, 390, 412):
                 context = browser.new_context(viewport={'width': width, 'height': 844}, is_mobile=True, has_touch=True)
                 page = context.new_page()
                 page.on('pageerror', lambda error: errors.append(str(error)))
@@ -118,7 +118,7 @@ def run(build):
         server.server_close()
     assert not errors, errors
     assert not overflows, overflows
-    print('PASS all 55 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
+    print('PASS all 55 Chapter 3 routes in EN/TA at 360/390/412px, exact source rendering, diagram, navigation and offline reload.')
 
 
 def assert_socrates_paragraph(page, stage, raw):

@@ -4,7 +4,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [320,390]){
+  for(const width of [360,390]){
    const context=await browser.newContext({viewport:{width,height:760},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
@@ -59,6 +59,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'No application JS error @'+width);
    await context.close();
   }
-  console.log('PASS Grade 10 Exercise 2.4 full student release: all 10 parts, textbook-order navigation, 320/390px KaTeX, steps, answers and no overflow.');
+  console.log('PASS Grade 10 Exercise 2.4 full student release: all 10 parts, textbook-order navigation, 360/390px KaTeX, steps, answers and no overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

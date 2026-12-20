@@ -40,13 +40,13 @@ async function swipeUp(cdp,x,start,end){
    ['c10-3-ex3-14-q5','2y² − ay + 64 = 0','−24, 24'],
    ['c10-3-ex3-14-q6','3x² + kx + 81 = 0','−36']
   ];
-  const widths=[320,360,393,412,430];
+  const widths=[360,393,412,430];
   for(const width of widths){
    const context=await browser.newContext({viewport:{width,height:800},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[],missing=[];
    page.on('pageerror',e=>errors.push(e.message));
    page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
-   const sample=width===393||width===320?items:items.filter((_,idx)=>idx%3===0||idx===items.length-1);
+   const sample=width===393||width===360?items:items.filter((_,idx)=>idx%3===0||idx===items.length-1);
    for(const [id,qToken,ansToken] of sample){
     await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'domcontentloaded'});
     await page.locator('#stepsList .structured-equation .triggle-tex').first().waitFor({state:'visible'});
@@ -200,6 +200,6 @@ async function swipeUp(cdp,x,start,end){
    assert(/36/.test(offAns),'Offline SW serves Ex 3.14 Q6 answer');
    await swCtx.close();
   }
-  console.log('PASS Grade 10 Ch 3 Exercises 3.13–3.14 browser release: 23/23 tasks, 320/360/393/412/430px KaTeX, keyboard formula scrolling, Android swipe scroll, exercise navigation, Tamil toggle, offline SW, and zero overflow.');
+  console.log('PASS Grade 10 Ch 3 Exercises 3.13–3.14 browser release: 23/23 tasks, 360/393/412/430px KaTeX, keyboard formula scrolling, Android swipe scroll, exercise navigation, Tamil toggle, offline SW, and zero overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

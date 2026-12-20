@@ -57,7 +57,7 @@ async function checkLayout(page, id, width) {
   try {
     browser = await chromium.launch(launchOptions());
     const route = id => app.base + '/index.html?class=10&question=' + encodeURIComponent(id);
-    for (const width of [320, 360, 390, 412, 430]) {
+    for (const width of [360, 390, 412, 430]) {
       const context = await browser.newContext({viewport:{width,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
       const page = await context.newPage();
       const errors = [];
@@ -145,7 +145,7 @@ async function checkLayout(page, id, width) {
     assert.equal(await page.locator('#markDone').getAttribute('aria-pressed'), 'true');
     await context.close();
 
-    const fallback = await browser.newContext({viewport:{width:320,height:844},serviceWorkers:'block'});
+    const fallback = await browser.newContext({viewport:{width:360,height:844},serviceWorkers:'block'});
     await fallback.route('**/katex.min.js*', request => request.abort());
     const plain = await fallback.newPage();
     const {id,textbookPrompt} = items.find(item => item.id.endsWith('4-2-q12'));

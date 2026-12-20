@@ -32,7 +32,7 @@ const baseline = process.argv.includes('--baseline');
    console.log('REPRODUCED: SDK/CSS requests fail; original loader stays loading without sign-in or Retry.');
    return;
   }
-  for (const width of [320,390,430]) {
+  for (const width of [360,390,430]) {
    const ctx=await browser.newContext({viewport:{width,height:850},serviceWorkers:'block'});
    const page=await ctx.newPage();
    await page.route('**/firebasejs/**',r=>r.abort());
@@ -89,6 +89,6 @@ const baseline = process.argv.includes('--baseline');
    await page.reload();await page.locator('#startup-error').waitFor({state:'visible'});
    assert.equal(await page.locator('#workspace').isVisible(),false);await ctx.close();
   }
-  console.log('PASS teacher startup: SDK/module/CSS failures, auth/Firestore watchdog, offline/reconnect, Retry and 320/390/430px fallback.');
+  console.log('PASS teacher startup: SDK/module/CSS failures, auth/Firestore watchdog, offline/reconnect, Retry and 360/390/430px fallback.');
  } finally {await browser.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

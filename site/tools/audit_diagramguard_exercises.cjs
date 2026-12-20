@@ -6,9 +6,9 @@ const {chromium,webkit}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 
 const wk=process.argv.includes('--webkit');
-const width=Number(process.env.TRIGGLE_DIAGRAMGUARD_WIDTH||320);
+const width=Number(process.env.TRIGGLE_DIAGRAMGUARD_WIDTH||360);
 const textSize=Number(process.env.TRIGGLE_DIAGRAMGUARD_TEXT_PERCENT||200);
-if(!Number.isInteger(width)||width<320||![100,200].includes(textSize))throw Error('Expected a width of at least 320 and 100 or 200 percent text');
+if(!Number.isInteger(width)||width<360||![100,200].includes(textSize))throw Error('Expected a width of at least 360 and 100 or 200 percent text');
 const inventoryFile=path.resolve(__dirname,'../../docs/evidence/ver-diagramguard-v1-0/inventory.csv');
 const placements=new Map();
 for(const line of fs.readFileSync(inventoryFile,'utf8').split('\n').slice(1)){

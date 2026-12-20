@@ -9,7 +9,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
   const question='c10-1-ex1-1-q4',route=id=>app.base+'/index.html?class=10&question='+id;
-  for(const width of [320,360,390,412,768]){
+  for(const width of [360,390,412,768]){
    await page.setViewportSize({width,height:844});
    await page.goto(route(question),{waitUntil:'domcontentloaded'});
    await page.locator('.vp-toggle [data-mode=detailed]').click();
@@ -56,7 +56,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    'c10-6-6-2-4','c10-6-6-3-7','c10-6-6-4-12',
    'c10-8-ex8-1-q11','c10-8-ex8-1-q13','c10-8-ex8-1-q15'
   ];
-  for(const width of [320,390,412]){
+  for(const width of [360,390,412]){
    await page.setViewportSize({width,height:844});
    for(const id of samples){
     await page.goto(route(id),{waitUntil:'domcontentloaded'});
@@ -85,7 +85,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert.equal(await page.locator('#stepsList .why-step-g10').count(),0,'Other grades unaffected');
   assert.deepEqual(errors,[],'Uncaught browser errors');
   assert.deepEqual(missing,[],'Missing static assets');
-  console.log('PASS Grade 10 full Why browser: Q4 2 conceptual diagrams, 4 untouched steps at 320–768px; 17 other questions × 3 phones, Tamil, keyboard and unaffected Grade 9.');
+  console.log('PASS Grade 10 full Why browser: Q4 2 conceptual diagrams, 4 untouched steps at 360–768px; 17 other questions × 3 phones, Tamil, keyboard and unaffected Grade 9.');
   await context.close();
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -21,9 +21,9 @@ from socrates_inventory import inventory, load_data
 from build import REPO
 
 HERE = Path(__file__).resolve().parent
-WIDTHS = (320, 390, 412)
+WIDTHS = (360, 390, 412)
 ASSET = "socrates-ch6-data.js"  # Stable asset name; records are Grade-wide.
-SCREENSHOT_EXAMPLES = {320: {1}, 390: {11, 37}, 412: {55}}
+SCREENSHOT_EXAMPLES = {360: {1}, 390: {11, 37}, 412: {55}}
 
 
 def timed(name, fn):

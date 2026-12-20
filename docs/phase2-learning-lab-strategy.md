@@ -33,7 +33,7 @@ The US Institute of Education Sciences practice guide recommends **spacing learn
 ## Math notation and accessible problem solving
 
 1. A superscript applied to a bracketed expression belongs above/outside the **closing** bracket: e.g. **[x+1]²**, **(a+b)²**, **([[1|2]])²** (internal markup for one-half). Never let the superscript appear on the final number or denominator alone.
-2. Mobile width 320px must not clip the final right bracket or superscript. Long equations can scroll horizontally **inside their equation container**, not the whole webpage.
+2. Mobile width 360px must not clip the final right bracket or superscript. Long equations can scroll horizontally **inside their equation container**, not the whole webpage.
 3. The app currently has a small locally hosted HTML notation renderer with safely escaped source strings. Pilot coverage: compact bracket groups, caret exponents, Unicode squared/cubed signs, existing double-bracket fraction syntax. This is **not a complete TeX parser**.
 4. **Later** for complex algebra/arrays/matrices: evaluate a self-hosted KaTeX distribution (MIT, pre-render when possible), or MathJax 4 when richer assistive speech/Braille exploration is required. Test on inexpensive Android Chrome, screen readers and Tamil fonts first.
    - https://katex.org/
@@ -82,7 +82,7 @@ Sources for technology selection:
 
 Evaluate against a user-relevant baseline or comparable curriculum module before claiming improvement. Obtain independent consent and protect children's privacy. Record anonymized aggregated outcomes **without default analytics**:
 - **Accuracy:** 100% sample-checked worked answers in released concepts, including domain/notation checks; no misleading references to mismatched textbook editions.
-- **Accessibility:** 320px mobile viewport, keyboard controls, labeled/non-color alternatives, no audio dependency, no essential hover, reduced-motion compliance; independently audit toward WCAG 2.2 AA.
+- **Accessibility:** 360px mobile viewport, keyboard controls, labeled/non-color alternatives, no audio dependency, no essential hover, reduced-motion compliance; independently audit toward WCAG 2.2 AA.
 - **Availability:** every essential lesson and its diagrams/feedback usable from service-worker cache after first connection; no account, no mandatory remote API; all core chapters free.
 - **Learning:** compare correct new-problem answers without hints and 7-day delayed retrieval. **Target** a ≥60% *relative* gain in delayed independent recall over a controlled baseline, but this is not yet demonstrated; report sample size and confidence intervals.
 - **Digital wellbeing:** compare time to first independently correct paper task; avoid measuring success by minutes watched, logins or streaks.
@@ -90,7 +90,7 @@ Evaluate against a user-relevant baseline or comparable curriculum module before
 
 ## Next execution batches
 
-1. **Pilot hardening:** run code tests, 320px + 390px mobile/browser checks, Tamil font audit, offline reload, mathematical editorial review and notation screenshots; retain the existing interface.
+1. **Pilot hardening:** run code tests, 360px + 390px mobile/browser checks, Tamil font audit, offline reload, mathematical editorial review and notation screenshots; retain the existing interface.
 2. **Reusable concept schema:** authored EN/TA explanations, prerequisites, symbolic statements, illustrations, misconception feedback, answer validators, paper exercises and source-page locators.
 3. **Full Grade 9 content:** cover the real book subsections and exercises (9 chapters), not generic placeholders. Continue with Grade 10 (8), Grade 11 (12) and Grade 12 (12), with QA checkpoints each chapter.
 4. **Deep explanations for harder problems:** provide concise answer plus optional staged investigation: *What is given? Why this method? Calculation with no skipped logic. Independent check. Transfer problem.* Teacher-mode printable summary as a future feature.

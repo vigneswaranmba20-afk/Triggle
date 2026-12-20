@@ -60,7 +60,7 @@ def check_prism(page, ctx, url):
     host = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/'
     ctx.route(host + '**', lambda route: (requests.append(route.request.url), route.abort()))
     for lang in ('en', 'ta'):
-        page.set_viewport_size({'width': 320, 'height': 740})
+        page.set_viewport_size({'width': 360, 'height': 640})
         page.goto(f'{url}?lang={lang}#chapter-2')
         expect(page.locator('main')).to_have_attribute('data-route', 'chapter-2')
         panel = page.locator('[data-prism="chapter-2"]')
@@ -234,7 +234,7 @@ def run(build, shots):
                 check_layout(p)
                 print(f'PASS 9 foundational ComplexLabs + knowledge checks + glossary ({lang})', flush=True)
 
-            for w, h in [(320, 740), (360, 800), (390, 844), (412, 915), (768, 1024), (1280, 900), (844, 390)]:
+            for w, h in [(360, 640), (360, 802), (390, 844), (412, 915), (768, 1024), (1280, 900), (844, 390)]:
                 p.set_viewport_size({'width': w, 'height': h})
                 for lang in ['en', 'ta']:
                     if p.locator('html').get_attribute('lang') != lang:
@@ -254,13 +254,13 @@ def run(build, shots):
                             (390, 'ta', 'complex-lab-8'),
                             (390, 'en', 'g12-ch2-ex2.4-q7-ii'),
                             (390, 'ta', 'g12-ch2-ex2.8-q5'),
-                            (320, 'en', 'g12-ch2-ex2.9-q23'),
+                            (360, 'en', 'g12-ch2-ex2.9-q23'),
                         ]:
                             p.evaluate('document.fonts.ready')
                             p.screenshot(path=shots / f'{lang}-{w}-{rid}.png')
                 print('PASS viewport', w, h, flush=True)
 
-            for w in (320, 390, 412, 1280):
+            for w in (360, 390, 412, 1280):
                 p.set_viewport_size({'width': w, 'height': 844})
                 for lang in ('en', 'ta'):
                     for route, endpoint in (
@@ -307,7 +307,7 @@ def run(build, shots):
                     expect(p.locator('.solution-figure')).to_have_count(0)
             print('PASS Argand plots, bilingual figure controls and keyboard access at four widths', flush=True)
 
-            p.set_viewport_size({'width': 320, 'height': 740})
+            p.set_viewport_size({'width': 360, 'height': 640})
             for lang in ('en', 'ta'):
                 # Dynamic SVG labels must render genuine superscripts and subscripts,
                 # not raw programming syntax, in both languages.

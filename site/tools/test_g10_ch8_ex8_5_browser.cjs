@@ -13,7 +13,7 @@ const {items} = require('../data/textbook-fidelity/g10-ch8-ex8-5.json');
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const open = id => page.goto(app.base + '/index.html?class=10&question=' + id);
-    for (const width of [320, 390, 412]) {
+    for (const width of [360, 390, 412]) {
       await page.setViewportSize({width, height: 900});
       for (const lang of ['en', 'ta']) {
         await open(items[0].id);

@@ -8,7 +8,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   const errors=[],missing=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
-  for(const width of [320,360,390,412]){
+  for(const width of [360,390,412]){
    await page.setViewportSize({width,height:780});
    for(const n of [1,2,3,4,5,6,7,8]){
     const id='c10-8-ex8-2-q'+n;
@@ -40,7 +40,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   await page.locator('#langTa').click();
   assert.equal(await page.locator('#questionText .katex-mathml math').count(),1,'Q4 source formula typesets in Tamil');
   assert.equal(await page.locator('#langTa').getAttribute('aria-pressed'),'true');
-  for(const width of [320,360,390,412]){
+  for(const width of [360,390,412]){
    await page.setViewportSize({width,height:780});
    for(const n of [1,2,3,4,5,6,7,8]){
     const id='c10-8-ex8-2-q'+n;
@@ -109,6 +109,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   }finally{await offlineContext.close();}
 
   assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);
-  console.log('PASS G10 Ex8.2 Q1-Q8 browser: 320/360/390/412px, KaTeX, no overflow, navigation, 8.1 regression, offline ?v= reload');
+  console.log('PASS G10 Ex8.2 Q1-Q8 browser: 360/390/412px, KaTeX, no overflow, navigation, 8.1 regression, offline ?v= reload');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

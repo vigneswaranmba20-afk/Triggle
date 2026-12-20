@@ -4,7 +4,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [320,390]){
+  for(const width of [360,390]){
    const context=await browser.newContext({viewport:{width,height:760},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
@@ -42,6 +42,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'No page errors on '+width+'px');
    await context.close();
   }
-  console.log('PASS Grade 10 Ex 2.3 modular lessons at 320 and 390px: questions, full working, answers, KaTeX and overflow.');
+  console.log('PASS Grade 10 Ex 2.3 modular lessons at 360 and 390px: questions, full working, answers, KaTeX and overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

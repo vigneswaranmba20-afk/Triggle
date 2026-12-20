@@ -1,4 +1,4 @@
-"""Browser verification for Grade 12 Chapters 1–4 worked examples (136 items, EN/TA, 320px & 390px)."""
+"""Browser verification for Grade 12 Chapters 1–4 worked examples (136 items, EN/TA, 360px & 390px)."""
 import functools
 from http.server import ThreadingHTTPServer
 import json
@@ -28,8 +28,8 @@ def run(build: Path):
                 executable_path=os.environ.get('CHROMIUM_PATH') or None,
                 args=['--no-sandbox'],
             )
-            # 1. Navigation & UI checks at 320px and 390px
-            for width in (320, 390):
+            # 1. Navigation & UI checks at 360px and 390px
+            for width in (360, 390):
                 ctx = browser.new_context(viewport={'width': width, 'height': 844}, is_mobile=True, has_touch=True, reduced_motion='reduce')
                 page = ctx.new_page()
                 page.on('pageerror', lambda e: errors.append(str(e)))
@@ -105,7 +105,7 @@ def run(build: Path):
 
     assert not errors, f'Page errors: {errors}'
     assert not missing, f'404 assets: {missing}'
-    print('PASS 136/136 Grade 12 worked examples browser check (EN & TA, 320px/390px, KaTeX, SVGs, navigation).')
+    print('PASS 136/136 Grade 12 worked examples browser check (EN & TA, 360px/390px, KaTeX, SVGs, navigation).')
 
 
 if __name__ == '__main__':

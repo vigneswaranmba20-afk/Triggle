@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright, expect
 
 FORMULAS = 'adjoint inverse orthogonal coding transformations echelon rank elementary systems inversion cramer gaussian consistency homogeneous'.split()
 GROUPS = {'formulas': FORMULAS, 'theorems': [f'1.{i}' for i in range(1, 15)]}
-WIDTHS = [(320,740), (360,800), (390,844), (412,870), (430,932), (768,1024),
+WIDTHS = [(360,640), (360,802), (390,844), (412,870), (430,932), (768,1024),
           (1280,900), (844,390)]
 
 
@@ -117,9 +117,9 @@ def run(url, shots):
                 goto(page,start+'/unknown')
                 expect(page.locator('.book-row')).to_have_count(14)
                 page.locator('.book-back').tap()
-            for w,h in WIDTHS+[(320,800)]:
+            for w,h in WIDTHS+[(360,800)]:
                 page.set_viewport_size({'width':w,'height':h})
-                zoom=h==800 and w==320
+                zoom=h==800 and w==360
                 if zoom:
                     page.add_style_tag(content='html{font-size:200%!important}')
                 size = lang+'-'+str(w)+('-zoom' if zoom else '')

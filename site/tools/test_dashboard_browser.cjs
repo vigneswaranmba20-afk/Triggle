@@ -10,7 +10,7 @@ const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboa
     assert(!fs.existsSync(path.resolve(__dirname,'../assets/dashboard.js')),'Retired owner dashboard JS must be removed');
     assert(!fs.existsSync(path.resolve(__dirname,'../assets/dashboard.css')),'Retired owner dashboard CSS must be removed');
     assert(fs.existsSync(path.resolve(__dirname,'../teacher-review.html')),'Teacher Review must remain separate');
-    for(const width of [320,390,430,1280]){
+    for(const width of [360,390,430,1280]){
       const ctx=await browser.newContext({viewport:{width,height:900},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[],requests=[];
       page.on('pageerror',e=>errors.push(e.message));
       page.on('request',r=>requests.push(r.url()));
@@ -24,6 +24,6 @@ const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboa
       assert.deepEqual(errors,[],'Student homepage should load without JavaScript errors');
       await ctx.close();
     }
-    console.log('PASS retired dashboard: old site/root bookmarks lead to lessons; owner assets absent; Teacher Review preserved; Chromium 320/390/430/1280px.');
+    console.log('PASS retired dashboard: old site/root bookmarks lead to lessons; owner assets absent; Teacher Review preserved; Chromium 360/390/430/1280px.');
   }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

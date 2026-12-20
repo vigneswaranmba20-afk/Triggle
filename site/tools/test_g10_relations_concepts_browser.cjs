@@ -48,7 +48,7 @@ async function verify(page, base, lang, width) {
   const browser = await chromium.launch(launchOptions());
   try {
     const page = await browser.newPage();
-    for (const width of [320,390,412]) {
+    for (const width of [360,390,412]) {
       for (const lang of ['en','ta']) await verify(page,base,lang,width);
     }
   } finally {await browser.close(); await local?.close();}

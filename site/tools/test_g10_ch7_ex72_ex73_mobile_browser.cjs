@@ -1,5 +1,5 @@
 'use strict';
-/* Chapter 7 Mensuration Exercises 7.2 & 7.3: mobile-browser QA at 320/390/412px.
+/* Chapter 7 Mensuration Exercises 7.2 & 7.3: mobile-browser QA at 360/390/412px.
  * Checks EN/TA bilingual toggle, KaTeX typesetting, SVG diagrams + modal,
  * exercise-bounded navigation, zero horizontal overflow, and zero console/HTTP errors.
  */
@@ -100,7 +100,7 @@ function assertQuestionState(state, id, width, lang) {
   let browser;
   try {
     browser = await chromium.launch(launchOptions());
-    for (const width of [320, 390, 412]) {
+    for (const width of [360, 390, 412]) {
       const context = await browser.newContext({
         viewport: { width, height: 820 },
         isMobile: true,
@@ -155,7 +155,7 @@ function assertQuestionState(state, id, width, lang) {
 
         // Representative EN screenshots
         if (
-          (width === 320 && (id === 'c10-7-ex7-2-q8' || id === 'c10-7-ex7-3-q4' || id === 'c10-7-ex7-3-q6')) ||
+          (width === 360 && (id === 'c10-7-ex7-2-q8' || id === 'c10-7-ex7-3-q4' || id === 'c10-7-ex7-3-q6')) ||
           (width === 390 && (id === 'c10-7-ex7-2-q8' || id === 'c10-7-ex7-3-q4')) ||
           (width === 412 && (id === 'c10-7-ex7-2-q10' || id === 'c10-7-ex7-3-q6'))
         ) {
@@ -177,7 +177,7 @@ function assertQuestionState(state, id, width, lang) {
 
         // Representative TA screenshots
         if (
-          (width === 320 && (id === 'c10-7-ex7-2-q8' || id === 'c10-7-ex7-3-q7-i')) ||
+          (width === 360 && (id === 'c10-7-ex7-2-q8' || id === 'c10-7-ex7-3-q7-i')) ||
           (width === 390 && id === 'c10-7-ex7-3-q6') ||
           (width === 412 && id === 'c10-7-ex7-3-q7-iii')
         ) {
@@ -265,7 +265,7 @@ function assertQuestionState(state, id, width, lang) {
     }
 
     console.log(
-      `PASS G10 Mensuration 7.2 & 7.3 mobile: all ${requiredIds.length} required questions verified in EN & TA at 320/390/412px, KaTeX, SVG diagrams + modal, exercise-bounded navigation, zero overflow/errors.`
+      `PASS G10 Mensuration 7.2 & 7.3 mobile: all ${requiredIds.length} required questions verified in EN & TA at 360/390/412px, KaTeX, SVG diagrams + modal, exercise-bounded navigation, zero overflow/errors.`
     );
     console.log(`Screenshots (${savedScreenshots.length}): ${savedScreenshots.join(', ')}`);
   } finally {

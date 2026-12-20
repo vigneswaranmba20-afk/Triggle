@@ -5,7 +5,7 @@ const items=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/textbook-fid
 const norm=s=>s.replace(/\s+/g,' ').trim().replace(/^\d+\.\s*/,'');
 (async()=>{const app=await server();let browser;try{
  browser=await chromium.launch(launchOptions());
- for(const width of [320,390,412]){
+ for(const width of [360,390,412]){
   const context=await browser.newContext({viewport:{width,height:820},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
   const page=await context.newPage(),errors=[];
   page.on('pageerror',e=>errors.push(e.message));

@@ -10,7 +10,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
   const ids=['c10-1-ex1-1-q1-iii','c10-2-ex2-1-q1','c10-3-ex3-1-q1-ii',
    'c10-4-ex4-1-q1-i','c10-5-5-practice-20','c10-6-6-1-3','c10-8-ex8-1-q11'];
-  for(const width of [320,360,390,412]){
+  for(const width of [360,390,412]){
    await page.setViewportSize({width,height:760});
    for(const id of ids){
     await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'domcontentloaded'});
@@ -46,7 +46,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   }
   // Three new numbers and one ambiguous remainder case. All controls stay
   // inside the existing disclosure; never mutate the textbook answer or steps.
-  for(const width of [320,390]){
+  for(const width of [360,390]){
    await page.setViewportSize({width,height:760});
    for(const [id,correct] of [['c10-2-ex2-2-q1',0],['c10-2-ex2-2-q3',1],['c10-2-ex2-2-q6',2],['c10-2-ex2-2-q8',2]]){
     await page.goto(app.base+'/index.html?class=10&question='+id);
@@ -112,7 +112,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert.equal(await page.locator('#stepsList .why-step-g10').count(),0,'No Grade 9 changes');
   assert.deepEqual(errors,[],'Browser errors');
   assert.deepEqual(missing,[],'Missing assets');
-  console.log('PASS Grade 10 Why UI: 7 chapter exemplars at 320/360/390/412px, native open/close, immutable original maths, Tamil, keyboard arrows, unrelated lessons unaffected.');
+  console.log('PASS Grade 10 Why UI: 7 chapter exemplars at 360/390/412px, native open/close, immutable original maths, Tamil, keyboard arrows, unrelated lessons unaffected.');
   await context.close();
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

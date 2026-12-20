@@ -13,7 +13,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     return page.evaluate(()=>window.TRIGGLE_CLASSES[10].items.filter(x=>x.chapter==='1'&&x.kind==='textbook').map(x=>x.id));
   })();
   assert.equal(ids.length,74,'Student-visible relations and functions content must have 74 parts');
-  for(const width of [320,390,412,768]){
+  for(const width of [360,390,412,768]){
    await page.setViewportSize({width,height:844});
    const selection=width===390?ids:[
       'c10-1-ex1-1-q1-i','c10-1-ex1-1-q7-ii',
@@ -84,7 +84,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert.equal(await page.locator('#lessonCard .math-fallback').count(),0,'Tamil interface maths cannot fail');
   assert.deepEqual(errors,[],'Browser JavaScript errors');
   assert.deepEqual(missing,[],'Missing self-hosted maths assets');
-  console.log('PASS Grade 10 Chapter 1 ChatGPT-style notation: 74 student parts at 390px, 10 difficult layouts at 320/412/768px, semantic fractions/cases/radicals, full working, accessible scroll, original Tamil and no page overflow.');
+  console.log('PASS Grade 10 Chapter 1 ChatGPT-style notation: 74 student parts at 390px, 10 difficult layouts at 360/412/768px, semantic fractions/cases/radicals, full working, accessible scroll, original Tamil and no page overflow.');
   await ctx.close();
  }finally{await browser.close();await app.close()}
 })().catch(e=>{console.error(e);process.exitCode=1;});

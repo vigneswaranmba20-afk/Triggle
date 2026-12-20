@@ -10,7 +10,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
 
     const spotIds=['c10-8-ex8-3-q1','c10-8-ex8-3-q2','c10-8-ex8-3-q3-i','c10-8-ex8-3-q3-ii','c10-8-ex8-3-q8-iii','c10-8-ex8-3-q11','c10-8-ex8-3-q13-iii'];
-    for(const width of [320,390,412]){
+    for(const width of [360,390,412]){
       await page.setViewportSize({width,height:844});
       for(const lang of ['en','ta']){
         await page.goto(app.base+'/index.html?class=10&question=c10-8-ex8-3-q3-i');
@@ -85,6 +85,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 
     assert.deepEqual(errors,[]);
     assert.deepEqual(missing,[]);
-    console.log('PASS G10 Ex8.3 browser: 320/390/412px, EN/TA, Q3 overbar, Q1/Q2/Q11 figures, Next/Prev, saved progress, Q13 boundary');
+    console.log('PASS G10 Ex8.3 browser: 360/390/412px, EN/TA, Q3 overbar, Q1/Q2/Q11 figures, Next/Prev, saved progress, Q13 boundary');
   }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -157,7 +157,7 @@ async function auditAssets(page, urls) {
 async function sweep(browser,target,base,visuals,overlays,{full,chapter,models,live}) {
   const failures=[];
   const urls=new Set();
-  const widths=full||live?[390]:[320,360,390,412];
+  const widths=full||live?[390]:[360,390,412];
   for(const width of widths){
     const rows=(full||models)?[...visuals.values()].filter(row=>(row.chapter===chapter||!chapter)&&row.detailed&&
       (!models||row.asset.type==='new')):pilot.map(id=>visuals.get(id));

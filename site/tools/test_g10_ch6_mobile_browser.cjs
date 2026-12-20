@@ -45,10 +45,10 @@ const { loadRuntime } = require('./curriculum_bulk.cjs');
       await ctx.close();
     }
 
-    // 2. Test all 69 canonical items at 390px EN, plus 320px/360px TA/430px EN
+    // 2. Test all 69 canonical items at 390px EN, plus 360px/360px TA/430px EN
     const checksByWidth = [
       { width: 390, lang: 'en', items: canonicalCh6 },
-      { width: 320, lang: 'en', items: canonicalCh6.filter((it, idx) => it.figureSrc || idx % 3 === 0) },
+      { width: 360, lang: 'en', items: canonicalCh6.filter((it, idx) => it.figureSrc || idx % 3 === 0) },
       { width: 360, lang: 'ta', items: canonicalCh6.filter((it, idx) => idx % 4 === 0) },
       { width: 430, lang: 'en', items: canonicalCh6.filter((it, idx) => idx % 5 === 0) },
     ];
@@ -209,7 +209,7 @@ const { loadRuntime } = require('./curriculum_bulk.cjs');
       await ctx.close();
     }
 
-    console.log('PASS Chapter 6 Mobile Chromium Verification (320/360/390/430px, EN & TA, 69 canonical items, 23 SVGs with 0 OBB collisions, 0 duplicates, 0 overflow, 0 errors).');
+    console.log('PASS Chapter 6 Mobile Chromium Verification (360/390/430px, EN & TA, 69 canonical items, 23 SVGs with 0 OBB collisions, 0 duplicates, 0 overflow, 0 errors).');
   } finally {
     await browser.close();
     app.close();

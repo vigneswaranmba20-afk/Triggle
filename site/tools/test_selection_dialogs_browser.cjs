@@ -5,7 +5,7 @@ const path = require('node:path');
 const {chromium, devices, webkit} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
 
-const sizes = [[320, 568], [360, 640], [390, 844], [412, 915], [430, 932]];
+const sizes = [[360, 802], [360, 640], [390, 844], [412, 915], [430, 932]];
 const readers = [
   {grade: 10, chapter: 2, question: 'c10-2-ex2-1-q1', practice: 'c10-2-2-practice-19'}
 ];
@@ -190,7 +190,7 @@ async function verifySelection(page, chapterTrigger, grade, chapter) {
                   assert.deepEqual(result.rows.filter(row => row.current === 'true' && row.mark === 'check').map(row => Number(row.number)), [chapter], label + ' current chapter');
                   assert.equal(await page.locator('#pathDialog').getAttribute('aria-describedby'), 'pathHint');
                   chapterRows += result.rows.length;
-                  if (screenshots && lang === 'ta' && (width === 320 || width === 390)) {
+                  if (screenshots && lang === 'ta' && (width === 360 || width === 390)) {
                     await page.locator('#pathOptions').evaluate(el => { el.scrollTop = 0; });
                     await page.screenshot({path: path.join(screenshots, [grade, lang, width, scale].join('-') + '.png')});
                   }
@@ -210,7 +210,7 @@ async function verifySelection(page, chapterTrigger, grade, chapter) {
             await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
           }
         }
-        if (width === 320) {
+        if (width === 360) {
           await page.goto(readerUrl(base, grade, question));
           await page.locator('body:not(.ver-starting)').waitFor();
           await verifySelection(page, crumb.nth(1), grade, grade === 9 ? 9 : 8);

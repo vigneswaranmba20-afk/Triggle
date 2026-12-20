@@ -3,7 +3,7 @@
 // End-to-end Playwright verification of the actual Samacheer Maths Android
 // offline web bundle (dist/android-web), including:
 // - Bilingual English & Tamil UI and KaTeX mathematical rendering (Sections 11, 18)
-// - Mobile responsive viewports (320px, 390px, 412px, landscape, dark mode) (Section 19)
+// - Mobile responsive viewports (360px, 390px, 412px, landscape, dark mode) (Section 19)
 // - Android-only Grades 9/10 discovery, legacy navigation and cache boundary
 // - Mandatory 12-step Live Synchronization & Airplane-Mode Offline Demonstration (Section 20)
 // - Corrupted manifest / hash mismatch / unsupported schema / XSS rejection & rollback (Section 8)
@@ -270,7 +270,7 @@ async function run() {
 
     // Test 6d: Compact & large screen sizes, landscape orientation, dark mode
     for (const [label, vp] of [
-      ['Compact phone 320px', { width: 320, height: 568 }],
+      ['Primary phone 360px', { width: 360, height: 802 }],
       ['Standard budget phone 360px', { width: 360, height: 640 }],
       ['Large phone 412px', { width: 412, height: 915 }],
       ['Landscape 844x390', { width: 844, height: 390 }],

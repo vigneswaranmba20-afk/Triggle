@@ -52,7 +52,7 @@ async function harness(browser,base,options={}){
 module.exports={harness};
 if(require.main===module){
 (async()=>{const app=await server(),browser=await chromium.launch(launchOptions());try{
- for(const width of [320,390,430]){
+ for(const width of [360,390,430]){
   const {ctx,page,errors}=await harness(browser,app.base,{width});
   await page.locator('#login').waitFor({state:'visible'});assert.equal(await page.locator('body').getAttribute('data-startup-state'),'ready-to-sign-in');
   assert.equal(await page.evaluate(()=>window.__reviewHarness.privateReads),0,'No anonymous review reads');
@@ -85,7 +85,7 @@ if(require.main===module){
  {const {ctx,page}=await harness(browser,app.base,{signedIn:true,authorized:true,shortTimeout:true,delayGrant:600});await page.locator('#startup-error').waitFor({state:'visible'});await page.waitForTimeout(700);assert.equal(await page.locator('#workspace').isVisible(),false,'Late authorization cannot revive a timed-out session');await ctx.close();}
  {const {ctx,page}=await harness(browser,app.base,{failCss:true});await page.locator('#login').waitFor({state:'visible'});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await ctx.close();}
  const {ctx,page}=await harness(browser,app.base,{signedIn:true,grantError:true});await page.locator('#startup-error').waitFor({state:'visible'});assert.equal(await page.locator('#workspace').isVisible(),false);await ctx.close();
- console.log('PASS teacher UI (controlled SDK): auth observer, sign-in/cancellation, unauthorized denial, persisted-login reload, server-grant outage, MathML/Tamil, review hash/note/duplicate prevention, inbox filters, private handoff, correction history, sign-out clearing, 320/390/430px.');
+ console.log('PASS teacher UI (controlled SDK): auth observer, sign-in/cancellation, unauthorized denial, persisted-login reload, server-grant outage, MathML/Tamil, review hash/note/duplicate prevention, inbox filters, private handoff, correction history, sign-out clearing, 360/390/430px.');
 }finally{await browser.close();await app.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
 
 }

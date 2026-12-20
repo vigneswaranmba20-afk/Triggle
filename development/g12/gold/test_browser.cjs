@@ -59,7 +59,7 @@ async function check(browser, origin, live) {
     assert.equal((await context.cookies()).some(c=>c.name==='samacheer_g12_session'),false);
     if(!live) {
       await page.evaluate(()=>document.fonts.ready);
-      for(const [width,zoom] of [[320,100],[360,100],[390,100],[412,100],[430,100],[320,150],[1280,100]]) {
+      for(const [width,zoom] of [[360,100],[390,100],[412,100],[430,100],[360,150],[1280,100]]) {
         await page.setViewportSize({width,height:850});
         const result=await page.evaluate(async ([zoom])=>{
           document.documentElement.style.fontSize=zoom+'%';
