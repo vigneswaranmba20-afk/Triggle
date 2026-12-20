@@ -1,0 +1,407 @@
+DF vector 222-223 242-243 24 6.1
+Displacement, length and unit direction|இடப்பெயர்ச்சி, நீளம், அலகுத் திசை
+A vector represents displacement from A to B. Equal vectors have the same components, hence the same magnitude and, when nonzero, the same direction. Subtract initial position a from final position b.|A இலிருந்து B வரையிலான இடப்பெயர்ச்சியை வெக்டர் குறிக்கும். சம வெக்டர்களின் கூறுகளும் அளவுகளும் சமம். பூச்சியமல்லாதபோது திசையும் ஒன்றே. இறுதி நிலை b இலிருந்து தொடக்க நிலை a ஐக் கழிக்க.
+=\vec v=\overrightarrow{AB}=\vec b-\vec a;;|\vec v|=\sqrt{v_1^2+v_2^2+v_3^2}
+Components are measured along the perpendicular unit axes i, j, k. Add corresponding components and scale each by the scalar multiplier. Divide by length for a unit vector. Zero has no unique direction.|செங்குத்து அலகு அச்சுகள் i, j, k வழியே கூறுகள் அளக்கப்படும். ஒத்த கூறுகளைக் கூட்டுக. திசையிலியால் ஒவ்வொன்றையும் பெருக்குக. நீளத்தால் வகுத்தால் அலகு வெக்டர். பூச்சியத்துக்குத் தனித்த திசை இல்லை.
+=\hat v=\dfrac{\vec v}{|\vec v|},\quad\vec v\ne\vec0
++These three direction cosines have squared sum one.|இம்மூன்று திசைக் கொசைன்களின் வர்க்கக் கூடுதல் ஒன்று.
+=\vec v=(2,3,6)\implies\hat v=\dfrac17(2,3,6)
+
+D1FT products 224-225 244-245 1 6.1 cross
+Scalar and vector products|திசையிலி மற்றும் வெக்டர் பெருக்கல்கள்
+The dot product sums corresponding component products. The cross product is the oriented perpendicular vector given below in a right-handed orthonormal frame. For nonzero vectors θ is the angle from zero to π.|ஒத்த கூறுகளின் பெருக்கல்களைக் கூட்டுவது புள்ளிப் பெருக்கல். வலக்கை முறை செங்குத்து அலகு அச்சுகளில் கீழுள்ள திசையுடைய செங்குத்து வெக்டரே குறுக்குப் பெருக்கல். பூச்சியமற்ற வெக்டர்களுக்கு θ பூச்சியம் முதல் π வரையுள்ள கோணம்.
+=\vec a\cdot\vec b=\sum_{i=1}^3 a_i b_i;;=|\vec a||\vec b|\cos\theta
+=\vec a\times\vec b=\begin{vmatrix}\hat i&\hat j&\hat k\\a_1&a_2&a_3\\b_1&b_2&b_3\end{vmatrix};;|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta
+For nonzero vectors zero dot means perpendicular and zero cross means parallel. The cross magnitude is parallelogram area.|பூச்சியமற்ற வெக்டர்களுக்குப் புள்ளிப் பெருக்கல் பூச்சியமெனில் செங்குத்து. குறுக்குப் பெருக்கல் பூச்சியமெனில் இணை. குறுக்குப் பெருக்கலின் அளவு இணைகரப் பரப்பளவு.
+!Expand the squared difference and compare with the cosine rule. The complementary squared area follows by expanding the cross components.|வித்தியாசத்தின் வர்க்கத்தை விரித்துக் கொசைன் விதியுடன் ஒப்பிடுக. குறுக்குக் கூறுகளின் வர்க்கங்களை விரித்துப் பரப்பளவு பெறுக.
+>Subtract the two length squares from the squared difference. The mixed term equals minus twice the dot product.|வித்தியாச வர்க்கத்திலிருந்து இரு நீள வர்க்கங்களைக் கழிக்க. கலப்பு உறுப்பு புள்ளிப் பெருக்கலின் எதிர் இருமடங்கு.
+=|\vec a-\vec b|^2=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b
+>Pair terms with different indices in the determinant expansion. Taking the positive square root is valid because sine is nonnegative. Parallel vectors include opposite directions.|அணிக்கோவை விரிவில் வெவ்வேறு குறியீடுள்ள உறுப்புகளைச் சேர்க்க. சைன் எதிரற்றதால் எதிரற்ற வர்க்கமூலம் எடுக்கலாம். எதிர்த்திசைகளும் இணைதான்.
+=|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2
++Reversing the order reverses the arrow but leaves the area unchanged.|வரிசையை மாற்றினால் அம்பு எதிராகும், பரப்பளவு மாறாது.
+=\hat i\times\hat j=\hat k,\quad\hat j\times\hat i=-\hat k
+
+DF projection 224-225 244-245 9 6.1 projection
+Projection onto a direction|ஒரு திசையில் வீழல்
+Scalar projection s measures signed length along a nonzero vector b. The vector projection p points along that axis. A negative sign means the opposite direction.|பூச்சியமற்ற b திசையில் குறியுடனான நீளம் திசையிலி வீழல் s. வெக்டர் வீழல் p அந்த அச்சில் அமையும். எதிர்க்குறி எதிர்த்திசையைக் குறிக்கும்.
+=s=\dfrac{\vec a\cdot\vec b}{|\vec b|},\quad \vec p=s\hat b
+?Subtract the component along the axis. What remains has zero dot product with b.|அச்சு வழிக் கூறைக் கழிக்க. எஞ்சியதன் b உடனான புள்ளிப் பெருக்கல் பூச்சியம்.
++The horizontal part is three units. The vertical part contributes nothing along i.|கிடைக் கூறு மூன்று அலகுகள். செங்குத்துக் கூறு i திசையில் பங்களிக்காது.
+=\vec a=(3,2,0),\quad\vec b=\hat i;;s=3,\quad\vec p=(3,0,0)
+
+FT laws 225 245 3 6.1
+Product laws|பெருக்கல் விதிகள்
+For either dot or cross, denoted here by a star, multiplication distributes over addition in each slot and real scalars pull out. Dot is symmetric and cross is antisymmetric.|இங்கு நட்சத்திரம் புள்ளி அல்லது குறுக்குப் பெருக்கலைக் குறிக்கும். இரு இடங்களிலும் கூட்டலின் மீது பங்கீட்டு விதி பொருந்தும். மெய் மாறிலியை வெளியே எடுக்கலாம். புள்ளிப் பெருக்கல் சமச்சீர், குறுக்குப் பெருக்கல் எதிர்ச் சமச்சீர்.
+=(\lambda\vec a+\vec b)*\vec c=\lambda(\vec a*\vec c)+\vec b*\vec c
+=\vec a\cdot\vec b=\vec b\cdot\vec a;;\vec a\times\vec b=-\vec b\times\vec a
+!Each component is linear in either argument. Swapping determinant rows reverses sign.|ஒவ்வொரு கூறும் இரு இடங்களிலும் நேரியல். அணிக்கோவை நிரைகளை மாற்றக் குறி மாறும்.
+>For the dot product apply ordinary distribution to each coordinate. For the cross product expand each two-row minor separately.|புள்ளிப் பெருக்கலில் ஒவ்வொரு ஆயத்திலும் பங்கீடு செய்க. குறுக்குப் பெருக்கலில் ஒவ்வொரு இருநிரைச் சிற்றணிக்கோவையையும் தனியே விரிக்க.
+=(\lambda a_2+b_2)c_3-(\lambda a_3+b_3)c_2;;=\lambda(a_2c_3-a_3c_2)+b_2c_3-b_3c_2
+>Cycling the indices proves the remaining coordinates. Swapping the vectors then proves distribution in the other slot.|குறியீடுகளைச் சுழற்சியாக மாற்ற மற்ற கூறுகள் கிடைக்கும். வெக்டர்களை இடமாற்றி மற்ற இடத்துக்கும் நிரூபிக்கலாம்.
++The mixed cross terms cancel.|கலப்புக் குறுக்கு உறுப்புகள் நீங்கும்.
+=(\vec a+\vec b)\times(\vec a+\vec b)=\vec0
+
+FT triangle 225-228 245-248 4 6.1
+Angles and area of a triangle|முக்கோணக் கோணங்களும் பரப்பளவும்
+In a nondegenerate triangle ABC let a, b, c denote opposite side lengths and K the area. Resolve two sides from A by dot and cross products.|சிதையாத ABC முக்கோணத்தில் எதிர்ப்பக்க நீளங்கள் a, b, c என்றும் பரப்பளவு K என்றும் கொள்க. A இலிருந்து செல்லும் இரு பக்கங்களின் புள்ளி, குறுக்குப் பெருக்கல்களை எடுக்க.
+=a^2=b^2+c^2-2bc\cos A;;2K=bc\sin A=ca\sin B=ab\sin C
+=\dfrac{\sin A}{a}=\dfrac{\sin B}{b}=\dfrac{\sin C}{c}
+!Square the difference of side vectors. Equate the three cross magnitudes and divide by the product of side lengths.|பக்க வெக்டர்களின் வித்தியாசத்தை வர்க்கப்படுத்துக. மூன்று குறுக்குப் பெருக்கல் அளவுகளைச் சமப்படுத்திப் பக்க நீளங்களின் பெருக்கலால் வகுக்க.
+>Subtracting two displacements from A gives the opposite side. Its squared length gives the cosine rule because the mixed term is twice the negative dot product.|A இலிருந்து இரு இடப்பெயர்ச்சிகளைக் கழித்தால் எதிர்ப்பக்கம் கிடைக்கும். அதன் நீள வர்க்கத்தில் கலப்பு உறுப்பு புள்ளிப் பெருக்கலின் எதிர் இருமடங்கு என்பதால் கொசைன் விதி கிடைக்கும்.
+=\overrightarrow{BC}=\overrightarrow{AC}-\overrightarrow{AB}
+>Each pair of sides spans a parallelogram of twice the triangle area. The result is independent of which vertex was chosen. All three lengths are positive so division is valid.|ஒவ்வொரு பக்கச் சோடியும் முக்கோணப் பரப்பின் இருமடங்கு பரப்புள்ள இணைகரம் தரும். எந்த முனையைத் தேர்ந்தாலும் பரப்பு ஒன்றே. நீளங்கள் நேர்மம் என்பதால் வகுக்கலாம்.
++The right angle kills the dot term and maximises the area for these two lengths.|செங்கோணத்தில் புள்ளிப் பெருக்கல் பூச்சியம். இவ்விரு நீளங்களுக்கு மிகப்பெரிய பரப்பு கிடைக்கும்.
+=b=3,\ c=4,\ A=\dfrac\pi2\implies a=5,\ K=6
+
+D2F work 229 249 9 6.1
+Work by a constant force|மாறாத விசை செய்த வேலை
+Work W is the dot product of constant force F and displacement d. With newtons and metres the unit is the joule.|மாறாத விசை F மற்றும் இடப்பெயர்ச்சி d இன் புள்ளிப் பெருக்கலே வேலை W. நியூட்டன், மீட்டர் பயன்படுத்தினால் அலகு ஜூல்.
+=W=\vec F\cdot\vec d
++The opposing component makes the work negative.|எதிர்த்திசைக் கூறால் வேலை எதிர்மமாகிறது.
+=\vec F=(2,1,0),\quad\vec d=(-3,0,0);;W=-6\,\mathrm J
+
+D3F torque 230 250 11 6.1
+Torque about a point|ஒரு புள்ளியைப் பொறுத்த திருப்புத்திறன்
+Torque is the cross product of the position r relative to the pivot and the applied force F, in that order. Its magnitude is force times perpendicular lever arm.|சுழல் மையத்தைப் பொறுத்த நிலை r, விசை F என்ற வரிசையில் குறுக்குப் பெருக்கல் திருப்புத்திறன். அதன் அளவு விசைக்கும் செங்குத்து நெம்புத் தொலைவுக்கும் உள்ள பெருக்கல்.
+=\vec\tau=\vec r\times\vec F
++Two metres along i and three newtons along j give positive k torque.|i வழியே இரண்டு மீட்டரும் j வழியே மூன்று நியூட்டனும் நேர்ம k திசையில் திருப்புத்திறன் தரும்.
+=2\hat i\times3\hat j=6\hat k\,\mathrm{N}\,\mathrm{m}
+
+D4FT1 determinant 231-232 252-253 12 6.2 volume
+Scalar triple product and volume|திசையிலி முப்பெருக்கலும் கனஅளவும்
+The scalar triple product is the dot of the first two vectors’ cross product with the third. Its determinant uses the component rows in that order. Its absolute value is parallelepiped volume.|முதல் இரு வெக்டர்களின் குறுக்குப் பெருக்கலுடன் மூன்றாமதன் புள்ளிப் பெருக்கல் திசையிலி முப்பெருக்கல். அணிக்கோவை நிரைகள் அதே வரிசையில் கூறுகளைக் கொண்டவை. அதன் மட்டு இணைகரத் திண்மத்தின் கனஅளவு.
+=[\vec a,\vec b,\vec c]=(\vec a\times\vec b)\cdot\vec c;;=\begin{vmatrix}a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3\end{vmatrix}
+!Expand by the last row. Its cofactors are the components of the cross product.|கடைசி நிரையில் விரிக்க. அதன் இணைக்காரணிகள் குறுக்குப் பெருக்கலின் கூறுகள்.
+>The first cofactor gives the first term below. Cycle indices to obtain the other two.|முதல் இணைக்காரணி கீழுள்ள முதல் உறுப்பைத் தரும். குறியீடுகளைச் சுழற்றி மற்ற இரண்டையும் பெறுக.
+=c_1(a_2b_3-a_3b_2);;+c_2(a_3b_1-a_1b_3);;+c_3(a_1b_2-a_2b_1)
+>The cross magnitude is base area. The projection of the third edge onto its unit direction is signed height. A collapsed base gives zero directly.|குறுக்குப் பெருக்கலின் அளவு அடிப்பரப்பு. அதன் அலகுத் திசையில் மூன்றாம் விளிம்பின் வீழல் குறியுள்ள உயரம். அடிப்பரப்பு சிதைந்தால் நேரடியாகப் பூச்சியம்.
++The negative orientation still gives volume six.|எதிர்மத் திசையமைப்பிலும் கனஅளவு ஆறு.
+=[2\hat i,3\hat j,-\hat k]=-6,\quad V=6
+
+FT2 cyclic 232-233 253-254 13 6.2
+Cyclic order|சுழற்சி வரிசை
+Cycling the three vectors preserves the scalar triple product. Swapping just two reverses its sign.|மூன்று வெக்டர்களைச் சுழற்சியாக மாற்றினால் திசையிலி முப்பெருக்கல் மாறாது. இரண்டை மட்டும் மாற்றினால் குறி மாறும்.
+=(\vec a\times\vec b)\cdot\vec c=\vec a\cdot(\vec b\times\vec c)
+!A cyclic permutation uses two row swaps in the determinant.|அணிக்கோவையில் சுழற்சி மாற்றத்துக்கு இருமுறை நிரை மாற்றம் தேவை.
+>Write the rows in their original order. Exchange the first pair and then the last pair.|நிரைகளைத் தொடக்க வரிசையில் எழுதுக. முதல் சோடியையும் பின் கடைசிச் சோடியையும் மாற்றுக.
+=[\vec a,\vec b,\vec c]=-[\vec b,\vec a,\vec c];;=[\vec b,\vec c,\vec a]
+>Use symmetry of the final dot product. Moving the cross without preserving cyclic order would insert a minus sign.|கடைசிப் புள்ளிப் பெருக்கலின் சமச்சீரைப் பயன்படுத்துக. சுழற்சி வரிசை தவறினால் எதிர்க்குறி வரும்.
++The orientation is unchanged.|திசையமைப்பு மாறவில்லை.
+=[\hat j,\hat k,\hat i]=[\hat i,\hat j,\hat k]=1
+
+FT3 linear 234 254 17 6.2
+Linearity in each position|ஒவ்வோர் இடத்திலும் நேரியல் தன்மை
+Fix any two vectors. The scalar triple product L is linear in the remaining vector for real scalars.|எந்த இரு வெக்டர்களையும் நிலைப்படுத்துக. எஞ்சிய வெக்டரில் திசையிலி முப்பெருக்கல் L மெய் மாறிலிகளுக்கு நேரியல்.
+=L(s\vec u+t\vec v)=sL(\vec u)+tL(\vec v)
+!Expand the determinant along the variable row.|மாறும் நிரை வழியே அணிக்கோவையை விரிக்க.
+>Its three cofactors A, B, C depend only on the fixed rows. The expression is a weighted sum.|அதன் மூன்று இணைக்காரணிகள் A, B, C நிலையான நிரைகளை மட்டும் சாரும். கோவை எடையிட்ட கூடுதல்.
+=L(\vec u)=Au_1+Bu_2+Cu_3
+>Substituting the combination and grouping the two scalar multiples proves the formula in every row.|நேரியல் சேர்க்கையைப் பிரதியிட்டு இரு மடங்குகளைப் பிரிக்க ஒவ்வொரு நிரைக்கும் முடிவு கிடைக்கும்.
++The repeated direction contributes zero.|மீளும் திசையின் பங்கு பூச்சியம்.
+=[2\hat i+\hat j,\hat j,\hat k]=2
+
+FT4 flat 234 255 14 6.2
+Zero volume and coplanarity|பூச்சியக் கனஅளவும் ஒருதள அமைவும்
+Three nonzero vectors placed at a common origin are coplanar exactly when their scalar triple product vanishes.|ஒரே ஆதியில் வைக்கப்பட்ட மூன்று பூச்சியமற்ற வெக்டர்கள் ஒருதளத்தில் அமைய அவற்றின் திசையிலி முப்பெருக்கல் பூச்சியமாக இருப்பது அவசியமும் போதுமானதும்.
+=[\vec a,\vec b,\vec c]=0\iff V=0
+!The parallelepiped is flat exactly when the base collapses or its height vanishes.|அடிப்பரப்போ உயரமோ பூச்சியமானால் மட்டுமே திண்மம் தட்டையாகும்.
+>If the first two directions are parallel, add the third to span at most a plane. Otherwise their cross product gives a nonzero normal.|முதல் இரண்டும் இணை எனில் மூன்றாமதுடன் அதிகபட்சம் ஒரு தளமே அமையும். இல்லையேல் குறுக்குப் பெருக்கல் பூச்சியமற்ற செங்குத்தைத் தரும்.
+=\vec n=\vec a\times\vec b,\quad\vec n\cdot\vec c=0
+>This equation puts the third direction in exactly the plane perpendicular to n, and every vector there satisfies it.|இச்சமன்பாடு மூன்றாம் திசையை n க்குச் செங்குத்தான அதே தளத்தில் வைக்கும். அத்தளத்தின் எல்லா வெக்டர்களும் இதை நிறைவு செய்யும்.
++Adding two base edges stays in their plane.|இரு அடிவிளிம்புகளின் கூடுதல் அதே தளத்தில் உள்ளது.
+=[\hat i,\hat j,\hat i+\hat j]=0
+
+FT5 dependent 234-235 256 15 6.2
+Linear dependence|நேரியல் சார்பு
+Three vectors are coplanar exactly when some real r, s, t, not all zero, satisfy this relation.|மூன்று வெக்டர்கள் ஒருதளத்தில் அமைய ஒருசேரப் பூச்சியமாகாத மெய் r, s, t இத்தொடர்பை நிறைவு செய்வது அவசியமும் போதுமானதும்.
+=r\vec a+s\vec b+t\vec c=\vec0
+!A nonzero coefficient lets us express one vector using the others. Conversely a plane has at most two independent directions.|பூச்சியமற்ற கெழுவைக் கொண்டு ஒரு வெக்டரை மற்றவற்றால் எழுதலாம். மறுதிசையில் தளத்தில் அதிகபட்சம் இரு சார்பற்ற திசைகளே உண்டு.
+>Relabel to put a nonzero coefficient last. Divide through to obtain a vector in the span of the first two.|பூச்சியமற்ற கெழுவைக் கடைசியில் வைக்கப் பெயர் மாற்றி வகுக்க. முதல் இரண்டின் விரிப்பில் ஒரு வெக்டர் கிடைக்கும்.
+=\vec c=-\dfrac rt\vec a-\dfrac st\vec b
+>Conversely choose two independent vectors in the plane if possible and resolve the third along them. If no such pair exists, a parallel pair or a zero vector already supplies a relation.|மறுதிசையில் இயன்றால் தளத்தில் இரு சார்பற்ற வெக்டர்களைத் தேர்ந்து மூன்றாமதை அவற்றால் எழுதுக. இல்லையேல் இணைச் சோடி அல்லது பூச்சிய வெக்டரே தொடர்பைத் தரும்.
++The coefficients need not all be nonzero.|எல்லாக் கெழுக்களும் பூச்சியமற்றவையாக வேண்டியதில்லை.
+=2\hat i-1(2\hat i)+0\hat k=\vec0
+
+FT6 scale 235 256 17 6.2
+Changing three edges|மூன்று விளிம்புகளை மாற்றுதல்
+Let A have the three original vectors as rows. If the new rows p, q, r form the matrix MA for a real three-by-three coefficient matrix M, the oriented volume scales by its determinant.|முதல் மூன்று வெக்டர்கள் A இன் நிரைகள் என்க. மூன்றாம் வரிசை மெய்க் கெழு அணி M மூலம் புதிய நிரைகள் p, q, r கொண்ட அணி MA எனில் திசையுள்ள கனஅளவு M இன் அணிக்கோவை மடங்காகும்.
+=[\vec p,\vec q,\vec r]=\det(M)[\vec a,\vec b,\vec c]
+!Take determinants of the matrix product and use the row formula.|அணிப் பெருக்கலுக்கு அணிக்கோவை எடுத்து நிரைச் சூத்திரம் பயன்படுத்துக.
+>Row i gives the coefficients of the original edges in the ith new edge. Matrix multiplication places exactly that combination in the new row.|i ஆம் நிரை புதிய i ஆம் விளிம்புக்கான பழைய விளிம்புகளின் கெழுக்களைக் கொடுக்கும். அணிப் பெருக்கல் அதே சேர்க்கையைப் புதிய நிரையில் வைக்கும்.
+=\det(MA)=\det(M)\det(A)
+>No division is used, so dependent original edges are allowed. A singular change always flattens the result.|வகுத்தல் இல்லை என்பதால் சார்புள்ள முதல் விளிம்புகளும் பொருந்தும். வழு அணி மாற்றம் கனஅளவைப் பூச்சியமாக்கும்.
++Stretching one edge doubles the signed volume.|ஒரு விளிம்பை இரட்டிப்பாக்கத் திசையுள்ள கனஅளவு இருமடங்காகும்.
+=\det\operatorname{diag}(2,1,1)=2
+
+D5FT7 nested 238 259-260 18 6.3
+Vector triple product|வெக்டர் முப்பெருக்கல்
+A vector triple product crosses one vector with a cross product. Keep the parentheses. It is linear in each position separately.|ஒரு வெக்டருக்கும் ஒரு குறுக்குப் பெருக்கலுக்கும் இடையிலான குறுக்குப் பெருக்கல் வெக்டர் முப்பெருக்கல். அடைப்புகளைப் பாதுகாக்க. ஒவ்வோர் இடத்திலும் தனித்தனியே நேரியல்.
+=V(a,b,c)=\vec a\times(\vec b\times\vec c)
+For any one variable slot L and real s, t the following holds.|ஏதேனும் ஒரு மாறும் இடம் L, மெய் s, t க்கு இவ்விதி பொருந்தும்.
+=L(su+tv)=sL(u)+tL(v)
+!Distribute the inner and outer cross products in that order.|உள், வெளிக் குறுக்குப் பெருக்கல்களில் வரிசையாகப் பங்கீடு செய்க.
+>For the outer slot keep the inner cross fixed. For either inner slot expand there first.|வெளி இடத்துக்கு உள் பெருக்கலை நிலைப்படுத்துக. உள் இடங்களுக்கு அங்கேயே முதலில் விரிக்க.
+=V(a,b+c,d)=\vec a\times(\vec b\times\vec d+\vec c\times\vec d);;=V(a,b,d)+V(a,c,d)
+>A scalar passes out of both products unchanged. Moving the parentheses instead changes the operation.|திசையிலி இரு பெருக்கல்களிலிருந்தும் மாறாமல் வெளியே வரும். அடைப்புகளை மாற்றிச் செயல்பாட்டை மாற்றக்கூடாது.
++The same three factors give different vectors.|அதே மூன்று காரணிகள் வெவ்வேறு வெக்டர்களைத் தருகின்றன.
+=\hat i\times(\hat i\times\hat j)=-\hat j;;(\hat i\times\hat i)\times\hat j=\vec0
+
+FT8 expansion 238-239 260-261 18 6.3
+Vector triple product expansion|வெக்டர் முப்பெருக்கல் விரிவு
+For any three vectors the nested product is a linear combination of the two inner vectors.|எந்த மூன்று வெக்டர்களுக்கும் அடுக்குப் பெருக்கல் இரு உள் வெக்டர்களின் நேரியல் சேர்க்கையாகும்.
+=\vec a\times(\vec b\times\vec c);;=(\vec a\cdot\vec c)\vec b-(\vec a\cdot\vec b)\vec c
+!Expand the first component, group the b and c terms and cycle indices.|முதல் கூறை விரித்து b, c உறுப்புகளைத் தொகுத்துக் குறியீடுகளைச் சுழற்றுக.
+>Expand the outer determinant first. The first coordinate is the following difference.|வெளி அணிக்கோவையை முதலில் விரிக்க. முதல் ஆயம் கீழுள்ள வித்தியாசம்.
+=a_2(b_1c_2-b_2c_1)-a_3(b_3c_1-b_1c_3);;=b_1(\vec a\cdot\vec c)-c_1(\vec a\cdot\vec b)
+>The missing first-index terms cancel each other. The same cancellation gives the next two coordinates.|விடுபட்ட முதல் குறியீட்டு உறுப்புகள் ஒன்றையொன்று நீக்கும். அடுத்த இரு ஆயங்களிலும் இதே நீக்கம் நிகழும்.
++Equal outer and last unit vectors leave the middle perpendicular vector.|வெளி, கடைசி அலகு வெக்டர்கள் சமமெனில் இங்கு நடுச் செங்குத்து வெக்டர் எஞ்சும்.
+=\hat i\times(\hat j\times\hat i)=\hat j
+
+FT9 jacobi 239 261 18 6.3
+Jacobi’s identity|ஜக்கோபியின் முற்றொருமை
+For any three vectors, sum the three cyclic arrangements of the indicated product.|எந்த மூன்று வெக்டர்களுக்கும் கீழுள்ள பெருக்கலின் மூன்று சுழற்சி அமைப்புகளைக் கூட்டுக.
+=V(a,b,c)=\vec a\times(\vec b\times\vec c);;V(a,b,c)+V(b,c,a)+V(c,a,b)=\vec0
+!Expand each triple product. Symmetry of the dot product cancels like vectors in pairs.|ஒவ்வொரு முப்பெருக்கலையும் விரிக்க. புள்ளிப் பெருக்கல் சமச்சீரால் ஒத்த வெக்டர்கள் சோடியாக நீங்கும்.
+>Track the coefficient of a. The first expansion contributes none, the other two contribute equal and opposite amounts.|a இன் கெழுவைக் கவனிக்க. முதல் விரிவில் அது இல்லை. மற்ற இரண்டில் சம எதிர் மதிப்புகள்.
+=-(\vec b\cdot\vec c)+(\vec c\cdot\vec b)=0
+>The same reasoning cycles to b and c. No independence assumption is needed.|b, c க்கும் சுழற்சி வழியே அதே முடிவு. சார்பின்மை தேவையில்லை.
++For i, i, j the nonzero terms balance.|i, i, j எனில் பூச்சியமற்ற உறுப்புகள் சமன் செய்கின்றன.
+=-\hat j+\hat j+\vec0=\vec0
+
+FT10 lagrange 240 261-262 21 6.3
+Lagrange’s identity|லாக்ராஞ்சியின் முற்றொருமை
+For four vectors the dot of their two cross products equals a determinant of ordinary dot products.|நான்கு வெக்டர்களின் இரு குறுக்குப் பெருக்கல்களின் புள்ளிப் பெருக்கல் சாதாரணப் புள்ளிப் பெருக்கல்கள் கொண்ட அணிக்கோவைக்குச் சமம்.
+=(\vec a\times\vec b)\cdot(\vec c\times\vec d);;=\begin{vmatrix}\vec a\cdot\vec c&\vec a\cdot\vec d\\\vec b\cdot\vec c&\vec b\cdot\vec d\end{vmatrix}
+!Cycle the scalar triple product then expand the inner vector triple product.|திசையிலி முப்பெருக்கலைச் சுழற்றி உள் வெக்டர் முப்பெருக்கலை விரிக்க.
+>Treat the second cross product as a single vector. Move the outer dot to a without swapping b and c.|இரண்டாம் குறுக்குப் பெருக்கலை ஒரே வெக்டராகக் கருதுக. b, c வரிசையை மாற்றாமல் புள்ளிப் பெருக்கலை a க்கு நகர்த்துக.
+=\vec a\cdot[\vec b\times(\vec c\times\vec d)];;=\vec a\cdot[(\vec b\cdot\vec d)\vec c-(\vec b\cdot\vec c)\vec d]
+>Distribution gives the main diagonal product minus the other diagonal product.|பங்கீட்டால் முதன்மை மூலைவிட்டப் பெருக்கலிலிருந்து மற்ற மூலைவிட்டப் பெருக்கல் கழியும்.
++Repeating the first pair gives squared area.|முதல் சோடியை மீண்டும் எடுக்கப் பரப்பளவின் வர்க்கம் கிடைக்கும்.
+=|\hat i\times\hat j|^2=1\cdot1-0^2=1
+
+DFT11 line 243-244 265-266 24 6.4
+Point and direction of a line|கோட்டின் புள்ளியும் திசையும்
+A line consists of all points r reached from a fixed point a by real multiples t of a nonzero direction b. Its components are direction ratios.|நிலையான புள்ளி a இலிருந்து பூச்சியமற்ற திசை b இன் மெய் மடங்குகள் t மூலம் அடையும் அனைத்துப் புள்ளிகள் r கொண்டதே நேர்க்கோடு. b இன் கூறுகள் திசை விகிதங்கள்.
+=\vec r=\vec a+t\vec b,\quad t\in\mathbb R;;(\vec r-\vec a)\times\vec b=\vec0
+For position coordinates x, y, z and base coordinates with subscript one use the symmetric form only for nonzero denominators.|நிலை ஆயங்கள் x, y, z. அடிப்புள்ளிக்கு ஒன்று குறியீடு. பகுதிகள் பூச்சியமற்றபோது மட்டும் சமச்சீர் வடிவம் பயன்படுத்துக.
+=\dfrac{x-x_1}{b_1}=\dfrac{y-y_1}{b_2}=\dfrac{z-z_1}{b_3}=t
+If a direction component vanishes, that coordinate stays fixed. The parametric equations always work.|திசை உறுப்புகளில் ஒன்று பூச்சியமெனில் உரிய ஆயம் மாறாது. அளபுருச் சமன்பாடுகளை எப்போதும் பயன்படுத்தலாம்.
+=x=x_1+tb_1,\quad y=y_1+tb_2;;z=z_1+tb_3
+!The displacement is parallel to b or zero, hence a scalar multiple. Conversely all multiples lie on the line.|இடப்பெயர்ச்சி b க்கு இணை அல்லது பூச்சியம். எனவே திசையிலி மடங்கு. மறுதிசையில் எல்லா மடங்குகளும் கோட்டில் உள்ளன.
+>Equate coordinates. The same parameter controls all three displacements.|ஆயங்களை ஒப்பிடுக. ஒரே துணையலகு மூன்று இடப்பெயர்ச்சிகளையும் கட்டுப்படுத்தும்.
+=x=x_1+tb_1,\quad y=y_1+tb_2;;z=z_1+tb_3
+>A zero direction component fixes that coordinate. Retain the equality instead of forming a fraction.|திசைக் கூறு பூச்சியமெனில் அந்த ஆயம் மாறாது. பின்னமாக்காமல் சமன்பாட்டை வைத்திருக்க.
++The second coordinate stays fixed.|இரண்டாம் ஆயம் மாறவில்லை.
+=(1,2,3)+2(1,0,-1)=(3,2,1)
+
+FT12 two-points 244-245 266-267 26 6.4
+Line through two points|இரு புள்ளிகள் வழியே கோடு
+For distinct positions a and b the joining line has direction given by their difference. Coordinates with indices one and two belong to these points.|வெவ்வேறு நிலைகள் a, b இன் வித்தியாசமே இணைக்கும் கோட்டின் திசை. ஒன்று, இரண்டு குறியீடுகள் அப்புள்ளிகளின் ஆயங்களைக் குறிக்கும்.
+=\vec r=\vec a+t(\vec b-\vec a),\quad t\in\mathbb R
+=\dfrac{x-x_1}{x_2-x_1}=\dfrac{y-y_1}{y_2-y_1}=\dfrac{z-z_1}{z_2-z_1}
+Use only the fractions with nonzero denominators. When the endpoints share a coordinate, keep that coordinate fixed.|பகுதி பூச்சியமற்ற பின்னங்களை மட்டுமே பயன்படுத்துக. முனைப்புள்ளிகளில் ஓர் ஆயம் சமமெனில் அந்த ஆயம் மாறாது.
+!Use the endpoint displacement as direction in the point-direction form.|முனைகளின் இடப்பெயர்ச்சியைக் கோட்டின் திசையாகப் பயன்படுத்துக.
+>The difference is nonzero. Parameters zero and one recover the two endpoints. All points between them come from the closed unit interval.|வித்தியாசம் பூச்சியமல்ல. பூச்சியம், ஒன்று முனைகளைத் தரும். இடைப்பட்ட புள்ளிகள் மூடிய அலகு இடைவெளியால் கிடைக்கும்.
+=\vec r=(1-t)\vec a+t\vec b
+>Eliminate t only where the coordinate difference is nonzero. Equal coordinates remain fixed.|ஆய வித்தியாசம் பூச்சியமல்லாத இடத்தில் மட்டும் t ஐ நீக்குக. சம ஆயங்கள் மாறா.
++Halfway gives the midpoint.|பாதி மதிப்பில் நடுப்புள்ளி கிடைக்கும்.
+=t=\dfrac12\implies\vec r=\dfrac{\vec a+\vec b}2
+
+FT line-angle 247 269 29 6.4
+Angle between lines|கோடுகளுக்கு இடைப்பட்ட கோணம்
+For lines of nonzero directions b and d choose the smaller angle θ including zero and a right angle.|பூச்சியமற்ற திசைகள் b, d உள்ள கோடுகளுக்கு பூச்சியம் முதல் செங்கோணம் வரையுள்ள சிறிய கோணம் θ எடுக்க.
+=\theta=\cos^{-1}\dfrac{|\vec b\cdot\vec d|}{|\vec b||\vec d|}
+!Apply the dot formula and take the absolute value since either direction may be reversed.|புள்ளிப் பெருக்கல் விதியில் திசையைத் திருப்பலாம் என்பதால் மட்டு எடுக்க.
+>Translate the directions to a common point. Reversing one changes their angle φ to its supplement.|திசைகளைப் பொதுப்புள்ளிக்கு நகர்த்துக. ஒன்றைத் திருப்பினால் கோணம் φ அதன் மிகைநிரப்புக் கோணமாகும்.
+=\cos(\pi-\phi)=-\cos\phi
+>The positive cosine selects the smaller angle. A zero cosine gives perpendicular directions even on skew lines.|நேர்ம கொசைன் சிறிய கோணத்தைத் தேரும். பூச்சிய கொசைன் ஒருதளம் அமையாக் கோடுகளிலும் செங்குத்துத் திசைகளைக் காட்டும்.
++Reversed arrows along a line give zero line angle.|ஒரே கோட்டில் எதிர் அம்புகளுக்குக் கோட்டுக் கோணம் பூச்சியம்.
+=\vec b=-\vec d\implies\theta=0
+
+D6FT coplanar 250-265 274-290 46 6.8
+Coplanar lines and intersection|ஒருதளக் கோடுகளும் வெட்டுப்புள்ளியும்
+Coplanar lines lie in one plane. For lines based at a and c with nonparallel directions b and d they intersect exactly when the scalar triple product is zero.|ஒருதளக் கோடுகள் ஒரே தளத்தில் அமையும். a, c வழியே b, d இணை அல்லாத திசைகளில் செல்லும் கோடுகள் வெட்டிக்கொள்ளத் திசையிலி முப்பெருக்கல் பூச்சியமாக வேண்டும். அதுவே போதுமானது.
+=\vec r=\vec a+s\vec b,\quad\vec r=\vec c+t\vec d;;[\vec c-\vec a,\vec b,\vec d]=0
+Use component rows in the determinant, with the first row the differences of the base coordinates. The containing plane is given below.|அணிக்கோவையில் கூறுகளை நிரைகளாக எழுதுக. முதல் நிரை அடிப்புள்ளி ஆயங்களின் வித்தியாசங்கள். கோடுகள் அமையும் தளம் கீழே.
+=(\vec r-\vec a)\cdot(\vec b\times\vec d)=0
+Write the two base points with subscripts one and two. For parallel lines the determinant always vanishes, so test separately for coincidence.|இரு தொடக்கப்புள்ளிகளுக்கும் ஒன்று, இரண்டு என்ற கீழ்ச்சுட்டுகளை இடுக. இணைக்கோடுகளுக்கு அணிக்கோவை எப்போதும் பூச்சியம். கோடுகள் ஒன்றுகின்றனவா எனத் தனியாகச் சோதிக்க.
+=\begin{vmatrix}x_2-x_1&y_2-y_1&z_2-z_1\\b_1&b_2&b_3\\d_1&d_2&d_3\end{vmatrix}=0
+!The joining vector lies in the span of the two directions exactly when perpendicular to their nonzero cross product.|இரு திசைகளின் பூச்சியமற்ற குறுக்குப் பெருக்கலுக்குச் செங்குத்தாக இருந்தால் மட்டுமே இணைப்பு வெக்டர் அவற்றின் விரிப்பில் இருக்கும்.
+>Rewrite a linear combination with the second coefficient negated. Rearrange to obtain the same point on both lines.|இரண்டாம் கெழுவை எதிர்க்குறியுடன் எழுதி நேரியல் சேர்க்கையை மாற்றியமைக்க. இரு கோடுகளிலும் ஒரே புள்ளி கிடைக்கும்.
+=\vec c-\vec a=s\vec b-t\vec d
+>Conversely intersection gives that relation. For parallel lines the cross vanishes automatically even when no point is shared.|மறுதிசையில் வெட்டுப்புள்ளி அத்தொடர்பைத் தரும். இணைக் கோடுகளுக்குப் பொதுப்புள்ளி இல்லாவிட்டாலும் குறுக்குப் பெருக்கல் பூச்சியம்.
++Two horizontal lines at different heights are coplanar but disjoint.|வெவ்வேறு உயரங்களிலுள்ள இரு கிடை இணைக் கோடுகள் ஒருதளத்தில் இருந்தும் சந்திக்காது.
+=(s,0,0),\quad(t,1,0)
+
+FT13 parallel 250-251 274-275 35 6.5
+Distance between parallel lines|இணைக் கோடுகளுக்கு இடைத்தொலைவு
+Parallel lines through a and c share a nonzero direction b. Their distance is the height of the parallelogram built on b.|a, c வழிச் செல்லும் இணைக் கோடுகளின் பொதுவான பூச்சியமற்ற திசை b. b அடியாக அமைந்த இணைகர உயரமே இடைத்தொலைவு.
+=\delta=\dfrac{|(\vec c-\vec a)\times\vec b|}{|\vec b|}
+!Divide cross-product area by base length.|குறுக்குப் பெருக்கல் தரும் பரப்பை அடிநீளத்தால் வகுக்க.
+>Resolve the joining vector into a parallel part and a perpendicular part. Sliding along one line cancels the first.|இணைப்பு வெக்டரை இணை, செங்குத்துக் கூறுகளாகப் பிரிக்க. ஒரு கோட்டில் நகர்த்தி முதல் கூறை நீக்கலாம்.
+=\vec c-\vec a=t\vec b+\vec h,\quad\vec h\cdot\vec b=0
+>Every other connector adds a squared parallel length. Only h contributes to the cross product. Coincident lines give zero.|மற்ற இணைப்புகளில் இணைக் கூறின் நீள வர்க்கம் சேரும். குறுக்குப் பெருக்கலுக்கு h மட்டுமே பங்களிக்கும். ஒன்றிய கோடுகளுக்குத் தொலைவு பூச்சியம்.
++Ignore the shift in the common direction.|பொதுத் திசையில் நகர்வை நீக்குக.
+=\vec b=\hat i,\quad\vec c-\vec a=(2,3,4);;\delta=\sqrt{9+16}=5
+
+D7FT14 skew 250-252 274-276 36 6.5 skew
+Skew lines and shortest distance|ஒருதளம் அமையாக் கோடுகளின் மீச்சிறு தொலைவு
+Skew lines are neither parallel nor intersecting. For base points a, c and directions b, d their shortest distance δ is the length of a common perpendicular.|இணையாகவும் இல்லாமல் வெட்டிக்கொள்ளாமலும் உள்ளவை ஒருதளம் அமையாக் கோடுகள். a, c அடிப்புள்ளிகள், b, d திசைகள் எனில் மீச்சிறு தொலைவு δ பொதுச் செங்குத்தின் நீளம்.
+=\vec n=\vec b\times\vec d\ne\vec0;;\delta=\dfrac{|(\vec c-\vec a)\cdot\vec n|}{|\vec n|}
+!Project any connector onto the common normal. The projection is invariant and attainable.|எந்த இணைப்பையும் பொதுச் செங்குத்தில் வீழ்த்துக. வீழல் மாறாது, அந்நீளத்தை அடையலாம்.
+>Changing the endpoints only adds multiples of b and d. Both disappear on taking the dot with n.|முனைகளை நகர்த்தினால் b, d மடங்குகளே சேரும். n உடன் புள்ளிப் பெருக்கலில் இரண்டும் நீங்கும்.
+=\vec w=\vec c-\vec a+t\vec d-s\vec b;;|\vec w|\ge|\vec w\cdot\hat n|
+>Choose s and t to cancel the part in the plane spanned by the independent directions. The remaining connector is normal to both, giving equality.|சார்பற்ற இரு திசைகளின் தளத்தில் உள்ள கூறை நீக்க s, t தேர்க. எஞ்சிய இணைப்பு இரண்டுக்கும் செங்குத்து என்பதால் சமம் கிடைக்கும்.
++Perpendicular directions in horizontal planes three units apart give this gap.|மூன்று அலகு இடைவெளியுள்ள கிடைத் தளங்களில் செங்குத்துத் திசைகளுக்கான இடைவெளி இது.
+=(s,0,0),\ (0,t,3)\implies\delta=3
+
+D8FT15 normal 255-256 279-281 38 6.6
+Unit normal and plane|அலகுச் செங்குத்தும் தளமும்
+A normal is a nonzero vector perpendicular to every direction of a plane. Orient the unit normal d towards the plane at distance p from the origin. Every position r in that plane has projection p and conversely.|தளத்தின் எல்லாத் திசைகளுக்கும் செங்குத்தான பூச்சியமற்ற வெக்டர் தளச் செங்குத்து. ஆதியிலிருந்து p தொலைவிலுள்ள தளத்தை நோக்கி அலகுச் செங்குத்து d அமைக. தளத்திலுள்ள ஒவ்வொரு நிலை r இன் வீழல் p. மறுதலையும் உண்மை.
+=\vec r\cdot\hat d=p,\quad p\ge0;;lx+my+nz=p,\quad l^2+m^2+n^2=1
+Here l, m, n are the direction cosines. Through the origin either orientation works.|l, m, n திசைக் கொசைன்கள். ஆதி வழிச் சென்றால் இரு திசைகளும் பொருந்தும்.
+!Subtract the foot of the perpendicular and take the dot with the unit normal.|செங்குத்து அடியின் நிலையை கழித்து அலகுச் செங்குத்துடன் புள்ளிப் பெருக்கல் எடுக்க.
+>The foot lies p units along d. Displacement from that point stays in the plane precisely when its normal component is zero.|அடிப்புள்ளி d திசையில் p அலகுகளில் உள்ளது. அங்கிருந்து இடப்பெயர்ச்சி தளத்தில் இருக்கச் செங்குத்துக் கூறு பூச்சியமாக வேண்டும்.
+=(\vec r-p\hat d)\cdot\hat d=0
+>Expanding uses the unit length twice. A non-unit normal would scale the distance.|விரிக்கும்போது அலகு நீளத்தின் வர்க்கம் ஒன்று. அலகல்லாத செங்குத்து தொலைவை அளவுமாற்றும்.
++This plane is four units above the origin.|இத்தளம் ஆதிக்கு மேலே நான்கு அலகுகளில் உள்ளது.
+=\hat d=\hat k,\quad p=4\implies z=4
+
+FT16 cartesian 256-257 281-282 41 6.6
+Cartesian and intercept forms|கார்டீசியன் மற்றும் வெட்டுத்துண்டு வடிவங்கள்
+Every first-degree equation below defines a plane with nonzero normal n. For a point u on it the difference form is equivalent.|கீழுள்ள ஒவ்வொரு முதற்படிச் சமன்பாடும் பூச்சியமற்ற செங்குத்து n உடைய தளத்தைக் குறிக்கும். அதில் ஒரு புள்ளி u எனில் வித்தியாச வடிவம் சமானம்.
+=ax+by+cz+d=0,\quad\vec n=(a,b,c);;(\vec r-\vec u)\cdot\vec n=0
+For finite nonzero axis intercepts A, B, C divide by the negative constant.|முடிவுறு பூச்சியமற்ற அச்சு வெட்டுத்துண்டுகள் A, B, C எனில் மாறிலியின் எதிரெண்ணால் வகுக்க.
+=\dfrac xA+\dfrac yB+\dfrac zC=1;;A=-\dfrac da,\ B=-\dfrac db,\ C=-\dfrac dc
+Write the known point u with subscript one and take the component products.|தெரிந்த புள்ளி u க்கு ஒன்று என்ற கீழ்ச்சுட்டை இட்டு உறுப்புகளின் பெருக்கல்களைக் காண்க.
+=a(x-x_1)+b(y-y_1)+c(z-z_1)=0
+!Choose one point by solving for a coordinate with nonzero coefficient. Subtract its equation to obtain point-normal form.|பூச்சியமற்ற கெழுவுள்ள ஆயத்துக்குத் தீர்த்து ஒரு புள்ளி தேர்க. அதன் சமன்பாட்டைக் கழிக்கப் புள்ளி செங்குத்து வடிவம் கிடைக்கும்.
+>The following position always supplies such a point, since the denominator is positive.|பகுதி நேர்மம் என்பதால் கீழுள்ள நிலை எப்போதும் அத்தகைய புள்ளியைத் தரும்.
+=\vec u=-\dfrac{d}{|\vec n|^2}\vec n,\quad\vec u\cdot\vec n=-d
+>All remaining displacements must be perpendicular to n. To find an intercept set the other two coordinates to zero.|எஞ்சிய இடப்பெயர்ச்சிகள் n க்குச் செங்குத்து. ஒரு வெட்டுத்துண்டு காண மற்ற இரு ஆயங்களைப் பூச்சியமாக்குக.
++Read the three intercepts after dividing by six.|ஆறால் வகுத்து மூன்று வெட்டுத்துண்டுகளையும் காண்க.
+=3x+2y+z=6\implies(A,B,C)=(2,3,6)
+
+FT17 three 260-262 284-287 44 6.7
+Plane through three points|மூன்று புள்ளிகள் வழிச் செல்லும் தளம்
+For noncollinear positions a, b, c use two independent differences u, v. The parameters s and t vary independently over the reals.|ஒரே கோட்டில் அமையாத நிலைகள் a, b, c க்கு சார்பற்ற இரு வித்தியாசங்கள் u, v எடுக்க. s, t தனித்தனியே மெய் மதிப்புகள் பெறும்.
+=\vec u=\vec b-\vec a,\quad\vec v=\vec c-\vec a;;\vec r=\vec a+s\vec u+t\vec v;;[\vec r-\vec a,\vec u,\vec v]=0
+With points indexed one to three, expand the determinant for Cartesian form. Given two parallel-to-plane directions use them directly as u and v if independent.|புள்ளிகளுக்கு ஒன்று முதல் மூன்று வரை குறியீடிட்டு அணிக்கோவையை விரிக்க கார்டீசியன் வடிவம் கிடைக்கும். தளத்துக்கு இணையான சார்பற்ற திசைகள் இரண்டைக் கொடுத்தால் நேரடியாக u, v ஆக எடுக்க.
+=\begin{vmatrix}x-x_1&y-y_1&z-z_1\\x_2-x_1&y_2-y_1&z_2-z_1\\x_3-x_1&y_3-y_1&z_3-z_1\end{vmatrix}=0
+!The differences span the plane. Their cross is a nonzero normal.|வித்தியாசங்கள் தளத்தை விரிக்கும். அவற்றின் குறுக்குப் பெருக்கல் பூச்சியமற்ற செங்குத்து.
+>Starting at a, use one step along each direction. Parameters zero and one recover the given points in pairs.|a இல் தொடங்கி இரு திசைகளிலும் நகர்க. பூச்சியம், ஒன்று ஆகியவற்றின் உரிய சோடிகள் கொடுத்த புள்ளிகளைத் தரும்.
+=(s,t)=(0,0),(1,0),(0,1)
+>Every displacement perpendicular to the cross lies in this span. Hence the determinant condition is sufficient as well as necessary, even when a point is the origin.|குறுக்குப் பெருக்கலுக்குச் செங்குத்தான ஒவ்வோர் இடப்பெயர்ச்சியும் இவ்விரிப்பில் உண்டு. ஒரு புள்ளி ஆதியானாலும் அணிக்கோவை நிபந்தனை அவசியமும் போதுமானதும்.
++The origin and the first two unit points give the horizontal plane.|ஆதியும் முதல் இரு அலகுப் புள்ளிகளும் கிடைத் தளத்தைத் தரும்.
+=\vec r=s\hat i+t\hat j\implies z=0
+
+FT contained 263-264 289 45 6.8
+When a line lies in a plane|கோடு தளத்தில் அமையும் நிபந்தனை
+A line with base a and nonzero direction b lies in the plane with nonzero normal n and constant p exactly when the base belongs and the direction is perpendicular to n.|அடிப்புள்ளி a, பூச்சியமற்ற திசை b கொண்ட கோடு செங்குத்து n பூச்சியமற்ற, மாறிலி p கொண்ட தளத்தில் அமைய அடிப்புள்ளி தளத்தில் இருக்கவும் திசை n க்குச் செங்குத்தாகவும் வேண்டும்.
+=\vec r=\vec a+t\vec b,\quad\vec r\cdot\vec n=p;;\vec a\cdot\vec n=p,\quad\vec b\cdot\vec n=0
+!Substitute and compare the constant and linear terms for all real t.|பிரதியிட்டு எல்லா மெய் t க்கும் மாறிலி, நேரிய உறுப்புகளை ஒப்பிடுக.
+>At zero the base must satisfy the plane. At one subtract the base equation to isolate the direction.|பூச்சியத்தில் அடிப்புள்ளி தளத்தை நிறைவு செய்யும். ஒன்றில் அடிப்புள்ளிச் சமன்பாட்டைக் கழித்துத் திசையைத் தனிப்படுத்துக.
+=\vec a\cdot\vec n+t(\vec b\cdot\vec n)=p
+>These two tests make the equality independent of t. Direction alone permits a parallel offset.|இரு சோதனைகளாலும் சமன்பாடு t ஐச் சாராது. திசை மட்டும் பொருந்தினால் விலகிய இணைக் கோடாகவும் இருக்கலாம்.
++Changing the last coordinate to one would move this line off the plane.|கடைசி ஆயத்தை ஒன்றாக்கினால் கோடு தளத்திலிருந்து விலகும்.
+=(t,2t,0)\in\{z=0\}
+
+FT18 planes 266 292 47 6.9
+Angle between planes|இரு தளங்களின் கோணம்
+For two planes with nonzero normals the smaller angle θ equals the smaller angle between their normal lines.|பூச்சியமற்ற செங்குத்துகளுடைய இரு தளங்களின் சிறிய கோணம் θ அவற்றின் செங்குத்துக் கோடுகளுக்கு இடையேயுள்ள சிறிய கோணமே.
+=\theta=\cos^{-1}\dfrac{|\vec n_1\cdot\vec n_2|}{|\vec n_1||\vec n_2|}
+!Take a cross-section perpendicular to the intersection and rotate both traces by a right angle.|வெட்டுக் கோட்டுக்குச் செங்குத்தாக வெட்டி இரு வெட்டுத் தடங்களையும் செங்கோணம் சுழற்றுக.
+>Both normals lie in this section as directions. Each is perpendicular to its own trace. Equal rotations preserve angles.|இரு செங்குத்துத் திசைகளும் இவ்வெட்டில் அமையும். ஒவ்வொன்றும் தன் தடத்துக்குச் செங்குத்து. சம சுழற்சிகள் கோணத்தைக் காக்கும்.
+=\cos\theta=|\hat n_1\cdot\hat n_2|
+>Taking the modulus removes the arbitrary orientation. Parallel planes give zero directly.|மட்டு எடுத்தல் திசைத் தேர்வின் விளைவை நீக்கும். இணைத் தளங்களுக்கு நேரடியாகப் பூச்சியம்.
++The two coordinate planes are perpendicular.|இரு ஆயத் தளங்களும் செங்குத்து.
+=\hat i\cdot\hat k=0\implies\theta=\dfrac\pi2
+
+FT19 coefficients 266-267 292-293 47 6.9
+Plane angle from coefficients|கெழுக்களால் தளக் கோணம்
+For planes indexed by i equal to one and two, use real coefficients with positive normal lengths L. Constant terms do not affect the smaller angle.|ஒன்று, இரண்டு குறியீடு i கொண்ட தளங்களுக்கு நேர்மச் செங்குத்து நீளங்கள் L என்க. மெய்க் கெழுக்களில் மாறிலிகள் சிறிய கோணத்தைப் பாதிக்கா.
+=a_ix+b_iy+c_iz+d_i=0;;L_i=\sqrt{a_i^2+b_i^2+c_i^2}
+=\cos\theta=\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{L_1L_2}
+!Use the coefficient triples as normals in the angle formula.|கோணச் சூத்திரத்தில் கெழு மும்மைகளைச் செங்குத்துகளாக எடுக்க.
+>Subtract two points on each plane. The constant disappears and the difference is perpendicular to the coefficient triple.|ஒவ்வொரு தளத்திலும் இரு புள்ளிகளைக் கழிக்க. மாறிலி நீங்கி வித்தியாசம் கெழு மும்மைக்குச் செங்குத்தாகும்.
+=\hat n_i=\dfrac1{L_i}(a_i,b_i,c_i)
+>Dot these unit vectors. The modulus keeps the answer unchanged when either equation is multiplied by a negative number.|இவ்வலகு வெக்டர்களின் புள்ளிப் பெருக்கல் எடுக்க. சமன்பாட்டை எதிர்ம எண்ணால் பெருக்கினாலும் மட்டு விடையைக் காக்கும்.
++The constants differ but the normals are orthogonal.|மாறிலிகள் வேறுபட்டாலும் செங்குத்து வெக்டர்களின் பெருக்கல் பூச்சியம்.
+=x+y=2,\quad x-y=7;;1-1=0\implies\theta=\dfrac\pi2
+
+FT inclination 267 293-294 48 6.9
+Angle of a line with a plane|கோட்டுக்கும் தளத்துக்கும் இடையேயுள்ள கோணம்
+For nonzero line direction b and plane normal n the inclination θ is the smaller angle to the plane, between zero and a right angle.|பூச்சியமற்ற கோட்டுத் திசை b, தளச் செங்குத்து n எனில் சாய்வுக் கோணம் θ பூச்சியம் முதல் செங்கோணம் வரையுள்ள சிறிய கோணம்.
+=\theta=\sin^{-1}\dfrac{|\vec b\cdot\vec n|}{|\vec b||\vec n|}
+!Take the complement of the smaller angle to the normal.|செங்குத்துடனான சிறிய கோணத்தின் நிரப்புக் கோணத்தை எடுக்க.
+>Let φ be the angle between the line and normal line. Orthogonal projection forms a right triangle.|கோட்டுக்கும் செங்குத்துக் கோட்டுக்கும் இடையேயுள்ள கோணம் φ என்க. செங்குத்து வீழல் செங்கோண முக்கோணம் தரும்.
+=\theta+\phi=\dfrac\pi2,\quad\sin\theta=\cos\phi
+>Use the dot formula for φ. A parallel direction has zero normal component. A normal direction gives ratio one.|φ க்குப் புள்ளிப் பெருக்கல் விதி பயன்படுத்துக. இணைத் திசையின் செங்குத்துக் கூறு பூச்சியம். செங்குத்துத் திசைக்கு விகிதம் ஒன்று.
++Equal horizontal and vertical steps give half a right angle.|சம கிடை, செங்குத்து நகர்வுகள் அரைச் செங்கோணம் தரும்.
+=\vec b=(1,0,1),\ \vec n=\hat k\implies\theta=\dfrac\pi4
+
+FT20 point-plane 268-269 295-296 49 6.9
+Point to plane distance|புள்ளியிலிருந்து தளத் தொலைவு
+For a point u with coordinates indexed one and a plane of nonzero normal n and constant p, perpendicular distance is the absolute residual divided by normal length.|ஒன்று குறியீட்டில் ஆயங்களுள்ள புள்ளி u, பூச்சியமற்ற செங்குத்து n, மாறிலி p உடைய தளம் என்க. எஞ்சிய மதிப்பின் மட்டைச் செங்குத்து நீளத்தால் வகுக்கச் செங்குத்துத் தொலைவு கிடைக்கும்.
+=\vec r\cdot\vec n=p,\quad\delta=\dfrac{|\vec u\cdot\vec n-p|}{|\vec n|}
+=\vec n=(a,b,c),\quad L=\sqrt{a^2+b^2+c^2};;\delta=\dfrac{|ax_1+by_1+cz_1-p|}L
+For the origin and plane with constant term d the numerator becomes the modulus of d.|ஆதிக்கும் மாறிலி உறுப்பு d உடைய தளத்துக்கும் தொகுதி d இன் மட்டு.
+=ax+by+cz+d=0\implies\delta_O=\dfrac{|d|}{L}
+!Project displacement from any plane point onto the unit normal and take its absolute value.|தளத்தின் ஏதேனும் புள்ளியிலிருந்து இடப்பெயர்ச்சியை அலகுச் செங்குத்தில் வீழ்த்தி மட்டு எடுக்க.
+>Choose a plane point q. Tangential travel cannot change normal displacement.|தளப்புள்ளி q தேர்க. தளத்தில் நகர்ந்தாலும் செங்குத்து இடப்பெயர்ச்சி மாறாது.
+=(\vec u-\vec q)\cdot\hat n=\dfrac{\vec u\cdot\vec n-p}L
+>The foot cancels all tangential travel. This connector is shortest by Pythagoras.|செங்குத்து அடியில் தளத்திசை நகர்வு நீங்கும். பிதாகரஸ் விதியால் இந்த இணைப்பே மீச்சிறியது.
++Normalising matters even at the origin.|ஆதியிலும் அலகாக்குதல் அவசியம்.
+=3x+4y=10\implies\delta_O=\dfrac{10}5=2
+
+FT21 separation 270 297 51 6.9
+Spacing of parallel planes|இணைத் தள இடைவெளி
+First scale parallel plane equations to the same nonzero normal. With constants indexed one and two the distance is as follows.|இணைத் தளச் சமன்பாடுகளை ஒரே பூச்சியமற்ற செங்குத்துக்கு மாற்றுக. ஒன்று, இரண்டு குறியீடுள்ள மாறிலிகளுக்கு இடைத்தொலைவு கீழே.
+=ax+by+cz+d_i=0;;\delta=\dfrac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}}
+!Take any point on the first plane and evaluate its distance to the second.|முதல் தளத்தின் ஒரு புள்ளியிலிருந்து இரண்டாவதற்குத் தொலைவு காண்க.
+>At the chosen point the shared linear part equals the negative of the first constant.|தேர்ந்த புள்ளியில் பொது நேரியல் பகுதி முதல் மாறிலியின் எதிரெண்.
+=ax_1+by_1+cz_1+d_2=d_2-d_1
+>This residual is independent of the chosen point. Normalise and take its magnitude.|எஞ்சியது தேர்ந்த புள்ளியைச் சாராது. அலகாக்கி மட்டு எடுக்க.
++Divide the second equation by two first.|முதலில் இரண்டாம் சமன்பாட்டை இரண்டால் வகுக்க.
+=x=3,\quad 2x=10\implies\delta=|3-5|=2
+
+FT22 family 271-272 298-299 53 6.9
+Planes through a common line|பொதுக் கோடு வழிச் செல்லும் தளங்கள்
+For nonparallel planes write their left sides as F with indices one and two. Their intersection has direction v. Every plane through it is a nontrivial real linear combination.|இணையல்லாத தளங்களின் இடப்பக்கங்களை ஒன்று, இரண்டு குறியீட்டுடன் F என்க. வெட்டுக்கோட்டுத் திசை v. அதன்வழிச் செல்லும் ஒவ்வொரு தளமும் ஒருசேரப் பூச்சியமாகாத மெய்க் கெழுக்களின் நேரியல் சேர்க்கை.
+=F_i=\vec r\cdot\vec n_i-d_i;;=a_ix+b_iy+c_iz-d_i;;\vec v=\vec n_1\times\vec n_2
+=\alpha F_1+\beta F_2=0,\quad(\alpha,\beta)\ne(0,0)
+For a nonzero first coefficient divide through by it. The remaining case is the second plane itself.|முதல் கெழு பூச்சியமற்றதெனில் அதனால் வகுக்க. எஞ்சும் நிலை இரண்டாவது தளமே.
+=F_1+\lambda F_2=0,\quad \lambda=\dfrac\beta\alpha
+!Both expressions vanish on the line. Every normal perpendicular to its direction is in the span of the two normals.|கோட்டில் இரு கோவைகளும் பூச்சியம். அதன் திசைக்குச் செங்குத்தான ஒவ்வொரு வெக்டரும் இரு செங்குத்துகளின் விரிப்பில் உள்ளது.
+>Find a shared point q by solving both equations. Adding any multiple of v to it stays in both planes.|இரு சமன்பாடுகளையும் தீர்த்துப் பொதுப்புள்ளி q காண்க. v இன் எந்த மடங்கையும் அதனுடன் சேர்த்தாலும் இரு தளங்களிலும் அமையும்.
+=\vec r=\vec q+t\vec v,\quad t\in\mathbb R
+>The new normal fixes orientation and q fixes its constant. Divide by α when nonzero to recover the textbook form. Keep the second plane separately when α vanishes.|புதிய செங்குத்து திசையையும் q மாறிலியையும் தீர்மானிக்கும். α பூச்சியமல்ல எனில் அதனால் வகுக்க நூல் வடிவம் கிடைக்கும். பூச்சியமெனில் இரண்டாம் தளத்தைத் தனியே சேர்க்க.
+=F_1+\lambda F_2=0,\quad\lambda=\dfrac\beta\alpha
++This plane contains the vertical axis.|இத்தளம் செங்குத்து அச்சைக் கொண்டது.
+=F_1=x,\quad F_2=y\implies x+2y=0
+
+FT mirror 273-274 300-301 55 6.9 mirror
+Reflection in a plane|தளத்தில் பிம்பம்
+The image v of point u across a plane with nonzero normal n and constant p lies twice the perpendicular displacement from u to the foot H.|பூச்சியமற்ற செங்குத்து n, மாறிலி p உடைய தளத்தில் u இன் பிம்பம் v. u இலிருந்து செங்குத்து அடி H வரையுள்ள இடப்பெயர்ச்சியின் இருமடங்கில் அது அமையும்.
+=\vec r\cdot\vec n=p,\quad t=\dfrac{p-\vec u\cdot\vec n}{|\vec n|^2};;\vec H=\vec u+t\vec n,\quad\vec v=\vec u+2t\vec n
+With normal components a, b, c add each component times twice t to the corresponding coordinate. The factor two is used once.|செங்குத்தின் உறுப்புகள் a, b, c எனில் அவற்றைத் தனித்தனியே 2t ஆல் பெருக்கி உரிய ஆயங்களுடன் கூட்டுக. இரண்டு என்ற காரணியை ஒரு முறை மட்டுமே பயன்படுத்துக.
+=v_1=u_1+2ta,\quad v_2=u_2+2tb;;v_3=u_3+2tc
+!Substitute the normal line into the plane. Double the step to the foot.|செங்குத்துக் கோட்டைத் தளத்தில் பிரதியிடுக. அடிவரை நகர்வை இரட்டிப்பாக்குக.
+>The foot differs from u by a multiple of the normal. Solve the linear equation for that multiple.|அடிப்புள்ளி u இலிருந்து செங்குத்தின் மடங்கால் வேறுபடும். அந்த மடங்குக்கு நேரிய சமன்பாட்டைத் தீர்க்க.
+=\vec u\cdot\vec n+t|\vec n|^2=p;;\vec H=\dfrac{\vec u+\vec v}2
+>The midpoint lies on the plane and the joining segment is normal. A point already on the plane remains fixed.|நடுப்புள்ளி தளத்தில் உள்ளது. இணைப்புக் கோட்டுத்துண்டு செங்குத்து. தளத்திலுள்ள புள்ளி மாறாது.
++Reflecting across height one reverses the signed offset two.|உயரம் ஒன்றில் பிரதிபலித்தால் இரண்டாக உள்ள விலகலின் குறி மாறும்.
+=z=1,\quad(2,0,3)\mapsto(2,0,-1)
+
+FT23 meeting 274-275 301-302 56 6.9
+Meeting point of a line and a plane|கோடும் தளமும் சந்திக்கும் புள்ளி
+A line based at a with direction b meets a plane with normal n and constant p in a unique point exactly when the dot product below is nonzero.|a வழியே b திசைக் கோடு, செங்குத்து n, மாறிலி p கொண்ட தளத்தை ஒரே புள்ளியில் சந்திக்கக் கீழுள்ள புள்ளிப் பெருக்கல் பூச்சியமல்ல என்பது அவசியமும் போதுமானதும்.
+=\vec r=\vec a+t\vec b,\quad\vec r\cdot\vec n=p;;\vec b\cdot\vec n\ne0;;t=\dfrac{p-\vec a\cdot\vec n}{\vec b\cdot\vec n}
+The required position vector u is obtained by taking this step from a.|a இலிருந்து இந்த இடப்பெயர்ச்சியால் தேவையான நிலை வெக்டர் u கிடைக்கும்.
+=\vec u=\vec a+\dfrac{p-\vec a\cdot\vec n}{\vec b\cdot\vec n}\vec b
+!Insert the line in the plane equation. Divide by the nonzero direction dot normal and substitute back.|தளச் சமன்பாட்டில் கோட்டைப் பிரதியிடுக. பூச்சியமற்ற புள்ளிப் பெருக்கலால் வகுத்து மீண்டும் பிரதியிடுக.
+>The coefficient of t is the rate of change in the plane expression. Only a nonzero rate determines a single parameter.|t இன் கெழு தளக் கோவையின் மாற்ற வீதம். பூச்சியமற்ற வீதம் மட்டுமே ஒரே துணையலகைத் தரும்.
+=t(\vec b\cdot\vec n)=p-\vec a\cdot\vec n
+>At zero rate the whole line lies in the plane if the right side is zero. Otherwise no point lies in it. A cross-product test would wrongly exclude a perpendicular line.|வீதம் பூச்சியமெனில் வலப்பக்கமும் பூச்சியமாகும்போது முழுக்கோடும் தளத்தில் அமையும். இல்லையேல் சந்திப்பில்லை. குறுக்குப் பெருக்கல் சோதனை செங்குத்துக் கோட்டையே தவறாக நீக்கும்.
++A normal line meets the plane once although the cross product vanishes.|குறுக்குப் பெருக்கல் பூச்சியமானாலும் செங்குத்துக் கோடு தளத்தை ஒருமுறை சந்திக்கும்.
+=\vec r=t\hat k,\quad z=3\implies t=3

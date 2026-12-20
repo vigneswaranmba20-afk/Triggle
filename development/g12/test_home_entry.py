@@ -13,7 +13,8 @@ root=Path(sys.argv[1]).resolve()
 preview=root/'site/g12-preview'
 public=json.loads((preview/'questions.json').read_text())
 rows=json.loads((preview/'teacher/questions.json').read_text())
-assert public == [q for q in rows if q['chapter'] in (1, 2)]
+assert public == [q for q in rows if q['chapter'] in (1, 2, 3, 4, 5, 6)]
+assert [sum(q['chapter'] == n for q in public) for n in range(1, 7)] == [131, 148, 86, 110, 134, 158]
 exercises = [q for q in rows if q.get('kind') != 'textbook-example']
 assert len(exercises) == 1096 and len(rows) - len(exercises) == 467
 assert len({q['id'] for q in rows}) == len(rows)
@@ -54,6 +55,8 @@ try:
                 f'#chapter-{chapter}' for chapter in chapters
             ]
             assert page.locator('.chapter-block').count()==0
+            assert page.locator('.chapter-hub-card:has(.g12-locked)').evaluate_all(
+                'cards => cards.map(card => card.hash)') == [f'#chapter-{n}' for n in range(7, 13)]
             if os.environ.get('G12_ACCESS_MODE')=='PUBLIC':
                 for grade in (10,):
                     toggle=page.locator('.g12-class-switch')

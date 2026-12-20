@@ -66,6 +66,11 @@ window.InfinityReview = (() => {
       section.append(paths);
       return;
     }
+    if (window.GoldBooks?.[chapter]) {
+      GoldLibrary.tiles(chapter, paths, exampleCount, bank(chapter).items.length);
+      section.append(paths);
+      return;
+    }
     const count = journey(chapter).length;
     const practiceCount = bank(chapter).items.length;
     const conceptsTile = hubTile('concepts-' + chapter, BOOK_ICON, T('Concepts', 'கருத்துகள்'),
@@ -1485,6 +1490,10 @@ window.InfinityReview = (() => {
 
   function renderRoute(id) {
     if (!id.startsWith('practice/')) viewingPrevious = null;
+    if (window.GoldLibrary?.accepts(id)) {
+      GoldLibrary.render(id);
+      return true;
+    }
     if (window.ChapterOneLibrary?.accepts(id)) {
       ChapterOneLibrary.render(id);
       return true;
