@@ -199,21 +199,50 @@ window.ChapterTwoLibrary = (() => {
     plot.firstElementChild.setAttribute('aria-label', description);
   }
 
+  // Keep small integer domains on the page, with precise single-step alternatives to dragging.
+  function integerControl(name, title, min, max, initial) {
+    const row = el('div', '', 'zen-integer');
+    const input = el('input');
+    Object.assign(input, {type: 'range', name, min, max, step: 1, value: initial});
+    input.dataset.initial = initial;
+    input.setAttribute('aria-label', title);
+    const value = el('output');
+    value.setAttribute('aria-hidden', 'true'); // The slider already exposes its current value.
+    function stepButton(delta, symbol, action) {
+      const button = el('button', symbol);
+      button.type = 'button';
+      button.setAttribute('aria-label', action + ' ' + title);
+      button.addEventListener('click', () => {
+        if (button.getAttribute('aria-disabled') === 'true') return;
+        input.stepUp(delta);
+        input.dispatchEvent(new Event('input', {bubbles: true}));
+      });
+      return button;
+    }
+    const minus = stepButton(-1, '−', T('Decrease', 'குறைக்க'));
+    const plus = stepButton(1, '+', T('Increase', 'அதிகரிக்க'));
+    function sync() {
+      value.value = input.value;
+      minus.setAttribute('aria-disabled', String(input.valueAsNumber <= min));
+      plus.setAttribute('aria-disabled', String(input.valueAsNumber >= max));
+    }
+    input.addEventListener('input', sync);
+    sync();
+    row.append(el('span', title), value, minus, input, plus);
+    return {row, input};
+  }
+
   function unityFigure() {
     const item = ChapterTwoBook.definitions.find(d => d.id === 'roots-of-unity')
       .sections.flatMap(section => section.blocks).find(b => b.figure === 'unity');
     const figure = el('figure', '', 'glee-figure');
-    const label = el('label', T('Order n ', 'படி n '));
-    const select = el('select');
+    const {row, input} = integerControl('order', T('Order n', 'படி n'), 1, 12, 3);
     const angles = ['2\\pi', '\\pi', '\\dfrac{2\\pi}{3}', '\\dfrac{\\pi}{2}'];
-    for (let n = 1; n <= 12; n++) select.add(new Option(n, n));
-    select.value = '3';
-    label.append(select);
     const plot = el('div');
     const caption = el('figcaption');
     caption.setAttribute('aria-live', 'polite');
     const draw = () => {
-      const n = Number(select.value);
+      const n = input.valueAsNumber;
       const descriptions = {
         1: T('Only 1. A full turn returns to the start, so ω = 1.', 'ஒரே மூலம் 1. ஒரு முழுச் சுற்றில் தொடக்கப் புள்ளிக்குத் திரும்புவதால் ω = 1.'),
         2: T('A half-turn gives ω = −1. Both roots are real.', 'அரைச் சுற்றில் ω = −1 கிடைக்கும். இரு மூலங்களும் மெய் எண்கள்.'),
@@ -230,9 +259,9 @@ window.ChapterTwoLibrary = (() => {
       drawDiagram(plot, 'unity', descriptions[n], n);
       caption.replaceChildren(math(`\\theta = ${angles[n-1]} = ${360/n}^\\circ`), descriptions[n]);
     };
-    select.addEventListener('change', draw);
+    input.addEventListener('input', draw);
     draw();
-    figure.append(label, plot, caption);
+    figure.append(row, plot, caption);
     return figure;
   }
 

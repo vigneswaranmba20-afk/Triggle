@@ -86,6 +86,8 @@ def test_lab(page, route, lang, shots):
     expected = [['r','0','5','0.1'],['theta','-180','180','1']] if lesson == 11 else []
     if route.split('/')[-1] in ('polar-operations','polar-property-2','polar-property-3'):
         expected.append(['s','0','5','1'])
+    if lesson == 13:
+        expected.append(['order','1','12','1'])
     assert inline == expected, (route, inline)
     if lesson == 10:
         choices = lab.locator('.discovery-controls > .discovery-buttons button')
@@ -237,10 +239,20 @@ def controls(page, lab, lesson, lang, shots):
             assert 'z^{'+str(n)+'}=' in ''.join(lab.locator('annotation').all_text_contents())
     else:
         assert page.locator('.glee-figure').count() == 1
+        order = lab.locator('input[name=order]')
+        minus, plus = lab.locator('.zen-integer button').all()
+        expect(plus).to_be_disabled()
+        order.press('Home')
+        expect(minus).to_be_disabled()
         for n in range(1,13):
-            set_value('order', n)
+            if n > 1:
+                plus.tap()
+            expect(order).to_have_value(str(n))
+            expect(lab.locator('.zen-integer output')).to_have_text(str(n))
             assert lab.locator('.glee-figure svg circle:not(.glee-axes circle)').count() == n+1
             assert f'S={int(n==1)},\\quad P={(-1)**(n-1)}' in lab.locator('annotation').all_text_contents()
+        minus.tap()
+        expect(order).to_have_value('11')
         set_value('radius', 0)
         assert 'w=0' in lab.locator('annotation').all_text_contents()
     lab.locator('.zen-actions button').last.click()
@@ -356,7 +368,7 @@ def audit(page, label, shots, capture=False):
       }
       if (root.querySelectorAll('h1').length !== 1) bad.push('heading-count');
       if (root.querySelector('.katex-error,.math-fallback,[role=tab],.review-dialog')) bad.push('katex-or-ui-error');
-      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn,.glee-figure select,.glee-why summary,.calm-detail>summary,.glee-proof-section>summary,.glee-lab>summary')) {
+      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn,.zen-integer button,.zen-integer input,.glee-why summary,.calm-detail>summary,.glee-proof-section>summary,.glee-lab>summary')) {
         const r = a.getBoundingClientRect();
         if (r.width === 0 && r.height === 0) continue;
         if (r.height < 43.9 || r.left < -1 || r.right > innerWidth + 1) {
@@ -432,13 +444,17 @@ def audit_diagram(page, name, lang, width, shots):
     expect(figure).to_be_visible()
     figure.scroll_into_view_if_needed()
     expect(figure.locator('svg.glee-svg')).to_be_visible()
-    control = figure.locator('select')
+    control = figure.locator('input[name=order]')
     if name == 'roots-of-unity':
         expect(control).to_have_value('3')
-        assert control.locator('option').all_text_contents() == [str(i) for i in range(1, 13)]
+        expect(figure.locator('select')).to_have_count(0)
+        assert control.evaluate('e=>[e.type,e.min,e.max,e.step]') == ['range','1','12','1']
     for n in ((1, 2, 4, 3) if name == 'roots-of-unity' else (0,)):
         if n:
-            control.select_option(str(n))
+            control.press('Home')
+            for _ in range(n - 1):
+                control.press('ArrowRight')
+            expect(control).to_have_value(str(n))
         label = f'{lang}-{width}-{name}-{n}'
         data = figure.evaluate(r"""async fig => {
           await document.fonts.ready;

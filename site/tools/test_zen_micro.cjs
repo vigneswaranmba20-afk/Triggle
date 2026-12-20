@@ -183,6 +183,10 @@ async function run() {
             const target = (n) => (n.matches('input[type=radio]') ? n.closest('label') || n : n);
             const offsets = () => ancestors.map((n) => n.scrollTop);
             const issues = new Set();
+            // A native numeric menu can cover the whole graph on a phone.
+            if (kind === 'discovery' && q('select').some((menu) =>
+              menu.options.length && [...menu.options].every((option) => /^-?\d+$/.test(option.text.trim())),
+            )) issues.add('Use inline controls for integer choices');
             const interaction = [];
             const hit = (n) => {
               const r = rect(target(n));
