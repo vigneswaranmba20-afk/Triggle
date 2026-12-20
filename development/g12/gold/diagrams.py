@@ -24,6 +24,7 @@ class Plot:
     def __init__(self, x0, x1, y0, y1, axes=False):
         self.mid = ((x0+x1)/2, (y0+y1)/2)
         self.scale = min(272/(x1-x0), 196/(y1-y0))
+        self.geometry = []
         self.ink, self.labels, self.obstacles = [], [], []
         if axes:
             self.line((x0, 0), (x1, 0), GREY, width=1)
@@ -34,11 +35,20 @@ class Plot:
     def pixel(self, p):
         return (160+(p[0]-self.mid[0])*self.scale, 122-(p[1]-self.mid[1])*self.scale)
 
-    def path(self, pts, color=TEAL, dash=False, width=2, fill='none'):
+    def path(self, pts, color=TEAL, dash=False, width=2, fill='none', *, element='polyline'):
         coords = list(map(self.pixel, pts))
         points = ' '.join(f'{x:.2f},{y:.2f}' for x,y in coords)
         style = ' stroke-dasharray="5 4"' if dash else ''
-        self.ink.append(f'<polyline points="{points}" stroke="{color}" stroke-width="{width}" fill="{fill}"{style}/>')
+        attrs = f'stroke="{color}" stroke-width="{width}" fill="{fill}"{style}'
+        if element == 'polygon':
+            assert coords[0] == coords[-1]
+            vertices = ' '.join(f'{x:.5f},{y:.5f}' for x,y in coords[:-1])
+            self.geometry.append(f'<polygon points="{vertices}" {attrs} stroke-linejoin="round"/>')
+        elif element == 'line':
+            (x,y),(u,v) = coords
+            self.geometry.append(f'<line x1="{x:.5f}" y1="{y:.5f}" x2="{u:.5f}" y2="{v:.5f}" {attrs}/>')
+        else:
+            self.ink.append(f'<polyline points="{points}" {attrs}/>')
         for a,b in zip(coords,coords[1:]):
             n = max(1, int(dist(a,b)/6))
             self.obstacles.extend(plus(a, (b[0]-a[0], b[1]-a[1]), i/n) for i in range(n))
@@ -62,9 +72,12 @@ class Plot:
     def label(self, p, name, color=INK):
         self.labels.append((self.pixel(p),name,color))
 
-    def point(self, p, name='', color=RED):
+    def point(self, p, name='', color=RED, *, construction=False):
         x,y = self.pixel(p)
-        self.ink.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.6" fill="{color}"/>')
+        if construction:
+            self.geometry.append(f'<circle cx="{x:.5f}" cy="{y:.5f}" r="3.6" fill="{color}"/>')
+        else:
+            self.ink.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.6" fill="{color}"/>')
         self.obstacles.extend([(x,y)]*12)
         if name:
             self.label(p,name,color)
@@ -91,7 +104,8 @@ class Plot:
             self.ink.append(f'<text x="{u:.1f}" y="{v+5:.1f}" fill="{color}">{escape(name)}</text>')
         return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 244" role="img">\n'
                 '<rect width="320" height="244" rx="8" fill="#fff"/>\n'
-                '<g font-family="sans-serif" font-size="16" text-anchor="middle" stroke-linejoin="round">\n'
+                + ''.join(g + '\n' for g in self.geometry)
+                + '<g font-family="sans-serif" font-size="16" text-anchor="middle" stroke-linejoin="round">\n'
                 + '\n'.join(self.ink) + '\n</g></svg>\n')
 
 
@@ -608,16 +622,19 @@ def vectors(add):
     for key in ('6.2','6.7'):
         a,b,c=(2,4),O,(6,0)
         p=Plot(-.5,6.5,-.5,4.5)
-        p.path([a,b,c,a])
+        # Keep ABC, the three ordered altitudes and H individually measurable
+        # at the SVG root. Labels and right angle marks belong in the group.
+        orthocentre = key == '6.7'
+        p.path([a,b,c,a], element='polygon' if orthocentre else 'polyline')
         for point,name in zip([a,b,c],'ABC'):p.point(point,name)
         for x,y,z in [(a,b,c),(b,c,a),(c,a,b)]:
             d=z[0]-y[0],z[1]-y[1]
             f=plus(y,d,sum((i-j)*k for i,j,k in zip(x,y,d))/hypot(*d)**2)
-            p.line(x,f,INK,True)
+            p.path([x,f], INK, True, 1.7, element='line' if orthocentre else 'polyline')
             p.right(f,d,(x[0]-f[0],x[1]-f[1]))
             if key=='6.2':p.arrow(y,z)
         if key=='6.7':
-            p.point((2,2),'H')
+            p.point((2,2),'H',construction=True)
             add(key,p,'The three altitudes meet at H.','மூன்று குத்துக்கோடுகளும் H இல் சந்திக்கின்றன.')
         else:
             add(key,p,'The perpendicular feet divide each side into two projections.',
