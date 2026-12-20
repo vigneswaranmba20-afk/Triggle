@@ -548,6 +548,9 @@ window.InfinitySpatial = (() => {
       'aria-hidden': 'true', focusable: 'false'});
     const chart = el('div');
     const workspace = el('div', '', 'study-workspace study-spatial');
+    workspace.dataset.scene = id;
+    const live = el('div', '', 'zen-reading');
+    live.setAttribute('aria-live','polite');
     const bar = el('div', '', 'study-workspace-actions');
     const metrics = el('dl', '', 'study-scene-metrics');
     const status = el('div', '', 'infinity-spatial-values');
@@ -590,6 +593,9 @@ window.InfinitySpatial = (() => {
         const group = el('details', '', 'infinity-spatial-vector');
         const letter = ['a','b','c'][index];
         group.open = index === 0;
+        group.addEventListener('toggle', () => {
+          if (group.open) for (const other of inputs.children) if (other !== group) other.open = false;
+        });
         const summary = el('summary', T('Vector ', 'வெக்டர் ') + letter);
         const coordinatesLabel = el('span', '', 'study-vector-coordinates');
         summary.append(coordinatesLabel);
@@ -598,7 +604,7 @@ window.InfinitySpatial = (() => {
         vector.forEach((_, i) => {
           const label = T(letter + ' component ' + ['x','y','z'][i], letter + ' கூறு ' + ['x','y','z'][i]);
           range(group, label, -3, 3, 1, () => state.vectors[index][i],
-            value => {state.vectors[index][i] = value;}, draw);
+            value => {state.vectors[index][i] = value;}, draw).textContent = ['x','y','z'][i];
         });
         inputs.append(group);
       });
@@ -652,6 +658,8 @@ window.InfinitySpatial = (() => {
           readouts.forEach(update => update());
           draw();
         });
+        control.setAttribute('aria-label', control.textContent);
+        control.textContent = ['−', '0', '+'][1 + value/2];
         presetButtons.push([control, value]);
       }
     }
@@ -660,6 +668,8 @@ window.InfinitySpatial = (() => {
       [T('Front (xz)', 'முன்பார்வை (xz)'), [0,0]], [T('Side (yz)', 'பக்கப்பார்வை (yz)'), [90,0]]
     ]) {
       const view = button(views, name, () => {state.camera = [...angles]; render();});
+      view.setAttribute('aria-label', name);
+      view.textContent = ['3D','xy','xz','yz'][viewButtons.length];
       viewButtons.push([view, angles]);
     }
     const cameraControls = el('div', '', 'infinity-spatial-camera');
@@ -715,24 +725,45 @@ window.InfinitySpatial = (() => {
       vectorSummaries.forEach((summary, index) => {
         summary.textContent = '(' + state.vectors[index].join(', ') + ')';
       });
-      metrics.replaceChildren(...(picture.metrics ?? []).map(([label, value]) => {
+      metrics.replaceChildren(...(picture.metrics ?? []).map(([label, value], i) => {
         const row = el('div');
-        row.append(el('dt', label), el('dd', value));
+        const term = el('dt', ['A','h','(a × b) · c','V'][i]);
+        term.setAttribute('aria-label',label);
+        term.title = label;
+        row.append(term, el('dd', value));
         return row;
       }));
-      status.replaceChildren(...picture.messages.map(message => el('p', message)),
+      // A compact live value precedes the full derivation and companion plot.
+      if (id === 'spatialProjection') {
+        const {onto,angle} = vectorRelations(...state.vectors);
+        live.replaceChildren(onto ? math('p' + precision(...onto) + coordinates(onto))
+          : el('span',T('b = 0, projection undefined','b = 0, வீழல் வரையறுக்கப்படாது')),
+          angle === null ? el('span',T('No angle','கோணம் இல்லை')) : math('\\theta' + precision(angle) + scalar(angle) + '^\\circ'));
+      } else if (id === 'spatialConic') {
+        live.textContent = picture.messages[0].split(' · ')[0];
+      } else if (extra) {
+        live.replaceChildren(math(picture.equations[1]));
+      } else if (!vectorDefaults) {
+        live.textContent = picture.messages[0].split('. ')[0];
+        if (picture.equations.length > 2) live.append(math(picture.equations.at(-1)));
+      }
+      status.replaceChildren(...(picture.metrics ? [el('p',picture.metrics.map(([label], i) =>
+        ['A','h','(a × b) · c','V'][i] + ' = ' + label).join(' · '))] : []), ...picture.messages.map(message => el('p', message)),
         ...picture.equations.map(eq => math(eq)));
       render();
     }
     const visual = el('div', '', 'study-scene-visual');
     visual.append(canvas);
     const editor = el('div', '', 'study-scene-editor');
-    editor.append(views, cameraControls, metrics);
+    editor.append(cameraControls, metrics);
     if (presetButtons.length) editor.append(presets);
     editor.append(inputs, status, chart);
-    workspace.append(bar, el('p', task, 'study-scene-task'), visual, editor);
+    bar.prepend(views);
+    workspace.append(el('p', task, 'study-scene-task'), bar, visual, live, editor);
     container.append(workspace);
     window.TriggleOrigami.expandWorkspace(workspace, T('Explore the diagram', 'படத்தை ஆராய்க'), lang === 'ta');
+    const expand = bar.querySelector('.study-expand');
+    if (expand) workspace.querySelector('.study-scene-task').append(expand);
     draw();
   }
 

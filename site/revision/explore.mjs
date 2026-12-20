@@ -63,9 +63,9 @@ export function mount(slot,{id,chapter,index,part,t,el,formula,lang}){
   };
   const reset=button(t('Reset','மீட்டமை'),()=>{
     sessions.delete(key);mount(slot,{id,chapter,index,part,t,el,formula,lang});
-    slot.querySelector('input,button')?.focus();
+    slot.querySelector('input,button')?.focus({preventScroll:true});
   });
-  slot.append(prompt,controls,output,reset);
+  slot.append(prompt,controls,reset,output);
   if(id==='complex-lab-2'){
     factors(slot,state,t,el,formula);
     slot.querySelector('.study-factors').append(button(reset.textContent,reset.onclick));

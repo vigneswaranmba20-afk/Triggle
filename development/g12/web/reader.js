@@ -992,6 +992,8 @@ function vectorProofDiagram(interactive){
   svg.setAttribute('aria-label',T('Two unit vectors OA and OB making angles alpha and beta from the x-axis, with perpendicular projections L and M.','x அச்சுடன் ஆல்பா, பீட்டா கோணங்களை உருவாக்கும் OA, OB அலகு வெக்டர்கள்; L, M செங்குத்து வீழல்கள்.'));
   figure.append(svg,el('figcaption',T('OA = OB = 1. The diagram illustrates one configuration.','OA = OB = 1. படம் ஒரு அமைப்பை விளக்குகிறது.')));
   const controls=el('div','','vp-controls'),result=el('div','','vp-check');
+  // Keep the complete verification in step 5 and the live comparison with the rays.
+  const comparison=el('output','','vp-live');
   let alpha=65,beta=25;
   const rad=d=>d*Math.PI/180,point=(d,r)=>[50+r*Math.cos(rad(d)),177-r*Math.sin(rad(d))];
   const node=(tag,attrs,value='')=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(value)n.textContent=value;svg.append(n);return n;};
@@ -1016,6 +1018,7 @@ function vectorProofDiagram(interactive){
         math(String.raw`\cos(`+(alpha-beta)+String.raw`^\circ)\approx `+lhs.toFixed(4)),
         math(String.raw`\cos\alpha\cos\beta+\sin\alpha\sin\beta`),math(String.raw`\approx `+rhs.toFixed(4)),
         el('p',T('Both values agree. This is a check, not the proof.','இரு மதிப்புகளும் சமம். இது ஒரு சரிபார்ப்பு; நிரூபணம் அல்ல.')));
+      comparison.replaceChildren(math(String.raw`\cos(`+(alpha-beta)+String.raw`^\circ)\approx `+lhs.toFixed(4)+String.raw`\approx \hat a\cdot\hat b`));
       result.dataset.lhs=String(lhs);result.dataset.rhs=String(rhs);
     }
   }
@@ -1027,7 +1030,7 @@ function vectorProofDiagram(interactive){
       input.setAttribute('aria-label',key==='alpha'?T('Angle alpha','கோணம் ஆல்பா'):T('Angle beta','கோணம் பீட்டா'));label.append(input);controls.append(label);
       input.oninput=()=>{if(key==='alpha')alpha=Number(input.value);else beta=Number(input.value);valueText.textContent=input.value+'°';draw();};
     }
-    figure.append(controls);
+    figure.append(controls,comparison);
   }
   draw();return {figure,result};
 }

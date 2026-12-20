@@ -1007,6 +1007,7 @@ window.InfinityModels = (() => {
     const scene = scenes[id];
     const instance = ++sceneInstance;
     const workspace = el('div', '', 'study-workspace study-laboratory');
+    workspace.dataset.scene = id;
     const bar = el('div', '', 'study-workspace-actions');
     const actions = el('div','','infinity-scene-controls');
     const visual = el('div', '', 'study-scene-visual');
@@ -1087,17 +1088,20 @@ window.InfinityModels = (() => {
         for (const [preset, value] of presetButtons) preset.setAttribute('aria-pressed', String(values[1] === value));
       }
       const blocks = (model.equations ?? []).map(tex => math(tex));
-      if (model.state) blocks.unshift(el('p',T(...model.state)));
+
       if (model.table) blocks.push(table(model.table,el,model.rowHeaders));
       if (model.additionalTable) blocks.push(table(model.additionalTable,el));
+      if (model.state) blocks.push(el('p',T(...model.state)));
       reading.replaceChildren(...blocks);
     }
     const study = el('div', '', 'study-scene-editor');
     if (scene.presets) study.append(readings);
     study.append(actions);
-    if (scene.presets) study.append(shortcuts, observation);
+    if (scene.presets) study.append(shortcuts);
     study.append(reading);
-    workspace.append(bar, el('p',T(...scene.task), 'study-scene-task'), visual, study);
+    if (scene.presets) study.append(observation);
+    reading.setAttribute('aria-live','polite');
+    workspace.append(el('p',T(...scene.task), 'study-scene-task'), bar, visual, study);
     container.append(workspace);
     if (scene.presets) window.TriggleOrigami.expandWorkspace(workspace, T('Explore cooling', 'குளிர்தலை ஆராய்க'), lang === 'ta');
     draw();

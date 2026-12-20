@@ -102,7 +102,8 @@ function button(text, action) {
 }
 
 function field(parent, name, title, initial, min, max, step = 1) {
-  const label = el('label', title);
+  const label = el('label');
+  label.append(el('span',title));
   const input = el('input');
   Object.assign(input, {type:step === 'any' ? 'number' : 'range', name, min, max, step, value:initial});
   input.dataset.initial = initial;
@@ -168,7 +169,7 @@ function twoRoots(box) {
         T('Roots only. The circled principal root and its opposite lie equally far from the origin.',
           'மூலங்கள் மட்டும். வட்டமிட்ட முதன்மை மூலமும் அதன் எதிரெண்ணும் ஆதியிலிருந்து சம தொலைவில் உள்ளன.')),
         eq(tex`r=|z|${relation} ${number(Math.hypot(A,B))}`),
-        eq(tex`\sqrt z${relation} ${complex(x,y)}`));
+        eq(tex`\sqrt z${relation} ${complex(x,y)}`),eq(tex`w${relation}\pm(${complex(x,y)})`));
       if (B) result.append(p(B < 0 ? 'Opposite signs give a negative product.' : 'Like signs give a positive product.',
         B < 0 ? 'வெவ்வேறு குறிகள் குறைப் பெருக்கற்பலனைத் தரும்.' : 'ஒரே குறிகள் மிகைப் பெருக்கற்பலனைத் தரும்.'),
         eq(tex`2xy${rounded ? '\\approx' : '='}${number(B)}`));
@@ -252,15 +253,16 @@ function compass(box) {
 }
 
 function polar(box, lab) {
-  const free = freeControls(box);
-  const radius = field(free,'r',T('Radius r','ஆரம் r'),2,0,5,.5);
-  const angle = field(free,'theta',T('Angle θ (°)','கோணம் θ (°)'),60,-180,180,5);
+  const free = el('div','','zen-parameters');
+  box.append(free);
+  const radius = field(free,'r',T('Radius r','ஆரம் r'),2,0,5,.1);
+  const angle = field(free,'theta',T('Angle θ (°)','கோணம் θ (°)'),60,-180,180,1);
   presets(box,radius,angle,[['2 ∠ 60°',2,60],['2 ∠ 120°',2,120],['4 ∠ 60°',4,60]]);
-  const experiment = el('div');
+  const experiment = el('div','','zen-parameters');
   const second = field(experiment,'s',T('Second radius s','இரண்டாம் ஆரம் s'),2,0,5);
-  const answers = el('div');
+  const answers = el('div','','zen-operations');
   answers.setAttribute('aria-live', 'polite');
-  const operations = fold(T('Multiply or divide', 'பெருக்கல் அல்லது வகுத்தல்'),answers,fold(T('Change s','s-ஐ மாற்றுக'),experiment));
+  const operations = fold(T('Multiply or divide', 'பெருக்கல் அல்லது வகுத்தல்'),experiment,answers);
   function calculate() {
     const r = +radius.value, t = +angle.value, s = +second.value;
     answers.replaceChildren(eq('u='+cis(s,30)));
@@ -271,7 +273,7 @@ function polar(box, lab) {
         const answer = divide && r && !Number.isInteger(r/s)
           ? tex`\dfrac{${number(r)}}{${s}}\operatorname{cis}(${pair[1]}^\circ)` : cis(...pair);
         answers.append(eq((divide ? tex`\dfrac zu=` : 'zu=')+answer));
-        if (!pair[0]) answers.append(p('Zero has no argument.', 'பூஜ்ஜியத்திற்கு வீச்சு இல்லை.'));
+        if (r && !pair[0] && !divide) answers.append(p('Zero has no argument.', 'பூஜ்ஜியத்திற்கு வீச்சு இல்லை.'));
       }
     }
   }
@@ -280,28 +282,42 @@ function polar(box, lab) {
   return (ask, result, show) => {
     const r = +radius.value, t = +angle.value;
     if (!show) ask.append(p('Which changes, length or direction?', 'எது மாறும், நீளமா, திசையா?'));
-    if (!show) { second.value = 2; operations.open = false; return; }
+    if (!show) return;
     const [x,y] = rectangular(r,t*rad).map(v => Math.abs(v)<1e-12 ? 0 : v);
     const end = pos([x,y],16);
-    const special = (t===60 || t===120) && (r===2 || r===4);
+    // A fixed 16 units per modulus step keeps the three presets comparable.
+    // Only simplify the verified surds and axes. All other readouts are rounded.
+    const special = [60,120].includes(Math.abs(t)) && [2,4].includes(r);
+    const exact = special || t%90===0;
+    const relation = exact ? '=' : tex`\approx `;
     const surd = (r===4 ? '2' : '') + '\\sqrt3';
-    if (!r) result.append(plane(point([120,104]),T('Only the origin. The slider angle is a setting. Zero has no argument.',
-      'ஆதி மட்டும். நகர்த்தியில் உள்ள கோணம் ஓர் அமைப்பே. பூஜ்ஜியத்திற்கு வீச்சு இல்லை.')),eq('z=0'));
-    else result.append(plane(ring(16*r)+
+    const sign = t<0 ? '-' : '+';
+    const yi = special ? (t<0?'-':'')+surd : number(y);
+    const z = special ? number(x)+sign+surd+'i' : complex(x,y);
+    const description = r
+      ? T('The dashed circle keeps r fixed. The projections give x and y.',
+          'இடைக்கோட்டு வட்டத்தில் ஆரம் மாறாது. அச்சுகளின் மீதான வீழல்கள் x, y தரும்.')
+      : T('Zero has no argument. The angle is a slider setting.',
+          'பூஜ்ஜியத்திற்கு வீச்சு இல்லை. கோணம் நகர்த்தியின் அமைப்பு மட்டுமே.');
+    const graph = plane(r ? ring(16*r)+
       `<path d="M120 ${end[1]} H${end[0]} V104" stroke="#694d85" stroke-dasharray="3 3" fill="none"/>`+
-      line([120,104],end)+arc(0,t*rad,Math.min(26,r*11))+point(end),
-      T('The dashed circle keeps r fixed. The projections give x and y.',
-        'இடைக்கோட்டு வட்டத்தில் ஆரம் மாறாது. அச்சுகளின் மீதான வீழல்கள் x, y தரும்.')),
-      eq('z='+cis(r,t)),
-      eq(tex`x=r\cos\theta${special ? '=' : '\\approx '}${number(x)}`),
-      eq(tex`y=r\sin\theta${special ? '='+surd : '\\approx '+number(y)}`),
-      eq(special ? tex`z=${number(x)}+${surd}i` : tex`z\approx ${complex(x,y)}`),
+      line([120,104],end)+arc(0,t*rad,Math.min(26,r*11))+point(end) : point([120,104]), description);
+    // Keep the explanation available without separating the plot from z.
+    const legend = graph.querySelector('small');
+    legend.remove();
+    const values = el('div','','zen-values');
+    if (r) values.append(eq('z='+cis(r,t)),eq('z'+relation+z),
+      eq(tex`x=r\cos\theta${relation}${number(x)}`),
+      eq(tex`y=r\sin\theta${relation}${yi}`),
       eq(tex`\operatorname{Arg}(z)=${t===-180 ? 180 : t}^\circ`));
+    else values.append(eq(tex`z=0,\quad x=y=0`),legend);
+    result.append(graph,values);
     if (r && lab.dataset.topic==='polar-property-1')
-      result.append(eq(tex`z^{-1}=\dfrac1{${r}}\operatorname{cis}(${-t}^\circ)`));
+      values.append(eq(tex`z^{-1}=\dfrac1{${r}}\operatorname{cis}(${-t}^\circ)`));
     second.previousElementSibling.value = second.value;
     calculate();
     result.append(operations,why(
+      ...(r ? [legend] : []),
       eq(tex`\operatorname{cis}\theta=\cos\theta+i\sin\theta`),
       p('For nonzero factors multiply radii and add angles. For division divide radii and subtract angles. A reciprocal must give product 1.',
         'பூஜ்ஜியமற்ற எண்களுக்குப் பெருக்கலில் ஆரங்களைப் பெருக்கி, கோணங்களைக் கூட்டுக. வகுத்தலில் ஆரங்களை வகுத்து, கோணங்களைக் கழிக்கவும். நேர்மாறுடன் பெருக்கினால் 1 கிடைக்க வேண்டும்.'),
@@ -332,8 +348,8 @@ function powers(box) {
       T('Unit directions only. Each step turns 45° forward for multiplication or backward for division.',
         'அலகுத் திசைகள் மட்டும். ஒவ்வொரு படியிலும் பெருக்கினால் 45° முன்னும் வகுத்தால் 45° பின்னும் சுழலும்.')),
       eq(`z=1+i`),eq(`z^{${n}}=${exact(n)}`),
-      p('Actual length', 'உண்மையான நீளம்'),eq(tex`(\sqrt2)^{${n}}` + (n%2 ? '' : '='+number(2**(n/2)))),
-      p('Total turn and principal angle', 'மொத்தச் சுழற்சியும் முதன்மை வீச்சும்'),
+      eq(tex`|z^n|=(\sqrt2)^{${n}}` + (n%2 ? '' : '='+number(2**(n/2)))),
+
       eq(tex`n\theta=${45*n}^\circ`),eq(tex`\operatorname{Arg}(z^n)=${Math.round(argument(x,y)/rad)}^\circ`),
       p('Start at 1. Multiply by 1 + i for each step up, divide by it for each step down.',
         '1-இல் தொடங்குக. அடுக்கு ஒன்று கூடும்போது 1 + i ஆல் பெருக்குக. ஒன்று குறையும்போது அதனால் வகுக்கவும்.'),
@@ -373,7 +389,7 @@ function cancellation(vectors) {
 }
 
 function generalRoots(order) {
-  const controls = el('div'), values = el('div');
+  const controls = el('div','','zen-parameters'), values = el('div','','zen-target');
   const radius = field(controls,'radius',T('Target radius r','கொடுக்கப்பட்ட எண்ணின் ஆரம் r'),8,0,9);
   const angle = field(controls,'angle',T('Target angle θ (°)','கொடுக்கப்பட்ட கோணம் θ (°)'),180,-180,180,15);
   const turns = field(controls,'turns',T('Extra whole turns','கூடுதல் முழுச் சுற்றுகள்'),0,0,1);
@@ -420,11 +436,9 @@ function polygon(box, lab, unityFigure) {
   return (ask,result,show) => {
     const n = +order.value;
     figure.classList.toggle('predicting',!show);
-    ask.append(p('Predict the shape, sum and product for the roots of 1.', 'ஒன்றின் மூலங்களின் வடிவம், கூடுதல், பெருக்கற்பலன் ஆகியவற்றை ஊகிக்கவும்.'));
+    if (!show) ask.append(p('Predict the shape, sum and product for the roots of 1.', 'ஒன்றின் மூலங்களின் வடிவம், கூடுதல், பெருக்கற்பலன் ஆகியவற்றை ஊகிக்கவும்.'));
     if (!show) {
-      explore.open = false;
-      for (const input of explore.querySelectorAll('input')) input.value = input.dataset.initial;
-      explore.querySelector('input').dispatchEvent(new Event('input',{bubbles:true}));
+      // The target controls are detached during prediction. Preserve their state.
       return;
     }
     result.append(p('Start at 1. Move anticlockwise by one equal step each time.',
@@ -443,7 +457,7 @@ function polygon(box, lab, unityFigure) {
 
 export function mount(lab, id, unityFigure) {
   const box = el('div','','discovery-controls');
-  const ask = el('div'), result = el('div','','discovery-result');
+  const ask = el('div','','zen-question'), result = el('div','','discovery-result');
   const actions = el('div','','discovery-buttons');
   const status = el('div','','discovery-status');
   status.setAttribute('role','status');
@@ -459,7 +473,13 @@ export function mount(lab, id, unityFigure) {
   const presets = box.querySelector(':scope > .discovery-buttons');
   if (presets) box.prepend(presets);
   let show = true;
-  const reveal = button('', () => { show = !show; update(); });
+  const reveal = button('', () => {
+    // Removing the answer can shorten the page and clamp the browser's scroll
+    // position. Reserve the space, never the answer nodes or accessible text.
+    if (show) work.style.minBlockSize = work.offsetHeight + 'px';
+    show = !show;
+    update();
+  });
   const reset = button(T('Reset','மீட்டமை'), () => {
     show = true;
     for (const input of box.querySelectorAll('input,select')) {
@@ -471,8 +491,15 @@ export function mount(lab, id, unityFigure) {
     box.dispatchEvent(new Event('reset'));
     update();
   });
-  actions.append(reveal,reset);
-  lab.append(p(...objectives[id]),box,status,ask,actions,result);
+  actions.classList.add('zen-actions');
+  const titles = {9:['Square roots','வர்க்கமூலங்கள்'],10:['Direction','திசை'],11:['Polar form','துருவ வடிவம்'],
+    12:['Powers','அடுக்குகள்'],13:['Roots of unity','ஒன்றின் மூலங்கள்']};
+  actions.append(el('strong',T(...titles[id])),reveal,reset);
+  const work = el('section','','zen-instrument');
+  work.dataset.lesson = id;
+  work.setAttribute('aria-label',T(...titles[id]));
+  work.append(actions,box,status,ask,result);
+  lab.append(p(...objectives[id]),work);
   function update() {
     ask.replaceChildren();
     result.replaceChildren();
@@ -485,9 +512,37 @@ export function mount(lab, id, unityFigure) {
     }
     status.textContent = invalid ? T('Enter numbers from −100 to 100 for a and b.', 'a, b இரண்டிற்கும் −100 முதல் 100 வரை எண்களை உள்ளிடுக.') : '';
     reveal.disabled = invalid;
-    reveal.textContent = show ? T('Hide to predict','மறைத்து ஊகிக்கவும்') : T('Reveal','விடையைக் காட்டு');
+    reveal.textContent = show ? T('Predict','ஊகிக்க') : T('Reveal','விடையைக் காட்டு');
     reveal.setAttribute('aria-expanded', String(show && !invalid));
+    work.classList.toggle('zen-predict',!show);
+    if (show) work.style.removeProperty('min-block-size');
     if (!invalid) draw(ask,result,show);
+    // Comparison and challenge text follow the live instrument in reading order.
+    if (show && !invalid && id!==11) {
+      const plot = result.querySelector(':scope > .discovery-plot');
+      const output = el('div','','zen-answer');
+      const formulas = [...result.querySelectorAll(':scope > .formula')];
+      if (id===9) output.append(...formulas.slice(0,3));
+      else output.append(...formulas);
+      if (id===13) {
+        // The sum and product belong with the polygon, before the vector proof.
+        output.insertBefore(result.children[1], output.lastChild);
+        result.prepend(output);
+      } else {
+        plot.after(output);
+        const caption = plot.querySelector('small');
+        if (caption) output.after(caption);
+      }
+    }
+    if (id===11) {
+      const graph = result.querySelector('.discovery-plot');
+      const values = result.querySelector('.zen-values');
+      if (graph && values) {
+        const output = el('div','','zen-polar-output');
+        output.append(graph,values);
+        result.prepend(output);
+      }
+    }
     queueFormulaLayout();
   }
   for (const input of box.querySelectorAll('input,select')) {

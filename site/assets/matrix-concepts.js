@@ -211,7 +211,19 @@
       b.className=primary?'mc-primary':'mc-secondary-btn';
       b.onclick=action;actionRow().append(b);return b;
     }
-    const visual=html=>{panel.querySelector('[data-visual]').innerHTML=html;};
+    function visual(html){
+      const view = panel.querySelector('[data-visual]');
+      view.innerHTML = html;
+      if (![5,7].includes(active)) return;
+      const stage = panel.querySelector('.mc-stage');
+      // These keys explain the notation. Keep the live matrix and controls adjacent.
+      panel.querySelector('.mc-key')?.remove();
+      const key = document.createElement('div');
+      key.className = 'mc-key';
+      key.append(view.querySelector('.mc-caption'));
+      if(active===7) key.append(view.querySelector('.mc-equation'));
+      stage.after(key);
+    }
     const result=html=>{panel.querySelector('[data-result]').innerHTML=html;};
     const takeaway=text=>{panel.querySelector('[data-takeaway]').textContent=text;};
     function show(i,navigate=false){
@@ -242,6 +254,18 @@
         d.addEventListener('close',()=>d.remove());root.append(d);d.showModal();
       };
       [cofactor,undo,order,frames,secret,rows,identity,systems,consistency][i]();
+      // Keep the complete, localized description on the control. The compact
+      // notation also matches the displayed operation as rows are selected.
+      const notation = {
+        5:{kind:['R + kS','R ↔ S','kR']},
+        7:{slope:['m = −1','m = 1'],method:['A⁻¹B','Cramer','R₂ − mR₁']}
+      }[i];
+      for (const [key,labels] of Object.entries(notation||{})) {
+        panel.querySelectorAll('[data-control="'+key+'"] button').forEach((control,j)=>{
+          control.setAttribute('aria-label',control.textContent);
+          control.textContent=labels[j];
+        });
+      }
       if(i!==7)exerciseLink(i<5?'1.1':i<7?'1.2':null);
       if(navigate){panel.querySelector('h3').focus({preventScroll:true});root.scrollIntoView({block:'start',behavior:'instant'});}
     }
@@ -395,7 +419,8 @@
           zeroMultiplier?(kind==='scale'?'k must be nonzero. Multiplying by zero would erase an equation.':'Adding zero leaves the row unchanged. Choose a nonzero multiplier.'):
           'Selected operation: '+describe({kind,target:+target-1,source:+source-1,k:+scalar});
         const last=lastOperation?'Last operation: '+describe(lastOperation)+'<br>':'';
-        result(last+decision+'<br>'+(ec.ok?'Echelon form: pivots step right; any zero rows are at the bottom.':'Not yet echelon form. Try R₂ ← R₂ − 2R₁, then R₃ ← R₃ − R₁, then R₃ ← R₃ − R₂.'));
+        result(last+decision);
+        panel.querySelector('.mc-key').append(document.createTextNode(ec.ok?'Echelon form: pivots step right; any zero rows are at the bottom.':'Not yet echelon form. Try R₂ ← R₂ − 2R₁, then R₃ ← R₃ − R₁, then R₃ ← R₃ − R₂.'));
         takeaway('Every legal operation is reversible and changes the whole equation, including its constant.');
       }draw();
     }
