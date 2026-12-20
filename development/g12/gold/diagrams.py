@@ -634,8 +634,8 @@ def vectors(add):
             p.right(f,d,(x[0]-f[0],x[1]-f[1]))
             if key=='6.2':p.arrow(y,z)
         if key=='6.7':
-            p.point((2,2),'H',construction=True)
-            add(key,p,'The three altitudes meet at H.','மூன்று குத்துக்கோடுகளும் H இல் சந்திக்கின்றன.')
+            p.point((2,2),'O',construction=True)
+            add(key,p,'The three altitudes meet at O.','மூன்று குத்துக்கோடுகளும் O இல் சந்திக்கின்றன.')
         else:
             add(key,p,'The perpendicular feet divide each side into two projections.',
                 'செங்குத்துகளின் அடிகள் ஒவ்வொரு பக்கத்தையும் இரு வீழல்களாகப் பிரிக்கின்றன.')

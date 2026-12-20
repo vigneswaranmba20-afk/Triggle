@@ -221,7 +221,7 @@ def additions():
         'ex4.1-q5:2': [r'-1\le x<0:\quad\sin x>x>\sin^{-1}x'],
         '5.40:2': [r'PA>PB\Rightarrow y>300',r'(y-300)^2\ge10000\Rightarrow y\ge400'],
         '6.42:3': [r'k=0:\quad x+y-2z=\pm1'],
-        '6.7:4': [r'OC\perp AB\quad (O\ne C)',r'O\in h_A\cap h_B\cap h_C'],
+        '6.7:4': [r'OC\perp AB\quad (O\ne C)',r'O=C\implies O\in h_C',r'O\in h_A\cap h_B\cap h_C'],
         '3.11:2': [r'\Delta<0\Rightarrow S_{\mathbb R}=\varnothing'],
         '3.13:2': [r'x=\dfrac{2p\pm2|q-r|}{2}=p\pm(q-r)\in\mathbb Q'],
         '3.20:3': [r't=-c/b,\quad ac^3=db^3\Rightarrow at^3=-d',
