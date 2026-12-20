@@ -1,0 +1,768 @@
+{
+  "project": "PROJECT GURU / Samacheermaths",
+  "batch_title": "Rajeswaran workings — current conversation, Exercises 2.6–2.7",
+  "prepared_date": "2026-12-21",
+  "counts": {
+    "exercise_parent_targets": 10,
+    "worked_examples": 9,
+    "total_targets": 19
+  },
+  "counting_note": "Not a historical project-wide correction count, defect count, or count of child subdivisions.",
+  "source_status": {
+    "original_photo_count": 15,
+    "original_photos_reopened": false,
+    "original_photos_included": false,
+    "full_worked_example_statements_available": false
+  },
+  "handoff_status": "instructions and mathematical regression checks prepared; no repository implementation or deployment performed",
+  "supplementary_math_tests": {
+    "test_count": 18,
+    "result": "passed",
+    "scope": "transcribed exercise algebra and branch counterexamples only"
+  },
+  "excluded_from_this_batch": [
+    "Example 2.22",
+    "Exercise 2.8",
+    "Chapter 1 MCQ task",
+    "new corrections to unspecified Question 1/2 subdivisions",
+    "restoration of removed public-exam section",
+    "unrelated infrastructure changes"
+  ],
+  "records": [
+    {
+      "id": "R-26-Q02",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "2",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Extract only the imaginary part after conjugate multiplication.",
+      "mathematical_justification_or_required_check": "Domain z != i; numerator gives 2x^2+2y^2+x-2y=0.",
+      "source_group": "PHOTO-26-Q02",
+      "source_verification_status": "photograph transcription; verify against source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-Q03",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "3",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Explicit substitution and the prescribed Cartesian-conversion steps.",
+      "mathematical_justification_or_required_check": "y^2=3; x-y=0; y=0; x^2+y^2=1; retain both roots where solved.",
+      "source_group": "PHOTO-26-Q03-Q05",
+      "source_verification_status": "photograph transcription; verify against source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-Q04",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "4",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Compare directly with |z-z0|=r; no unnecessary Cartesian expansion.",
+      "mathematical_justification_or_required_check": "Centres/radii: (2,1)/3; (-1,2)/1; (2,-4)/(8/3).",
+      "source_group": "PHOTO-26-Q03-Q05",
+      "source_verification_status": "photograph transcription; verify against source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-Q05",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "5",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "remaining subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Write the original equation, substitute, rearrange, evaluate modulus, square and simplify.",
+      "mathematical_justification_or_required_check": "Transcribed (i): |z-4|=16 gives x^2+y^2-8x-240=0.",
+      "source_group": "PHOTO-26-Q03-Q05",
+      "source_verification_status": "only (i) transcribed; all actual subdivisions require source inspection",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-E218",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.18",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.6 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-E219",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.19",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.6 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-E220",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.20",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.6 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-26-E221",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.21",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.6 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-Q01-IV",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "1",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "iv"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Restate question; substitute polar i-1; reciprocal/conjugate; negative angle; polar multiplication.",
+      "mathematical_justification_or_required_check": "Denominator angle pi/3; final sqrt(2)(cos(5pi/12)+i sin(5pi/12)).",
+      "source_group": "TEXT-27-Q01-IV",
+      "source_verification_status": "explicit teacher dictation available; verify repository target",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-Q02-II",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "2",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "ii"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Convert numerator to negative angle, then use the polar division formula.",
+      "mathematical_justification_or_required_check": "Angle -pi/2 and modulus 1/2 give -i/2.",
+      "source_group": "PHOTO-27-Q02-II",
+      "source_verification_status": "photograph transcription; verify against source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-Q03",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "3",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Use modulus of a product and argument of a product directly.",
+      "mathematical_justification_or_required_check": "Modulus identity valid; principal inverse-tangent identity generally modulo pi, not an unconditional 2pi.",
+      "source_group": "PHOTO-27-Q03",
+      "source_verification_status": "exact textbook assumptions and inverse-tangent conclusion require inspection",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-Q04",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "4",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Keep both methods: add-one/trigonometric identities and Euler/exponential form.",
+      "mathematical_justification_or_required_check": "Both routes yield z=i tan(theta); z!=1 and cos(theta)!=0 for the given real-angle premise.",
+      "source_group": "PHOTO-27-Q04",
+      "source_verification_status": "photograph transcriptions; verify both against source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": [],
+      "required_methods": [
+        "Trigonometric identities",
+        "Euler/exponential form"
+      ]
+    },
+    {
+      "id": "R-27-Q05",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "5",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "One common proof using x+y+z=0, cubic identity, De Moivre, and equating parts.",
+      "mathematical_justification_or_required_check": "x^3+y^3+z^3=3xyz; factor 3 in both final trigonometric identities.",
+      "source_group": "PHOTO-27-Q05",
+      "source_verification_status": "photograph transcription; verify against source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-Q06",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "6",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Substitute, conjugate, separate parts, use argument pi/4, then expand and simplify.",
+      "mathematical_justification_or_required_check": "Circle x^2+y^2+3x-3y+2=0 is necessary; complete locus also needs 2y-x-2>0 and original domain.",
+      "source_group": "PHOTO-27-Q06",
+      "source_verification_status": "photograph transcription; target number resolved in conversation; verify source",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": [],
+      "deduplication_note": "Spoken Exercise 2.1 sixth sum resolved as Exercise 2.7 Question 6; repeated instruction counted once."
+    },
+    {
+      "id": "R-27-E223",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.23",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.7 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-E224",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.24",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.7 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-E225",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.25",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.7 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-E226",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.26",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.7 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    },
+    {
+      "id": "R-27-E227",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.27",
+      "subdivisions_in_scope": [
+        "actual subdivisions to retrieve"
+      ],
+      "existing_solution": null,
+      "existing_source_path": null,
+      "existing_solution_status": "not inspected; implementing agent must populate from repository",
+      "identified_issue": "Method-alignment requirement; an existing website defect has not been established.",
+      "proposed_correction": "Apply the relevant prescribed Exercise 2.7 method after inspecting the actual example.",
+      "mathematical_justification_or_required_check": "Individual mathematical verification required after retrieval.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "full example question not available in conversation",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "not established; do not assume reviewed",
+      "implementation_status": "not performed in this handoff",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": null,
+      "implementation_diff": null,
+      "application_test_evidence": [],
+      "visual_test_evidence": [],
+      "deployment_evidence": []
+    }
+  ]
+}

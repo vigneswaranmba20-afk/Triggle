@@ -1,5 +1,9 @@
 # Grade 12 mathematics · Chapters 3–6
 
+## Permanent methodology for future revisions
+
+Apply [PROJECT GOLD — Rajeswaran’s Mathematical Teaching Methodology](../../gold/README.md) when generating, reviewing and validating solution changes. Its 17 standards are additive to this register and the existing GURU requirements. Preserve teacher-selected valid methods and corresponding worked-example consistency, and identify independently added safeguards separately. Exam Mode under `223995` retains concise essential steps and documented official marking alignment where available; Detailed Mode under `rasipuram` explains those steps and keeps Answer immediately above “How it works”. The requirements and historical evidence below remain intact; the new standards confer no additional teacher approval.
+
 The register covers 488 reader routes, representing 157 examples and 264 numbered exercises. Subparts have distinct routes. The comparison point is main at `ae9639256ec81a2deb94d4d19c43fc13f5ae1f3d`.
 
 ## Reading the changes
