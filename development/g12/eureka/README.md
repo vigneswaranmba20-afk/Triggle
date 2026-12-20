@@ -25,3 +25,19 @@ Archive Git blob `aaa3b91d88864a77725913c9ba1f279058a2f929` matches the original
 
 ### Playback regression repair
 PR #721's first run (50515478934) passed the staged build and content validation but timed out during an added decode check in the pinned layout browser (CHROMIUM_PATH unset). Keep exact asset/hash, route, placement, and lazy-load assertions in that browser suite. Put the added 720×1280 and exact-duration assertions in the existing mandatory full Chrome playback verifier, which plays **every** card across all routes, rejects decoder errors and stalled playback, requires actual time advancement, verifies pause on closing, and requires all staged MP4s to have played. No test waiver or timeout extension. Independent local system Chromium 144 played the three original MP4s from in-memory byte-identical Blob sources using the lazy details-player pattern; exact durations 203/210/215 s, decoded dimensions 720×1280, no media errors, pause on collapse. This is not a substitute for the staged CI browser check. The equal-modulus diagram's origin label also touched the lower-left radius in the original layout; move only its origin label using the existing offset option. The same SVG stroke/label overlap check reproduced the issue and passed at 320, 360, 390 and 430 px after adjustment.
+
+## GOLD Attention & Discovery 09–13
+
+The owner upload `GOLD-Discovery-Lab-Codex-09-13.zip` is source-only. The pinned manifest in `discovery.py` binds the exact clip bytes, titles, durations and 15 routes. The production partition reads the five MP4s directly, leaving the ZIP, prompts and evidence outside both reader trees. Only the existing public Chapter 2 release can offer the English player and bilingual lab. The global visuals hold remains in place.
+
+The original activities use the 2025 revised Grade 12 Volume I English and Tamil books. Both Drive PDF hashes match the 2025 reference register. English Drive ID `1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm` and Tamil Drive ID `1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c` have the revision imprint on PDF page 2.
+
+| Lab | Section | English printed (PDF) | Tamil printed (PDF) | MP4 SHA-256 |
+| --- | --- | --- | --- | --- |
+| 09 · Square roots | 2.5.2 | 71–72 (79–80) | 77–78 (85–86) | `d899bda73f284d3854b6f310c72efd6ab173a1a1843fd0ac04f10010fb7c519e` |
+| 10 · Argument | 2.7.1 | 76–77 (84–85) | 82–83 (90–91) | `d0012306ee40357c6ebef55bac44627abf69c2d0e88403a117436bc0a03b1272` |
+| 11 · Polar form | 2.7.1–2 | 76–77, 80–81 (84–85, 88–89) | 82–83, 86–87 (90–91, 94–95) | `2dd393712ab506c7ac9f16368fa714f52e302d075585c6311f60903d9f02f240` |
+| 12 · De Moivre | 2.8.1 | 83, 87 (91, 95) | 89, 93 (97, 101) | `6e917621e06e9f476abc240b3d8e78566219ad541d833bb076f1c1dacbe298f3` |
+| 13 · Roots of unity | 2.8.2–3 | 86–88 (94–96) | 92–94 (100–102) | `07dda8b02eb4800563f830f70c4d6b8150d71ef85f61b5131f8b555878ad4ec5` |
+
+The review gives attention and ease 30% each, independent recall 20%, correctness 15% and exam relevance 5%. Each lab pairs a prediction with a controlled experiment (637408), states the reasoning and exceptions (rasipuram), and ends with a short paper challenge and check (223995). In 09 the principal square root is distinguished from the pair of solutions. In 13 the zero sum requires order at least two. The original proof panels and textbook records are unchanged. Independent Tamil editorial and teacher review remain pending. No score or student outcome has been measured.

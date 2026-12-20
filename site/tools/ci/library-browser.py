@@ -21,10 +21,20 @@ CHROME = environ.get('CHROMIUM_PATH') or '/usr/bin/google-chrome'
 
 # Exact metadata from the owner-approved, SHA-256-verified source files.
 # Keep older releases subject to their existing actual-decode gate as well.
-EUREKA_NEW_METADATA = {
+EUREKA_METADATA = {
+    'imaginary-unit-v5.mp4': (720, 1280, 151),
+    'eureka-02-rectangular-form.mp4': (720, 1280, 198),
+    'eureka-03-equality-gold.mp4': (720, 1280, 203),
+    'eureka-04-addition-subtraction-revised.mp4': (720, 1280, 231),
+    'eureka-05-multiplication-division-inverse.mp4': (720, 1280, 334),
     'eureka-06-conjugate.mp4': (720, 1280, 203),
     'eureka-07-modulus.mp4': (720, 1280, 210),
     'eureka-08-triangle-inequalities.mp4': (720, 1280, 215),
+    'gold-09-two-square-roots-attention.mp4': (720, 1280, 170),
+    'gold-10-principal-argument-attention.mp4': (720, 1280, 183),
+    'gold-11-polar-form-attention.mp4': (720, 1280, 190),
+    'gold-12-de-moivre-attention.mp4': (720, 1280, 181),
+    'gold-13-roots-of-unity-attention.mp4': (720, 1280, 200),
 }
 
 
@@ -38,12 +48,14 @@ def verify_playback(stage, url):
         page.wait_for_selector('.glee-tile')
         routes = page.evaluate('''() => ['definitions', 'formulas', 'theorems'].flatMap(group =>
             window.ChapterTwoBook[group].map(item => 'library-2/' + group + '/' + item.id))''')
-        clips = {p.name for p in (stage / 'site/g12-preview').glob('*.mp4')}
-        if not clips:
-            raise RuntimeError('Missing public Chapter 2 clips')
-        missing = EUREKA_NEW_METADATA.keys() - clips
-        if missing:
-            raise RuntimeError(f'Missing required EUREKA 06–08 clips: {missing}')
+        reader = stage / 'site/g12-preview'
+        clips = {p.name for p in reader.glob('*.mp4')}
+        if clips != EUREKA_METADATA.keys():
+            raise RuntimeError(f'Unexpected or missing Chapter 2 media: {clips ^ EUREKA_METADATA.keys()}')
+        for pattern in ('*.zip', '*-storyboard.png', '*-timeline.json', 'video-validation.json', 'manifest.json'):
+            assert not list(reader.rglob(pattern)), pattern
+        assert '.mp4' not in (reader / 'sw.js').read_text()
+        departures = set()
         played = set()
         for route in routes:
             page.evaluate('route => location.hash = route', route)
@@ -76,13 +88,19 @@ def verify_playback(stage, url):
                         time: v.currentTime, error: v.error?.message ?? null
                     })""")
                     assert metadata['error'] is None, (route, name, metadata)
-                    if name in EUREKA_NEW_METADATA:
-                        width, height, duration = EUREKA_NEW_METADATA[name]
-                        assert (metadata['width'], metadata['height']) == (width, height), (route, name, metadata)
-                        assert abs(metadata['duration'] - duration) < .25, (route, name, metadata)
+                    width, height, duration = EUREKA_METADATA[name]
+                    assert (metadata['width'], metadata['height']) == (width, height), (route, name, metadata)
+                    assert abs(metadata['duration'] - duration) < .25, (route, name, metadata)
                     card.locator('summary').click()
                     page.wait_for_function('v => v.paused', arg=video.element_handle(), timeout=15000)
                     assert not card.locator('video').is_visible(), (route, name)
+                    if name.startswith('gold-') and name not in departures:
+                        card.locator('summary').click()
+                        handle = video.element_handle()
+                        handle.evaluate('v=>v.play()')
+                        page.evaluate("location.hash='chapter-2'")
+                        page.wait_for_function('v=>!v.isConnected && v.paused', arg=handle)
+                        departures.add(name)
                     played.add(name)
                     print('PASS playback', route, name, metadata, flush=True)
                 except Exception as exc:
@@ -94,6 +112,7 @@ def verify_playback(stage, url):
                         codec: v.canPlayType('video/mp4; codecs="avc1.64001f"')
                     })""")
                     raise RuntimeError(f'Playback failure: {route} {name} {state}') from exc
+        assert len(departures) == 5
         if played != clips:
             raise RuntimeError(f'Staged and played clips differ: {played ^ clips}')
         browser.close()

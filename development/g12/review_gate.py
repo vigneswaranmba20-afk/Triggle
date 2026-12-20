@@ -91,6 +91,14 @@ def partition(out, rows):
                 if hashlib.sha256(content).hexdigest() != expected:
                     raise ValueError(f'EUREKA: SHA-256 mismatch for {filename}')
                 (out / filename).write_bytes(content)
+        from discovery import discovery_assets
+        discovery = []
+        for asset, data in discovery_assets():
+            name = asset['public_filename']
+            (out / name).write_bytes(data)
+            eureka_assets[name] = asset['sha256']
+            discovery.append(dict(id=asset['id'], src=name, title=asset['title'],
+                                  duration=asset['display_duration'], routes=asset['routes']))
     for target in (out, teacher):
         shutil.copyfile(HERE / 'review.js', target / 'review.js')
         shutil.copyfile(HERE / 'review.css', target / 'review.css')
@@ -98,6 +106,7 @@ def partition(out, rows):
         if target == out and eureka_ready:
             release['eurekaImaginaryUnit'] = True
             release['eurekaVideos'] = True
+            release['discovery'] = discovery
         (target / 'release.js').write_text('window.G12Release=' + encode(release) + ';')
         for name, prefix in [('index.html', ''), ('revision/index.html', '../')]:
             page = target / name
@@ -128,7 +137,7 @@ def partition(out, rows):
                 keep.add(asset)
             scripts += '<script src="library-data.js"></script><script src="library.js"></script>'
         if 2 in public:
-            for asset in ('library-ch2-data.js', 'library-ch2.js', 'library-ch2.css'):
+            for asset in ('library-ch2-data.js', 'library-ch2.js', 'library-ch2.css', 'discovery-labs.js'):
                 shutil.copyfile(HERE / asset, out / asset)
                 keep.add(asset)
             html = html.replace('</head>', '<link rel="stylesheet" href="library-ch2.css"></head>')
