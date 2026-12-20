@@ -429,7 +429,8 @@ def audit(page, label, shots, capture=False):
       return {bad, wide};
     }""")
     if capture or result['bad']:
-        page.screenshot(path=shots / (label + '.png'), full_page=True)
+        # Full-page PNG capture on shared CI runners can exceed the 8s interaction budget.
+        page.screenshot(path=shots / (label + '.png'), full_page=True, timeout=30_000)
     assert not result['bad'], (label, result)
     return result['wide']
 
