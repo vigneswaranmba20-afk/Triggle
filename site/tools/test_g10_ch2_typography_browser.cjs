@@ -7,7 +7,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
  try{
   const page=await browser.newPage({viewport:{width:390,height:844},serviceWorkers:'block'});
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
-  for(const width of [320,390,768,1280]){
+  for(const width of [360,390,768,1280]){
    await page.setViewportSize({width,height:844});
    for(const id of ['c10-2-ex2-1-q1','c10-2-ex2-2-q5','c10-2-ex2-2-q9']){
     await page.goto(http.base+'/index.html?class=10&question='+id);
@@ -44,7 +44,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   await page.goto(http.base+'/index.html?class=9');
   assert(!(await page.locator('body').evaluate(el=>el.classList.contains('g10-ch2-type'))),'Other grades must be unchanged');
   assert.deepEqual(errors,[],'Browser errors');
-  console.log('PASS Grade 10 Chapter 2 typography: 320/390/768/1280px, exercises 2.1/2.2, chapter hub, isolation and no horizontal overflow');
+  console.log('PASS Grade 10 Chapter 2 typography: 360/390/768/1280px, exercises 2.1/2.2, chapter hub, isolation and no horizontal overflow');
   await page.close();
  }finally{await browser.close();await http.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

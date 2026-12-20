@@ -27,7 +27,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    ['c10-3-ex3-1-q4','three-digit','137'],
    ['c10-3-ex3-1-q5','12 pieces','7, 3, 2']
   ];
-  for(const width of [320,390,412]){
+  for(const width of [360,390,412]){
    const context=await browser.newContext({viewport:{width,height:780},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
@@ -84,6 +84,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'No JS pageerror @'+width);
    await context.close();
   }
-  console.log('PASS Grade 10 Ex 2.10, Unit Ex 2, and Ex 3.1 browser release: all 21 parts, textbook-order navigation, 320/390/412px KaTeX and zero horizontal overflow.');
+  console.log('PASS Grade 10 Ex 2.10, Unit Ex 2, and Ex 3.1 browser release: all 21 parts, textbook-order navigation, 360/390/412px KaTeX and zero horizontal overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

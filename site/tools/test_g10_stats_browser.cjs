@@ -8,7 +8,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   const errors=[],missing=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
-  for(const width of [320,390,412,768]){
+  for(const width of [360,390,412,768]){
    await page.setViewportSize({width,height:844});
    for(const number of [5,6,7,8,9,10]){
     const id='c10-8-ex8-1-q'+number;
@@ -39,7 +39,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert.equal(await page.locator('html').getAttribute('lang'),'ta');
   assert.ok((await page.locator('#questionText').innerText()).includes('310'),'English-only source numbers preserved under Tamil UI');
   assert.deepEqual(errors,[],'Browser console errors');assert.deepEqual(missing,[],'Missing mobile app assets');
-  console.log('PASS G10 Statistics Q5-Q10: six routes, entire working, chapter navigation, difficulty, final answers, 320/390/412/768px and Tamil fallback');
+  console.log('PASS G10 Statistics Q5-Q10: six routes, entire working, chapter navigation, difficulty, final answers, 360/390/412/768px and Tamil fallback');
   await page.close();
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

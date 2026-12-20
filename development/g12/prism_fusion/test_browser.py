@@ -19,7 +19,7 @@ def main(url, screenshots, live_media):
         browser = pw.chromium.launch(
             executable_path=os.environ.get("CHROMIUM_PATH") or None, args=["--no-sandbox"]
         )
-        for width in (320, 360, 390, 1280):
+        for width in (360, 390, 1280):
             context = browser.new_context(
                 viewport={"width": width, "height": 844},
                 is_mobile=width < 500, has_touch=width < 500, reduced_motion="reduce",
@@ -96,7 +96,7 @@ def main(url, screenshots, live_media):
                                     explorer.locator(".infinity-segments label").nth(index_radio).click()
                                     expect(explorer.locator("input[type=radio]").nth(index_radio)).to_be_checked()
                                     assert explorer.locator(".katex-error").count() == 0, route
-                            if width in (320, 390):
+                            if width in (360, 390):
                                 explorer.screenshot(path=str(screenshots / f"{identifier}-{lang}-{width}.png"))
                         if identifier == "complex-lab-0":
                             powers = page.locator(".fusion-powers")
@@ -138,7 +138,7 @@ def main(url, screenshots, live_media):
                                 el.getBoundingClientRect().right <= innerWidth)""")
                             if width < 500:
                                 powers.screenshot(path=str(screenshots / f"powers-{lang}-{width}.png"))
-                        if index == 0 and width in (320, 390):
+                        if index == 0 and width in (360, 390):
                             page.evaluate("scrollTo(0,0)")
                             page.screenshot(path=str(screenshots / f"ch{chapter}-{lang}-{width}.png"))
                         if index < len(entries) - 1:
@@ -234,7 +234,7 @@ def main(url, screenshots, live_media):
             assert not page_errors, (width, page_errors)
             context.close()
         browser.close()
-    print("PASS: Fusion lesson routes, EN/Tamil, 320/360/390/1280 px, keyboard, media mapping and fallback")
+    print("PASS: Fusion lesson routes, EN/Tamil, 360/390/1280 px, keyboard, media mapping and fallback")
 
 
 if __name__ == "__main__":

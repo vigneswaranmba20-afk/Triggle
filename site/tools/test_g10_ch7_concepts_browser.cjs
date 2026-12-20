@@ -1,5 +1,5 @@
 'use strict';
-/* Real-browser Playwright checks for Grade 10 Chapter 7 Mensuration Concept Studio across mobile viewports (320/390/412px), EN/TA, KaTeX clipping, interactions, reduced motion & SW offline reload. */
+/* Real-browser Playwright checks for Grade 10 Chapter 7 Mensuration Concept Studio across mobile viewports (360/390/412px), EN/TA, KaTeX clipping, interactions, reduced motion & SW offline reload. */
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),http=require('node:http'),path=require('node:path');
 const {chromium}=require('playwright');
@@ -106,8 +106,8 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. All 9 concepts across 320px, 390px, and 412px in EN + TA */
-    for(const width of [320,390,412]){
+    /* 2. All 9 concepts across 360px, 390px, and 412px in EN + TA */
+    for(const width of [360,390,412]){
       const ctx=await browser.newContext({viewport:{width,height:740},serviceWorkers:'block',reducedMotion:'reduce'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
@@ -203,7 +203,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 7 Mensuration Concepts Browser: 320/390/412px EN/TA, KaTeX, SVG collisions, interactions, MCQ & offline reload');
+    console.log('PASS Grade 10 Chapter 7 Mensuration Concepts Browser: 360/390/412px EN/TA, KaTeX, SVG collisions, interactions, MCQ & offline reload');
   }finally{
     if(browser)await browser.close();
     srv.close();

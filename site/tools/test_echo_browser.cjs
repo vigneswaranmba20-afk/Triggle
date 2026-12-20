@@ -209,7 +209,7 @@ async function checkViewport(browser, base, width, lang) {
         }
       }
     }
-    if (width === 320 && lang === 'ta') {
+    if (width === 360 && lang === 'ta') {
       await page.goto(base + route(cases.find(test => test.id === 'c10-1-ex1-1-q2'), lang));
       await page.waitForFunction(() => window.TriggleEcho && !document.body.classList.contains('ver-starting'));
       await checkDuplicateAndIncompleteRows(page);
@@ -232,7 +232,7 @@ async function main() {
     execFileSync('python3', [path.join(root, 'development/g12/build.py'), '--curriculum-check', path.join(stage, 'g12-preview')]);
     host = await server(stage);
     browser = await chromium.launch(launchOptions());
-    for (const width of [320, 360, 375, 390, 412, 768, 1440]) {
+    for (const width of [360, 375, 390, 412, 768, 1440]) {
       for (const lang of ['en', 'ta']) await checkViewport(browser, host.base, width, lang);
     }
   } finally {

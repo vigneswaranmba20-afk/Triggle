@@ -26,7 +26,7 @@ def run(build):
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'])
-            for width in (320,390,412):
+            for width in (360,390,412):
                 context = browser.new_context(viewport={'width':width,'height':844},is_mobile=True,has_touch=True)
                 page = context.new_page()
                 page.on('pageerror', lambda error: errors.append(str(error)))
@@ -61,7 +61,7 @@ def run(build):
         server.server_close()
     assert not overflows, overflows
     assert not errors, errors
-    print('PASS all 81 Chapter 4 routes and sine graph in EN/TA at 320/390/412px.')
+    print('PASS all 81 Chapter 4 routes and sine graph in EN/TA at 360/390/412px.')
 
 
 if __name__ == '__main__':

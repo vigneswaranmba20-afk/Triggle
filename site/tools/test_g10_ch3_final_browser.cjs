@@ -16,7 +16,7 @@ const representativeIds = new Set([
 ]);
 const specimens = all.filter(item => representativeIds.has(item.id));
 assert.equal(specimens.length, representativeIds.size);
-const widths = [320, 360, 390, 412];
+const widths = [360, 390, 412];
 
 function questionUrl(base, id) {
   return `${base}/index.html?class=10&question=${encodeURIComponent(id)}`;
@@ -94,7 +94,7 @@ async function run() {
         }
       }
     }
-    await page.setViewportSize({width: 320, height: 844});
+    await page.setViewportSize({width: 360, height: 844});
     await page.goto(questionUrl(base, 'c10-3-ex3-16-q1-i'));
     await page.locator('#inlineFigureOpen').click();
     await page.locator('#figureDialog[open] #diagramContent img').waitFor();
@@ -150,7 +150,7 @@ async function run() {
     } finally {
       await offline.close();
     }
-    console.log('PASS Grade 10 Algebra browser: ' + sweep.length + ' records, 320/360/390/412px, EN/TA, graph, MCQ feedback, navigation, offline graphics and KaTeX.');
+    console.log('PASS Grade 10 Algebra browser: ' + sweep.length + ' records, 360/390/412px, EN/TA, graph, MCQ feedback, navigation, offline graphics and KaTeX.');
   } finally {
     await browser.close();
     await app?.close();

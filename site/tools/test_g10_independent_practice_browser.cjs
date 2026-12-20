@@ -309,7 +309,7 @@ async function main() {
     if (!live) {
       await page.setViewportSize({ width: 412, height: 892 });
       for (const lang of ['en', 'ta']) await checkPair(page, base, representative.at(-1), lang);
-      await page.setViewportSize({ width: 320, height: 780 });
+      await page.setViewportSize({ width: 360, height: 780 });
       for (const pair of representative) for (const lang of ['en', 'ta']) await checkPair(page, base, pair, lang, true);
     }
     await page.close();

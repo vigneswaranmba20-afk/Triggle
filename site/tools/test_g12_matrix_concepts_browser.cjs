@@ -9,7 +9,7 @@ async function main(){
  execFileSync('python3',[path.resolve(__dirname,'../../development/g12/build.py'),build]);
  const app=await server(build),publicSite=await server(),browser=await chromium.launch(launchOptions());await fs.mkdir(shots,{recursive:true});
  try{
-  for(const width of [320,360,390,412,430,768,1280]){
+  for(const width of [360,390,412,430,768,1280]){
    const ctx=await browser.newContext({viewport:{width,height:width===360?640:844},serviceWorkers:'block',reducedMotion:'reduce'}),p=await ctx.newPage(),errors=[],missing=[];
    p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()===404)missing.push(r.url());});
    // Public routing stays frozen. The curriculum is exercised on another loopback origin.

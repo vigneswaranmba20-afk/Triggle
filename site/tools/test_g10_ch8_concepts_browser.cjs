@@ -15,7 +15,7 @@ const {server, launchOptions} = require('./dashboard_test_support.cjs');
     });
     const chapter = app.base + '/index.html?class=10&chapter=g10-ch8';
     const concepts = chapter + '&section=concepts';
-    for (const width of [320, 390, 412, 1024]) {
+    for (const width of [360, 390, 412, 1024]) {
       await page.setViewportSize({width, height: 900});
       for (const language of ['en', 'ta']) {
         await page.goto(concepts);

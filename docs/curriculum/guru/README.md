@@ -66,7 +66,7 @@ Run the Chapter 2 preflight with `--exercise 2.1` through `--exercise 2.9` and `
 * For Exercise 2.9 Q3 preserve the missing vertex in Tamil as a source issue. For Q8 check both extremal values. For Q23 see Example 2.32, PDF pages 97 and 103, for the choice of ω.
 * The solution to Exercise 2.6 Q2 completes the square explicitly. Example 2.10(i) checks the quotient by multiplying −i by the original denominator.
 
-Use `python development/g12/test_neon_browser.py /tmp/guru-reader /tmp/guru-phones` after building. It visits the 148 routes at 320, 390 and 412 CSS pixels in each language, checks formula annotations, images and overflow, and exercises every choice, including disabled Tamil Q3. The scoped Socrates preflight covers the 142 overlays in both modes.
+Use `python development/g12/test_neon_browser.py /tmp/guru-reader /tmp/guru-phones` after building. It visits the 148 routes at 360, 390 and 412 CSS pixels in each language, checks formula annotations, images and overflow, and exercises every choice, including disabled Tamil Q3. The scoped Socrates preflight covers the 142 overlays in both modes.
 
 ### Chapter 1 reconciliation
 

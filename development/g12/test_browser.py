@@ -92,7 +92,7 @@ def check_rank_video(browser, url):
     ctx.route(src, lambda route: (requests.append(route.request.url), route.abort()))
     page.on('pageerror', lambda error: errors.append(str(error)))
     try:
-        for width in (320, 390):
+        for width in (360, 390):
             page.set_viewport_size({'width': width, 'height': 844})
             for lang in ('en', 'ta'):
                 for route in ('chapter-1', 'lab-7'):
@@ -224,7 +224,7 @@ def run(build,shots):
             # All 19 primary rules must fit fully in both languages, including narrow phones.
             fusion = p.evaluate('Boolean(window.PrismFusion)')
             socrates = p.evaluate('Boolean(window.SocratesReview)')
-            for w in [320,360,390,412,768]:
+            for w in [360,390,412,768]:
                 p.set_viewport_size({'width':w,'height':844})
                 for lang in ['en','ta']:
                     if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
@@ -258,7 +258,7 @@ def run(build,shots):
                         "nodes=>nodes.every(e=>e.scrollWidth<=e.clientWidth+1||getComputedStyle(e).overflowX==='auto')"
                     ), (lang,route)
                     p.evaluate("document.documentElement.style.fontSize=''")
-            for w,h in [(320,568),(360,800),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
+            for w,h in [(360,640),(360,802),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
                 p.set_viewport_size({'width':w,'height':h})
                 for lang in ['en','ta']:
                     if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()

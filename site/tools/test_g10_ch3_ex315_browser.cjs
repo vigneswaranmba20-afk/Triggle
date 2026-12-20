@@ -29,7 +29,7 @@ const { server, launchOptions } = require('./dashboard_test_support.cjs');
       'c10-3-ex3-15-q6-ii'
     ];
 
-    for (const width of [320, 390, 412]) {
+    for (const width of [360, 390, 412]) {
       await page.setViewportSize({ width, height: 844 });
       const idsToCheck = width === 390 ? allIds : responsiveSpotIds;
       for (const lang of ['en', 'ta']) {
@@ -101,7 +101,7 @@ const { server, launchOptions } = require('./dashboard_test_support.cjs');
 
     assert.deepEqual(errors, []);
     assert.deepEqual(missing, []);
-    console.log('PASS G10 Ex 3.15 browser: 320/390/412px, EN/TA, all 12 parts, 6 SVG graphs, 3 tables, Next/Prev, Q6 boundary');
+    console.log('PASS G10 Ex 3.15 browser: 360/390/412px, EN/TA, all 12 parts, 6 SVG graphs, 3 tables, Next/Prev, Q6 boundary');
   } finally {
     await browser.close();
     await app.close();

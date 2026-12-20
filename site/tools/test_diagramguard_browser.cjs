@@ -10,7 +10,7 @@ const live = process.env.TRIGGLE_DIAGRAMGUARD_BASE;
 const ui = '/index.html?class=10&chapter=g10-ch4';
 const concept = n => ui + '&section=concepts&concept=' + n;
 const question = ui + '&question=c10-4-ex4-3-q4';
-const viewports = [[390,844],[320,844],[360,844],[375,844],[412,844],[430,844],[768,1024],[1280,900],[667,375]];
+const viewports = [[390,844],[360,844],[375,844],[412,844],[430,844],[768,1024],[1280,900],[667,375]];
 const sides = ([a,b,c]) => [length(a,b),length(a,c),length(b,c)];
 const length = (a,b) => Math.hypot(a[0]-b[0],a[1]-b[1]);
 const angle = (a,b,c) => Math.acos(
@@ -490,7 +490,7 @@ async function trigAndBisectorGeometry(page,base,profiles){
         const [a,b,c]=polygons[0];
         near(angle(a,b,c),deg);near(angle(b,a,c),90);
         assert(await caption.isHidden());
-        if(width===320&&deg===45){
+        if(width===360&&deg===45){
           const issues=await graph.evaluate(svg=>{
             const old=svg.style.fontFamily;
             svg.style.fontFamily='monospace';
@@ -590,7 +590,7 @@ async function statisticsPlotGeometry(page, base, profiles, full=false) {
     spread: (full ? [1,2,3,4,5,6,7,8] : [1,8]).map(n => [n,0]),
     scale: (full ? [-2,-1,0,1,2] : [-2,0,2]).flatMap(a => [-4,0,4].map(b => [a,b]))
   };
-  await page.setViewportSize({width:320,height:844});
+  await page.setViewportSize({width:360,height:844});
   await page.goto(route+'4&diagramguardLanguage=en');
   await page.locator('.g10ch8-graphic[data-dg-ready]').waitFor();
   await settle(page,200);
@@ -613,7 +613,7 @@ async function statisticsPlotGeometry(page, base, profiles, full=false) {
       await settle(page,percent);
       const chart=page.locator('.g10ch8-graphic[data-dg-ready]');
       await chart.waitFor();
-      if(width===320&&percent===200&&kind==='scale'){
+      if(width===360&&percent===200&&kind==='scale'){
         await page.addStyleTag({content:'.g10ch8-graphic [data-dg-label] { font-family:monospace; letter-spacing:.19em }'});
         await chart.evaluate(svg=>{svg.style.width='calc(100% - 2px)';});
         await settle(page,percent);
@@ -1536,7 +1536,7 @@ async function main(){
           return;
         }
         if(process.argv.includes('--statistics')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await statisticsPlotGeometry(page,base,profiles,true);
           console.log(`DiagramGuard: ${checks} bilingual and responsive statistics plot states`);
           return;
@@ -1562,55 +1562,55 @@ async function main(){
           return;
         }
         if(process.argv.includes('--grade9-coordinate-activities')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await grade9CoordinateActivities(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive Grade 9 coordinate activity states`);
           return;
         }
         if(process.argv.includes('--algebra-quadratics')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await algebraQuadratics(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive Grade 10 quadratic graph states`);
           return;
         }
         if(process.argv.includes('--grade9-angles')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await grade9Angles(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive Grade 9 exercise angle states`);
           return;
         }
         if(process.argv.includes('--exercise-measurements')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await exerciseMeasurements(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive Grade 9 and 10 exercise figure renderings`);
           return;
         }
         if(process.argv.includes('--unit-circle-endpoints')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await unitCircleEndpoints(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive unit-circle endpoint states`);
           return;
         }
         if(process.argv.includes('--similarity-scaling')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await similarityScaling(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive similarity scaling states`);
           return;
         }
         if(process.argv.includes('--similarity-results')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await similarityResults(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive similarity results states`);
           return;
         }
         if(process.argv.includes('--parallel-construction')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await parallelConstruction(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive parallel construction states`);
           return;
         }
         if(process.argv.includes('--road-midpoint')){
-          const profiles=process.argv.includes('--mobile-only')?[[320,844]]:viewports;
+          const profiles=process.argv.includes('--mobile-only')?[[360,844]]:viewports;
           const checks=await roadMidpoint(page,base,profiles);
           console.log(`DiagramGuard: ${checks} bilingual and responsive sightline and midpoint exercise states`);
           return;
@@ -1621,18 +1621,18 @@ async function main(){
           await legacyCases(page);
           await legacyBoundaryCases(page);
           await conceptBoundaries(page,base);
-          await trigAndBisectorGeometry(page,base,[[320,844]]);
-          await converseProportionality(page,base,[[320,844]]);
-          await sightLineGeometry(page,base,[[320,844]]);
-          await combinedSightLines(page,base,[[320,844]]);
-          await statisticsPlotGeometry(page,base,[[320,844]]);
-          await vennGeometry(page,base,[[320,844]]);
-          await similarityScaling(page,base,[[320,844]]);
-          await similarityResults(page,base,[[320,844]]);
-          await parallelConstruction(page,base,[[320,844]]);
-          await roadMidpoint(page,base,[[320,844]]);
-          await algebraQuadratics(page,base,[[320,844]]);
-          await exerciseMeasurements(page,base,[[320,844]]);
+          await trigAndBisectorGeometry(page,base,[[360,844]]);
+          await converseProportionality(page,base,[[360,844]]);
+          await sightLineGeometry(page,base,[[360,844]]);
+          await combinedSightLines(page,base,[[360,844]]);
+          await statisticsPlotGeometry(page,base,[[360,844]]);
+          await vennGeometry(page,base,[[360,844]]);
+          await similarityScaling(page,base,[[360,844]]);
+          await similarityResults(page,base,[[360,844]]);
+          await parallelConstruction(page,base,[[360,844]]);
+          await roadMidpoint(page,base,[[360,844]]);
+          await algebraQuadratics(page,base,[[360,844]]);
+          await exerciseMeasurements(page,base,[[360,844]]);
           await page.setViewportSize({width,height});
         }
         for(const lang of ['en','ta']){

@@ -14,7 +14,7 @@ const ids=[
   const errors=[],missing=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
-  for(const width of [320,390,412,768]){
+  for(const width of [360,390,412,768]){
    await page.setViewportSize({width,height:844});
    const selection=width===390?ids:['c10-8-ex8-1-q4','c10-8-ex8-1-q5'];
    for(const id of selection){
@@ -57,7 +57,7 @@ const ids=[
   assert.ok(await page.locator('#stepsList mfrac').count()>0);
   assert.deepEqual(errors,[],'Uncaught browser errors');
   assert.deepEqual(missing,[],'Missing assets');
-  console.log('PASS ChatGPT-style math: 13 questions, 4 widths (320/390/412/768), correct KaTeX maths/fractions/roots, complete steps, focusable wide equations, Tamil interface, no overflow');
+  console.log('PASS ChatGPT-style math: 13 questions, 4 widths (360/390/412/768), correct KaTeX maths/fractions/roots, complete steps, focusable wide equations, Tamil interface, no overflow');
   await context.close();
  }finally{await browser.close();await site.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

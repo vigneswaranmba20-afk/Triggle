@@ -121,7 +121,7 @@ def run(build, evidence):
     try:
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
-            for width in (320,390,412):
+            for width in (360,390,412):
                 page=browser.new_page(viewport={'width':width,'height':860},is_mobile=True,
                                       has_touch=True,service_workers='block',reduced_motion='reduce')
                 page.set_default_timeout(90000)

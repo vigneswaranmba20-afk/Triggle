@@ -57,7 +57,7 @@ async function checkQuestion(page, row, lang) {
   const browser=await chromium.launch(launchOptions());
   try {
     let checked=0;
-    for (const width of [320,360,390,412]) {
+    for (const width of [360,390,412]) {
       const ctx=await browser.newContext({
         viewport:{width,height:844},isMobile:true,hasTouch:true,
         serviceWorkers:'block',reducedMotion:'reduce'

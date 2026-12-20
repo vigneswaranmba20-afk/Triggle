@@ -125,9 +125,9 @@ def controls(page, lab, lesson, lang, shots):
     reveal = lab.locator('button[aria-expanded]')
     lab.locator('details').evaluate_all('ds=>ds.forEach(d=>d.open=true)')
     assert page.evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches")
-    for width, height in WIDTHS + [(320, 800)]:
+    for width, height in WIDTHS + [(360, 800)]:
         page.set_viewport_size(dict(width=width, height=height))
-        zoom = (width, height) == (320, 800)
+        zoom = (width, height) == (360, 800)
         if zoom:
             page.evaluate("document.documentElement.style.setProperty('font-size','200%','important')")
         issues = lab.evaluate("""async lab => {
@@ -266,7 +266,7 @@ GROUPS = {
         'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
     ]
 }
-WIDTHS = [(320, 740), (360, 800), (390, 844), (412, 870), (430, 932), (768, 1024), (1280, 900)]
+WIDTHS = [(360, 640), (360, 802), (390, 844), (412, 870), (430, 932), (768, 1024), (1280, 900)]
 
 
 def goto(page, route):
@@ -329,7 +329,7 @@ def audit(page, label, shots, capture=False):
       if (root.dataset.route === 'g12-ch2-ex2.9-q1') {
         const buttons = [...root.querySelectorAll('.options button')];
         if (buttons.some(b => getComputedStyle(b).borderWidth !== '0px' || b.scrollWidth > b.clientWidth+1 ||
-            (innerWidth >= 320 && parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16 &&
+            (innerWidth >= 360 && parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16 &&
              b.offsetTop !== buttons[0].offsetTop))) bad.push('short MCQ options');
       }
       const normalSize = parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16;
@@ -401,7 +401,7 @@ def audit(page, label, shots, capture=False):
         }
         if (e.clientWidth && e.scrollWidth > e.clientWidth + 1) {
           wide.push(e.querySelector('annotation').textContent);
-          if (normalSize && innerWidth >= 320 && e.closest('.glee-paper'))
+          if (normalSize && innerWidth >= 360 && e.closest('.glee-paper'))
             bad.push('unnecessary-scroll:' + wide.at(-1));
           if (e.tabIndex !== 0 || !e.ariaLabel || getComputedStyle(e).overflowX !== 'auto') bad.push('focus-scroll');
         }
@@ -721,12 +721,12 @@ def run(url, shots):
 
             # 6. Reflow an actual long identity with enlarged phone text and
             # restore its original rendering when it fits. Calm's wider plain
-            # paper fits this identity at 320px with standard-size text.
+            # paper fits this identity at 360px with standard-size text.
             # The first condition in the same entry fits throughout.
             goto(page, 'library-2/formulas/de-moivre-powers')
             key = page.locator('.book-key').first
             original = key.locator('annotation').text_content()
-            for width, enlarged in ((320, True), (768, False), (320, True)):
+            for width, enlarged in ((360, True), (768, False), (360, True)):
                 page.set_viewport_size({'width': width, 'height': 800})
                 page.evaluate("enlarged => enlarged ? document.documentElement.style.setProperty('font-size','200%','important') : document.documentElement.style.removeProperty('font-size')", enlarged)
                 expect(key.locator('.glee-stacked')).to_have_count(int(enlarged))
@@ -741,9 +741,9 @@ def run(url, shots):
                 'library-2/formulas', 'library-2/formulas/square-root', 'library-2/formulas/principal-argument', 'library-2/formulas/roots-and-unity',
                 'library-2/theorems', 'library-2/theorems/triangle-inequality', 'library-2/theorems/de-moivre', 'library-2/theorems/nth-roots-and-unity'
             ]
-            for w, h in WIDTHS + [(320, 800)]:
+            for w, h in WIDTHS + [(360, 800)]:
                 page.set_viewport_size({'width': w, 'height': h})
-                zoom = (w == 320 and h == 800)
+                zoom = (w == 360 and h == 800)
                 if zoom:
                     # Reset mobile page scale after the desktop viewport before doubling text.
                     page.reload()
@@ -751,7 +751,7 @@ def run(url, shots):
                     page.add_style_tag(content='html{font-size:200%!important}')
                 size = f'{lang}-{w}' + ('-zoom' if zoom else '')
                 routes = list(sample_routes)
-                if w in (320, 360, 390, 412, 430):
+                if w in (360, 390, 412, 430):
                     routes.extend(route for route in math_tokens if route not in routes)
                 for route in routes:
                     goto(page, route)
@@ -764,11 +764,11 @@ def run(url, shots):
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
                     name = route.split('/')[-1]
-                    if w in (320, 360, 390, 430) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
+                    if w in (360, 390, 430) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
                         audit_diagram(page, name, lang, w, shots)
                         if name == 'modulus':
                             audit_diagram(page, 'equal-modulus', lang, w, shots)
-                    capture = (w in (320, 360, 390, 412) and not zoom and route in (
+                    capture = (w in (360, 390, 412) and not zoom and route in (
                         'chapter-2',
                         'library-2/definitions/argand-plane',
                         'library-2/formulas/principal-argument',

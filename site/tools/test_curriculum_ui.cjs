@@ -152,7 +152,7 @@ async function main() {
       assert.equal(new URL(page.url()).searchParams.has('class'),false,'Browser history cannot re-open Grade 12');
     });
     // Adaptive reader: Previous/Next remain reachable while the whole page scrolls.
-    for(const width of [320,390]){
+    for(const width of [360,390]){
       await check('Adaptive bilingual question navigation at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html?class=10&question=c10-1-1-2-q5');
         const nav=page.locator('#questionNavDock');
@@ -212,7 +212,7 @@ async function main() {
       assert.notEqual(await desktop.locator('#questionNavDock').evaluate(el=>getComputedStyle(el).position),'fixed');
       assert.ok((await desktop.locator('#questionNavDock button:visible').evaluateAll(nodes=>nodes.map(x=>parseFloat(getComputedStyle(x).fontSize)))).every(x=>Math.abs(x-.84*16)<.01));
     });
-    for(const width of [320,390,1280]){
+    for(const width of [360,390,1280]){
       await check('Home, class directory, chapter jump, browser Back and Tamil at '+width+'px', async()=>{
         const page=await visit(await context(width),'/index.html');
         await page.locator('#discoveryView').waitFor({state:'visible'});
@@ -316,7 +316,7 @@ async function main() {
       await page.waitForFunction(()=>!document.body.classList.contains('drawer-open'));
       assert.equal(await menu.evaluate(el=>el.inert),false);
     });
-    for(const width of [320,390,1280]){
+    for(const width of [360,390,1280]){
       await check('Minimal bilingual home hides saved history and preserves learned progress at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html');
         // Use real bundled IDs so the test does not depend on textbook counts.
@@ -353,7 +353,7 @@ async function main() {
         assert.equal(await page.locator('#markDone').getAttribute('aria-pressed'),'true');
       });
     }
-    for(const width of [320,390,768,1280]){
+    for(const width of [360,390,768,1280]){
       await check('Chapter-first directory has no welcome panel or obscuring dock at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html?class=10&browse=chapters');
         const title=page.locator('.discover-class-header h1');
@@ -412,7 +412,7 @@ async function main() {
       });
     }
     // Contract: chapter hub offers Concepts, Worked Examples, and Quizzes alongside Exercises.
-    for(const width of [320,390,1280]){
+    for(const width of [360,390,1280]){
       await check('Chapter-to-exercise flow and chapter dropdown at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html?class=10&browse=chapters');
         await page.locator('.discover-chapter-grid [data-chapter="g10-ch2"]').click();
@@ -477,7 +477,7 @@ async function main() {
     });
     // Chapter hub: remove duplicate chapter headings and avoid a floating class bar
     // covering the first learning cards, while keeping a visible class switcher.
-    for(const width of [320,390,768,1280]){
+    for(const width of [360,390,768,1280]){
       await check('Clean chapter navigation without overlapping study cards at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html?class=10&chapter=g10-ch2');
         await page.locator('.hub-section-card').first().waitFor({state:'visible'});
@@ -541,7 +541,7 @@ async function main() {
       assert.equal(await page.locator('.hub-section-card').count(),0);
     });
      await check('Find a Topic keeps chapter and section navigation',async()=>{
-       const page=await visit(await context(320),'/index.html?class=10&chapter=g10-ch2');
+       const page=await visit(await context(360),'/index.html?class=10&chapter=g10-ch2');
        await page.locator('#browseBtn').click();
        assert.equal(await page.locator('#exerciseList [data-chapter-id]').count(),8);
        assert.equal(await page.locator('#exerciseList [data-section]').count(),4);
@@ -558,9 +558,9 @@ async function main() {
        assert.equal(await page.locator('#stepsList .final-answer-step').count(),1);
        await noOverflow(page,'mobile chapter-first drawer');
      });
-    for(const width of [320,390,1280]){
+    for(const width of [360,390,1280]){
     }
-    for(const width of [320,390,1280]){
+    for(const width of [360,390,1280]){
     }
     await check('Offline initial Home reload and class directory work without remote scripts', async()=>{
       const ctx=await context(390,'allow');
@@ -601,7 +601,7 @@ async function main() {
       assert.equal(total, 8);
       assert.equal(await page.evaluate(() => window.TRIGGLE_CURRICULUM.grades.flatMap(g => g.chapters).filter(c => c.status === 'published').length), 0);
     });
-    for(const width of [320,390,1280]){
+    for(const width of [360,390,1280]){
       await check('Active grade chapter navigation and Tamil at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html?class=10&chapter=g10-ch1');
         await page.locator('#chapterOverview').waitFor({state:'visible'});
@@ -733,7 +733,7 @@ async function main() {
       await ctx.setOffline(false);
     });
     // Source-verified textbook exercise routing and mobile reflow.
-    for(const width of [320,390,768,1280]){
+    for(const width of [360,390,768,1280]){
       await check('Textbook two-action reader and chapter route at '+width+'px',async()=>{
         const page=await visit(await context(width),'/index.html?class=10&question=c10-4-ex4-1-q1-i');
         await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});

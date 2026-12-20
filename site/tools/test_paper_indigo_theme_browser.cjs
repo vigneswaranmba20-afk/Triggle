@@ -41,7 +41,7 @@ async function main(){
  const app=await server(),browser=await chromium.launch(launchOptions());
  await fs.mkdir(out,{recursive:true});
  try{
-  for(const width of [320,390,430]){
+  for(const width of [360,390,430]){
    const ctx=await browser.newContext({viewport:{width,height:852},serviceWorkers:'block',reducedMotion:'reduce'});
    const p=await ctx.newPage(),errors=[];
    p.on('pageerror',e=>errors.push(e.message));

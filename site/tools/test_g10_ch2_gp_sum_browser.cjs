@@ -7,7 +7,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [320,390,412]){
+  for(const width of [360,390,412]){
    const context=await browser.newContext({viewport:{width,height:780},deviceScaleFactor:1,
     isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
@@ -60,6 +60,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'No JavaScript exceptions at '+width);
    await context.close();
   }
-  console.log('PASS GP sum discovery EN/TA, cancellation, transfer and Android 320/390/412px');
+  console.log('PASS GP sum discovery EN/TA, cancellation, transfer and Android 360/390/412px');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

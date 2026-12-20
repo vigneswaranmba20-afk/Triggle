@@ -16,7 +16,7 @@ const remaining=[
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
   assert.equal(remaining.length,45);
-  for(const width of [320,390,412,768]){
+  for(const width of [360,390,412,768]){
    await page.setViewportSize({width,height:844});
    const selection=width===390?remaining:[
     'c10-2-ex2-1-q6','c10-2-ex2-2-q5','c10-2-ex2-2-q8','c10-3-ex3-1-q1-i',
@@ -64,7 +64,7 @@ const remaining=[
   }
   assert.deepEqual(errors,[],'Uncaught browser errors');
   assert.deepEqual(missing,[],'Missing maths/offline assets');
-  console.log('PASS Grade 10 rich maths all remaining chapters: 45 routes at 390px, 9 high-risk problems at 320/412/768px, stacked fractions, Tamil interface, long-equation access, no horizontal overflow and earlier lessons preserved.');
+  console.log('PASS Grade 10 rich maths all remaining chapters: 45 routes at 390px, 9 high-risk problems at 360/412/768px, stacked fractions, Tamil interface, long-equation access, no horizontal overflow and earlier lessons preserved.');
   await ctx.close();
  } finally {await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

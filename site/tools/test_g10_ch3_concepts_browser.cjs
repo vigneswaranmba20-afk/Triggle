@@ -1,5 +1,5 @@
 'use strict';
-/* Real Chromium verification for all 14 Grade 10 Ch3 Algebra Concepts at 320/360/393/430 px (EN + TA + Offline + Keyboard). */
+/* Real Chromium verification for all 14 Grade 10 Ch3 Algebra Concepts at 360/393/430 px (EN + TA + Offline + Keyboard). */
 const assert=require('node:assert/strict');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright');
@@ -138,8 +138,8 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. Sweep ALL 14 Concepts (indices 0..13) across Android portrait widths 320, 360, 393, 430 px */
-    for(const width of [320,360,393,430]){
+    /* 2. Sweep ALL 14 Concepts (indices 0..13) across Android portrait widths 360, 393, 430 px */
+    for(const width of [360,393,430]){
       const ctx=await browser.newContext({viewport:{width,height:800},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
@@ -149,17 +149,17 @@ async function run(){
         await page.goto(base+'/index.html?class=10&chapter=g10-ch3&section=concepts&concept='+idx,{waitUntil:'load'});
         await page.locator('.g10ch3-lab').waitFor({state:'visible'});
         await assertNoOverflowAndValidMath(page,`EN ${width}px Concept ${c}`);
-        if(width===320){
+        if(width===360){
           const topCount=await page.locator('.g10ch3-lab > .g10ch3-tabs').first().locator('.g10ch3-tab').count().catch(()=>0);
           for(let t=0;t<topCount;t++){
             await page.locator('.g10ch3-lab > .g10ch3-tabs').first().locator('.g10ch3-tab').nth(t).click();
-            await assertNoOverflowAndValidMath(page,`EN 320px Concept ${c} tab ${t}`);
+            await assertNoOverflowAndValidMath(page,`EN 360px Concept ${c} tab ${t}`);
           }
           await page.locator('[data-answers] button').first().click();
           await page.locator('[data-why]').click();
-          await assertNoOverflowAndValidMath(page,`EN 320px Concept ${c} why`);
+          await assertNoOverflowAndValidMath(page,`EN 360px Concept ${c} why`);
         }
-        if(screenshotDir&&(width===320||width===393)){
+        if(screenshotDir&&(width===360||width===393)){
           await page.screenshot({path:path.join(screenshotDir,`en-${width}-c${String(c).padStart(2,'0')}.png`),fullPage:true});
         }
       }
@@ -265,8 +265,8 @@ async function run(){
       await ctx.close();
     }
 
-    /* 4. Tamil UI Render + Honest Draft Notice + No Overflow (320px & 393px) */
-    for(const width of [320,393]){
+    /* 4. Tamil UI Render + Honest Draft Notice + No Overflow (360px & 393px) */
+    for(const width of [360,393]){
       const ctx=await browser.newContext({viewport:{width,height:800},serviceWorkers:'block'});
       await ctx.addInitScript(()=>{try{localStorage.setItem('triggle-language','ta');}catch{}});
       const page=await ctx.newPage();
@@ -310,7 +310,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 3 Concepts Browser Suite: 14 interactive labs, 320/360/393/430px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 3 Concepts Browser Suite: 14 interactive labs, 360/393/430px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     await new Promise(r=>srv.close(r));

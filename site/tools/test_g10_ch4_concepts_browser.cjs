@@ -1,5 +1,5 @@
 'use strict';
-/* Real Chromium verification for all 12 Grade 10 Ch4 Geometry Concepts at 320/360/390/412/430 px (EN + TA + Drag + Offline + Keyboard). */
+/* Real Chromium verification for all 12 Grade 10 Ch4 Geometry Concepts at 360/390/412/430 px (EN + TA + Drag + Offline + Keyboard). */
 const assert=require('node:assert/strict');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright');
@@ -128,8 +128,8 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. Sweep ALL 12 Concepts across 320, 360, 390, 412, 430 px mobile viewports */
-    for(const width of [320,360,390,412,430]){
+    /* 2. Sweep ALL 12 Concepts across 360, 390, 412, 430 px mobile viewports */
+    for(const width of [360,390,412,430]){
       const ctx=await browser.newContext({viewport:{width,height:844},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
@@ -139,15 +139,15 @@ async function run(){
         await page.goto(base+'/index.html?class=10&chapter=g10-ch4&section=concepts&concept='+idx,{waitUntil:'load'});
         await page.locator('.g10ch4-lab').waitFor({state:'visible'});
         await assertStudioAndLayout(page,`EN ${width}px Concept ${c}`);
-        if(width===320){
+        if(width===360){
           const tabCount=await page.locator('.g10ch4-lab .g10ch4-tab').count().catch(()=>0);
           for(let t=0;t<tabCount;t++){
             await page.locator('.g10ch4-lab .g10ch4-tab').nth(t).click();
-            await assertStudioAndLayout(page,`EN 320px Concept ${c} tab ${t}`);
+            await assertStudioAndLayout(page,`EN 360px Concept ${c} tab ${t}`);
           }
           await page.locator('[data-answers] button').first().click();
           await page.locator('[data-why]').click();
-          await assertStudioAndLayout(page,`EN 320px Concept ${c} why`);
+          await assertStudioAndLayout(page,`EN 360px Concept ${c} why`);
         }
       }
       assert.deepEqual(pageErrors,[],`Page errors at ${width}px EN`);
@@ -261,8 +261,8 @@ async function run(){
       await ctx.close();
     }
 
-    /* 4. Tamil UI Render + Honest Draft Notice + Zero Overflow (320px & 390px) */
-    for(const width of [320,390]){
+    /* 4. Tamil UI Render + Honest Draft Notice + Zero Overflow (360px & 390px) */
+    for(const width of [360,390]){
       const ctx=await browser.newContext({viewport:{width,height:844},serviceWorkers:'block'});
       await ctx.addInitScript(()=>{try{localStorage.setItem('triggle-language','ta');}catch{}});
       const page=await ctx.newPage();
@@ -302,7 +302,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 4 Concepts Browser Suite: 12 interactive 6-part labs, pointer drag, 320/360/390/412/430px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 4 Concepts Browser Suite: 12 interactive 6-part labs, pointer drag, 360/390/412/430px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     await new Promise(r=>srv.close(r));

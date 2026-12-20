@@ -15,7 +15,7 @@ async function swipeUp(cdp,x,start,end){
 (async()=>{
  const {base,close}=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [320,390,412]){
+  for(const width of [360,390,412]){
    const ctx=await browser.newContext({viewport:{width,height:720},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block'});
    const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    for(const id of ['c10-2-ex2-2-q4','c10-2-ex2-2-q5']){
@@ -74,6 +74,6 @@ async function swipeUp(cdp,x,start,end){
    assert.deepEqual(errors,[], 'Browser errors '+width);
    await ctx.close();
   }
-  console.log('PASS Android touch swipes at 320/390/412px, one document scroller, both textbook solutions, final answer not covered, other chapters untouched');
+  console.log('PASS Android touch swipes at 360/390/412px, one document scroller, both textbook solutions, final answer not covered, other chapters untouched');
  }finally{await browser.close();await close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

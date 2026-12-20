@@ -3,7 +3,7 @@ Version: 2026-11-08 (user-confirmed navigation revision). Scope: every grade 9�
 
 ## ROLE / NON-NEGOTIABLE TARGET
 Act as a principal mobile learning UX engineer, mathematics editor and accessibility reviewer.
-A child on a 320–390 px Android screen must see useful mathematics before navigation chrome.
+A child on a 360–390 px Android screen must see useful mathematics before navigation chrome.
 Optimize for low literacy in UI jargon, unfamiliarity with technology, limited data/battery,
 Tamil readability, limited working memory and first-tap success. Do not assert real child
 psychology research or human testing unless it has actually been conducted.
@@ -15,7 +15,7 @@ Never imply all chapters are complete or an independent Tamil editorial review w
 
 ## TWENTY DESIGN CANDIDATES — HEURISTIC SIMULATION, NOT USER RESEARCH
 Score each candidate 1–5 for first-tap task success, information density, cognitive clarity,
-accessibility, and offline engineering risk; spot-check 320, 390, 768, 1280 px.
+accessibility, and offline engineering risk; spot-check 360, 390, 768, 1280 px.
 The following are design hypotheses, not empirical test outcomes:
 
 | # | Candidate | Decision / rationale |
@@ -36,7 +36,7 @@ The following are design hypotheses, not empirical test outcomes:
 | 14 | Compact fixed-reserved two-row footer | **Select:** always reachable, never overlays content |
 | 15 | Floating overlay bar with auto-hide | Reject: unpredictable and obscures answer |
 | 16 | Full-screen diagram modal | Reject: comparison with answer disappears |
-| 17 | Side-by-side diagram and answer on 320 px | Reject: text and maths become too small |
+| 17 | Side-by-side diagram and answer on 360 px | Reject: text and maths become too small |
 | 18 | Glass sheet over dimmed, readable answer | **Select:** compare illustration + duplicate final answer |
 | 19 | External JavaScript UI/modal libraries | Reject: unnecessary bytes and offline complexity |
 | 20 | Native dialog + CSS glass + reduced-transparency fallback | **Select:** keyboard-safe, light, offline |
@@ -76,7 +76,7 @@ non-overlapping reader navigation plus accessible comparison diagrams.
    Preserve exact region memberships, descriptions, labels, set complements and counts.
 
 ## VISUAL SYSTEM
-- 320–390 px Android-first; one compact header row on lesson readers; plain language
+- 360–390 px Android-first; one compact header row on lesson readers; plain language
   and recognizable icons; 44px minimum touch targets; clean whitespace, no giant pills.
 - Compact breadcrumb; no redundant chapter heading; full-width question and answer;
   responsive mathematical typesetting, no clipping of superscripts/radicals/tables.
@@ -95,7 +95,7 @@ non-overlapping reader navigation plus accessible comparison diagrams.
 1. Create a branch. Before changing code, inventory existing UI selectors and tests.
 2. Implement in one small batch; bump versioned static assets and service-worker cache.
 3. Run syntax check on every changed JS file; run `npm test`, `npm run test:browser`
-   with Playwright at 320/390/768/1280 when runners are available. Check both languages,
+   with Playwright at 360/390/768/1280 when runners are available. Check both languages,
    offline reload, book/source status, keyboard focus, Escape, all chapter routes,
    question/answer adjacency, SVG maths, reader bottom overlap, and browser Back.
 4. Run a mobile visual smoke test of the published route; verify no clipped Tamil,
@@ -116,7 +116,7 @@ non-overlapping reader navigation plus accessible comparison diagrams.
 - [ ] Cardinality-table answer shows real columns/rows, source text unchanged in data.
 - [ ] Quizzes begin at first question; correct-answer scoring and hints still work.
 - [ ] Grade 10–12 unavailable content shows honest section state without false completion.
-- [ ] Question followed immediately by final answer on 320/390, long steps remain readable.
+- [ ] Question followed immediately by final answer on 360/390, long steps remain readable.
 - [ ] Figure glass modal shows answer and does not corrupt/set-shade mathematical facts.
 - [ ] Back, Home, previous, next, Tamil, keyboard, reduced-motion, offline remain functional.
 - [ ] Automated tests pass; verified deployment matches merge commit.

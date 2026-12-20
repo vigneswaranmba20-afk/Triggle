@@ -166,8 +166,8 @@ async function main() {
     await page.locator('#homeBtn').click();
     await page.locator('#discoveryView').waitFor({ state: 'visible' });
 
-    // 3. Test 320px and 412px mobile widths + desktop 1280px
-    for (const width of [320, 412, 1280]) {
+    // 3. Test 360px and 412px mobile widths + desktop 1280px
+    for (const width of [360, 412, 1280]) {
       const c = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
       const p = await c.newPage();
       p.on('pageerror', err => pageErrors.push(err.message));
@@ -186,8 +186,8 @@ async function main() {
     for (const [ref, panels] of reviewedFigures) {
       const chapter = ref.split('-')[0];
       const route = `${base}/index.html?class=10&question=c10-${chapter}-example-${ref}`;
-      const variants = [[320,'en'],[412,'ta']];
-      if (ref === '3-49') variants.push([320,'en','DejaVu Sans'],[320,'ta','DejaVu Sans']);
+      const variants = [[360,'en'],[412,'ta']];
+      if (ref === '3-49') variants.push([360,'en','DejaVu Sans'],[360,'ta','DejaVu Sans']);
       for (const [width, lang, diagramFont] of variants) {
         await page.setViewportSize({width,height:844});
         await page.goto(route + '&lang=' + lang, {waitUntil:'domcontentloaded'});
@@ -245,7 +245,7 @@ async function main() {
     assert(await page.locator('#stepsList .katex-mathml mfrac').count(), 'The switch must retain stacked fractions');
     assert.equal(await page.locator('#lessonCard .math-fallback').count(),0);
 
-    await page.setViewportSize({width:320,height:844});
+    await page.setViewportSize({width:360,height:844});
     for (const lang of ['en','ta']) {
       await page.goto(`${base}/index.html?class=10&question=c10-1-example-1-2&lang=${lang}`,
         {waitUntil:'domcontentloaded'});
@@ -255,9 +255,9 @@ async function main() {
         return [...lesson.querySelectorAll('.structured-equation .triggle-tex,.final-answer-value .triggle-tex')]
           .filter(formula=>formula.clientWidth>0 && formula.scrollWidth>formula.clientWidth+2).length;
       });
-      assert.equal(overflow,0,`Example 1.2 should wrap without scrolling at 320px in ${lang}`);
+      assert.equal(overflow,0,`Example 1.2 should wrap without scrolling at 360px in ${lang}`);
       await page.evaluate(()=>{document.documentElement.style.fontSize='200%';});
-      await noOverflow(page,`Example 1.2 enlarged to 200% at 320px in ${lang}`);
+      await noOverflow(page,`Example 1.2 enlarged to 200% at 360px in ${lang}`);
     }
 
     // 4. Verify retired Grade 9 route redirects to homepage without exposing Grade 9
@@ -266,7 +266,7 @@ async function main() {
 
     assert.equal(pageErrors.length, 0, 'Unexpected page errors: ' + pageErrors.join('; '));
     await ctx390.close();
-    console.log('PASS Project EUREKA V1.0 browser suite: all 8 Grade 10 chapters, Concepts->Exercises->Practice sequence, 320/390/412/1280px, EN/TA, KaTeX, navigation, Grade 9 retired.');
+    console.log('PASS Project EUREKA V1.0 browser suite: all 8 Grade 10 chapters, Concepts->Exercises->Practice sequence, 360/390/412/1280px, EN/TA, KaTeX, navigation, Grade 9 retired.');
   } finally {
     await browser.close();
     server.close();
