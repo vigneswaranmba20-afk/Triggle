@@ -701,6 +701,11 @@
   .workshop-journey .mc-stage .mc-cipher-flow { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.15rem; }
   .workshop-journey .mc-stage .mc-cipher-card { min-width:0; padding:.15rem; overflow-wrap:anywhere; }
   .workshop-journey .mc-stage .mc-control { gap:0; }
+  /* Keep row selection beside the augmented matrix so that a multiline
+     warning stays visible on compact phones. Large entries reflow below. */
+  .workshop-journey .mc-stage .mc-visual:has(.mc-drag-rows) {
+    flex-flow:row wrap; column-gap:1rem;
+  }
   .workshop-journey .mc-stage .mc-controls:has([data-control=kind]) { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .workshop-journey .mc-stage .mc-control:is([data-control=scalar],[data-control=kind],[data-control=rhs]) {
     flex-direction:row; align-items:center; gap:.4rem;

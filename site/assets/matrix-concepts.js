@@ -418,9 +418,10 @@
         const decision=history.length>=12?'12 steps explored. Reset to start a fresh sequence.':sameRow?'Choose two different rows.':
           zeroMultiplier?(kind==='scale'?'k must be nonzero. Multiplying by zero would erase an equation.':'Adding zero leaves the row unchanged. Choose a nonzero multiplier.'):
           'Selected operation: '+describe({kind,target:+target-1,source:+source-1,k:+scalar});
-        const last=lastOperation?'Last operation: '+describe(lastOperation)+'<br>':'';
-        result(last+decision);
-        panel.querySelector('.mc-key').append(document.createTextNode(ec.ok?'Echelon form: pivots step right; any zero rows are at the bottom.':'Not yet echelon form. Try R₂ ← R₂ − 2R₁, then R₃ ← R₃ − R₁, then R₃ ← R₃ − R₂.'));
+        result((ec.ok?'Echelon form':'Not yet echelon form')+'<br>'+decision);
+        const key=panel.querySelector('.mc-key');
+        if(lastOperation)key.append(document.createTextNode('Last operation: '+describe(lastOperation)),document.createElement('br'));
+        key.append(document.createTextNode(ec.ok?'Echelon form: pivots step right; any zero rows are at the bottom.':'Not yet echelon form. Try R₂ ← R₂ − 2R₁, then R₃ ← R₃ − R₁, then R₃ ← R₃ − R₂.'));
         takeaway('Every legal operation is reversible and changes the whole equation, including its constant.');
       }draw();
     }
