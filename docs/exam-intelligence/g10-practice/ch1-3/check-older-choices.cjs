@@ -23,7 +23,7 @@ const norm = text => text.replace(/\s/g, '').replaceAll('-', '−').toLowerCase(
   const app = await server();
   const browser = await chromium.launch(launchOptions());
   try {
-    const page = await browser.newPage({viewport:{width:360,height:800}});
+    const page = await browser.newPage({viewport:{width:360,height:802}});
     for (const [slug, [correct, values]] of Object.entries(choices)) {
       for (const lang of ['en','ta']) {
         await page.goto(app.base + '/exam-papers/?view=chapters&question=tn-g10-' + slug + '&lang=' + lang);

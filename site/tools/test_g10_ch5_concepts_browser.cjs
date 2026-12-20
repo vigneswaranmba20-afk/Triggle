@@ -1,5 +1,6 @@
 'use strict';
-/* Real Chromium verification for all 12 Grade 10 Ch5 Coordinate Geometry Concepts at 360/390/412/430 px (EN + TA + Drag + Offline + Keyboard). */
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
+/* Real Chromium verification for all 12 Grade 10 Ch5 Coordinate Geometry Concepts at 360/390/412 px (EN + TA + Drag + Offline + Keyboard). */
 const assert=require('node:assert/strict');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium,webkit}=require('playwright');
@@ -27,6 +28,7 @@ function startServer(){
 }
 
 async function assertStudioAndLayout(page,ctxLabel){
+  await assertSingleScreen(page.locator('.g10ch4-lab'), ctxLabel);
   await page.evaluate(async()=>{await document.fonts.ready;await new Promise(requestAnimationFrame);});
   const check=await page.evaluate(()=>{
     const doc=document.documentElement;
@@ -245,7 +247,7 @@ async function inclinationCorner(svg) {
   });
 }
 
-const graphViewports=[[360,640],[360,802],[375,812],[390,844],[412,915],[430,932],[768,1024],[1280,900],[844,390]];
+const graphViewports=[[360, 802], [390, 844], [412, 915],[768,1024],[1280,900]];
 
 async function assertInclinationLabelMatrix(page,base) {
   const graph=page.locator('svg.g10ch4-svg');
@@ -274,8 +276,8 @@ async function assertInclinationLabelMatrix(page,base) {
   }
   const key=page.locator('.diagramguard-coordinate-key');
   const coordinates=await key.innerText();
-  await page.setViewportSize({width:360,height:844});
-  await assertCoordinateLabels(page,200,'Tamil landscape-to-portrait resize');cases++;
+  await page.setViewportSize({width:360,height:802});
+  await assertCoordinateLabels(page,200,'Tamil portrait resize');cases++;
   assert.equal(await key.innerText(),coordinates,'resize retains dragged coordinates');
   console.log(`PASS ${cases} bilingual inclination label states, including intermediate pointer drags`);
 }
@@ -531,7 +533,7 @@ async function run(){
     }
 
     if(process.argv.includes('--angles-only')){
-      const page=await browser.newPage({viewport:{width:360,height:844},serviceWorkers:'block'});
+      const page=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
       await assertRenderedAngles(page,base);
       await assertRenderedPreviews(page,base);
       await assertInteractiveEdges(page,base);
@@ -574,9 +576,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. All 12 concepts across 360px and 390px in EN + TA */
-    for(const width of [360,390]){
-      const ctx=await browser.newContext({viewport:{width,height:740},serviceWorkers:'block'});
+    /* 2. All 12 concepts across 360/390/412px in EN + TA */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 740)},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
 
@@ -597,9 +599,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 3. Responsive checks across 360, 412, and 430px */
-    for(const width of [360,412,430]){
-      const ctx=await browser.newContext({viewport:{width,height:800},serviceWorkers:'block'});
+    /* 3. Responsive checks across 360, 390 and 412px */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 800)},serviceWorkers:'block'});
       const page=await ctx.newPage();
       for(const i of [1,4,8,10]){
         await page.goto(base+'/index.html?class=10&chapter=g10-ch5&section=concepts&concept='+i,{waitUntil:'load'});
@@ -655,7 +657,7 @@ async function run(){
 
     /* 5. Angles measured in actual rendered SVG after presets and drags */
     {
-      const ctx=await browser.newContext({viewport:{width:360,height:844},serviceWorkers:'block'});
+      const ctx=await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'block'});
       const page=await ctx.newPage();
       await assertRenderedAngles(page,base);
       await assertRenderedPreviews(page,base);
@@ -680,7 +682,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 5 Concepts Browser Suite: 12 interactive 6-part labs, equal grid scales and rendered angles, pointer drag, 360/390/412/430px, EN/TA, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 5 Concepts Browser Suite: 12 interactive 6-part labs, equal grid scales and rendered angles, pointer drag, 360/390/412px, EN/TA, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     srv.close();

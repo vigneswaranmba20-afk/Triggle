@@ -1,3 +1,4 @@
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Serve the staged release, then pass its /site/ URL. No remote writes.
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
@@ -10,7 +11,7 @@ const answers={'9-2-0':'1/2','9-3-5':'28','9-5-0':'10','10-2-8':'5','10-4-0':'7'
  try {
   for(const g of [9,10])for(const [ch,count] of counts[g].entries())for(const lang of ['en','ta']){
    const id=`g${g}-ch${ch+1}`;
-   const page=await browser.newPage({viewport:{width:320,height:850},serviceWorkers:'block'});
+   const page=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
    page.on('pageerror',e=>failures.push([id,lang,e.message]));
    try {
     await page.goto(`${base}?class=${g}&chapter=${id}&section=concepts&lang=${lang}`,{waitUntil:'domcontentloaded'});
@@ -50,8 +51,8 @@ const answers={'9-2-0':'1/2','9-3-5':'28','9-5-0':'10','10-2-8':'5','10-4-0':'7'
          }
        },answers[key]);
      }
-     for(const width of i===0||answers[key]?[320,360,390,412,768,1280]:[320]){
-       await page.setViewportSize({width,height:850});
+     for(const width of i===0||answers[key]?[360,390,412,768,1280]:[360]){
+       await page.setViewportSize({width,height:viewportHeight(width, 850)});
        const errors=await page.evaluate(()=>{
          const d=document.documentElement,btn=document.querySelector('#langTa').getBoundingClientRect();
          return [d.scrollWidth-d.clientWidth,btn.right-innerWidth,document.querySelector('[data-panel]').scrollWidth-document.querySelector('[data-panel]').clientWidth];

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
@@ -88,13 +89,13 @@ async function run() {
         await page.waitForFunction(() => document.querySelector('.why-step-g10'));
         if (item.figureSrc) await page.waitForFunction(() => document.querySelector('#inlineFigureVisual img')?.naturalWidth > 0);
         for (const width of widths) {
-          await page.setViewportSize({width, height: 844});
+          await page.setViewportSize({width, height: viewportHeight(width)});
           await page.waitForFunction(() => document.fonts.status === 'loaded');
           await checkReader(page, item, lang, width);
         }
       }
     }
-    await page.setViewportSize({width: 360, height: 844});
+    await page.setViewportSize({width: 360, height: 802});
     await page.goto(questionUrl(base, 'c10-3-ex3-16-q1-i'));
     await page.locator('#inlineFigureOpen').click();
     await page.locator('#figureDialog[open] #diagramContent img').waitFor();
@@ -134,7 +135,7 @@ async function run() {
     assert.deepEqual(errors, []);
     await page.close();
 
-    const offline = await browser.newContext({viewport: {width: 360, height: 800}});
+    const offline = await browser.newContext({viewport: {width: 360, height: 802}});
     try {
       const cached = await offline.newPage();
       const url = questionUrl(base, 'c10-3-ex3-16-q3');

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../mobile-viewports.cjs');
 const assert=require('node:assert/strict'),fs=require('node:fs'),{chromium}=require('playwright');
 const rows=require('../../docs/socrates/coverage.json');
 const base=process.env.SITE||'http://127.0.0.1:3463/site/',dir=process.env.EVIDENCE;
@@ -7,9 +8,9 @@ const target=(id,lang)=>{
   const r=rows.find(r=>r.id===id);
   return base+(r.grade===12?'g12-preview/?lang='+lang+r.route:r.route+'&lang='+lang);
 };
-const widths=process.env.QUICK?[320]:[320,360,390,414,768,1280];
+const widths=process.env.QUICK?[360]:[360,390,412,768,1280];
 async function run(b,id,lang){
-  const p=await b.newPage({hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce',viewport:{width:320,height:820}});
+  const p=await b.newPage({hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce',viewport:{width:360,height:802}});
   p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push([id,e.message]));
   const app=p.locator('.study-apply'),options=app.locator('.study-options button'),help=app.locator('button.study-help');
   const feedback=app.locator('.study-observation');
@@ -24,7 +25,7 @@ async function run(b,id,lang){
       assert.equal(await app.locator('[data-result]').count(),0);
     }
     for(const width of widths){
-      await p.setViewportSize({width,height:820});
+      await p.setViewportSize({width,height:viewportHeight(width, 820)});
       async function inspect(state,active=-1){
         const info=await app.evaluate(async(n,{active,zoom})=>{
           await document.fonts.ready;
@@ -85,7 +86,7 @@ async function run(b,id,lang){
         assert.equal(await feedback.innerText(),text);assert.equal(p.url(),start);
         if(id===inverse)assert.equal(await options.first().getAttribute('aria-pressed'),'true');
         if(i===0){
-          await p.setViewportSize({width:width+2,height:820});await p.setViewportSize({width,height:820});
+          await p.setViewportSize({width:width===360?390:360,height:width===360?844:802});await p.setViewportSize({width,height:viewportHeight(width, 820)});
           assert.equal(await h.getAttribute('aria-expanded'),'true');
         }
       }
@@ -95,7 +96,7 @@ async function run(b,id,lang){
         assert.equal(await options.last().getAttribute('aria-pressed'),'true');
         assert.equal(await app.locator('form [data-result]').count(),1);
         await inspect('correct');
-        if(width===320)await shot('correct-'+zoom,app);
+        if(width===360)await shot('correct-'+zoom,app);
       }
     }
   }

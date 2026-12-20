@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Browser acceptance: adaptive mobile reading, grade coverage, and figures.
 const assert=require('node:assert/strict');
 const fs=require('node:fs/promises'),http=require('node:http'),path=require('node:path');
@@ -18,8 +19,8 @@ async function main(){
  let browser; const base='http://127.0.0.1:'+server.address().port;
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
-  for(const width of [360,390,768,1280]){
-   const ctx=await browser.newContext({viewport:{width,height:width===360?640:840},serviceWorkers:'block',reducedMotion:'reduce'});
+  for(const width of [360,390,412,768,1280]){
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 840)},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await ctx.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
    const grade10='c10-1-1-2-q5';

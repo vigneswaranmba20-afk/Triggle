@@ -1,4 +1,5 @@
-"""Isolated build + Playwright browser verification for Grade 12 Chapters 9–12 worked examples (140 items, EN/TA, 360px & 390px)."""
+"""Isolated build + Playwright browser verification for Grade 12 Chapters 9–12 worked examples (140 items, EN/TA, 360/390/412px)."""
+from mobile_viewports import viewport_height
 import functools
 from http.server import ThreadingHTTPServer
 import json
@@ -27,9 +28,9 @@ def run(build: Path):
                 executable_path=os.environ.get("CHROMIUM_PATH") or "/usr/bin/google-chrome",
                 args=["--no-sandbox"],
             )
-            # 1. Navigation & UI checks at 360px and 390px
-            for width in (360, 390):
-                ctx = browser.new_context(viewport={"width": width, "height": 844}, is_mobile=True, has_touch=True, reduced_motion="reduce")
+            # 1. Navigation & UI checks at 360/390/412px
+            for width in (360, 390, 412):
+                ctx = browser.new_context(viewport={"width": width, "height": viewport_height(width, 844)}, is_mobile=True, has_touch=True, reduced_motion="reduce")
                 page = ctx.new_page()
                 page.on("pageerror", lambda e: errors.append(str(e)))
                 page.on("response", lambda r: missing.append(r.url) if r.status == 404 else None)
@@ -95,7 +96,7 @@ def run(build: Path):
 
     assert not errors, f"Page errors: {errors}"
     assert not missing, f"404 assets: {missing}"
-    print("PASS 140/140 Grade 12 worked examples browser check (Ch 9-12, EN & TA, 360px/390px, KaTeX, SVGs, navigation, legacy/SOCRATES readers).")
+    print("PASS 140/140 Grade 12 worked examples browser check (Ch 9-12, EN & TA, 360/390/412px, KaTeX, SVGs, navigation, legacy/SOCRATES readers).")
 
 
 if __name__ == "__main__":

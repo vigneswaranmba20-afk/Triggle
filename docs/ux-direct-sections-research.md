@@ -34,7 +34,7 @@ On narrow phones, both the workspace and the lesson container may have scroll of
 - Uses existing vanilla JS, semantic markup and scoped CSS; no runtime library, build chain, paid AI, remote image or subscription added.
 - Existing 41 mapped chapters, 105 legacy questions, offline service worker, bilingual content, deep mathematical explanations and mathematics notation stay unchanged.
 - A new offline cache revision ensures the updated Home/navigation code appears after the next visit.
-- Test via GitHub Playwright in 320px/390px/1280px English and Tamil, deep links and Browser Back, sections with and without content, accurate solved examples/exercises, question back navigation, offline cache and no page-wide horizontal overflow.
+- Test via GitHub Playwright in 360 × 802, 390 × 844, 412 × 915 and desktop 1280px English and Tamil, deep links and Browser Back, sections with and without content, accurate solved examples/exercises, question back navigation, offline cache and no page-wide horizontal overflow.
 
 ## Limitations
 

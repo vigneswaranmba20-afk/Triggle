@@ -5,7 +5,7 @@ const path = require('node:path');
 const {chromium, devices, webkit} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
 
-const sizes = [[360, 802], [360, 640], [390, 844], [412, 915], [430, 932]];
+const sizes = [[360, 802], [390, 844], [412, 915]];
 const readers = [
   {grade: 10, chapter: 2, question: 'c10-2-ex2-1-q1', practice: 'c10-2-2-practice-19'}
 ];
@@ -222,6 +222,6 @@ async function verifySelection(page, chapterTrigger, grade, chapter) {
     await browser.close();
     await app?.close();
   }
-  assert.equal(chapterRows, 160, 'Every Grade 10 chapter in both languages at five widths and two text sizes');
+  assert.equal(chapterRows, 8 * 2 * sizes.length * 2, 'Every Grade 10 chapter in both languages at all phone sizes and two text sizes');
   console.log('PASS selection dialogs · ' + (useWebKit ? 'WebKit' : 'Chromium') + ' · ' + chapterRows + ' chapter rows and ' + otherDialogs + ' class, exercise and question dialogs');
 })().catch(error => { console.error(error); process.exitCode = 1; });

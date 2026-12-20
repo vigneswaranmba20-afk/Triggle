@@ -43,7 +43,7 @@ async function run() {
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   const origin = 'http://127.0.0.1:'+server.address().port;
   const browser = await chromium.launch(launchOptions());
-  const context = await browser.newContext({ viewport:{width:360,height:800} });
+  const context = await browser.newContext({ viewport:{width:360,height:802} });
   try {
     const page = await context.newPage();
     await page.goto(origin+'/site/?class=10&question=c10-1-1-6-q8&lang=ta');

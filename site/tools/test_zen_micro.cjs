@@ -4,7 +4,6 @@ const fs = require('node:fs'),
 const { server } = require('./dashboard_test_support.cjs');
 const profiles = [
   [360, 802],
-  [360, 640],
   [390, 844],
   [412, 915],
 ];

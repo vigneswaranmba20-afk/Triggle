@@ -11,7 +11,7 @@ Exercises 6.1–6.3 have 33 data-driven entries (the original Q9 pilot remains s
 - Planner: existing and new fail-closed tests, early Python/JavaScript syntax check, verified publication baseline, canonical data proof, recomputed candidate diff and changed IDs.
 - Core: curriculum and site checks.
 - Security: unchanged Firestore rules tests.
-- Grade 12: actual staged release, independent exercise mathematics, both languages at 360/390/412px in parallel, exact question and stage rendering, mark provenance/totals, KaTeX and overflow checks, offline reload, and Grade 12 auth regression.
+- Grade 12: actual staged release, independent exercise mathematics, both languages at 360 × 802, 390 × 844 and 412 × 915 in parallel, exact question and stage rendering, mark provenance/totals, KaTeX and overflow checks, offline reload, and Grade 12 auth regression.
 - Pages: same staged artifact build and SHA-bound manifest, plus static checks that the unchanged redirect cannot leak Grade 12 data. The full Pages browser suite is retained for all other strategies.
 - Final gate: no missing, stale, skipped or unsuccessful required evidence; checks the actual candidate diff again.
 - Publication: existing SHA-checked Pages and Cloudflare workflows, plus exact live verification of the new SOCRATES data and renderer assets on both Cloudflare hosts.

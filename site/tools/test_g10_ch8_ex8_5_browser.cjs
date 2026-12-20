@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const {numberedChoices} = require('./guru_choice_fixtures.cjs');
 const {chromium} = require('playwright');
@@ -14,7 +15,7 @@ const {items} = require('../data/textbook-fidelity/g10-ch8-ex8-5.json');
     page.on('pageerror', error => errors.push(error.message));
     const open = id => page.goto(app.base + '/index.html?class=10&question=' + id);
     for (const width of [360, 390, 412]) {
-      await page.setViewportSize({width, height: 900});
+      await page.setViewportSize({width, height: viewportHeight(width)});
       for (const lang of ['en', 'ta']) {
         await open(items[0].id);
         await page.locator(lang === 'ta' ? '#langTa' : '#langEn').click();

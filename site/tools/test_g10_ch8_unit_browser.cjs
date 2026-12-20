@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
@@ -14,7 +15,7 @@ const {items} = require('../data/textbook-fidelity/g10-ch8-unit.json');
     const open = id => page.goto(app.base + '/index.html?class=10&question=' + id);
     const compact = text => text.replace(/\s+/g, ' ').trim();
     for (const width of [360, 390, 412]) {
-      await page.setViewportSize({width, height: 900});
+      await page.setViewportSize({width, height: viewportHeight(width)});
       for (const lang of ['en', 'ta']) {
         await open(items[0].id);
         await page.locator(lang === 'ta' ? '#langTa' : '#langEn').click();

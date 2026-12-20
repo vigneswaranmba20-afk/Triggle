@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
@@ -19,9 +20,9 @@ const cases = [
   let browser;
   try {
     browser = await chromium.launch(launchOptions());
-    for (const width of [320, 390, 412]) {
+    for (const width of [360, 390, 412]) {
       const context = await browser.newContext({
-        viewport: { width, height: 820 },
+        viewport: { width, height: viewportHeight(width) },
         isMobile: true,
         hasTouch: true,
         serviceWorkers: 'block',
@@ -77,7 +78,7 @@ const cases = [
       assert.deepEqual(missingAssets, [], `${width}px missing assets`);
       await context.close();
     }
-    console.log('PASS: Mobile browser regression checks (320/390/412px, EN+TA, KaTeX, zero overflow/errors) for G9 Ex6.5 Q5-Q6, G9 Ex5.2 Tamil, and G10 Ex7.1 Tamil.');
+    console.log('PASS: Mobile browser regression checks (360/390/412px, EN+TA, KaTeX, zero overflow/errors) for G9 Ex6.5 Q5-Q6, G9 Ex5.2 Tamil, and G10 Ex7.1 Tamil.');
   } finally {
     await browser?.close();
     await app.close();

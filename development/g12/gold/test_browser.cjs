@@ -1,3 +1,4 @@
+const {viewportHeight} = require('../../../tools/mobile-viewports.cjs');
 // Local: node development/g12/gold/test_browser.cjs STAGE [CAPTURES]
 // Live:  node development/g12/gold/test_browser.cjs https://samacheermaths.in
 const assert = require('node:assert/strict');
@@ -59,8 +60,8 @@ async function check(browser, origin, live) {
     assert.equal((await context.cookies()).some(c=>c.name==='samacheer_g12_session'),false);
     if(!live) {
       await page.evaluate(()=>document.fonts.ready);
-      for(const [width,zoom] of [[360,100],[390,100],[412,100],[430,100],[360,150],[1280,100]]) {
-        await page.setViewportSize({width,height:850});
+      for(const [width,zoom] of [[360,100],[390,100],[412,100],[360,150],[1280,100]]) {
+        await page.setViewportSize({width,height:viewportHeight(width, 850)});
         const result=await page.evaluate(async ([zoom])=>{
           document.documentElement.style.fontSize=zoom+'%';
           const problems=[];

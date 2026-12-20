@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),fs=require('node:fs/promises');
 const {chromium,webkit}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
@@ -9,7 +10,7 @@ const migrated=[
  ...require('../../docs/curriculum/grade-12/batches/g12-ch1-ex1-3.json').records
 ];
 assert.equal(migrated.length,32);
-const widths=[320,360,390,412,1280];
+const widths=[360,390,412,1280];
 async function geometry(page){
  const metrics=await page.evaluate(()=>{
   const formulas=[...document.querySelectorAll('#lessonCard .triggle-tex')];
@@ -26,7 +27,7 @@ async function run(engine,name,base){
  const browser=await engine.launch(name==='chromium'?launchOptions():{headless:true,...(process.env.WEBKIT_PATH?{executablePath:process.env.WEBKIT_PATH}:{})});
  try{
   for(const width of widths){
-   const ctx=await browser.newContext({viewport:{width,height:844},deviceScaleFactor:3,serviceWorkers:'block'}),page=await ctx.newPage(),errors=[],missing=[];
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 844)},deviceScaleFactor:3,serviceWorkers:'block'}),page=await ctx.newPage(),errors=[],missing=[];
    await page.addInitScript(()=>{if(!localStorage.getItem('triggle.learned.v119'))localStorage.setItem('triggle.learned.v119',JSON.stringify(['g12-ch1-ex1.1-q2-iii']));});
    page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
    await page.goto(base+'/index.html?class=12&question='+batch.records[0].id);
@@ -81,10 +82,10 @@ async function run(engine,name,base){
    const scrolling=page.locator('#math-fixture .triggle-tex[tabindex="0"]');await scrolling.focus();await page.keyboard.press('End');
    await geometry(page);
    // Exhaustive Chromium review of every remaining question at 390px and
-   // representative cases at 320/1280px. WebKit retains the original six-
+   // representative cases at 360/1280px. WebKit retains the original six-
    // question matrix, language, history, offline and multi-width regression
    // without revisiting dozens of expensive 3x pixel-ratio pages per context.
-   if(name==='chromium'&&(width===390||width===320||width===1280)){
+   if(name==='chromium'&&(width===390||width===360||width===1280)){
     const sample=width===390?migrated:[
      migrated[0],migrated[3],migrated[8],migrated[12],
      migrated[14],migrated[23],migrated[25],migrated[31]
@@ -148,6 +149,6 @@ async function run(engine,name,base){
   }
   await ctx.close();
  }finally{await browser.close();}
- console.log('PASS '+name+': six migrated questions, 320/360/390/412/1280px, 3× density, semantic math, safe fallback, scrolling, language, history, saved progress, offline fonts/rendering.');
+ console.log('PASS '+name+': six migrated questions, 360/390/412/1280px, 3× density, semantic math, safe fallback, scrolling, language, history, saved progress, offline fonts/rendering.');
 }
 (async()=>{const app=await server();try{for(const [name,engine] of Object.entries({chromium,webkit}))await run(engine,name,app.base);}finally{await app.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

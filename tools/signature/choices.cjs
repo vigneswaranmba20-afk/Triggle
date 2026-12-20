@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../mobile-viewports.cjs');
 const {chromium}=require('playwright'),fs=require('node:fs'),assert=require('node:assert/strict');
 const base=process.env.SITE||'http://127.0.0.1:3211/site/';
 const dir=process.env.EVIDENCE||'screenshots/signature-choices',samples=[],fail=[];
@@ -17,7 +18,7 @@ try{
 // A completed exam is restored across language changes. Start each
 // independent first-attempt scenario with a fresh learner profile.
 for(const [grade,route,sel] of cases)for(const lang of ['en','ta']){
-const p=await b.newPage({hasTouch:true,viewport:{width:320,height:820},serviceWorkers:'block',reducedMotion:'reduce'});
+const p=await b.newPage({hasTouch:true,viewport:{width:360,height:802},serviceWorkers:'block',reducedMotion:'reduce'});
 p.setDefaultTimeout(30000);
 p.on('pageerror',e=>fail.push([p.url(),e.message]));
 try{
@@ -38,8 +39,8 @@ for(const state of ['neutral','attempt']){
   if(exam)await p.locator('.practice-question input').first().check();
   else await first.click();
  }
- for(const width of [320,360,390,414,768,1280]){
-  await p.setViewportSize({width,height:820});
+ for(const width of [360,390,412,768,1280]){
+  await p.setViewportSize({width,height:viewportHeight(width, 820)});
   for(const zoom of [100,125]){
    const info=await p.evaluate(async({sel,zoom})=>{
     document.documentElement.style.fontSize=zoom+'%';await document.fonts.ready;
@@ -61,7 +62,7 @@ for(const state of ['neutral','attempt']){
    },{sel,zoom});
    samples.push({route,lang,state,width,zoom,...info});
    if(info.bad.length)fail.push([route,lang,state,width,zoom,info.bad.slice(0,2)]);
-   if(width===320&&zoom===100){
+   if(width===360&&zoom===100){
     await first.scrollIntoViewIfNeeded();
     await p.screenshot({path:dir+'/mcq-'+grade+'-'+cases.findIndex(row=>row[1]===route)+'-'+lang+'-'+state+'.png'});
    }

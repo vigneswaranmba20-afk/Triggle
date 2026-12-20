@@ -64,7 +64,7 @@ async function generate() {
 
   const missionMatrix = [
     ['Mission A — Android Feature Freeze', 'Stabilization-only sprint; zero redesigns, ads, payments, analytics, or G11/G12 expansion', 'Completed and verified'],
-    ['Mission B — Automated & Browser Reliability', `${e2e.passed || 0}/${e2e.total || 0} Playwright mobile E2E tests (320/360/390/412px, landscape, dark mode, offline, sync, back nav, safe areas)`, 'Completed and verified'],
+    ['Mission B — Automated & Browser Reliability', `${e2e.passed || 0}/${e2e.total || 0} Playwright mobile E2E tests (360/390/412px, dark mode, offline, sync, back nav, safe areas)`, 'Completed and verified'],
     ['Mission B — Native Package & 16 KB Inspection', `aapt2, apksigner, zipalign -c -P 16, readelf ELF scan on compiled v1.0.2 APK & AAB`, 'Completed and verified'],
     ['Mission B — Physical Android Device Testing', 'Real hardware verification (install, airplane mode, gestures, physical screen safe areas)', 'Owner action required'],
     ['Mission C — Curriculum & Math Integrity', `1,641 questions preserved (G9=${bundle.grade9Questions || 757}, G10=${bundle.grade10Questions || 884}); npm test + validate + bilingual parity passed`, 'Completed and verified'],
@@ -198,7 +198,7 @@ async function generate() {
     <tr><td>Offline Airplane-Mode Startup</td><td>${esc(perf.offlineStartupMs)} ms</td><td>Playwright mobile emulation (sync route aborted)</td></tr>
     <tr><td>Chapter Selection Load Time</td><td>${esc(perf.chapterLoadMs)} ms</td><td>Playwright mobile emulation</td></tr>
     <tr><td>JS Heap Memory (Home Screen)</td><td>${esc(perf.homeUsedJsHeapMB ?? 'N/A')} MB</td><td>Chromium V8 heap measurement</td></tr>
-    <tr><td>Responsive Viewports (0px overflow)</td><td>320&times;568, 360&times;640, 390&times;844, 412&times;915, 844&times;390 landscape, dark mode</td><td>${e2e.passed || 0}/${e2e.total || 0} E2E checks passed</td></tr>
+    <tr><td>Responsive Viewports (0px overflow)</td><td>360&times;802, 390&times;844, 412&times;915, dark mode</td><td>${e2e.passed || 0}/${e2e.total || 0} E2E checks passed</td></tr>
   </tbody>
 </table>
 

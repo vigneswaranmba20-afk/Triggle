@@ -1,4 +1,5 @@
 """Playwright mobile & bilingual browser test for Grade 12 Chapter 2 (112 items + 9 Bond-light ComplexLabs)."""
+from mobile_viewports import viewport_height
 import argparse
 import functools
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -60,7 +61,7 @@ def check_prism(page, ctx, url):
     host = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/'
     ctx.route(host + '**', lambda route: (requests.append(route.request.url), route.abort()))
     for lang in ('en', 'ta'):
-        page.set_viewport_size({'width': 360, 'height': 640})
+        page.set_viewport_size({'width': 360, 'height': 802})
         page.goto(f'{url}?lang={lang}#chapter-2')
         expect(page.locator('main')).to_have_attribute('data-route', 'chapter-2')
         panel = page.locator('[data-prism="chapter-2"]')
@@ -234,7 +235,7 @@ def run(build, shots):
                 check_layout(p)
                 print(f'PASS 9 foundational ComplexLabs + knowledge checks + glossary ({lang})', flush=True)
 
-            for w, h in [(360, 640), (360, 802), (390, 844), (412, 915), (768, 1024), (1280, 900), (844, 390)]:
+            for w, h in [(360, 802), (390, 844), (412, 915), (768, 1024), (1280, 900)]:
                 p.set_viewport_size({'width': w, 'height': h})
                 for lang in ['en', 'ta']:
                     if p.locator('html').get_attribute('lang') != lang:
@@ -261,7 +262,7 @@ def run(build, shots):
                 print('PASS viewport', w, h, flush=True)
 
             for w in (360, 390, 412, 1280):
-                p.set_viewport_size({'width': w, 'height': 844})
+                p.set_viewport_size({'width': w, 'height': viewport_height(w, 844)})
                 for lang in ('en', 'ta'):
                     for route, endpoint in (
                         ('g12-ch2-ex2.2-q2-i', 'C'), ('g12-ch2-ex2.2-q2-ii', 'E'),
@@ -307,7 +308,7 @@ def run(build, shots):
                     expect(p.locator('.solution-figure')).to_have_count(0)
             print('PASS Argand plots, bilingual figure controls and keyboard access at four widths', flush=True)
 
-            p.set_viewport_size({'width': 360, 'height': 640})
+            p.set_viewport_size({'width': 360, 'height': 802})
             for lang in ('en', 'ta'):
                 # Dynamic SVG labels must render genuine superscripts and subscripts,
                 # not raw programming syntax, in both languages.

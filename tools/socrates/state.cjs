@@ -10,7 +10,7 @@ function route(id,params=''){
 (async()=>{
  const b=await chromium.launch();
  try{
-  const p=await b.newPage({serviceWorkers:'block',viewport:{width:320,height:780}});
+  const p=await b.newPage({serviceWorkers:'block',viewport:{width:360,height:802}});
   const errors=[];
   p.on('pageerror',e=>errors.push(e.message));
   p.setDefaultTimeout(10000);

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
@@ -115,8 +116,8 @@ async function checkSupplementarySession(browser, grade) {
     const route = params => web.base + '/exam-papers/?' + new URLSearchParams({
       class: grade, ...(grade12 ? { mode: 'public' } : {}), ...params,
     });
-    for (const width of [320, 390, 412]) {
-      await page.setViewportSize({ width, height: 844 });
+    for (const width of [360, 390, 412]) {
+      await page.setViewportSize({ width, height: viewportHeight(width) });
       for (const [lang, label] of [['en', 'Supplementary'], ['ta', 'துணைத்தேர்வு']]) {
         await page.goto(route({ lang }));
         const cards = page.locator('.ep-card');

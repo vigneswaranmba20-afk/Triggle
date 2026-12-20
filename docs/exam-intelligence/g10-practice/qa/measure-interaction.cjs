@@ -4,7 +4,7 @@ const fs = require('node:fs/promises');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('../../../../site/tools/dashboard_test_support.cjs');
 async function trial(browser, url) {
-  const context = await browser.newContext({viewport:{width:360,height:800}});
+  const context = await browser.newContext({viewport:{width:360,height:802}});
   try {
     const page = await context.newPage();
     const cdp = await context.newCDPSession(page);
@@ -55,7 +55,7 @@ async function trial(browser, url) {
   if(!out) throw new Error('Supply BEFORE_CHECKOUT AFTER_CHECKOUT OUTPUT.json');
   const servers = await Promise.all([server(before),server(after)]);
   const browser = await chromium.launch(launchOptions());
-  const result = { browser:browser.version(), profile:{cssViewport:'360 × 800', transferMbpsDown:4,
+  const result = { browser:browser.version(), profile:{cssViewport:'360 × 802', transferMbpsDown:4,
     transferMbpsUp:1, rttMs:60, cpuSlowdown:4, httpCache:'disabled', contentEncoding:'identity'},
     click:'Chromium PerformanceEventTiming duration from trusted chapter-card click, quantized to 8 ms. Null = below 16 ms reporting threshold or unreported.', trials:[] };
   try {

@@ -29,8 +29,8 @@ const fixtures = new Map([
       angles:[['P','H',[1,2]]],legend:['6x − 7y + 8 = 0']}
   ]]
 ]);
-const widths = [[360,844],[375,812],[390,844],[412,915],[430,932],[768,1024],[1280,900],[667,375]];
-const viewports = process.env.TRIGGLE_COORDINATE_SMOKE ? [widths[0],widths[3]] : widths;
+const widths = [[360, 802], [390, 844], [412, 915],[768,1024],[1280,900]];
+const viewports = process.env.TRIGGLE_COORDINATE_SMOKE ? widths.slice(0, 3) : widths;
 const minus = (a,b) => a.map((n,i)=>n-b[i]);
 const distance = (a,b) => Math.hypot(...minus(a,b));
 const dot = (a,b) => a.reduce((sum,n,i)=>sum+n*b[i],0);
@@ -190,7 +190,7 @@ async function main(){
               if(percent===100)await svg.evaluate(node=>node.setAttribute('data-reopen-test',''));
               else assert.equal(await svg.getAttribute('data-reopen-test'),'',context+' existing SVG is reused');
             }
-            if(panels.length>1 && percent===200 && (width===360||height===375)) {
+            if(panels.length>1 && percent===200 && (width===360)) {
               const visible=await dialog.evaluate(dialog=>{
                 const header=dialog.querySelector('.dialog-header');
                 const before=header.getBoundingClientRect().top;

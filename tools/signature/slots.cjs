@@ -1,8 +1,9 @@
 'use strict';
+const {viewportHeight} = require('../mobile-viewports.cjs');
 const {chromium}=require('playwright'),fs=require('node:fs');
 const base=process.env.SITE||'http://127.0.0.1:3463/site/',dir=process.env.EVIDENCE;
 const results=[],fail=[];
-const widths=process.env.QUICK?[320]:[320,360,390,414,768,1280];
+const widths=process.env.QUICK?[360]:[360,390,412,768,1280];
 const routes=[
   [12,'#home','.chapter-hub-card .hub-tile-icon'],
   [12,'#chapter-1','.chapter-title .matrix-mark'],
@@ -27,7 +28,7 @@ const routes=[
   try{
    await p.goto(path);await p.locator(sel+':visible').first().waitFor();
    for(const width of widths)for(const zoom of process.env.QUICK?[100]:[100,125]){
-    await p.setViewportSize({width,height:844});
+    await p.setViewportSize({width,height:viewportHeight(width, 844)});
     const slots=await p.evaluate(async({sel,zoom})=>{
       document.documentElement.style.fontSize=zoom+'%';await document.fonts.ready;
       await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
@@ -46,7 +47,7 @@ const routes=[
     },{sel,zoom});
     if(!slots.length)throw Error('empty slot');
     results.push({grade,key,lang,width,zoom,slots});
-    if(width===320&&zoom===100){
+    if(width===360&&zoom===100){
       console.log(grade,key,lang,JSON.stringify(slots[0]),slots.length);
       if(dir){
         const file=dir+'/slots-'+grade+'-'+key.replace(/[^a-z0-9-]/gi,'')+'-'+lang;

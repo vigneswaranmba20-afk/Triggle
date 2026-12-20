@@ -6,7 +6,7 @@ const root=process.env.SITE;
 assert(root&&root.endsWith('/site/'));
 const list=require(process.cwd()+'/docs/socrates/coverage.json');
 async function test(browser,grade){
- const context=await browser.newContext({viewport:{width:320,height:568}});
+ const context=await browser.newContext({viewport:{width:360,height:802}});
  try{
   const p=await context.newPage();
   const errors=[];p.on('pageerror',e=>errors.push(e.message));

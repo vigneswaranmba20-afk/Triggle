@@ -1,8 +1,9 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict');
 const {chromium,webkit}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
-const widths=[320,360,390,412,1280];
+const widths=[360,390,412,1280];
 const selector='#tabGuided,#guidedDialog,#solutionModeRow,#g12ModeChooser,[role="tablist"],[role="tabpanel"],[data-mode="exam"],[data-mode="detailed"],[data-mode="fun"]';
 async function geometry(page){
  await page.evaluate(()=>document.fonts.ready);
@@ -15,7 +16,7 @@ async function verify(browser,name,base){
  try{
   await page.goto(base+'/index.html?class=12&question=g12-ch1-ex1.1-q8');
   for(const width of widths){
-   await page.setViewportSize({width,height:844});
+   await page.setViewportSize({width,height:viewportHeight(width, 844)});
    for(const lang of ['en','ta']){
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
     assert.equal(await page.locator(selector).count(),0);
@@ -27,7 +28,7 @@ async function verify(browser,name,base){
     await geometry(page);
    }
   }
-  console.log('PASS '+name+' five responsive widths and both interfaces');
+  console.log('PASS '+name+' four responsive widths and both interfaces');
   // Enumerate every authored question in the actual reader, both interfaces.
   // The same popstate route handles real browser Back/Forward navigation.
   for(const lang of ['en','ta']){
@@ -79,7 +80,7 @@ async function verify(browser,name,base){
   assert.notEqual(page.url(),original);await page.locator('#previous').click();assert.equal(page.url(),original);
   await page.locator('#next').click();await page.goBack();assert.equal(page.url(),original);
   assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);
-  console.log('PASS '+name+' all five requested widths, both interfaces, keyboard, Previous/Next and browser Back');
+  console.log('PASS '+name+' all four requested widths, both interfaces, keyboard, Previous/Next and browser Back');
  }finally{await ctx.close();}
 }
 async function classic(browser,name,base){
@@ -101,13 +102,13 @@ async function classic(browser,name,base){
    });
    assert.deepEqual(failures,[],'All 44 classic questions retain canonical difficulty');
    for(const width of widths){
-    await page.setViewportSize({width,height:844});
+    await page.setViewportSize({width,height:viewportHeight(width, 844)});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     assert.ok(await page.locator('#classicDifficulty').isVisible());
    }
   }
   assert.deepEqual(errors,[]);
-  console.log('PASS '+name+' classic bookmark: all 44 original questions, canonical difficulty, both interfaces and five widths');
+  console.log('PASS '+name+' classic bookmark: all 44 original questions, canonical difficulty, both interfaces and four widths');
  }finally{await ctx.close();}
 }
 async function offline(browser){

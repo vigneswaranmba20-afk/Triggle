@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
 /* Real-browser Playwright checks for Grade 10 Chapter 6 Trigonometry Concept Studio across mobile viewports, EN/TA, KaTeX clipping, interactions & SW offline reload. */
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),http=require('node:http'),path=require('node:path');
@@ -22,6 +23,7 @@ function startServer(){
 }
 
 async function assertStudioAndLayout(page,label){
+  await assertSingleScreen(page.locator('.g10ch4-lab'), label);
   await page.waitForSelector('.g10ch4-studio');
   const metrics=await page.evaluate(()=>{
     const docOverflow=document.documentElement.scrollWidth-document.documentElement.clientWidth;
@@ -106,9 +108,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. All 10 concepts across 360px and 390px in EN + TA */
-    for(const width of [360,390]){
-      const ctx=await browser.newContext({viewport:{width,height:740},serviceWorkers:'block'});
+    /* 2. All 10 concepts across 360/390/412px in EN + TA */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
 
@@ -128,9 +130,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 3. Viewport spot checks 360px, 412px, 430px */
-    for(const width of [360,412,430]){
-      const ctx=await browser.newContext({viewport:{width,height:844},serviceWorkers:'block'});
+    /* 3. Viewport spot checks 360/390/412px */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
       const page=await ctx.newPage();
       for(const idx of [0,2,5,9]){
         await page.goto(base+'/index.html?class=10&chapter=g10-ch6&section=concepts&concept='+idx,{waitUntil:'load'});
@@ -227,7 +229,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 6 Concepts Browser Suite: 10 interactive 6-part labs, 360/390/412/430px, EN/TA, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 6 Concepts Browser Suite: 10 interactive 6-part labs, 360/390/412px, EN/TA, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     srv.close();

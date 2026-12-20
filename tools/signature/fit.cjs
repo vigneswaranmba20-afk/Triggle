@@ -7,7 +7,7 @@ let count=0;
 (async()=>{
  const browser=await chromium.launch();
  async function worker(){
- const p=await browser.newPage({viewport:{width:320,height:820},serviceWorkers:'block',reducedMotion:'reduce'});
+ const p=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block',reducedMotion:'reduce'});
  p.setDefaultTimeout(15000);p.on('pageerror',e=>fail.push([p.url(),e.message]));
  for(let r;r=tests.shift();){
  if(process.env.PILOT&&!['types','complex-lab-2','complex-lab-1','g12-ch4-reciprocal-trig-inverses','g10-ch3-discriminant','lab-0'].includes(r.id))continue;

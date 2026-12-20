@@ -14,7 +14,7 @@ const {server,launchOptions} = require('../../../../../site/tools/dashboard_test
   const browser = await chromium.launch(launchOptions());
   const records = {};
   try {
-    const page = await browser.newPage({viewport:{width:360,height:800},serviceWorkers:'block'});
+    const page = await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
     await page.addInitScript(() => window.addEventListener('triggle:lessonchange', e => window.lesson = e.detail));
     await page.goto(url+'?class=10&chapter=g10-ch1&section=exercises');
     await page.waitForFunction(() => window.lesson?.chapter?.id === 'g10-ch1');

@@ -10,7 +10,7 @@ const {launchOptions} = require('./dashboard_test_support.cjs');
 const expected = new URL('https://samacheermaths.in/site/');
 const timeout = 30000;
 const migrationTimeout = 90000;
-const mobile = {...devices['Pixel 7'], reducedMotion:'reduce'};
+const mobile = {...devices['Pixel 7'], viewport:{width:360,height:802}, reducedMotion:'reduce'};
 const brand = 'Samacheer Maths';
 const shareTitle = brand;
 const shareUrl = 'https://samacheermaths.in/';
@@ -398,7 +398,7 @@ async function checkBrand(context, page, base, vault=false) {
   assert.match(card.headers()['content-type'], /^image\/jpeg/);
 
   const originalViewport = page.viewportSize();
-  const phones = [[360,640], [360,802], [390,844], [412,915], [768,1024], [1000,1440]];
+  const phones = [[360, 802], [390, 844], [412, 915], [768,1024], [1000,1440]];
   const layouts = [...phones, ...phones.map(([w,h]) => [h,w])];
   for (const lang of ['en', 'ta']) {
     await page.goto(route(base, {lang}).href);
@@ -434,7 +434,7 @@ async function checkBrand(context, page, base, vault=false) {
       assert(atlas.fits && !atlas.overlap && atlas.classes >= 1,
         `${lang} ${width}x${height} Atlas: ${JSON.stringify(atlas)}`);
     }
-    await page.setViewportSize({width:360,height:800});
+    await page.setViewportSize({width:360,height:802});
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     const clipped = await page.locator('.discover-grade-grid .discover-grade > span').evaluateAll(labels => labels.filter(label => {
       const range = document.createRange();

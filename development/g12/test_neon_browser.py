@@ -1,4 +1,5 @@
 """Exercise every Chapter 2 detailed solution, including the six unscored disclosures."""
+from mobile_viewports import viewport_height
 from functools import partial
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 import json
@@ -122,7 +123,7 @@ def run(build, evidence):
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
             for width in (360,390,412):
-                page=browser.new_page(viewport={'width':width,'height':860},is_mobile=True,
+                page=browser.new_page(viewport={'width':width,'height':viewport_height(width, 860)},is_mobile=True,
                                       has_touch=True,service_workers='block',reduced_motion='reduce')
                 page.set_default_timeout(90000)
                 page.on("pageerror", lambda e: errors.append(str(e)))

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
@@ -12,9 +13,8 @@ const pilot = [
   ['mensuration', 10, 'c10-7-ex7-1-q4'],
   ['matrices', 10, 'c10-3-ex3-unit-q18']
 ];
-const viewports = [360, 375, 390, 412, 430, 768, 1280]
-  .map(width => ({name: String(width), width, height: 844}))
-  .concat({name: 'landscape', width: 667, height: 375});
+const viewports = [360, 390, 412, 768, 1280]
+  .map(width => ({name: String(width), width, height: viewportHeight(width, 844)}));
 const output = process.env.TRIGGLE_SCREENSHOTS;
 const before = process.env.TRIGGLE_BEFORE === '1';
 const useWebKit = process.env.TRIGGLE_BROWSER === 'webkit';
@@ -130,8 +130,8 @@ async function testActions(page, base) {
   assert.equal(await page.locator('#figureDialog').evaluate(dialog => dialog.open), false);
   assert.ok(await page.locator('#inlineFigureOpen').evaluate(el => el === document.activeElement));
   // Check 200% enlargement independently of the 360 CSS px reflow matrix.
-  for (const width of [640, 360]) {
-    await page.setViewportSize({width, height: 844});
+  for (const width of [360, 390, 412]) {
+    await page.setViewportSize({width, height: viewportHeight(width, 844)});
     for (const language of ['#langEn', '#langTa']) {
       await page.locator(language).click();
       const zoomed = await page.evaluate(() => {
@@ -188,7 +188,7 @@ async function testActions(page, base) {
           const metrics = await page.evaluate(readerMetrics);
           const label = [sample, name, lang].join('-');
           rows.push({label, ...metrics});
-          if (output && [360, 390, 1280].includes(width)) {
+          if (output && [360, 390, 412, 1280].includes(width)) {
             await page.screenshot({path: path.join(output, label + '.png'), animations: 'disabled'});
           }
           if (before) continue;

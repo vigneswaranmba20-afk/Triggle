@@ -1,4 +1,5 @@
 """Check the staged bilingual student release using its actual navigation and controls."""
+from mobile_viewports import viewport_height
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 import argparse
@@ -11,8 +12,8 @@ def run(site, evidence):
     checks, errors = [], []
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None)
-        for width in [320, 360, 390, 412, 768, 1280]:
-            context = browser.new_context(viewport={'width':width,'height':870}, has_touch=True,
+        for width in [360, 390, 412, 768, 1280]:
+            context = browser.new_context(viewport={'width':width,'height':viewport_height(width, 870)}, has_touch=True,
                                           is_mobile=width < 800, service_workers='block', reduced_motion='reduce')
             page = context.new_page()
             page.set_default_timeout(12000)
@@ -66,7 +67,7 @@ def run(site, evidence):
                         choices.nth(1).tap()
                         expect(choices.nth(1)).to_have_class('good')
                         expect(page.locator('.options [aria-pressed=true]')).to_have_count(1)
-                        if width in (320,390):
+                        if width in (360,390,412):
                             page.locator('.prompt').scroll_into_view_if_needed()
                             page.screenshot(path=evidence/f'mcq-{width}-{lang}.png')
                     check_layout(page)

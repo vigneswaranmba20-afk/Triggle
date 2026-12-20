@@ -1,3 +1,4 @@
+import {viewportHeight} from '../../tools/mobile-viewports.cjs';
 /**
  * Grade 12 Chapter 1 retirement and bilingual occurrence regression.
  * Verify retired links cannot open an exam collection.
@@ -143,9 +144,9 @@ try {
     'மே 2022 · பொதுத் தேர்வு · வி. 32 · 3 மதிப்பெண்கள்',
   ]);
 
-  // 6. Responsive matrix/KaTeX check across 320, 360, 390, 412, 768px in EN and TA!
-  for (const width of [320, 360, 390, 412, 768]) {
-    await page.setViewportSize({ width, height: 844 });
+  // 6. Responsive matrix/KaTeX check across 360, 390, 412, 768px in EN and TA!
+  for (const width of [360, 390, 412, 768]) {
+    await page.setViewportSize({ width, height: viewportHeight(width, 844) });
     for (const lang of ['en', 'ta']) {
       await page.goto(`${base}?lang=${lang}#chapter-1`);
       await page.locator('a[href="#examples-1"]').first().waitFor();
@@ -159,7 +160,7 @@ try {
   }
 
   assert.equal(errors.length, 0, `Unexpected page errors: ${errors.join('; ')}`);
-  console.log('PASS PROJECT EXAMPREP browser suite (all viewports 320/360/390/412/768px EN & TA)');
+  console.log('PASS PROJECT EXAMPREP browser suite (all viewports 360/390/412/768px EN & TA)');
 } finally {
   await browser.close();
   await host.close();

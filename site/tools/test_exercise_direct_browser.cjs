@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Regression: all grades choose an exercise before a question; Next is exercise-bound.
 const assert=require('node:assert/strict');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
@@ -21,8 +22,8 @@ async function run(){
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
   const chapters=['g10-ch2','g10-ch3','g10-ch4','g10-ch6','g10-ch8'];
-  for(const width of [360,390,1280]){
-   const ctx=await browser.newContext({viewport:{width,height:850},serviceWorkers:'block'});
+  for(const width of [360,390,412,1280]){
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 850)},serviceWorkers:'block'});
    const page=await ctx.newPage(),errors=[];
    page.on('pageerror',error=>errors.push(error.message));
    for(const id of chapters){
@@ -74,7 +75,7 @@ async function run(){
    assert.deepEqual(errors,[], 'No browser JS errors at '+width);
    await ctx.close();
   }
-  console.log('PASS: active-grade numbered exercise indexes, per-exercise boundaries, return links and 360/390/1280 widths.');
+  console.log('PASS: active-grade numbered exercise indexes, per-exercise boundaries, return links and 360/390/412/1280 widths.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 }
 run().catch(err=>{console.error(err);process.exitCode=1;});

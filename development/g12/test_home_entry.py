@@ -31,7 +31,7 @@ try:
     with sync_playwright() as p:
         browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None,args=['--no-sandbox'])
         for lang in ('en','ta'):
-            context=browser.new_context(viewport={'width':360,'height':800},is_mobile=True,has_touch=True)
+            context=browser.new_context(viewport={'width':360,'height':802},is_mobile=True,has_touch=True)
             page=context.new_page()
             page.goto(base+('?lang=ta' if lang=='ta' else ''))
             entry=page.locator('.g12-preview-entry')

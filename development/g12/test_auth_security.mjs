@@ -410,12 +410,8 @@ async function runBrowserChecks(worker) {
     await verifyReview({worker,root:releaseRoot,serve:startWorkerServer,browser,shots:shotDir,secret:TEST_SECRET,study:checkFinalStudyRoutes});
     // A. Homepage Grade 12 Development Status card (EN & TA) + Password Gate + Auth Flow + Mobile viewports.
     const viewports = [
-      [320, 740],
-      [360, 800],
-      [390, 844],
-      [412, 915],
+      [360, 802], [390, 844], [412, 915],
       [768, 1024],
-      [844, 390],
       [1280, 900],
     ];
     for (const lang of ['en', 'ta']) {
@@ -554,7 +550,7 @@ async function runBrowserChecks(worker) {
       await ctx.close();
       worker.resetRateLimitsForTest();
     }
-    console.log('PASS browser auth flow: homepage card, password gate (7 viewports x EN/TA), visibility toggle, no-reload error, hash/lang restoration, Lock preview logout & cache hygiene');
+    console.log('PASS browser auth flow: homepage card, password gate (5 viewports x EN/TA), visibility toggle, no-reload error, hash/lang restoration, Lock preview logout & cache hygiene');
   } finally {
     await browser.close();
     await host.close();

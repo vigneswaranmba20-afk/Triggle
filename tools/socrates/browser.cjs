@@ -1,10 +1,11 @@
 'use strict';
+const {viewportHeight} = require('../mobile-viewports.cjs');
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const rows=require('../../docs/socrates/coverage.json');
 const root=process.env.SITE||'http://localhost:3211/site/';
-const widths=[320,360,375,390,412,414,430,768,1280];
-const viewport=width=>({width,height:width>430?900:820});
+const widths=[360,390,412,768,1280];
+const viewport=width=>({width,height:viewportHeight(width, 900)});
 const base=g=>root+(g===12?'g12-preview/':'');
 const rev=(g,n)=>base(g)+'revision/index.html?grade='+g+(n?'&chapter='+n:'');
 const evidence=process.env.EVIDENCE;
@@ -46,7 +47,7 @@ async function revision(p,g,n){
     for(const width of widths){
       await p.setViewportSize(viewport(width));await check(p,lang+width);
     }
-    await p.setViewportSize(viewport(320));
+    await p.setViewportSize(viewport(360));
     if(pilot.some(id=>expected.some(r=>r.id===id)))await screenshot(p,'rev-'+g+lang);
     const last=expected.at(-1).id;
     await p.locator('.find').click();
@@ -75,7 +76,7 @@ async function revision(p,g,n){
   assert(!await p.evaluate(()=>performance.getEntriesByType('resource').some(r=>/video|infinity-models|questions.json|student-ch/.test(r.name))));
 }
 async function concept(p,r){
-  await p.setViewportSize(viewport(320));
+  await p.setViewportSize(viewport(360));
   await p.goto(base(r.grade)+(r.grade===12?'?lang=en'+r.route:r.route+'&lang=en'));
   const tabs=p.locator('.study-tabs button');
   await p.locator('.revision-entry[href*="#'+r.id+'"]').last().waitFor();
@@ -91,7 +92,7 @@ async function concept(p,r){
       for(const w of widths.slice(1)){
         await p.setViewportSize(viewport(w));await check(p,lang+' concepts '+w);
       }
-      await p.setViewportSize(viewport(320));
+      await p.setViewportSize(viewport(360));
     }
     if(r.transfer==='authored'||r.transfer==='linked'){
       const box=p.locator('.study-apply');
@@ -138,7 +139,7 @@ async function concept(p,r){
       for(const w of widths.slice(1)){
         await p.setViewportSize(viewport(w));await check(p,lang+' explore '+w);
       }
-      await p.setViewportSize(viewport(320));
+      await p.setViewportSize(viewport(360));
     }
     if(pilot.includes(r.id)||process.env.SHOTS==='all'||rows.find(x=>x.grade===r.grade&&x.chapter===r.chapter)===r)await screenshot(p,r.id+'-'+lang);
     if(pilot.includes(r.id)){
@@ -169,7 +170,7 @@ async function main(){
     }
     const total=tasks.length;
     async function worker(){
-      const p=await b.newPage({viewport:viewport(320),serviceWorkers:'block'});
+      const p=await b.newPage({viewport:viewport(360),serviceWorkers:'block'});
       p.setDefaultTimeout(6500);
       p.on('pageerror',e=>{failures.push([p.url(),e.message]);console.error(p.url(),e.message)});
       while(tasks.length){

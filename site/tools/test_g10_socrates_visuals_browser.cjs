@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const { chromium, webkit } = require('playwright');
@@ -162,7 +163,7 @@ async function sweep(browser,target,base,visuals,overlays,{full,chapter,models,l
     const rows=(full||models)?[...visuals.values()].filter(row=>(row.chapter===chapter||!chapter)&&row.detailed&&
       (!models||row.asset.type==='new')):pilot.map(id=>visuals.get(id));
     for(let start=0;start<rows.length;start+=40){
-      const context=await browser.newContext({viewport:{width,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+      const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,serviceWorkers:'block'});
       const page=await context.newPage();
       page.on('pageerror',e=>failures.push(e.message));
       try {

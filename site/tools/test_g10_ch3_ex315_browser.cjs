@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
@@ -30,7 +31,7 @@ const { server, launchOptions } = require('./dashboard_test_support.cjs');
     ];
 
     for (const width of [360, 390, 412]) {
-      await page.setViewportSize({ width, height: 844 });
+      await page.setViewportSize({ width, height: viewportHeight(width) });
       const idsToCheck = width === 390 ? allIds : responsiveSpotIds;
       for (const lang of ['en', 'ta']) {
         await page.goto(app.base + '/index.html?class=10&question=c10-3-ex3-15-q1-i');

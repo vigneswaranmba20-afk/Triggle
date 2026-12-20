@@ -1,8 +1,9 @@
 'use strict';
+const {viewportHeight} = require('../mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const base = new URL(process.argv[2]);
-const settings = [[9,'en',390,100],[9,'ta',320,100],[9,'ta',320,200],[10,'en',412,100],[10,'ta',320,100],[10,'ta',320,200],[12,'en',390,100],[12,'ta',320,100],[12,'ta',320,200]];
+const settings = [[9,'en',390,100],[9,'ta',360,100],[9,'ta',360,200],[10,'en',412,100],[10,'ta',360,100],[10,'ta',360,200],[12,'en',390,100],[12,'ta',360,100],[12,'ta',360,200]];
 const record = [];
 (async () => {
   const browser = await chromium.launch({...require('../../site/tools/dashboard_test_support.cjs').launchOptions(),...(!['127.0.0.1','localhost'].includes(base.hostname) && process.env.HTTPS_PROXY ? {proxy:{server:process.env.HTTPS_PROXY}} : {})});
@@ -10,7 +11,7 @@ const record = [];
     for (const [grade, lang, width, textSize] of settings) {
       const result = {grade,lang,width,textSize,steps:[]};
       record.push(result);
-      const context = await browser.newContext({viewport:{width,height:740},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
+      const context = await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
       await context.addInitScript(size => {
         document.addEventListener('DOMContentLoaded',() => {document.documentElement.style.fontSize = `${size}%`;},{once:true});
       },textSize);

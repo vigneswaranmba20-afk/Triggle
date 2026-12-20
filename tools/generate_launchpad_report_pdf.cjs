@@ -184,7 +184,7 @@ async function generate() {
 </div>
 
 <h2>6. Comprehensive Test Evidence &amp; Mathematical Validation</h2>
-<p><em>Test Environment Distinction (Section 19):</em> Automated unit tests (Node.js) and mobile browser/offline/sync tests (Playwright Chromium headless mobile emulation at 320px, 390px, 412px, 844&times;390 landscape, and dark mode) were executed on this build VM. <strong>Physical Android device testing has NOT yet occurred</strong> and must be independently confirmed by the owner using the provided signed test APK.</p>
+<p><em>Test Environment Distinction (Section 19):</em> Automated unit tests (Node.js) and mobile browser/offline/sync tests (Playwright Chromium headless mobile emulation at 360px, 390px, 412px, and dark mode) were executed on this build VM. <strong>Physical Android device testing has NOT yet occurred</strong> and must be independently confirmed by the owner using the provided signed test APK.</p>
 <table>
   <thead><tr><th>Suite</th><th>Result</th><th>Coverage Summary</th></tr></thead>
   <tbody>
@@ -192,7 +192,7 @@ async function generate() {
     <tr><td>Math, KaTeX &amp; Theme Regressions</td><td><span class="badge pass">PASS</span></td><td>KaTeX fractions/radicals/matrices/trig/Tamil working, single canonical solutions, Bond-light theme</td></tr>
     <tr><td>Cloudflare Release &amp; Grade 12 Auth Security</td><td><span class="badge pass">PASS</span></td><td><code>build_student_release.cjs</code> + <code>adapt_cloudflare_release.py</code> + <code>test_auth_security.mjs</code> + sync manifest verify</td></tr>
     <tr><td>Launchpad Android &amp; Security Unit Suite</td><td><span class="badge pass">9 / 9 PASS</span></td><td>SDK 36, 16 KB alignment, minimal permissions, zero AD_ID, zero committed secrets, Ed25519 tamper reject, math parity, withdrawn ID filtering</td></tr>
-    <tr><td>Launchpad E2E Browser, Offline &amp; 12-Step Live Sync</td><td><span class="badge pass">${esc(e2e.passed || 15)} / ${esc(e2e.total || 15)} PASS</span></td><td>EN/TA home &amp; lessons, 0px overflow (320/390/412/landscape), G12 lock, incremental 1-file sync without APK reinstall, airplane-mode persistence, corrupt hash/schema/XSS rejection, controlled rollback</td></tr>
+    <tr><td>Launchpad E2E Browser, Offline &amp; 12-Step Live Sync</td><td><span class="badge pass">${esc(e2e.passed || 15)} / ${esc(e2e.total || 15)} PASS</span></td><td>EN/TA home &amp; lessons, 0px overflow (360/390/412), G12 lock, incremental 1-file sync without APK reinstall, airplane-mode persistence, corrupt hash/schema/XSS rejection, controlled rollback</td></tr>
   </tbody>
 </table>
 

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const {numberedChoices} = require('./guru_choice_fixtures.cjs');
@@ -59,7 +60,7 @@ async function checkQuestion(page, row, lang) {
     let checked=0;
     for (const width of [360,390,412]) {
       const ctx=await browser.newContext({
-        viewport:{width,height:844},isMobile:true,hasTouch:true,
+        viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,
         serviceWorkers:'block',reducedMotion:'reduce'
       });
       const page=await ctx.newPage();

@@ -1,15 +1,16 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
-  const page=await browser.newPage({viewport:{width:360,height:780},serviceWorkers:'block'});
+  const page=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
   const errors=[],missing=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
   for(const width of [360,390,412]){
-   await page.setViewportSize({width,height:780});
+   await page.setViewportSize({width,height:viewportHeight(width)});
    for(const n of [1,2,3,4,5,6,7,8]){
     const id='c10-8-ex8-2-q'+n;
     await page.goto(app.base+'/index.html?class=10&question='+id);
@@ -41,7 +42,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert.equal(await page.locator('#questionText .katex-mathml math').count(),1,'Q4 source formula typesets in Tamil');
   assert.equal(await page.locator('#langTa').getAttribute('aria-pressed'),'true');
   for(const width of [360,390,412]){
-   await page.setViewportSize({width,height:780});
+   await page.setViewportSize({width,height:viewportHeight(width)});
    for(const n of [1,2,3,4,5,6,7,8]){
     const id='c10-8-ex8-2-q'+n;
     await page.goto(app.base+'/index.html?class=10&question='+id);
@@ -87,7 +88,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 
   // Offline PWA regression: the HTML uses a ?v= URL while CORE precaches its
   // unversioned URL. The existing SW fallback must match with ignoreSearch:true.
-  const offlineContext=await browser.newContext({viewport:{width:360,height:800},serviceWorkers:'allow'});
+  const offlineContext=await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'allow'});
   try{
    const offlinePage=await offlineContext.newPage();
    const offlineUrl=app.base+'/index.html?class=10&question=c10-8-ex8-2-q8';

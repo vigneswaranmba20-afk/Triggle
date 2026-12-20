@@ -50,7 +50,7 @@ This workflow cannot work until its PR passes CI and is merged. No manual record
 1. **Mathematics:** visually check `1+2+4+8=15`, `1+3+9+27=40`, and `S_n=a(r^n-1)/(r-1)` with `r≠1`.
 2. **Narration:** confirm the intended voice, no unwanted accent, correct number pronunciation, warm slow pace, no hallucinated terms.
 3. **Alignment:** watch each of nine animations while its exact WAV plays; confirm term matching/cancellation is synchronized.
-4. **Mobile:** test on Android portrait, 320–430px-equivalent viewing, large readable symbols, audio controls, replay and seeking.
+4. **Mobile:** test on Android portrait, 360 × 802, 390 × 844 and 412 × 915, large readable symbols, audio controls, replay and seeking.
 5. **Evidence:** retain the manifest SHA-256, MP4 SHA-256 and review verdict. Only release to Cloudflare R2 after explicit quality approval.
 
 **Release gate:** this workflow does **not** upload to Cloudflare, modify the live lesson, or automatically publish anything. No exercise videos; concept-only production.

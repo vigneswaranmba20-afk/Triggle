@@ -1,11 +1,12 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const {launchOptions, server} = require('./dashboard_test_support.cjs');
 
 async function verify(page, base, lang, width) {
-  await page.setViewportSize({width, height: 800});
+  await page.setViewportSize({width, height: viewportHeight(width)});
   const route = base + '?class=10&chapter=g10-ch1&section=concepts';
   await page.goto(route);
   await page.locator(lang === 'ta' ? '#langTa' : '#langEn').click();

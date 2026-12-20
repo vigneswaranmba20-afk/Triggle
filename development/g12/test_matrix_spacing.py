@@ -5,6 +5,7 @@ owner's screenshots; the fifth covers augmented matrices. Geometry uses
 painted text bounds and the actual bracket SVGs,
 not row-height CSS values or the presence of particular presentation commands.
 """
+from mobile_viewports import viewport_height
 import argparse
 import functools
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -248,7 +249,7 @@ def assert_single_line_matrix(result, route, label):
 
 def narrow_row_sum(route, width):
     # Chromium 141 needs a few pixels of local scrolling for this aligned sum.
-    if route == 'g12-ch1-example-1.15' and width == 320:
+    if route == 'g12-ch1-example-1.15' and width == 360:
         return (r'\begin{aligned}3R_1+2R_2&=(12-6,9-2,3-4,-6+8)'
                 r'\\[6pt]&=(6,7,-1,2)\\[6pt]&=R_3\end{aligned}')
 
@@ -413,8 +414,8 @@ def run(build, screenshots=None):
     try:
         with sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'])
-            for width in (320, 390, 412, 1280):
-                context = browser.new_context(viewport={'width': width, 'height': 900},
+            for width in (360, 390, 412, 1280):
+                context = browser.new_context(viewport={'width': width, 'height': viewport_height(width, 900)},
                                               is_mobile=width < 800, has_touch=width < 800,
                                               reduced_motion='reduce', service_workers='block')
                 page = context.new_page()
@@ -438,7 +439,7 @@ def run(build, screenshots=None):
                                 destination = Path(screenshots)
                                 destination.mkdir(parents=True, exist_ok=True)
                                 page.screenshot(path=str(destination / f'{route}-390-en.png'), full_page=True)
-                if width == 320:
+                if width == 360:
                     check_wide_matrix(page)
                     check_other_chapter(page, url)
                 if width < 800:

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),http=require('node:http'),path=require('node:path');
 const {chromium}=require('playwright');
 const root=path.resolve(__dirname,'..');
@@ -18,8 +19,8 @@ async function main(){
  const url='http://127.0.0.1:'+server.address().port;
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
-  for(const width of [360,390,1280]){
-   const ctx=await browser.newContext({viewport:{width,height:840},serviceWorkers:'block'});
+  for(const width of [360,390,412,1280]){
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 840)},serviceWorkers:'block'});
    const page=await ctx.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
    for(const [grade,id] of [[10,'c10-6-6-1-1'],[10,'c10-6-6-1-2']]){

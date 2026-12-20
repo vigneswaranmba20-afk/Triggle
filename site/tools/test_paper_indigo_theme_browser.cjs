@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /* Jade colours across the current lesson and navigation templates. */
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright');
@@ -41,8 +42,8 @@ async function main(){
  const app=await server(),browser=await chromium.launch(launchOptions());
  await fs.mkdir(out,{recursive:true});
  try{
-  for(const width of [360,390,430]){
-   const ctx=await browser.newContext({viewport:{width,height:852},serviceWorkers:'block',reducedMotion:'reduce'});
+  for(const width of [360,390,412]){
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'});
    const p=await ctx.newPage(),errors=[];
    p.on('pageerror',e=>errors.push(e.message));
    const base=app.base+'/index.html';

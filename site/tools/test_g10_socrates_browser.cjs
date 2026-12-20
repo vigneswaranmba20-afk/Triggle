@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const { chromium, webkit } = require('playwright');
@@ -9,7 +10,7 @@ const pilot = [
   'c10-1-ex1-1-q1-i', 'c10-1-example-1-1',
   'c10-1-1-6-q6', 'c10-1-example-1-10', 'c10-8-ex8-5-q2'
 ];
-const mobileWidths = [320, 360, 390, 412];
+const mobileWidths = [360, 390, 412];
 const figureRoutes = new Set([
   'c10-4-ex4-3-q2', 'c10-4-ex4-3-q4', 'c10-4-ex4-3-q8',
   'c10-4-ex4-4-q3', 'c10-4-ex4-4-q6', 'c10-4-ex4-4-q10',
@@ -109,7 +110,7 @@ async function main() {
   const failures = [];
   try {
     for (const width of widths) {
-      const context = await browser.newContext({ viewport: { width, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+      const context = await browser.newContext({ viewport: { width, height: viewportHeight(width) }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
       try {
         const page = await context.newPage();
         page.on('pageerror', error => failures.push(error.message));

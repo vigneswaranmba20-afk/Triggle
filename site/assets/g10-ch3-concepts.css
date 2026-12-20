@@ -1,5 +1,5 @@
 /* Grade 10 Chapter 3 Algebra — Interactive Concept Labs & Schema Extensions.
-   Harmonizes with Bond Light surface tokens, zero network requests, 320px-safe. */
+   Harmonizes with Bond Light surface tokens, zero network requests, mobile-first. */
 .chapter-hub[data-hub-section="concepts"]:has(.g10ch3-lab) .sp2-detail-view .sp2-formula{
   background:var(--bond-tint,#F3F0E9);
   color:var(--bond-graphite,#181B20);
@@ -353,4 +353,10 @@
 @media(max-width:340px){
   .g10ch3-fg-row{grid-template-columns:30px repeat(4,minmax(0,1fr));font-size:10px;gap:2px}
   .g10ch3-card-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+@media (max-width: 767px) {
+  .g10ch3-lab { padding: 6px; }
+  .g10ch3-lab .g10ch3-math-box { margin-block: 4px; padding-block: 5px; }
+  .g10ch3-lab .g10ch3-tabs { margin-bottom: 4px; }
 }

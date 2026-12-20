@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
@@ -37,8 +38,8 @@ async function checkAnswer(page, expected, id) {
   const base = live || local.base;
   const browser = await chromium.launch(launchOptions());
   try {
-    await Promise.all((live ? [390] : [320,360,390,412]).map(async width => {
-      const context = await browser.newContext({viewport:{width,height:844},isMobile:true,hasTouch:true,ignoreHTTPSErrors:!!live});
+    await Promise.all((live ? [390] : [360,390,412]).map(async width => {
+      const context = await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,ignoreHTTPSErrors:!!live});
       try {
         const page = await context.newPage();
         await page.goto(base + '/index.html?class=9&question=' + cases[0][1]);

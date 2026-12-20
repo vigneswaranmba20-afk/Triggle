@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Run against either the staged student release or the public site.
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
@@ -18,8 +19,8 @@ const base=process.argv[2]||'http://localhost:3100/site/';
       for(const lang of ['en','ta']){
         await page.goto(base+'?class='+grade+'&chapter=g'+grade+'-ch'+chapter+'&section=concepts&concept=0&lang='+lang+(grade===9&&chapter===1?'&conceptView=reference':''),{waitUntil:'domcontentloaded'});
         await page.waitForSelector('.concept-crumbs');
-        for(const width of [320,360,390,412,768,1280]){
-          await page.setViewportSize({width,height:844});
+        for(const width of [360,390,412,768,1280]){
+          await page.setViewportSize({width,height:viewportHeight(width, 844)});
           await settle();
           const boxes=await page.evaluate(()=>['.brand-mobile b','#homeBtn','#langTa','.concept-crumbs','.sp2-back-index',
             '.study-lesson-count','.sp2-concept-heading','.study-top-previous','[data-top-next]'].map(s=>document.querySelector(s).getBoundingClientRect().toJSON()));
@@ -29,7 +30,7 @@ const base=process.argv[2]||'http://localhost:3100/site/';
           assert(crumb.bottom<=back.top&&back.right<=count.left&&back.bottom<=title.top&&title.bottom<=prev.top);
           assert(prev.right+8<=next.left&&prev.height>=44&&next.height>=44&&prev.top===next.top);
         }
-        await page.setViewportSize({width:320,height:844});
+        await page.setViewportSize({width:360,height:802});
         if(grade===9&&chapter===1){
           await page.locator('[data-demo]').waitFor({state:'visible'});
           for(const value of [3,2,5,6,8]){

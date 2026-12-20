@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Deterministic fault injection. These tests do not claim production Firebase login.
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises'), path = require('node:path'), http = require('node:http');
@@ -32,8 +33,8 @@ const baseline = process.argv.includes('--baseline');
    console.log('REPRODUCED: SDK/CSS requests fail; original loader stays loading without sign-in or Retry.');
    return;
   }
-  for (const width of [360,390,430]) {
-   const ctx=await browser.newContext({viewport:{width,height:850},serviceWorkers:'block'});
+  for (const width of [360,390,412]) {
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
    const page=await ctx.newPage();
    await page.route('**/firebasejs/**',r=>r.abort());
    await page.route('**/teacher-portal.css*',r=>r.abort());
@@ -50,7 +51,7 @@ const baseline = process.argv.includes('--baseline');
    await ctx.close();
   }
   for (const fault of ['module','hanging-auth','firestore-timeout','offline']) {
-   const ctx=await browser.newContext({viewport:{width:390,height:850},serviceWorkers:'block'}),page=await ctx.newPage();
+   const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage();
    if(fault==='module') await page.route('**/assets/teacher-portal.js*',r=>r.abort());
    else await page.route('**/assets/teacher-portal.js*',r=>r.fulfill({contentType:'application/javascript',body: fault==='offline'?'window.dispatchEvent(new Event("offline"));':`window.TriggleReviewStartup.set("${fault==='hanging-auth'?'loading-authentication':'checking-authorization'}");`}));
    await page.goto(base+'/teacher-review.html');
@@ -65,7 +66,7 @@ const baseline = process.argv.includes('--baseline');
   }
   // A previously cached teacher module must not override the current online-only service.
   {
-   const ctx=await browser.newContext({viewport:{width:390,height:850},serviceWorkers:'allow'}),page=await ctx.newPage();
+   const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'}),page=await ctx.newPage();
    await page.goto(base+'/teacher-review.html');
    await page.evaluate(async()=>{
     await navigator.serviceWorker.register('./service-worker.js');
@@ -89,6 +90,6 @@ const baseline = process.argv.includes('--baseline');
    await page.reload();await page.locator('#startup-error').waitFor({state:'visible'});
    assert.equal(await page.locator('#workspace').isVisible(),false);await ctx.close();
   }
-  console.log('PASS teacher startup: SDK/module/CSS failures, auth/Firestore watchdog, offline/reconnect, Retry and 360/390/430px fallback.');
+  console.log('PASS teacher startup: SDK/module/CSS failures, auth/Firestore watchdog, offline/reconnect, Retry and 360/390/412px fallback.');
  } finally {await browser.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

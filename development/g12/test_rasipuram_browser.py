@@ -1,4 +1,5 @@
 """Compare rendered Exam Mode and exercise the private Detailed Mode reader."""
+from mobile_viewports import viewport_height
 import argparse
 import functools
 import hashlib
@@ -69,14 +70,14 @@ def run(build, output, chapters, baseline):
     errors, results = [], {}
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'])
-        for width in ([320,390,412,1024] if reference else [320]):
+        for width in ([360,390,412,1024] if reference else [360]):
             for lang in ('en','ta'):
-                page = browser.new_page(viewport={'width':width,'height':850},has_touch=True,service_workers='block')
+                page = browser.new_page(viewport={'width':width,'height':viewport_height(width, 850)},has_touch=True,service_workers='block')
                 page.on('pageerror',lambda exc: errors.append(str(exc)))
                 page.goto(f'http://127.0.0.1:{server.server_port}/?lang={lang}#chapter-3')
                 page.wait_for_selector('main[data-route="chapter-3"]')
                 assert page.locator('html').get_attribute('lang') == lang
-                for rid in ids + (controls if width==320 else []):
+                for rid in ids + (controls if width==360 else []):
                     key = f'{rid}/{lang}/{width}'
                     page.evaluate("""id=>new Promise(resolve=>{
                       addEventListener('hashchange',()=>requestAnimationFrame(()=>resolve()),{once:true});
@@ -86,7 +87,7 @@ def run(build, output, chapters, baseline):
                     result = results[key] = {}
                     def snap():
                         return hashlib.sha256(page.evaluate(SNAPSHOT).encode()).hexdigest()
-                    if width==320:
+                    if width==360:
                         result['exam'] = snap()
                         if reference and reference[key]['exam'] != result['exam']:
                             errors.append([key,'Exam changed'])
@@ -107,7 +108,7 @@ def run(build, output, chapters, baseline):
                     result.update(page.evaluate(INSPECT))
                     if result['problems']:
                         errors.append([key,result])
-                    if width==320:
+                    if width==360:
                         page.evaluate("""panel=>new Promise(resolve=>{
                           document.querySelector(panel?'.vp-toggle [data-mode="exam"]':'#deep summary').click();
                           requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()));

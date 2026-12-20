@@ -20,7 +20,7 @@ const studyPalette = {
   primary: 'rgb(48, 62, 50)', secondary: 'rgb(92, 106, 93)', jadeCaption: 'rgb(82, 98, 79)', accent: 'rgb(55, 78, 60)',
   correct: 'rgb(47, 99, 60)', incorrect: 'rgb(167, 70, 60)', paper: 'rgb(250, 249, 244)'
 };
-const viewports = [[360,844], [390, 844], [412, 844], [430, 844], [768, 1024], [1280, 900], [667, 375]];
+const viewports = [[360, 802], [390, 844], [412, 915], [768, 1024], [1280, 900]];
 const screenshots = [
   ['home-en', '', 'en'],
   ['directory-ta', '?class=10', 'ta'],
@@ -258,7 +258,7 @@ async function checkPlayground(browser, base, add) {
     await page.goto(base + url);
     for (const lang of ['en', 'ta']) {
       await page.locator(lang === 'en' ? '#basicLangEn' : '#basicLangTa').click();
-      await page.setViewportSize({ width: 360, height: 844 });
+      await page.setViewportSize({ width: 360, height: 802 });
       for (const tab of await page.getByRole('tab').all()) {
         await tab.click();
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const {server,launchOptions}=require('../dashboard_test_support.cjs');
@@ -6,7 +7,7 @@ const {lockedGrades}=require('./project.cjs');
 async function check(base,local){
   const browser=await chromium.launch({...launchOptions(),...(!local&&{channel:'chromium'})});
   try{
-    const context=await browser.newContext({isMobile:true,hasTouch:true,viewport:{width:360,height:780}});
+    const context=await browser.newContext({isMobile:true,hasTouch:true,viewport:{width:360,height:802}});
     const page=await context.newPage(),errors=[];
     page.on('pageerror',e=>errors.push(e.message));
     page.setDefaultTimeout(15000);
@@ -41,7 +42,7 @@ async function check(base,local){
     await page.waitForFunction(async()=>!(await caches.keys()).includes('triggle-lightspeed-previous'));
     if(local)assert(await page.evaluate(async()=>localStorage.getItem('vault-progress-probe')==='preserved'&&await caches.has('samacheer-g12-preview-probe')));
     for(const width of [360,390,412,1280]){
-      await page.setViewportSize({width,height:844});
+      await page.setViewportSize({width,height:viewportHeight(width, 844)});
       for(const lang of ['en','ta']){
         await page.goto(link('?class=10&chapter=g10-ch2&lang='+lang));
         const cards=page.locator('.review-card[aria-disabled=true]');

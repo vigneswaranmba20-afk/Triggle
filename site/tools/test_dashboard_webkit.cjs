@@ -1,10 +1,11 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Safari engine coverage. A real iOS/Google-account acceptance test is still separate.
 const assert=require('node:assert/strict'),{webkit}=require('playwright');
 const {server}=require('./dashboard_test_support.cjs'),{harness}=require('./test_teacher_workflow_browser.cjs');
 (async()=>{const app=await server(),browser=await webkit.launch({headless:true,...(process.env.WEBKIT_PATH?{executablePath:process.env.WEBKIT_PATH}:{})});try{
- for(const width of [360,390,430]){
-  const ctx=await browser.newContext({viewport:{width,height:850},isMobile:true,hasTouch:true,serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
+ for(const width of [360,390,412]){
+  const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
   page.on('pageerror',e=>errors.push(e.message));await page.goto(app.base+'/dashboard/');
   await page.waitForURL(/\/index\.html(?:[?#]|$)/);
   await page.locator('#browseBtn').waitFor({state:'attached'});
@@ -18,6 +19,6 @@ const {server}=require('./dashboard_test_support.cjs'),{harness}=require('./test
   assert.ok(await t.page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await t.page.locator('#signout').click();await t.page.locator('#login').waitFor({state:'visible'});assert.equal(await t.page.locator('#handoff-text').inputValue(),'');assert.deepEqual(t.errors,[]);await t.ctx.close();
  }
  const denied=await harness(browser,app.base,{webKit:true,signedIn:true,authorized:false});await denied.page.locator('#denied').waitFor({state:'visible'});assert.equal(await denied.page.locator('#workspace').isVisible(),false);await denied.ctx.close();
- const fail=await browser.newContext({viewport:{width:360,height:850}}),page=await fail.newPage();await page.route('**/teacher-portal.js*',r=>r.abort());await page.route('**/teacher-portal.css*',r=>r.abort());await page.goto(app.base+'/teacher-review.html');await page.locator('#startup-error').waitFor({state:'visible'});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.equal(await page.locator('#retry-startup').isVisible(),true);await fail.close();
- console.log('PASS WebKit/Safari engine: retired owner dashboard redirects; private review/inbox/handoff, unauthorized denial, startup/CSS recovery, MathML and 360/390/430px. Not physical iOS or production Google login.');
+ const fail=await browser.newContext({viewport:{width:360,height:802}}),page=await fail.newPage();await page.route('**/teacher-portal.js*',r=>r.abort());await page.route('**/teacher-portal.css*',r=>r.abort());await page.goto(app.base+'/teacher-review.html');await page.locator('#startup-error').waitFor({state:'visible'});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.equal(await page.locator('#retry-startup').isVisible(),true);await fail.close();
+ console.log('PASS WebKit/Safari engine: retired owner dashboard redirects; private review/inbox/handoff, unauthorized denial, startup/CSS recovery, MathML and 360/390/412px. Not physical iOS or production Google login.');
 }finally{await browser.close();await app.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

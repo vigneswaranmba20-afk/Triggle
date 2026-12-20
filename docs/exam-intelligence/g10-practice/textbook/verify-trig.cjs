@@ -16,7 +16,7 @@ const groups=[
   const local=process.env.G10_AUDIT_URL?null:await server(),base=process.env.G10_AUDIT_URL||local.base+'/index.html';
   const browser=await chromium.launch(launchOptions());
   try {
-    const page=await browser.newPage({viewport:{width:360,height:800},serviceWorkers:'block'});
+    const page=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
     const url=id=>base+'?class=10&question='+id;
     for(const [suffix,facts] of groups){
       const id='c10-6-'+suffix;

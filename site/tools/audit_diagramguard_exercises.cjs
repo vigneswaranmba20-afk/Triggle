@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Compare the inventory with figures reached through the public question and viewer entry points.
 const fs=require('node:fs');
 const path=require('node:path');
@@ -8,7 +9,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 const wk=process.argv.includes('--webkit');
 const width=Number(process.env.TRIGGLE_DIAGRAMGUARD_WIDTH||360);
 const textSize=Number(process.env.TRIGGLE_DIAGRAMGUARD_TEXT_PERCENT||200);
-if(!Number.isInteger(width)||width<360||![100,200].includes(textSize))throw Error('Expected a width of at least 360 and 100 or 200 percent text');
+if(!Number.isInteger(width)||(width<768&&![360,390,412].includes(width))||![100,200].includes(textSize))throw Error('Expected an approved phone width or a tablet/desktop width and 100 or 200 percent text');
 const inventoryFile=path.resolve(__dirname,'../../docs/evidence/ver-diagramguard-v1-0/inventory.csv');
 const placements=new Map();
 for(const line of fs.readFileSync(inventoryFile,'utf8').split('\n').slice(1)){
@@ -22,7 +23,7 @@ for(const line of fs.readFileSync(inventoryFile,'utf8').split('\n').slice(1)){
   let browser;
   try{
     browser=await(wk?webkit.launch():chromium.launch(launchOptions()));
-    const context=await browser.newContext({viewport:{width,height:844},isMobile:width<768,hasTouch:width<768,serviceWorkers:'block'});
+    const context=await browser.newContext({viewport:{width,height:viewportHeight(width, 844)},isMobile:width<768,hasTouch:width<768,serviceWorkers:'block'});
     const page=await context.newPage();
     const errors=[];
     page.on('pageerror',error=>errors.push({route:page.url(),message:error.message}));

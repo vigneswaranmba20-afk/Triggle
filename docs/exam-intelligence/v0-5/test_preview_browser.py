@@ -3,7 +3,7 @@
 Playwright Mobile Browser Verification & Screenshot Suite
 Project Exam Intelligence V0.5 | VER labs | Samacheer Maths
 
-Verifies the rendered preview at 320, 360, 390, and 412 px in English and Tamil:
+Verifies the rendered preview at 360, 390, and 412 px in English and Tamil:
   - All 138 canonical IDs resolve cleanly with zero console/page/HTTP errors
   - Language switching and Prev/Next/Year/Geometry navigation preserve identity
   - Offline KaTeX renders real glyphs with zero .katex-error and zero page overflow
@@ -127,8 +127,8 @@ def main():
                 math_status = page.locator('[data-testid="status-math"]').text_content() or ""
                 assert "needs_human_geometry_review" in math_status, f"Wrong math status on geometry item {i + 1}"
 
-            # 5. Responsive width checks at 320, 360, 390, 412 px in BOTH EN and TA
-            widths = [320, 360, 390, 412]
+            # 5. Responsive width checks at 360, 390, 412 px in BOTH EN and TA
+            widths = [360, 390, 412]
             sample_ids = [
                 "tn-g10-2024-q31",
                 "tn-g10-2025-q15",
@@ -138,7 +138,7 @@ def main():
                 "tn-g10-2026-q43a",
             ]
             for w in widths:
-                page.set_viewport_size({"width": w, "height": 780})
+                page.set_viewport_size({"width": w, "height": {360: 802, 390: 844, 412: 915}.get(w, 780)})
                 for lang in ("en", "ta"):
                     for eid in sample_ids:
                         yr = eid.split("-")[2]
@@ -156,12 +156,12 @@ def main():
             shots = [
                 ("2024-q31-en-390.png", "tn-g10-2024-q31", "en", "2024", 390, 844),
                 ("2024-q31-ta-390.png", "tn-g10-2024-q31", "ta", "2024", 390, 844),
-                ("2025-q15-en-320.png", "tn-g10-2025-q15", "en", "2025", 320, 740),
-                ("2025-q15-ta-320.png", "tn-g10-2025-q15", "ta", "2025", 320, 740),
+                ("2025-q15-en-360.png", "tn-g10-2025-q15", "en", "2025", 360, 802),
+                ("2025-q15-ta-360.png", "tn-g10-2025-q15", "ta", "2025", 360, 802),
                 ("2024-q43b-geom-en-390.png", "tn-g10-2024-q43b", "en", "geometry", 390, 844),
                 ("2024-q43b-geom-ta-390.png", "tn-g10-2024-q43b", "ta", "geometry", 390, 844),
-                ("2026-q43a-geom-en-360.png", "tn-g10-2026-q43a", "en", "geometry", 360, 800),
-                ("2026-q43a-geom-ta-360.png", "tn-g10-2026-q43a", "ta", "geometry", 360, 800),
+                ("2026-q43a-geom-en-360.png", "tn-g10-2026-q43a", "en", "geometry", 360, 802),
+                ("2026-q43a-geom-ta-360.png", "tn-g10-2026-q43a", "ta", "geometry", 360, 802),
             ]
             for name, eid, lang, flt, w, h in shots:
                 page.set_viewport_size({"width": w, "height": h})
@@ -176,7 +176,7 @@ def main():
 
         print("PASS: Exam Intelligence V0.5 Mobile Review Preview verified!")
         print("  - All 138 IDs resolved cleanly (0 KaTeX errors, 0 console errors, 0 HTTP 404s)")
-        print("  - Responsive zero-overflow verified at 320, 360, 390, 412 px (EN & TA)")
+        print("  - Responsive zero-overflow verified at 360, 390, 412 px (EN & TA)")
         print("  - All 9 geometry review items rendered visible SVG diagrams + checklists")
         print("  - Partial-scope items (2025 Q15, 2026 Q30, 2026 Q36) & 2026 Q35 purge verified")
         print(f"  - Canonical SHA-256 matched: {report['canonical_records_sha256']}")

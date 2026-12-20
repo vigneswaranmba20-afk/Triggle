@@ -20,8 +20,8 @@ const fixtures = [
   ['q13',{A:[-4,-2],B:[5,-1],C:[6,5],D:[-7,6],P:[.5,-1.5],Q:[5.5,2],R:[-.5,5.5],S:[-5.5,2]},
     {ABCD:77,PQRS:38.5},{exercise:2,axisLabels:['X','Y'],midpoints:['PAB','QBC','RCD','SDA']}]
 ];
-const responsive = [[360,844],[375,844],[390,844],[412,844],[430,844],[768,1024],[1280,900],[667,375]];
-const viewports = process.env.TRIGGLE_COORDINATE_SMOKE ? [[360,844],[390,844]] : responsive;
+const responsive = [[360, 802], [390, 844], [412, 915],[768,1024],[1280,900]];
+const viewports = process.env.TRIGGLE_COORDINATE_SMOKE ? responsive.slice(0, 3) : responsive;
 const route = (id,exercise) => `/index.html?class=10&chapter=g10-ch5&question=c10-5-ex5-${exercise}-${id}`;
 const accessibleKey = {en:'Coordinates',ta:'ஆயத்தொலைகள்'};
 const number = value => String(value).replace('-','−');

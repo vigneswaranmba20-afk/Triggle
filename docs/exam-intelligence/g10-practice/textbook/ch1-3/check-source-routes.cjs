@@ -9,7 +9,7 @@ const {items} = require('../../../../../site/data/textbook-fidelity/g10-practice
   const app = external ? null : await server();
   const browser = await chromium.launch(launchOptions());
   try {
-    const page = await browser.newPage({viewport:{width:360,height:800}});
+    const page = await browser.newPage({viewport:{width:360,height:802}});
     for (const item of items) {
       for (const language of ['en', 'ta']) {
         const url = new URL(external || app.base + '/index.html');

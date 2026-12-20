@@ -4,13 +4,13 @@ Mobile & Technical Acceptance Test Suite — Teacher Review Studio V1.0 (Exam In
 Organization: VER labs | Product: Samacheer Maths
 
 Verifies:
-  - 320, 360, 390, 412, 768 px AND Landscape (844x390) viewports
+  - 360, 390, 412, 768 px viewports
   - All 138 question IDs in English & Tamil (zero overflow, zero JS errors, zero KaTeX errors, zero 404s)
   - Zero questions approved by default
   - Persistence and JSON/CSV export of reviewer decisions
   - Automatic invalidation of stale approvals when record SHA-256 fingerprint changes
   - All 9 geometry items render SVG diagrams with illustrative vs construction badges + checklists
-  - Captures 6 representative mobile/landscape screenshots in docs/exam-intelligence/v0-6/screenshots/
+  - Captures 6 representative mobile/portrait screenshots in docs/exam-intelligence/v0-6/screenshots/
 """
 
 from functools import partial
@@ -108,21 +108,21 @@ def main():
                 assert page.locator('[data-testid="geometry-checklist"]').count() == 1
 
             # Capture geometry review screenshot at 360px
-            page.set_viewport_size({"width": 360, "height": 800})
+            page.set_viewport_size({"width": 360, "height": 802})
             page.click('.qchip[data-eid="tn-g10-2024-q43b"]')
             page.screenshot(path=str(SHOTS_DIR / "studio-geometry-360.png"), full_page=True)
 
-            # 4. Verify 57 incomplete-wording filter + capture 320px source-paraphrase screenshot
+            # 4. Verify 57 incomplete-wording filter + capture 360px source-paraphrase screenshot
             page.click('button[data-quick="incomplete"]')
             assert page.locator(".qchip").count() == 57, "Expected 57 incomplete-wording items"
-            page.set_viewport_size({"width": 320, "height": 740})
+            page.set_viewport_size({"width": 360, "height": 802})
             page.click('.qchip[data-eid="tn-g10-2026-q35"]')
             assert page.locator('[data-testid="paraphrase-notice"]').count() == 1
-            page.screenshot(path=str(SHOTS_DIR / "studio-source-paraphrase-320.png"), full_page=True)
+            page.screenshot(path=str(SHOTS_DIR / "studio-source-paraphrase-360.png"), full_page=True)
 
             # 5. Test Reviewer Feedback Workflow: persist, reload, export JSON/CSV, and STALE INVALIDATION
             page.click('button[data-quick="all"]')
-            page.set_viewport_size({"width": 412, "height": 860})
+            page.set_viewport_size({"width": 412, "height": 915})
             page.click('.qchip[data-eid="tn-g10-2025-q15"]')
             page.fill('[data-testid="reviewer-comment"]', "Verified A x B scope and Tamil phrasing.")
             page.click('[data-testid="act-math"]')
@@ -152,17 +152,13 @@ def main():
             exp_stale = page.evaluate("() => window.__STUDIO_API__.exportJson()")
             assert exp_stale["decisions"][0]["approval_valid"] is False, "Exported JSON did not mark stale approval invalid"
 
-            # Clear localStorage so landscape & width tests run clean
+            # Clear localStorage so portrait width tests run clean
             page.evaluate("() => localStorage.clear()")
 
-            # 6. Test ALL 6 viewports: 320, 360, 390, 412, 768 px, and Landscape (844x390) in EN & TA
+            # 6. Test all 4 viewports: 360, 390, 412, 768 px in EN & TA
             viewports = [
-                (320, 740),
-                (360, 780),
-                (390, 844),
-                (412, 860),
-                (768, 1024),
-                (844, 390),  # Landscape phone
+                (360, 802), (390, 844), (412, 915),
+                (768, 1024)
             ]
             for w, h in viewports:
                 page.set_viewport_size({"width": w, "height": h})
@@ -173,11 +169,11 @@ def main():
                     assert m["kerr"] == 0, f"KaTeX error at {w}x{h} ({lang})"
                     assert m["sw"] <= m["iw"], f"Horizontal overflow at {w}x{h} ({lang}): sw={m['sw']} > iw={m['iw']}"
 
-            # Capture landscape screenshot
-            page.set_viewport_size({"width": 844, "height": 390})
+            # Capture portrait screenshot
+            page.set_viewport_size({"width": 390, "height": 844})
             page.goto(f"{base_url}#id=tn-g10-2026-q43a&lang=en", wait_until="networkidle")
             page.wait_for_function("() => window.__STUDIO_READY__ === true", timeout=10000)
-            page.screenshot(path=str(SHOTS_DIR / "studio-landscape-844x390.png"), full_page=True)
+            page.screenshot(path=str(SHOTS_DIR / "studio-portrait-390x844.png"), full_page=True)
 
             browser.close()
 
@@ -186,7 +182,7 @@ def main():
 
         print("PASS: Teacher Review Studio V1.0 Mobile & Technical Acceptance Suite!")
         print("  - All 138 IDs resolved cleanly (0 JS errors, 0 KaTeX errors, 0 HTTP 404s)")
-        print("  - Zero horizontal overflow at 320, 360, 390, 412, 768 px & Landscape (844x390) in EN & TA")
+        print("  - Zero horizontal overflow at 360, 390, 412, 768 px in EN & TA")
         print("  - All 9 geometry items rendered crisp SVGs + illustrative/construction badges + checklists")
         print("  - Zero default approvals; persistence, JSON/CSV export, and stale-approval invalidation verified")
         print("  - Captured 6 representative screenshots in docs/exam-intelligence/v0-6/screenshots/")

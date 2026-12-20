@@ -1,9 +1,10 @@
 'use strict';
+const {viewportHeight} = require('./mobile-viewports.cjs');
 
 // End-to-end Playwright verification of the actual Samacheer Maths Android
 // offline web bundle (dist/android-web), including:
 // - Bilingual English & Tamil UI and KaTeX mathematical rendering (Sections 11, 18)
-// - Mobile responsive viewports (360px, 390px, 412px, landscape, dark mode) (Section 19)
+// - Mobile responsive viewports (360px, 390px, 412px, dark mode) (Section 19)
 // - Android-only Grades 9/10 discovery, legacy navigation and cache boundary
 // - Mandatory 12-step Live Synchronization & Airplane-Mode Offline Demonstration (Section 20)
 // - Corrupted manifest / hash mismatch / unsupported schema / XSS rejection & rollback (Section 8)
@@ -268,12 +269,11 @@ async function run() {
     await page.screenshot({ path: path.join(SHOTS_DIR, '07-interactive-concepts.png'), fullPage: false });
     record('Interactive concepts view renders cleanly on mobile', true, `overflow=${conceptCheck.overflow}px`);
 
-    // Test 6d: Compact & large screen sizes, landscape orientation, dark mode
+    // Test 6d: Compact & large screen sizes, dark mode
     for (const [label, vp] of [
-      ['Primary phone 360px', { width: 360, height: 802 }],
-      ['Standard budget phone 360px', { width: 360, height: 640 }],
+      ['Standard budget phone 360px', { width: 360, height: 802 }],
       ['Large phone 412px', { width: 412, height: 915 }],
-      ['Landscape 844x390', { width: 844, height: 390 }],
+      ['Standard phone 390px', { width: 390, height: 844 }],
     ]) {
       await page.setViewportSize(vp);
       await page.waitForTimeout(150);
@@ -291,7 +291,7 @@ async function run() {
       [360, 10, 'g10-ch1', mathItem],
       [412, 10, 'g10-ch2', g10MathItem],
     ]) {
-      await page.setViewportSize({ width, height: 850 });
+      await page.setViewportSize({ width, height: viewportHeight(width, 850) });
       for (const lang of ['en', 'ta']) {
         await page.goto(`${baseUrl}/index.html?class=${grade}&chapter=${chapter}&section=concepts&lang=${lang}`);
         await page.locator('#chapterOverview').waitFor();
@@ -674,7 +674,7 @@ async function run() {
       executedAt: new Date().toISOString(),
       appVersion: release.appVersion,
       appVersionCode: release.appVersionCode,
-      environment: 'Playwright Chromium headless mobile emulation (390x844, 320x568, 360x640, 412x915, 844x390 landscape, dark mode) — browser test, NOT physical Android device',
+      environment: 'Playwright Chromium headless mobile emulation (360x802, 390x844, 412x915, dark mode) — browser test, NOT physical Android device',
       bundlePath: 'dist/android-web',
       passed: passedCount,
       failed: results.length - passedCount,

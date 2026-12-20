@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
@@ -28,7 +29,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    ['c10-3-ex3-1-q5','12 pieces','7, 3, 2']
   ];
   for(const width of [360,390,412]){
-   const context=await browser.newContext({viewport:{width,height:780},serviceWorkers:'block',reducedMotion:'reduce'});
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
    for(const [id,qToken,ansToken] of items){

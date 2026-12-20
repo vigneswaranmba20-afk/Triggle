@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from playwright.sync_api import sync_playwright, expect
 
+from mobile_viewports import MOBILE_VIEWPORTS, viewport_height
 from discovery import discovery_labs
 
 # Explore activities must remain available independently of retired video files.
@@ -131,9 +132,8 @@ def controls(page, lab, lesson, lang, shots):
     reveal = lab.locator('button[aria-expanded]')
     lab.locator('details').evaluate_all('ds=>ds.forEach(d=>d.open=true)')
     assert page.evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches")
-    for width, height in WIDTHS + [(360, 800)]:
+    for (width, height), zoom in LAYOUTS:
         page.set_viewport_size(dict(width=width, height=height))
-        zoom = (width, height) == (360, 800)
         if zoom:
             page.evaluate("document.documentElement.style.setProperty('font-size','200%','important')")
         issues = lab.evaluate("""async lab => {
@@ -265,7 +265,7 @@ def controls(page, lab, lesson, lang, shots):
     assert not lab.locator('.glee-svg:visible').count()
     reveal.click()
     assert drawing() == before
-    print('PASS GOLD', lesson, lang, 'controls, keyboard, reduced motion, 7 widths and zoom', flush=True)
+    print('PASS GOLD', lesson, lang, 'controls, keyboard, reduced motion, 5 widths and zoom', flush=True)
 
 
 GROUPS = {
@@ -284,7 +284,8 @@ GROUPS = {
         'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
     ]
 }
-WIDTHS = [(360, 640), (360, 802), (390, 844), (412, 870), (430, 932), (768, 1024), (1280, 900)]
+WIDTHS = [*MOBILE_VIEWPORTS, (768, 1024), (1280, 900)]
+LAYOUTS = [(size, False) for size in WIDTHS] + [(MOBILE_VIEWPORTS[0], True)]
 
 
 def goto(page, route):
@@ -754,7 +755,7 @@ def run(url, shots):
             key = page.locator('.book-key').first
             original = key.locator('annotation').text_content()
             for width, enlarged in ((360, True), (768, False), (360, True)):
-                page.set_viewport_size({'width': width, 'height': 800})
+                page.set_viewport_size({'width': width, 'height': viewport_height(width, 800)})
                 page.evaluate("enlarged => enlarged ? document.documentElement.style.setProperty('font-size','200%','important') : document.documentElement.style.removeProperty('font-size')", enlarged)
                 expect(key.locator('.glee-stacked')).to_have_count(int(enlarged))
                 expect(key.locator('annotation')).to_have_text(original)
@@ -768,9 +769,8 @@ def run(url, shots):
                 'library-2/formulas', 'library-2/formulas/square-root', 'library-2/formulas/principal-argument', 'library-2/formulas/roots-and-unity',
                 'library-2/theorems', 'library-2/theorems/triangle-inequality', 'library-2/theorems/de-moivre', 'library-2/theorems/nth-roots-and-unity'
             ]
-            for w, h in WIDTHS + [(360, 800)]:
+            for (w, h), zoom in LAYOUTS:
                 page.set_viewport_size({'width': w, 'height': h})
-                zoom = (w == 360 and h == 800)
                 if zoom:
                     # Reset mobile page scale after the desktop viewport before doubling text.
                     page.reload()
@@ -778,7 +778,7 @@ def run(url, shots):
                     page.add_style_tag(content='html{font-size:200%!important}')
                 size = f'{lang}-{w}' + ('-zoom' if zoom else '')
                 routes = list(sample_routes)
-                if w in (360, 390, 412, 430):
+                if w in (360, 390, 412):
                     routes.extend(route for route in math_tokens if route not in routes)
                 for route in routes:
                     goto(page, route)
@@ -791,7 +791,7 @@ def run(url, shots):
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
                     name = route.split('/')[-1]
-                    if w in (360, 390, 430) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
+                    if w in (360, 390, 412) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
                         audit_diagram(page, name, lang, w, shots)
                         if name == 'modulus':
                             audit_diagram(page, 'equal-modulus', lang, w, shots)

@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
@@ -9,7 +10,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
   for(const width of [360,390,412,768]){
-   await page.setViewportSize({width,height:844});
+   await page.setViewportSize({width,height:viewportHeight(width, 844)});
    for(const number of [5,6,7,8,9,10]){
     const id='c10-8-ex8-1-q'+number;
     await page.goto(app.base+'/index.html?class=10&question='+id);

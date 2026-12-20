@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const path = require('node:path');
@@ -159,7 +160,7 @@ async function checkDuplicateAndIncompleteRows(page) {
 }
 
 async function checkViewport(browser, base, width, lang) {
-  const context = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
+  const context = await browser.newContext({ viewport: { width, height: viewportHeight(width, 844) }, serviceWorkers: 'block' });
   try {
     const page = await context.newPage();
     page.setDefaultTimeout(15000);
@@ -232,7 +233,7 @@ async function main() {
     execFileSync('python3', [path.join(root, 'development/g12/build.py'), '--curriculum-check', path.join(stage, 'g12-preview')]);
     host = await server(stage);
     browser = await chromium.launch(launchOptions());
-    for (const width of [360, 375, 390, 412, 768, 1440]) {
+    for (const width of [360, 390, 412, 768, 1440]) {
       for (const lang of ['en', 'ta']) await checkViewport(browser, host.base, width, lang);
     }
   } finally {

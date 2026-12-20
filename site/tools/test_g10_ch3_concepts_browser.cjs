@@ -1,5 +1,6 @@
 'use strict';
-/* Real Chromium verification for all 14 Grade 10 Ch3 Algebra Concepts at 360/393/430 px (EN + TA + Offline + Keyboard). */
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
+/* Real Chromium verification for all 14 Grade 10 Ch3 Algebra Concepts at 360/390/412 px (EN + TA + Offline + Keyboard). */
 const assert=require('node:assert/strict');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright');
@@ -27,6 +28,7 @@ function startServer(){
 }
 
 async function assertNoOverflowAndValidMath(page,ctxLabel){
+  await assertSingleScreen(page.locator('.g10ch3-lab'), ctxLabel);
   const check=await page.evaluate(()=>{
     const doc=document.documentElement;
     const errors=document.querySelectorAll('.math-error,[data-math-error="true"]').length;
@@ -73,7 +75,7 @@ async function run(){
 
     /* 1. Discovery + Chapter Overview + Index + Keyboard + Deep Links + Back Navigation */
     {
-      const ctx=await browser.newContext({viewport:{width:393,height:852},serviceWorkers:'block'});
+      const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
 
@@ -138,9 +140,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. Sweep ALL 14 Concepts (indices 0..13) across Android portrait widths 360, 393, 430 px */
-    for(const width of [360,393,430]){
-      const ctx=await browser.newContext({viewport:{width,height:800},serviceWorkers:'block'});
+    /* 2. Sweep ALL 14 Concepts (indices 0..13) across Android portrait widths 360, 390, 412 px */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
 
@@ -159,7 +161,7 @@ async function run(){
           await page.locator('[data-why]').click();
           await assertNoOverflowAndValidMath(page,`EN 360px Concept ${c} why`);
         }
-        if(screenshotDir&&(width===360||width===393)){
+        if(screenshotDir&&(width===360||width===390)){
           await page.screenshot({path:path.join(screenshotDir,`en-${width}-c${String(c).padStart(2,'0')}.png`),fullPage:true});
         }
       }
@@ -169,7 +171,7 @@ async function run(){
 
     /* 3. Interactive Lab Behavioral Assertions on All 14 Modules (360px) */
     {
-      const ctx=await browser.newContext({viewport:{width:360,height:800},serviceWorkers:'block'});
+      const ctx=await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'block'});
       const page=await ctx.newPage();
 
       // Lab 1 (idx 0): linear-3vars
@@ -265,9 +267,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 4. Tamil UI Render + Honest Draft Notice + No Overflow (360px & 393px) */
-    for(const width of [360,393]){
-      const ctx=await browser.newContext({viewport:{width,height:800},serviceWorkers:'block'});
+    /* 4. Tamil UI Render + Honest Draft Notice + No Overflow (360/390/412px) */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
       await ctx.addInitScript(()=>{try{localStorage.setItem('triggle-language','ta');}catch{}});
       const page=await ctx.newPage();
       await page.goto(base+'/index.html?class=10&chapter=g10-ch3&section=concepts',{waitUntil:'load'});
@@ -282,7 +284,7 @@ async function run(){
         await page.locator('.g10ch3-tamil-badge').waitFor({state:'visible'});
         assert.match(await page.locator('.g10ch3-tamil-badge').innerText(),/ஆசிரியர் மீளாய்வு நிலுவையில்/);
         await assertNoOverflowAndValidMath(page,`TA ${width}px Concept ${c}`);
-        if(screenshotDir&&width===393){
+        if(screenshotDir&&width===390){
           await page.screenshot({path:path.join(screenshotDir,`ta-${width}-c${String(c).padStart(2,'0')}.png`),fullPage:true});
         }
       }
@@ -291,7 +293,7 @@ async function run(){
 
     /* 5. Offline Service Worker Persistence Check */
     {
-      const ctx=await browser.newContext({viewport:{width:393,height:800},serviceWorkers:'allow'});
+      const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'});
       const page=await ctx.newPage();
       await page.goto(base+'/index.html?class=10&chapter=g10-ch3&section=concepts&concept=8',{waitUntil:'load'});
       await page.evaluate(async()=>{
@@ -306,11 +308,11 @@ async function run(){
       await ctx.setOffline(true);
       await page.goto(base+'/index.html?class=10&chapter=g10-ch3&section=concepts&concept=8',{waitUntil:'load'});
       await page.locator('.g10ch3-lab svg').waitFor({state:'visible'});
-      await assertNoOverflowAndValidMath(page,'Offline 393px Concept 9');
+      await assertNoOverflowAndValidMath(page,'Offline 390px Concept 9');
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 3 Concepts Browser Suite: 14 interactive labs, 360/393/430px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 3 Concepts Browser Suite: 14 interactive labs, 360/390/412px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     await new Promise(r=>srv.close(r));

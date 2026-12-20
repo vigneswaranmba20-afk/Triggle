@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
@@ -29,13 +30,13 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    ['c10-3-ex3-12-q8','side is 10 m','2 m'],
    ['c10-3-ex3-12-q9','hypotenuse of a right angled triangle is 25 cm','7 cm']
   ];
-  const widths=[360,393,430];
+  const widths=[360,390,412];
   for(const width of widths){
-   const context=await browser.newContext({viewport:{width,height:800},serviceWorkers:'block',reducedMotion:'reduce'});
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[],missing=[];
    page.on('pageerror',e=>errors.push(e.message));
    page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
-   const sample=width===393||width===360?items:items.filter(([id],idx)=>idx%2===0||figureItems.has(id)||idx===items.length-1);
+   const sample=width===390||width===360?items:items.filter(([id],idx)=>idx%2===0||figureItems.has(id)||idx===items.length-1);
    for(const [id,qToken,ansToken] of sample){
     await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'domcontentloaded'});
     await page.locator('#stepsList .structured-equation .triggle-tex').first().waitFor({state:'visible'});
@@ -89,7 +90,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
      assert(await page.locator('#inlineFigure').isHidden(),'No decorative inline figure '+id);
     }
    }
-   if(width===393){
+   if(width===390){
     // Verify modal figure dialog opens cleanly on Ex 3.12 Q5 and compares with answer:
     await page.goto(app.base+'/index.html?class=10&question=c10-3-ex3-12-q5');
     await page.locator('#inlineFigureOpen').click();
@@ -138,7 +139,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   }
   // Offline Service Worker check including SVG figure:
   {
-   const swCtx=await browser.newContext({viewport:{width:393,height:800},reducedMotion:'reduce'});
+   const swCtx=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
    const swPage=await swCtx.newPage();
    await swPage.goto(app.base+'/index.html?class=10&question=c10-3-ex3-10-q2',{waitUntil:'load'});
    await swPage.evaluate(async()=>{await navigator.serviceWorker.ready;});
@@ -150,6 +151,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert(await swPage.evaluate(()=>Boolean(document.querySelector('#inlineFigureVisual img')?.complete)),'Offline SW caches and displays Ex 3.12 Q8 SVG');
    await swCtx.close();
   }
-  console.log('PASS Grade 10 Ch 3 Exercises 3.10–3.12 browser release: 22/22 tasks, 5 SVGs, 360/393/430px KaTeX, navigation, Concepts link, Tamil toggle, offline SW, and zero overflow.');
+  console.log('PASS Grade 10 Ch 3 Exercises 3.10–3.12 browser release: 22/22 tasks, 5 SVGs, 360/390/412px KaTeX, navigation, Concepts link, Tamil toggle, offline SW, and zero overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -8,7 +8,7 @@ const {results}=require('./coverage.json');
   const app=process.env.G10_AUDIT_URL?null:await server();
   const browser=await chromium.launch(launchOptions());
   try {
-    const page=await browser.newPage({viewport:{width:360,height:800},serviceWorkers:'block'});
+    const page=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
     await page.addInitScript(()=>window.addEventListener('triggle:lessonchange',e=>window.activeStep=e.detail));
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));

@@ -26,8 +26,8 @@ more than eliminating every other plot color.
 
 - Seven defined foreground/background pairs are tested to exceed WCAG 2.2
   ratio thresholds (4.5:1 text, 3:1 significant graphic elements).
-- Real Chromium rendering is checked at 320, 390 and 430 px on Grade 9
-  Chapters 1/2, Tamil labels, Grade 10 exercise and Grade 12 matrices.
+- Real Chromium rendering is checked at 360 × 802, 390 × 844 and 412 × 915
+  for Tamil labels, Grade 10 exercises and Grade 12 matrices.
 - Color cannot be the sole carrier of success, errors, set membership or
   a comparison between two or more plotted quantities.
 - CSS deliberately makes **no changes** to display, layout geometry, fonts,

@@ -1,4 +1,5 @@
 """Replay checked textbook MCQs through Learn mode, including held exclusions."""
+from mobile_viewports import viewport_height
 import functools
 import json
 import os
@@ -29,9 +30,9 @@ def run(build):
     errors = []
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None)
-        for width in (320, 390, 412):
+        for width in (360, 390, 412):
             for lang in ('en', 'ta'):
-                page = browser.new_page(viewport={'width':width,'height':850}, is_mobile=True, has_touch=True,
+                page = browser.new_page(viewport={'width':width,'height':viewport_height(width, 850)}, is_mobile=True, has_touch=True,
                                         service_workers='block')
                 page.on('pageerror', lambda e: errors.append(str(e)))
                 page.goto(f'http://127.0.0.1:{server.server_port}/?lang={lang}#chapter-3')

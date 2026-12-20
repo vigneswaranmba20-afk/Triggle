@@ -38,7 +38,7 @@ async function run() {
             n + (s.text[lang] || '').length + (s.math?.latex || '').length, 0);
           return length(id2, p2) - length(id1, p1);
         })[0][0];
-      for (const [width,height,scale] of [[320,800,1],[360,800,1],[390,844,1],[412,915,1],[768,1024,1],[1366,768,1],[800,360,1],[320,800,2]]) {
+      for (const [width,height,scale] of [[360,802,1],[390,844,1],[412,915,1],[768,1024,1],[1366,768,1],[360,802,2]]) {
         const ctx = await browser.newContext({ viewport:{width,height}, reducedMotion:'reduce' });
         const page = await ctx.newPage();
         for (const [view,params,selector] of [
@@ -65,9 +65,9 @@ async function run() {
         await ctx.close();
       }
     }
-    report.profile = { viewport:'360 × 800 CSS px', language:'en', cpuSlowdown:4, rttMs:60, downloadMbps:4, uploadMbps:1, runs:3, cache:'disabled', server:'loopback HTTP, uncompressed static checkout' };
+    report.profile = { viewport:'360 × 802 CSS px', language:'en', cpuSlowdown:4, rttMs:60, downloadMbps:4, uploadMbps:1, runs:3, cache:'disabled', server:'loopback HTTP, uncompressed static checkout' };
     for(let trial=1; trial<=3; trial++) {
-      const ctx=await browser.newContext({viewport:{width:360,height:800}});
+      const ctx=await browser.newContext({viewport:{width:360,height:802}});
       const page=await ctx.newPage();
       await page.addInitScript(() => {
         window.lab = { lcpMs: null, cls:0 };

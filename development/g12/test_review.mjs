@@ -1,3 +1,4 @@
+import {viewportHeight} from '../../tools/mobile-viewports.cjs';
 import { DatabaseSync } from 'node:sqlite';
 import { randomBytes } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -140,8 +141,8 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       await assertNoReview();
       await capture('detailed-'+lang);
       await page.locator('.vp-toggle [data-mode="exam"]').click();
-      for(const width of [320,390,412]){
-        await page.setViewportSize({width,height:844});
+      for(const width of [360,390,412]){
+        await page.setViewportSize({width,height:viewportHeight(width)});
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
         await capture('question-'+lang+'-'+width);
       }

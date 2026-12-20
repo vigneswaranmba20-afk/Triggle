@@ -3,7 +3,7 @@
 Project Hint Intelligence V1.0 — Mobile Browser Verification Suite
 Verifies real site/index.html hint rendering, collapse/reset state on navigation,
 bilingual EN/TA switching, question-specificity within the same exercise,
-practice-item isolation, and zero horizontal overflow at 320, 360, 390, and 412 px.
+practice-item isolation, and zero horizontal overflow at 360, 390, and 412 px.
 """
 
 from functools import partial
@@ -73,8 +73,8 @@ def main():
                 args=["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"],
             )
 
-            for width in (320, 360, 390, 412):
-                context = browser.new_context(viewport={"width": width, "height": 844}, is_mobile=True, has_touch=True)
+            for width in (360, 390, 412):
+                context = browser.new_context(viewport={"width": width, "height": {360: 802, 390: 844, 412: 915}.get(width, 844)}, is_mobile=True, has_touch=True)
                 page = context.new_page()
                 page.on("pageerror", lambda e: errors.append(f"pageerror({width}): {e}"))
 
@@ -150,7 +150,7 @@ def main():
             browser.close()
 
         assert not errors, f"Browser page errors: {errors}"
-        print("PASS: Hint Intelligence V1.0 mobile browser verification (320, 360, 390, 412 px, EN & TA, collapse/reset, distinct hints, practice isolation).")
+        print("PASS: Hint Intelligence V1.0 mobile browser verification (360, 390, 412 px, EN & TA, collapse/reset, distinct hints, practice isolation).")
     finally:
         httpd.shutdown()
 

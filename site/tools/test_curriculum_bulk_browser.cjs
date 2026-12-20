@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Source-to-browser acceptance for the real bulk pilot, including offline reload.
 const assert=require('node:assert/strict');
 const fs=require('node:fs/promises'),http=require('node:http'),path=require('node:path');
@@ -22,7 +23,7 @@ async function main(){
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
   for(const width of [360,390,412,1280]){
-   const ctx=await browser.newContext({viewport:{width,height:850},serviceWorkers:'block'});
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 850)},serviceWorkers:'block'});
    const page=await ctx.newPage(),errors=[],missing=[];
    page.on('pageerror',error=>errors.push(error.message));
    page.on('response',response=>{if(response.status()===404)missing.push(response.url());});
@@ -68,7 +69,7 @@ async function main(){
    assert.deepEqual(errors,[],'No browser errors');assert.deepEqual(missing,[],'No missing content or assets');
    await ctx.close();
   }
-  const ctx=await browser.newContext({viewport:{width:390,height:850},serviceWorkers:'allow'});
+  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'});
   const page=await ctx.newPage();
   const url=base+'/index.html?class=10&question='+batch.records[0].id;
   await page.goto(url);

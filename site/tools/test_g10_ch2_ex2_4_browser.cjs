@@ -1,11 +1,12 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [360,390]){
-   const context=await browser.newContext({viewport:{width,height:760},serviceWorkers:'block',reducedMotion:'reduce'});
+  for(const width of [360,390,412]){
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
    for(const [id,queryToken,answerToken] of [
@@ -59,6 +60,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'No application JS error @'+width);
    await context.close();
   }
-  console.log('PASS Grade 10 Exercise 2.4 full student release: all 10 parts, textbook-order navigation, 360/390px KaTeX, steps, answers and no overflow.');
+  console.log('PASS Grade 10 Exercise 2.4 full student release: all 10 parts, textbook-order navigation, 360/390/412px KaTeX, steps, answers and no overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

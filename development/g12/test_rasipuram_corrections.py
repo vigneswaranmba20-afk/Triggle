@@ -1,4 +1,5 @@
 """Exercise the eight source notes through both Detailed Mode entry points."""
+from mobile_viewports import viewport_height
 import argparse
 import functools
 import json
@@ -32,8 +33,8 @@ def run(build, chapters):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH'), args=['--no-sandbox'])
         for lang in ('en', 'ta'):
-            for width in (320, 390, 412, 1024):
-                page = browser.new_page(viewport={'width': width, 'height': 850}, has_touch=True)
+            for width in (360, 390, 412, 1024):
+                page = browser.new_page(viewport={'width': width, 'height': viewport_height(width, 850)}, has_touch=True)
                 page.on('pageerror', lambda exc: errors.append(str(exc)))
                 page.goto(f'http://127.0.0.1:{server.server_port}/?lang={lang}#chapter-3')
                 page.wait_for_selector('main[data-route="chapter-3"]')

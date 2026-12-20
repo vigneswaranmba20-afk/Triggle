@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
 /* A real browser interaction regression for the Grade 10 GP sum discovery.
    English/Tamil, small Android viewports, complete five-step journey. */
 const assert=require('node:assert/strict');
@@ -8,7 +9,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
   for(const width of [360,390,412]){
-   const context=await browser.newContext({viewport:{width,height:780},deviceScaleFactor:1,
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},deviceScaleFactor:1,
     isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];
    page.on('pageerror',error=>errors.push(error.message));
@@ -19,6 +20,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     const lab=page.locator('.g10ch2-gp-lab');
     await lab.waitFor({state:'visible'});
     assert.equal(await lab.getAttribute('data-step'),'0','Start with original sum');
+    await assertSingleScreen(lab, language + ' GP discovery');
     assert.equal(await page.locator('.sp2-formula').count(),0,'Do not reveal shortcut formula before discovery');
     assert.equal(await lab.locator('[data-row=original] .gp-lab-term:not(.is-gap)').count(),4);
     assert.equal(await lab.locator('[data-row=doubled]').isVisible(),false);
@@ -27,20 +29,25 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     assert(await previous.isDisabled());
     await next.click();
     assert.equal(await lab.getAttribute('data-step'),'1');
+    await assertSingleScreen(lab, language + ' GP discovery');
     assert(await lab.locator('[data-row=doubled]').isVisible());
     assert.equal(await lab.locator('[data-row=doubled] .gp-lab-term:not(.is-gap)').count(),4);
     await next.click();
     assert.equal(await lab.getAttribute('data-step'),'2');
+    await assertSingleScreen(lab, language + ' GP discovery');
     assert.equal(await lab.locator('.is-cancelled').count(),6,'2,4,8 cancel from both rows');
     assert.equal(await lab.locator('.is-remaining').innerText(),'16');
     assert.equal(await lab.locator('.is-subtracted').innerText(),'1');
     await previous.click();
     assert.equal(await lab.getAttribute('data-step'),'1','Backwards step navigation works');
+    await assertSingleScreen(lab, language + ' GP discovery');
     await next.click();await next.click();
     assert.equal(await lab.getAttribute('data-step'),'3');
+    await assertSingleScreen(lab, language + ' GP discovery');
     assert.match(await lab.locator('.gp-lab-math').innerText(),/15/);
     await next.click();
     assert.equal(await lab.getAttribute('data-step'),'4');
+    await assertSingleScreen(lab, language + ' GP discovery');
     assert(await lab.locator('.gp-lab-general').isVisible(),'Show the general derivation after cancellation');
     assert((await lab.locator('.gp-lab-final').innerText()).includes('S'),'The general formula renders');
     assert.equal(await page.locator('[data-math-error]').count(),0,'Valid mathematical notation');
@@ -52,6 +59,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     assert.match(await page.locator('[data-feedback]').innerText(),language==='en'?/Correct!/:/சரி!/);
     await next.click();
     assert.equal(await lab.getAttribute('data-step'),'0','Replay resets the lab');
+    await assertSingleScreen(lab, language + ' GP discovery');
     assert.equal(await page.locator('[data-back-index]').isVisible(),true,'Existing back navigation preserved');
     assert.equal(await page.locator('[data-footer-next]').isVisible(),true,'Existing next navigation preserved');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),

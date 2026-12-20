@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /* Chapter 7 Mensuration Exercise 7.1 Q1–Q5: fast change-specific mobile-browser smoke.
  * Source-fidelity and mathematics are checked separately by test_g10_ch7_ex71_pilot.cjs.
  */
@@ -11,7 +12,7 @@ const ids=[1,2,3,4,5].map(n=>'c10-7-ex7-1-q'+n);
  try {
   browser=await chromium.launch(launchOptions());
   for(const width of [360,390,412]){
-   const context=await browser.newContext({viewport:{width,height:820},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage();
    const pageErrors=[];const missingAssets=[];
    page.on('pageerror',e=>pageErrors.push(e.message));

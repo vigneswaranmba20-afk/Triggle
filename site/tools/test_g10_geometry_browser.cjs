@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
@@ -57,8 +58,8 @@ async function checkLayout(page, id, width) {
   try {
     browser = await chromium.launch(launchOptions());
     const route = id => app.base + '/index.html?class=10&question=' + encodeURIComponent(id);
-    for (const width of [360, 390, 412, 430]) {
-      const context = await browser.newContext({viewport:{width,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
+    for (const width of [360, 390, 412]) {
+      const context = await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
       const page = await context.newPage();
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
@@ -121,7 +122,7 @@ async function checkLayout(page, id, width) {
     }
 
     const savedId = 'c10-4-ex4-1-q2';
-    const context = await browser.newContext({viewport:{width:360,height:844},serviceWorkers:'allow'});
+    const context = await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'allow'});
     await context.addInitScript(id => {
       if (!localStorage.getItem('triggle.learned.v119')) localStorage.setItem('triggle.learned.v119', JSON.stringify([id]));
     }, savedId);
@@ -145,7 +146,7 @@ async function checkLayout(page, id, width) {
     assert.equal(await page.locator('#markDone').getAttribute('aria-pressed'), 'true');
     await context.close();
 
-    const fallback = await browser.newContext({viewport:{width:360,height:844},serviceWorkers:'block'});
+    const fallback = await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'block'});
     await fallback.route('**/katex.min.js*', request => request.abort());
     const plain = await fallback.newPage();
     const {id,textbookPrompt} = items.find(item => item.id.endsWith('4-2-q12'));

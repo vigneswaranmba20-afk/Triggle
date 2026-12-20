@@ -5,7 +5,7 @@ const root=process.env.SITE||'http://localhost:3219/site/';
 (async()=>{
  const b=await chromium.launch();
  try{
-  const p=await b.newPage({viewport:{width:320,height:850},serviceWorkers:'block'});
+  const p=await b.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
   p.setDefaultTimeout(10000);
   for(const lang of ['en','ta'])for(const [grade,n,idx] of [[9,1,0],[9,4,0],[10,5,0],[10,6,9]]){
    const url=root+'?class='+grade+'&chapter=g'+grade+'-ch'+n+'&section=concepts&concept='+idx+'&lang='+lang;

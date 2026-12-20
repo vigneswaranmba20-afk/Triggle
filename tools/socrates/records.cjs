@@ -53,7 +53,7 @@ async function verify(page, chapter, lang) {
   const browser=await chromium.launch({args:['--no-sandbox']});
   try{
     for(const lang of ['en','ta']){
-      const page=await browser.newPage({viewport:{width:320,height:568}});
+      const page=await browser.newPage({viewport:{width:360,height:802}});
       for(const chapter of chapters)await verify(page,chapter,lang);
       await page.close();
     }

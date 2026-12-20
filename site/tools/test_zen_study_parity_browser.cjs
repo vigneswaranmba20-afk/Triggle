@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /* Visual and functional parity with Grade 12's minimalist student reader.
  * Run: node site/tools/test_zen_study_parity_browser.cjs */
 const assert=require('node:assert/strict');
@@ -38,7 +39,7 @@ async function checkReader(browser,url){
       assert(await page.locator('#questionTopPrevious').isDisabled());
       assert(await page.locator('#previous').isDisabled());
       for(const width of [360,390,412,768,1280]){
-        await page.setViewportSize({width,height:844});
+        await page.setViewportSize({width,height:viewportHeight(width, 844)});
         for(const language of ['En','Ta']){
           await page.locator('#lang'+language).click();
           for(const mode of ['exam','detailed']){
@@ -68,7 +69,7 @@ async function checkReader(browser,url){
       assert.equal(await page.locator('html').getAttribute('lang'),'ta');
     }
     assert.deepEqual(errors,[]);
-    console.log('PASS bilingual question reader, both modes and navigation at six widths');
+    console.log('PASS bilingual question reader, both modes and navigation at five widths');
   }finally{await page.close();}
 }
 
@@ -79,7 +80,7 @@ async function main(){
     browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
     await checkReader(browser,url);
     for(const width of [360,390,412]){
-      const context=await browser.newContext({viewport:{width,height:840},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+      const context=await browser.newContext({viewport:{width,height:viewportHeight(width, 840)},isMobile:true,hasTouch:true,serviceWorkers:'block'});
       try {
         const page=await context.newPage();
         const errors=[];

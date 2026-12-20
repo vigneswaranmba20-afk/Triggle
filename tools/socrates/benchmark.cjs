@@ -12,7 +12,7 @@ const mid=data=>data.sort((a,b)=>a-b)[Math.floor(data.length/2)];
    const row=rows.find(r=>r.id===id);
    const samples=[[],[]];
    for(let round=0;round<5;round++)for(const i of [round%2,1-round%2]){
-    const p=await b.newPage({viewport:{width:390,height:820},serviceWorkers:'block'});
+    const p=await b.newPage({viewport:{width:390,height:844},serviceWorkers:'block'});
     await p.goto(sites[i]+(row.grade===12?'g12-preview/':'')+row.route);
     if(i)await p.locator('.study-tabs').waitFor();
     await p.waitForLoadState('networkidle');

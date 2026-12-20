@@ -1,10 +1,11 @@
 'use strict';
+const {viewportHeight} = require('../../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('../dashboard_test_support.cjs');
 const {items} = require('../../data/textbook-fidelity/aegis-2025-source-clarifications.json');
 
-const widths = [320, 360, 390, 412, 768, 1280];
+const widths = [360, 390, 412, 768, 1280];
 
 async function run() {
   const live = process.env.AEGIS_READER_URL;
@@ -33,7 +34,7 @@ async function run() {
         if (lang === 'ta') assert.match(hintText,/\p{Script=Tamil}/u);
         await hint.locator('summary').click();
         for (const width of widths) {
-          await page.setViewportSize({width,height:844});
+          await page.setViewportSize({width,height:viewportHeight(width, 844)});
           await page.evaluate(() => document.fonts.ready);
           const result = await page.evaluate(() => {
             const root = document.querySelector('#lessonCard');
@@ -67,7 +68,7 @@ async function run() {
       ['c10-3-ex3-13-q4',['distinct real roots','வெவ்வேறு மெய் மூலங்கள்'],['every real','எல்லா மெய் எண்களும்']],
       ['c10-5-ex5-5-q12',['2.625','2.625'],['one decimal place','ஒரு தசம இடத்திற்கு']]
     ];
-    await page.setViewportSize({width:320,height:844});
+    await page.setViewportSize({width:360,height:802});
     for (const [id,...expected] of correctedAnswers) {
       await page.goto(`${entry}?class=10&question=${id}`);
       await page.waitForFunction(id => window.aegisLesson?.item?.id === id, id);

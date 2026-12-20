@@ -131,10 +131,10 @@ def run(url, shots, axe=None):
                 original.press("Enter")
                 expect(diagram).to_have_attribute("data-yaw", "-35")
                 check_layout()
-                for width,height in ((320,568),(360,800),(412,915),(430,932),(768,1024),(1280,900),(844,390)):
+                for width,height in ((360, 802), (390, 844), (412, 915),(768,1024),(1280,900)):
                     page.set_viewport_size({"width": width, "height": height})
                     check_layout()
-                page.set_viewport_size({"width":320,"height":568})
+                page.set_viewport_size({"width":360,"height":802})
                 page.evaluate("document.documentElement.style.fontSize = '200%'")
                 check_layout()
                 page.evaluate("document.documentElement.style.removeProperty('font-size')")

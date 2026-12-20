@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboard_test_support.cjs');
 const items=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/textbook-fidelity/g10-ch7-ex7-5.json'),'utf8')).items;
@@ -6,7 +7,7 @@ const norm=s=>s.replace(/\s+/g,' ').trim().replace(/^\d+\.\s*/,'');
 (async()=>{const app=await server();let browser;try{
 browser=await chromium.launch(launchOptions());
 for(const width of [360,390,412]){
- const context=await browser.newContext({viewport:{width,height:820},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
+ const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
  const page=await context.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
  for(const f of items){

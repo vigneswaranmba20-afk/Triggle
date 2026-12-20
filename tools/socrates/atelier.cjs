@@ -7,7 +7,7 @@ assert(root?.endsWith('/site/'));
 (async()=>{
  const browser=await chromium.launch();
  try{
-  const context=await browser.newContext({viewport:{width:320,height:740},hasTouch:true,reducedMotion:'reduce',serviceWorkers:'block'});
+  const context=await browser.newContext({viewport:{width:360,height:802},hasTouch:true,reducedMotion:'reduce',serviceWorkers:'block'});
   const p=await context.newPage(),errors=[];
   p.on('pageerror',err=>errors.push(String(err)));
   p.on('request',req=>{if(new URL(req.url()).origin!==new URL(root).origin)errors.push(req.url())});

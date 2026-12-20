@@ -9,7 +9,7 @@ fs.mkdirSync(dir,{recursive:true});
  for(const id of ['g12-ch4-reciprocal-trig-inverses','complex-lab-2','complex-lab-1','lab-0','types','g10-ch3-discriminant']){
  const r=rows.find(x=>x.id===id);
  for(const lang of ['en','ta']){
- const p=await browser.newPage({viewport:{width:360,height:810},serviceWorkers:'block',hasTouch:true,reducedMotion:'reduce'});
+ const p=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block',hasTouch:true,reducedMotion:'reduce'});
  p.setDefaultTimeout(8500);
  const url=base+(r.grade===12?'g12-preview/':'');
  const shot=async(name,part)=>{

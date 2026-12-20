@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // UI fault injection uses a controlled SDK double. Production Firebase is separately tested only where documented.
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboard_test_support.cjs');
@@ -41,7 +42,7 @@ export async function signInWithPopup(){h.popups++;if(h.cancelPopup)throw Object
 export async function signOut(){h.signedIn=false;observer?.(null);}
 `;
 async function harness(browser,base,options={}){
- const ctx=await browser.newContext({viewport:{width:options.width||390,height:850},...(options.webKit?{}:{permissions:['clipboard-read','clipboard-write']}),serviceWorkers:'block'});
+ const ctx=await browser.newContext({viewport:{width:options.width||390,height:viewportHeight(options.width||390, 850)},...(options.webKit?{}:{permissions:['clipboard-read','clipboard-write']}),serviceWorkers:'block'});
  await ctx.addInitScript(opts=>{window.__reviewHarness={signedIn:false,authorized:true,hangAuth:false,hangGrant:false,grantError:false,cancelPopup:false,apps:0,popups:0,privateReads:0,grantReads:0,writes:0,reviews:[],cases:{},...opts};},options);
  const page=await ctx.newPage(),errors=[];
  if(options.shortTimeout)await page.route('**/teacher-review.html',async r=>{const response=await r.fetch();await r.fulfill({response,body:(await response.text()).replace('name="review-startup-timeout" content="12000"','name="review-startup-timeout" content="250"')});});
@@ -52,7 +53,7 @@ async function harness(browser,base,options={}){
 module.exports={harness};
 if(require.main===module){
 (async()=>{const app=await server(),browser=await chromium.launch(launchOptions());try{
- for(const width of [360,390,430]){
+ for(const width of [360,390,412]){
   const {ctx,page,errors}=await harness(browser,app.base,{width});
   await page.locator('#login').waitFor({state:'visible'});assert.equal(await page.locator('body').getAttribute('data-startup-state'),'ready-to-sign-in');
   assert.equal(await page.evaluate(()=>window.__reviewHarness.privateReads),0,'No anonymous review reads');
@@ -85,7 +86,7 @@ if(require.main===module){
  {const {ctx,page}=await harness(browser,app.base,{signedIn:true,authorized:true,shortTimeout:true,delayGrant:600});await page.locator('#startup-error').waitFor({state:'visible'});await page.waitForTimeout(700);assert.equal(await page.locator('#workspace').isVisible(),false,'Late authorization cannot revive a timed-out session');await ctx.close();}
  {const {ctx,page}=await harness(browser,app.base,{failCss:true});await page.locator('#login').waitFor({state:'visible'});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await ctx.close();}
  const {ctx,page}=await harness(browser,app.base,{signedIn:true,grantError:true});await page.locator('#startup-error').waitFor({state:'visible'});assert.equal(await page.locator('#workspace').isVisible(),false);await ctx.close();
- console.log('PASS teacher UI (controlled SDK): auth observer, sign-in/cancellation, unauthorized denial, persisted-login reload, server-grant outage, MathML/Tamil, review hash/note/duplicate prevention, inbox filters, private handoff, correction history, sign-out clearing, 360/390/430px.');
+ console.log('PASS teacher UI (controlled SDK): auth observer, sign-in/cancellation, unauthorized denial, persisted-login reload, server-grant outage, MathML/Tamil, review hash/note/duplicate prevention, inbox filters, private handoff, correction history, sign-out clearing, 360/390/412px.');
 }finally{await browser.close();await app.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
 
 }

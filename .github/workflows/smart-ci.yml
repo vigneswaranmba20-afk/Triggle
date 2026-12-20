@@ -47,6 +47,8 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - name: Enforce GOLD mobile viewports before scheduling browsers
+        run: node tools/check-mobile-viewports.cjs
       - name: Verify HYPERDRIVE planner, dependency graph, and fail-closed safety suite
         run: node --test site/tools/ci/hyperdrive.test.cjs site/tools/ci/hyperdrive-v2.test.cjs site/tools/ci/*-safety.test.cjs
       - name: Fail early on Grade 12 syntax errors

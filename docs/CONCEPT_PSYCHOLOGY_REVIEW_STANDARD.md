@@ -34,7 +34,7 @@ Score 0–10 for each dimension (10 = independently clear):
 | Beginner understanding and symbol clarity | 25% | Can a novice follow without assumed vocabulary? |
 | Cognitive load and explanatory sequence | 20% | One coherent progression, no distracting competing controls |
 | Purposeful representation or interaction | 15% | Does each tap reveal the mathematical mechanism? |
-| Mobile, accessibility and offline usability | 10% | 360/393/430 px; keyboard, screen reader, low bandwidth |
+| Mobile, accessibility and offline usability | 10% | 360/390/412 px; keyboard, screen reader, low bandwidth |
 | Independent transfer question and feedback | 5% | Checks understanding, not only recognition or recall |
 
 Weighted score is a **design-review estimate**, not evidence of measured learning gain. No publishing of concept changes with wrong mathematics, missing exercise content, false Tamil claims, clipped formulas, unusable keyboard controls or broken offline assets, regardless of the weighted score. Aim for >=9/10 after fixes, but quality gates are stronger than numeric targets.
@@ -42,7 +42,7 @@ Weighted score is a **design-review estimate**, not evidence of measured learnin
 ### Step C — Prioritize and validate
 - **Always do a lightweight individual review** after each first build, even when a shared component pattern was used.
 - Prioritize deeper review for scores below 9, prerequisite-heavy concepts, misconceptions with high exam impact, or any lesson with a distracting interaction.
-- Automatically check deterministic mathematics, semantic markup, navigation, offline cache, accessibility basics, and mobile overflow; use browser screenshots at 360/393/430 CSS px and both languages wherever authored.
+- Automatically check deterministic mathematics, semantic markup, navigation, offline cache, accessibility basics, and mobile overflow; use browser screenshots at 360/390/412 CSS px and both languages wherever authored.
 - Human/student feedback is especially valuable when a learner says a concept is confusing or “good” despite a passing automated test. Record the actual observation, not invented learner profiles.
 - Reassess after a targeted redesign. Keep already-effective copy and controls; avoid full-page rebuilds unless necessary.
 - Prefer finishing accurate textbook exercises over speculative visual polish; batch repetitive safe checks, but do not bypass critical release gates.

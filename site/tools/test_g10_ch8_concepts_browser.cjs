@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
@@ -16,7 +17,7 @@ const {server, launchOptions} = require('./dashboard_test_support.cjs');
     const chapter = app.base + '/index.html?class=10&chapter=g10-ch8';
     const concepts = chapter + '&section=concepts';
     for (const width of [360, 390, 412, 1024]) {
-      await page.setViewportSize({width, height: 900});
+      await page.setViewportSize({width, height: viewportHeight(width, 900)});
       for (const language of ['en', 'ta']) {
         await page.goto(concepts);
         await page.locator(language === 'en' ? '#langEn' : '#langTa').click();
@@ -33,6 +34,7 @@ const {server, launchOptions} = require('./dashboard_test_support.cjs');
             assert.ok(await slider.getAttribute('aria-label'));
             assert.ok((await slider.boundingBox()).height >= 44);
           }
+          await assertSingleScreen(page.locator('.g10ch8-lab'), language + ' concept ' + index);
           const rendered = await page.evaluate(i => {
             const stage = window.TRIGGLE_G10_CH8_PATH.stages[i];
             const panel = document.querySelector('.g10ch4-studio');

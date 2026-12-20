@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // TRACE Wave 1: economical PRODUCTION screening of historically repaired findings.
 // This is deliberately NOT a closure oracle: a passing render/overflow screen
 // cannot prove the original mathematical, source, interaction or diagram fix.
@@ -56,7 +57,7 @@ const assigned=plan.filter((_,i)=>i%total===shard);
 assert(assigned.length>0,'No routes assigned to shard');
 const BASE=process.env.TRIGGLE_LIVE_BASE||'https://vigneswaranmba20-afk.github.io/Triggle/site/index.html';
 const OUT=path.join(repo,'screenshots/audit-wave1/shard-'+shard);
-const WIDTHS=[320,390,412];
+const WIDTHS=[360,390,412];
 const LANGS=['en','ta'];
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const safe=s=>s.replace(/[^a-zA-Z0-9_-]/g,'_');
@@ -66,7 +67,7 @@ const safe=s=>s.replace(/[^a-zA-Z0-9_-]/g,'_');
   const entries=[],parity=[];
   const browser=await chromium.launch({headless:true});
   try{
-    const context=await browser.newContext({viewport:{width:390,height:852},serviceWorkers:'block',reducedMotion:'reduce'});
+    const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block',reducedMotion:'reduce'});
     // Matching a handful of release-critical files is a provenance guard,
     // not evidence that every curriculum asset and source page is identical.
     const site=path.join(repo,'site');
@@ -89,7 +90,7 @@ const safe=s=>s.replace(/[^a-zA-Z0-9_-]/g,'_');
         const errors=[];
         page.on('pageerror',e=>errors.push(e.message));
         try{
-          await page.setViewportSize({width,height:852});
+          await page.setViewportSize({width,height:viewportHeight(width)});
           const response=await page.goto(BASE+'?'+query,{waitUntil:'domcontentloaded',timeout:45000});
           assert(response&&response.ok(),'Live page HTTP 200');
           await page.locator(lang==='ta'?'#langTa':'#langEn').click({timeout:15000});

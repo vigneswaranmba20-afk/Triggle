@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /* Chapter 7 Mensuration Exercises 7.2 & 7.3: mobile-browser QA at 360/390/412px.
  * Checks EN/TA bilingual toggle, KaTeX typesetting, SVG diagrams + modal,
  * exercise-bounded navigation, zero horizontal overflow, and zero console/HTTP errors.
@@ -102,7 +103,7 @@ function assertQuestionState(state, id, width, lang) {
     browser = await chromium.launch(launchOptions());
     for (const width of [360, 390, 412]) {
       const context = await browser.newContext({
-        viewport: { width, height: 820 },
+        viewport: { width, height: viewportHeight(width) },
         isMobile: true,
         hasTouch: true,
         serviceWorkers: 'block',

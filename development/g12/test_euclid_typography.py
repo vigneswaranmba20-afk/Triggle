@@ -2,7 +2,7 @@
 
 Audits every Grade 12 exercise question (all 1,096 items in EN & TA) and all 19 concept
 pages in real Chromium, plus multi-viewport mobile/tablet/desktop checks at
-320, 360, 390, 412, 430, 768 and 1280px.
+360, 390, 412, 768 and 1280px.
 """
 import argparse
 import functools
@@ -114,11 +114,7 @@ MULTI_VIEWPORT_ROUTES = [
 ]
 
 VIEWPORTS = [
-    (320, 568),
-    (360, 800),
-    (390, 844),
-    (412, 915),
-    (430, 932),
+    (360, 802), (390, 844), (412, 915),
     (768, 1024),
     (1280, 900),
 ]

@@ -119,7 +119,7 @@ async function check(base, engine) {
       await go('home', true);
       // A real KaTeX block must gain and lose its accessible scroll region
       // when the viewport changes, without observing content height.
-      await page.setViewportSize({width: 360, height: 640});
+      await page.setViewportSize({width: 360, height: 802});
       await page.evaluate(() => {
         // A 12-column matrix deliberately exceeds the 360px reader, but
         // fits the desktop reader. Eight columns now fit at mobile width.
@@ -160,7 +160,7 @@ async function check(base, engine) {
       await waitForFormulaWidth(true, 360);
       await page.setViewportSize({width: 1000, height: 844});
       await waitForFormulaWidth(false, 1000);
-      await page.setViewportSize({width: 360, height: 640});
+      await page.setViewportSize({width: 360, height: 802});
       await waitForFormulaWidth(true, 360);
       await page.evaluate(() => document.getElementById('resize-formula-probe').remove());
       await page.setViewportSize({width: 390, height: 844});
@@ -191,7 +191,7 @@ async function check(base, engine) {
         await checkConceptCardWidth(page, index);
       }
 
-      await page.setViewportSize({width: 360, height: 640});
+      await page.setViewportSize({width: 360, height: 802});
       for (const index of ['concepts-2', 'concepts-4']) {
         await go(index);
         await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });

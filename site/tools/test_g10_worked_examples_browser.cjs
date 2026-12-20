@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 // Project EUREKA V1.0 — Grade 10 Worked Examples mobile, bilingual, navigation & KaTeX browser test.
 const assert = require('node:assert/strict');
 const http = require('node:http');
@@ -167,8 +168,8 @@ async function main() {
     await page.locator('#discoveryView').waitFor({ state: 'visible' });
 
     // 3. Test 360px and 412px mobile widths + desktop 1280px
-    for (const width of [360, 412, 1280]) {
-      const c = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
+    for (const width of [360, 390, 412, 1280]) {
+      const c = await browser.newContext({ viewport: { width, height: viewportHeight(width, 844) }, serviceWorkers: 'block' });
       const p = await c.newPage();
       p.on('pageerror', err => pageErrors.push(err.message));
       await p.goto(`${base}/index.html?class=10&question=c10-6-example-6-22`, { waitUntil: 'domcontentloaded' });
@@ -189,7 +190,7 @@ async function main() {
       const variants = [[360,'en'],[412,'ta']];
       if (ref === '3-49') variants.push([360,'en','DejaVu Sans'],[360,'ta','DejaVu Sans']);
       for (const [width, lang, diagramFont] of variants) {
-        await page.setViewportSize({width,height:844});
+        await page.setViewportSize({width,height:viewportHeight(width, 844)});
         await page.goto(route + '&lang=' + lang, {waitUntil:'domcontentloaded'});
         const opener = page.locator('#inlineFigureOpen');
         await opener.waitFor({state:'visible'});
@@ -245,7 +246,7 @@ async function main() {
     assert(await page.locator('#stepsList .katex-mathml mfrac').count(), 'The switch must retain stacked fractions');
     assert.equal(await page.locator('#lessonCard .math-fallback').count(),0);
 
-    await page.setViewportSize({width:360,height:844});
+    await page.setViewportSize({width:360,height:802});
     for (const lang of ['en','ta']) {
       await page.goto(`${base}/index.html?class=10&question=c10-1-example-1-2&lang=${lang}`,
         {waitUntil:'domcontentloaded'});

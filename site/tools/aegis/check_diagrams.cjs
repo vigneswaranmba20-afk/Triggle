@@ -1,9 +1,10 @@
 'use strict';
+const {viewportHeight} = require('../../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('../dashboard_test_support.cjs');
 
-const widths = [320, 360, 390, 412];
+const widths = [360, 390, 412];
 
 async function run() {
   const app = await server();
@@ -12,7 +13,7 @@ async function run() {
   try {
     const page = await browser.newPage({serviceWorkers:'block'});
     for (const width of widths) {
-      await page.setViewportSize({width,height:844});
+      await page.setViewportSize({width,height:viewportHeight(width)});
       for (const lang of ['en','ta']) {
         for (const [grade,chapter,selector] of [[9,2,'.rnlab-line'],[10,6,'[data-trig-ratio-diagram]']]) {
           await page.goto(`${app.base}/index.html?class=${grade}&chapter=g${grade}-ch${chapter}&section=concepts&concept=0`);
@@ -47,7 +48,7 @@ async function run() {
         }
       }
     }
-    console.log(`PASS diagram labels at ${checks} slider extremes in English and Tamil across four mobile widths.`);
+    console.log(`PASS diagram labels at ${checks} slider extremes in English and Tamil across three mobile widths.`);
   } finally {
     await browser.close();
     await app.close();

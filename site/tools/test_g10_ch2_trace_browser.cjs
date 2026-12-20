@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /* Student-facing tests of Grade 10 Chapter 2, mobile first, both mediums.
    No exercise screenshots used as a proxy for actual child comprehension. */
 const assert=require('node:assert/strict'),{chromium}=require('playwright'),{server,launchOptions}=require('./dashboard_test_support.cjs');
@@ -206,7 +207,7 @@ async function verifySpecialSeries(page,language,width){
 }
 
 async function verifySpecialOffline(browser,base){
- const context=await browser.newContext({viewport:{width:360,height:852},isMobile:true,hasTouch:true});
+ const context=await browser.newContext({viewport:{width:360,height:802},isMobile:true,hasTouch:true});
  try{
   const page=await context.newPage();
   const oldCache='triggle-g9-math-first-student-lab-hcf-gp-20261118-g9-lesson-read-special-series-g9ex32';
@@ -237,8 +238,8 @@ async function verifySpecialOffline(browser,base){
 async function main(){
  const app=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [360,393,430]){
-   const context=await browser.newContext({viewport:{width,height:852},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
+  for(const width of [360,390,412]){
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    const url=app.base+'/index.html?class=10&chapter=g10-ch2&section=concepts';
    for(const language of ['en','ta']){

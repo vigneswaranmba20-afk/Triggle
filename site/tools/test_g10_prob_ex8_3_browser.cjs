@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
@@ -11,7 +12,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
 
     const spotIds=['c10-8-ex8-3-q1','c10-8-ex8-3-q2','c10-8-ex8-3-q3-i','c10-8-ex8-3-q3-ii','c10-8-ex8-3-q8-iii','c10-8-ex8-3-q11','c10-8-ex8-3-q13-iii'];
     for(const width of [360,390,412]){
-      await page.setViewportSize({width,height:844});
+      await page.setViewportSize({width,height:viewportHeight(width)});
       for(const lang of ['en','ta']){
         await page.goto(app.base+'/index.html?class=10&question=c10-8-ex8-3-q3-i');
         await page.locator(lang==='ta'?'#langTa':'#langEn').click();

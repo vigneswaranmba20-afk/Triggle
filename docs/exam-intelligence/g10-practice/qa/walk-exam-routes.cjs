@@ -27,7 +27,7 @@ async function run() {
     originalNumberedAndOrRecords:ordered.length, results:[], errors:[]};
   try {
     await Promise.all(['en','ta'].map(async lang => {
-      const context = await browser.newContext({viewport:{width:360,height:800}});
+      const context = await browser.newContext({viewport:{width:360,height:802}});
       const page = await context.newPage();
       page.on('pageerror',err=>report.errors.push({lang,error:err.message}));
       try {

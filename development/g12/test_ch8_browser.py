@@ -1,4 +1,5 @@
 """Check the bilingual differentials reader at agreed mobile widths."""
+from mobile_viewports import viewport_height
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -27,7 +28,7 @@ def run(build):
         with sync_playwright() as playwright:
             browser=playwright.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None,args=['--no-sandbox'])
             for width in (360,390,412):
-                context=browser.new_context(viewport={'width':width,'height':844},is_mobile=True,has_touch=True)
+                context=browser.new_context(viewport={'width':width,'height':viewport_height(width, 844)},is_mobile=True,has_touch=True)
                 page=context.new_page()
                 page.on('pageerror',lambda error: errors.append(str(error)))
                 page.goto(f'http://127.0.0.1:{server.server_port}/')

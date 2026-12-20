@@ -1,4 +1,5 @@
 """Grade-wide data-only SOCRATES validation. Release authority stays in CI."""
+from mobile_viewports import viewport_height
 import argparse
 import ast
 from concurrent.futures import ThreadPoolExecutor
@@ -337,7 +338,7 @@ def browser_at_width(url, rows, data, ids, width, screenshots):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None, args=["--no-sandbox"])
         try:
-            context = browser.new_context(viewport={"width":width,"height":844}, is_mobile=True, has_touch=True)
+            context = browser.new_context(viewport={"width":width,"height":viewport_height(width, 844)}, is_mobile=True, has_touch=True)
             page = context.new_page()
             page.on("pageerror", lambda error: errors.append(str(error)))
             page.goto(url)

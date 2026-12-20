@@ -48,7 +48,7 @@ No guessed formulas, fake source assertions, invented Tamil translations, arbitr
 ## QA / release gates
 - Unit tests: eligible Grade 12 IDs get exactly the two modes (Exam and Detailed); easy/other grades remain unchanged; no hidden broken formulas; hints never replace verified answers.
 - Keyboard: ArrowLeft/ArrowRight/Home/End, Tab, Enter and focus; never trap focus.
-- Browser (Chromium and WebKit): 320/360/390/412/1280px; actual matrix wrapping; no overflow; next/previous, history, saved progress, language toggling and offline reload.
+- Browser (Chromium and WebKit): 360/390/412/1280px; actual matrix wrapping; no overflow; next/previous, history, saved progress, language toggling and offline reload.
 - `npm test`, `npm run test:browser`, `npm run test:security` and relevant existing Grade 9/10 regressions; CI green before merge.
 - If the independent browser test fails, fix and rerun; do not claim live deployment until GitHub Pages completion and public URL verification.
 - Include a visible product-feedback pathway without transmitting responses unless guardian/teacher consent and privacy review have approved collection.
@@ -62,4 +62,4 @@ No guessed formulas, fake source assertions, invented Tamil translations, arbitr
 - Test results, evidence limitations, future chapter onboarding instructions and links.
 
 ## Validation questions for each reviewer
-Can a student who forgot one prerequisite identify it? Can a student already fluent immediately read the exam answer? Can both modes show the exact same verified final matrix? Can a student work completely offline, on a 320px phone, using keyboard/assistive technology? Can the Detailed explanation stand alone without any playful explanation mode? If any answer is “no,” revise before publishing.
+Can a student who forgot one prerequisite identify it? Can a student already fluent immediately read the exam answer? Can both modes show the exact same verified final matrix? Can a student work completely offline, on a 360px phone, using keyboard/assistive technology? Can the Detailed explanation stand alone without any playful explanation mode? If any answer is “no,” revise before publishing.

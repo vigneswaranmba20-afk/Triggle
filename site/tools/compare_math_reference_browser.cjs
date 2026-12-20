@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /*
  * Grades 10–12 visual regression: exact mathematics region parity when color CSS is
  * unchanged; mathematical text, font styles and geometric parity when the
@@ -23,10 +24,10 @@ async function main(){
  const a=await before.server(),z=await after.server(),b=await chromium.launch(after.launchOptions());
  await fs.mkdir('screenshots/g9-typography',{recursive:true});
  try{
-  for(const width of [320,393,430])for(const [grade,id] of samples){
+  for(const width of [360,390,412])for(const [grade,id] of samples){
    const images=[],measurements=[];
    for(const [label,app] of [['baseline',a],['updated',z]]){
-    const c=await b.newContext({viewport:{width,height:852},serviceWorkers:'block',reducedMotion:'reduce'}),p=await c.newPage();
+    const c=await b.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'}),p=await c.newPage();
     await p.goto(app.base+'/index.html?class='+grade+'&question='+id);
     assert.equal(new URL(p.url()).searchParams.get('question'),id,'Requested question loaded');
     await p.locator('#stepsList .worked-step').first().waitFor();

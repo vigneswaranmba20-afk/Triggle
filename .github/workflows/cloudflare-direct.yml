@@ -45,6 +45,7 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - run: npm run test:viewports
       - run: npm ci
       - run: npx playwright install --with-deps --no-shell chromium
       - name: Select production reader access
@@ -172,6 +173,7 @@ jobs:
         if: steps.freshness.outputs.deploy == 'true'
         working-directory: release-tools
         run: |
+          npm run test:viewports
           npm ci
           npx playwright install --with-deps --no-shell chromium
 

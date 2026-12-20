@@ -1,5 +1,6 @@
 'use strict';
-/* Real Chromium verification for all 12 Grade 10 Ch4 Geometry Concepts at 360/390/412/430 px (EN + TA + Drag + Offline + Keyboard). */
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
+/* Real Chromium verification for all 12 Grade 10 Ch4 Geometry Concepts at 360/390/412 px (EN + TA + Drag + Offline + Keyboard). */
 const assert=require('node:assert/strict');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright');
@@ -27,6 +28,7 @@ function startServer(){
 }
 
 async function assertStudioAndLayout(page,ctxLabel){
+  await assertSingleScreen(page.locator('.g10ch4-lab'), ctxLabel);
   const check=await page.evaluate(()=>{
     const doc=document.documentElement;
     const errors=document.querySelectorAll('.math-error,[data-math-error="true"]').length;
@@ -128,9 +130,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 2. Sweep ALL 12 Concepts across 360, 390, 412, 430 px mobile viewports */
-    for(const width of [360,390,412,430]){
-      const ctx=await browser.newContext({viewport:{width,height:844},serviceWorkers:'block'});
+    /* 2. Sweep ALL 12 Concepts across 360, 390, 412 px mobile viewports */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
 
@@ -156,7 +158,7 @@ async function run(){
 
     /* 3. Interactive Lab Behavioral + Pointer-Drag Assertions on All 12 Concepts (360px) */
     {
-      const ctx=await browser.newContext({viewport:{width:360,height:844},serviceWorkers:'block'});
+      const ctx=await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'block'});
       const page=await ctx.newPage();
 
       // 1: similarity-scale -> set k = 1 Congruent
@@ -261,9 +263,9 @@ async function run(){
       await ctx.close();
     }
 
-    /* 4. Tamil UI Render + Honest Draft Notice + Zero Overflow (360px & 390px) */
-    for(const width of [360,390]){
-      const ctx=await browser.newContext({viewport:{width,height:844},serviceWorkers:'block'});
+    /* 4. Tamil UI Render + Honest Draft Notice + Zero Overflow (360/390/412px) */
+    for(const width of [360,390,412]){
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block'});
       await ctx.addInitScript(()=>{try{localStorage.setItem('triggle-language','ta');}catch{}});
       const page=await ctx.newPage();
       await page.goto(base+'/index.html?class=10&chapter=g10-ch4&section=concepts',{waitUntil:'load'});
@@ -302,7 +304,7 @@ async function run(){
       await ctx.close();
     }
 
-    console.log('PASS Grade 10 Chapter 4 Concepts Browser Suite: 12 interactive 6-part labs, pointer drag, 360/390/412/430px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
+    console.log('PASS Grade 10 Chapter 4 Concepts Browser Suite: 12 interactive 6-part labs, pointer drag, 360/390/412px portrait, EN/TA bilingual, keyboard nav, KaTeX & offline SW');
   }finally{
     if(browser)await browser.close();
     await new Promise(r=>srv.close(r));

@@ -18,7 +18,7 @@ ROUTES = {
     "complex": ("complex-lab-0", "001"),
     "roots": ("concept/g12-ch3-polynomial-roots", "014"),
 }
-WIDTHS = (360, 390)
+WIDTHS = (360, 390, 412)
 FORM_VALUES = {"complex": (("2", "-3"), ("−2", "௩")),
                "roots": (("2", "3", "touch-above"), ("−2", "௨", "touch-below"))}
 ANSWERS = {
@@ -199,7 +199,7 @@ def media(page, clip, media_rows, live):
 def baseline_views(browser, url, output):
     for width in WIDTHS:
         for lang in ("en", "ta"):
-            page = browser.new_page(viewport={"width": width, "height": 844}, is_mobile=True, has_touch=True)
+            page = browser.new_page(viewport={"width": width, "height": {360: 802, 390: 844, 412: 915}.get(width, 844)}, is_mobile=True, has_touch=True)
             for name, (route, _) in ROUTES.items():
                 open_lesson(page, f"{url}?lang={lang}", route)
                 expect(page.locator("html")).to_have_attribute("lang", lang)
@@ -217,7 +217,7 @@ def verify(browser, url, output, live):
     media_rows = {row["id"]: row for row in coverage}
     roots_route = ROUTES["roots"][0]
     for width in WIDTHS:
-        context = browser.new_context(viewport={"width": width, "height": 844}, is_mobile=True,
+        context = browser.new_context(viewport={"width": width, "height": {360: 802, 390: 844, 412: 915}.get(width, 844)}, is_mobile=True,
                                       has_touch=True, reduced_motion="reduce", service_workers="block")
         page = context.new_page()
         page.set_default_timeout(8000)
@@ -261,7 +261,7 @@ def verify(browser, url, output, live):
                         page.locator(".fusion-powers").screenshot(path=output / f"{opening}-powers.png")
                 page.evaluate("document.documentElement.style.fontSize='200%'")
                 check_width(page, (name, lang, width, "200%"))
-                if width in (360, 390):
+                if width in (360, 390, 412):
                     viewport_capture(page, page.locator(".socrates-graph").last, output / f"{opening}-large-text.png")
                 page.evaluate("document.documentElement.style.fontSize=''")
                 page.locator("#language").click()

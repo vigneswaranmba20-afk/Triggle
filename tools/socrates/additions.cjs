@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../mobile-viewports.cjs');
 // Check the new material on its actual Concepts route, independently of the
 // revision reader. Use the authored content as the expected text and TeX.
 const assert = require('node:assert/strict');
@@ -8,7 +9,7 @@ const root = process.env.SITE || 'http://localhost:3211/site/';
 
 async function test(browser, row, ideas) {
   const {grade, route} = row;
-  const page = await browser.newPage({viewport:{width:320,height:810}});
+  const page = await browser.newPage({viewport:{width:360,height:802}});
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   try {
@@ -40,8 +41,8 @@ async function test(browser, row, ideas) {
           assert.equal(await math.getAttribute('tabindex'), '0');
         }
       }
-      for (const width of [320,390,412]) {
-        await page.setViewportSize({width,height:810});
+      for (const width of [360,390,412]) {
+        await page.setViewportSize({width,height:viewportHeight(width)});
         assert(await page.evaluate(() => !document.querySelector('.katex-error,.math-fallback')
           && document.documentElement.scrollWidth <= innerWidth + 1), url+' '+width);
       }

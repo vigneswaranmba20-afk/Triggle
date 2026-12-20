@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 /*
  * NEON Mission 03 — live-origin P0 evidence sweep.
  * Uses the PUBLIC GitHub Pages origin, never localhost. Focused smoke coverage
@@ -10,7 +11,7 @@ const path=require('node:path');
 const {chromium}=require('playwright');
 const BASE=process.env.TRIGGLE_LIVE_BASE||'https://vigneswaranmba20-afk.github.io/Triggle/site/index.html';
 const OUT=path.resolve('screenshots/neon-m03-live-p0');
-const WIDTHS=[320,390,412], LANGS=['en','ta'];
+const WIDTHS=[360,390,412], LANGS=['en','ta'];
 const CASES=[
   {id:'USER-AF09-01',label:'G10 Unit 6 Q2 signs',kind:'question',query:'class=10&question=c10-6-unit-q2'},
   {id:'USER-AF09-02',label:'G10 Unit 6 Q7 figure sample',kind:'question',query:'class=10&question=c10-6-unit-q7-iii'},
@@ -30,7 +31,7 @@ function safe(s){return s.replace(/[^a-z0-9-]+/gi,'-');}
  const results=[];
  try{
   for(const width of WIDTHS){
-   const context=await browser.newContext({viewport:{width,height:852},serviceWorkers:'block',reducedMotion:'reduce'});
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'});
    const page=await context.newPage();
    for(const lang of LANGS)for(let i=0;i<CASES.length;i++){
     const c=CASES[i],tag=safe(c.id+'-'+i+'-'+lang+'-'+width);

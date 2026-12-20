@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
@@ -45,17 +46,17 @@ const { loadRuntime } = require('./curriculum_bulk.cjs');
       await ctx.close();
     }
 
-    // 2. Test all 69 canonical items at 390px EN, plus 360px/360px TA/430px EN
+    // 2. Test all 69 canonical items at 390px EN, plus 360px EN/TA and 412px EN
     const checksByWidth = [
       { width: 390, lang: 'en', items: canonicalCh6 },
       { width: 360, lang: 'en', items: canonicalCh6.filter((it, idx) => it.figureSrc || idx % 3 === 0) },
       { width: 360, lang: 'ta', items: canonicalCh6.filter((it, idx) => idx % 4 === 0) },
-      { width: 430, lang: 'en', items: canonicalCh6.filter((it, idx) => idx % 5 === 0) },
+      { width: 412, lang: 'en', items: canonicalCh6.filter((it, idx) => idx % 5 === 0) },
     ];
 
     for (const runCfg of checksByWidth) {
       const ctx = await browser.newContext({
-        viewport: { width: runCfg.width, height: 800 },
+        viewport: { width: runCfg.width, height: viewportHeight(runCfg.width) },
         isMobile: true,
         hasTouch: true,
         serviceWorkers: 'block',
@@ -144,7 +145,7 @@ const { loadRuntime } = require('./curriculum_bulk.cjs');
       const svgDir = path.resolve(__dirname, '../assets/grade10-ch6');
       const svgFiles = fs.readdirSync(svgDir).filter(f => f.endsWith('.svg')).sort();
       assert.equal(svgFiles.length, 23, 'Expected 23 Grade 10 Ch 6 SVGs');
-      const ctx = await browser.newContext({ viewport: { width: 420, height: 320 }, serviceWorkers: 'block' });
+      const ctx = await browser.newContext({ viewport: { width: 412, height: 915 }, serviceWorkers: 'block' });
       const page = await ctx.newPage();
       for (const f of svgFiles) {
         const svg = fs.readFileSync(path.join(svgDir, f), 'utf8');
@@ -209,7 +210,7 @@ const { loadRuntime } = require('./curriculum_bulk.cjs');
       await ctx.close();
     }
 
-    console.log('PASS Chapter 6 Mobile Chromium Verification (360/390/430px, EN & TA, 69 canonical items, 23 SVGs with 0 OBB collisions, 0 duplicates, 0 overflow, 0 errors).');
+    console.log('PASS Chapter 6 Mobile Chromium Verification (360/390/412px, EN & TA, 69 canonical items, 23 SVGs with 0 OBB collisions, 0 duplicates, 0 overflow, 0 errors).');
   } finally {
     await browser.close();
     app.close();

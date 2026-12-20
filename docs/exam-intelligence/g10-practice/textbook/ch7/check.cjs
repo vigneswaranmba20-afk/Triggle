@@ -53,7 +53,7 @@ for (const [section, ranges] of Object.entries(sections)) {
   const url = process.env.G10_AUDIT_URL || app.base+'/index.html';
   const browser = await chromium.launch(launchOptions());
   try {
-    const page=await browser.newPage({viewport:{width:360,height:800},serviceWorkers:'block'});
+    const page=await browser.newPage({viewport:{width:360,height:802},serviceWorkers:'block'});
     const errors=[];
     page.on('pageerror',error=>errors.push(error.message));
     await page.addInitScript(()=>window.addEventListener('triggle:lessonchange',e=>window.lesson=e.detail));

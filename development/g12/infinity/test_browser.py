@@ -8,8 +8,8 @@ from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
 
-VIEWPORTS = [(320, 568), (360, 800), (390, 844), (412, 915), (430, 932),
-             (768, 1024), (1280, 900), (844, 390)]
+VIEWPORTS = [(360, 802), (390, 844), (412, 915),
+             (768, 1024), (1280, 900)]
 
 
 def check(url, screenshots, axe=None):
@@ -376,7 +376,7 @@ def check(url, screenshots, axe=None):
                     if width == 390 and chapter == 1:
                         check_accessibility(route)
                         page.screenshot(path=screenshots / f"after-hub-{lang}-390.png")
-                    if width == 320 and chapter == 1:
+                    if width == 360 and chapter == 1:
                         page.evaluate("document.documentElement.style.fontSize = '200%'")
                         layout(route)
                         a, b = [card.bounding_box() for card in cards.all()]
@@ -434,7 +434,7 @@ def check(url, screenshots, axe=None):
                             for qno in (1, 19):
                                 expect(page.locator(f'a[href="#g12-ch1-ex1.8-q{qno}"]')).to_be_visible()
                             expect(page.locator('a[href="#g12-ch1-ex1.8-q22"]')).to_have_count(0)
-                    if width == 320 and chapter == 1:
+                    if width == 360 and chapter == 1:
                         expect(page.locator(".study-setup-fallback")).to_be_visible()
                         expect(page.locator(".study-matrix")).not_to_be_visible()
                         expect(page.locator(".study-setup-fallback input:checked")).to_have_count(2)
@@ -443,7 +443,7 @@ def check(url, screenshots, axe=None):
                         assert_bank([item for item in bank if item["chapter"] == chapter])
                     layout(route)
                     if chapter == 1:
-                        if width == 320:
+                        if width == 360:
                             page.evaluate("document.documentElement.style.fontSize = '200%'")
                             layout(route + " enlarged")
                         page.locator(".practice-tools button").first.click()

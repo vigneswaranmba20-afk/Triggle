@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
@@ -10,7 +11,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
   const question='c10-1-ex1-1-q4',route=id=>app.base+'/index.html?class=10&question='+id;
   for(const width of [360,390,412,768]){
-   await page.setViewportSize({width,height:844});
+   await page.setViewportSize({width,height:viewportHeight(width, 844)});
    await page.goto(route(question),{waitUntil:'domcontentloaded'});
    await page.locator('.vp-toggle [data-mode=detailed]').click();
    const steps=page.locator('#stepsList li.worked-step:not(.final-answer-step)');
@@ -57,7 +58,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    'c10-8-ex8-1-q11','c10-8-ex8-1-q13','c10-8-ex8-1-q15'
   ];
   for(const width of [360,390,412]){
-   await page.setViewportSize({width,height:844});
+   await page.setViewportSize({width,height:viewportHeight(width, 844)});
    for(const id of samples){
     await page.goto(route(id),{waitUntil:'domcontentloaded'});
     if(!id.includes('-practice-')) await page.locator('.vp-toggle [data-mode=detailed]').click();

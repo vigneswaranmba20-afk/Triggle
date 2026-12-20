@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
@@ -16,7 +17,7 @@ async function swipeUp(cdp,x,start,end){
  const {base,close}=await server(),browser=await chromium.launch(launchOptions());
  try{
   for(const width of [360,390,412]){
-   const ctx=await browser.newContext({viewport:{width,height:720},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block'});
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block'});
    const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    for(const id of ['c10-2-ex2-2-q4','c10-2-ex2-2-q5']){
     await page.goto(base+'/index.html?class=10&question='+id);

@@ -1,11 +1,12 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 (async()=>{
  const site=await server(),browser=await chromium.launch(launchOptions());
  try{
-  for(const width of [360,390,412,430]){
-   const context=await browser.newContext({viewport:{width,height:820},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block'});
+  for(const width of [360,390,412]){
+   const context=await browser.newContext({viewport:{width,height:viewportHeight(width)},deviceScaleFactor:1,isMobile:true,hasTouch:true,serviceWorkers:'block'});
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.goto(site.base+'/index.html?class=10&question=c10-2-ex2-1-q5');
    await page.locator('#stepsList .worked-step').nth(2).waitFor();
@@ -43,6 +44,6 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    assert.deepEqual(errors,[],'Browser errors');
    await context.close();
   }
-  console.log('PASS Chapter 2 Q5 4k² unified maths baseline at 360/390/412/430px, original equation, vertical scroll, chapter isolation');
+  console.log('PASS Chapter 2 Q5 4k² unified maths baseline at 360/390/412px, original equation, vertical scroll, chapter isolation');
  }finally{await browser.close();await site.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

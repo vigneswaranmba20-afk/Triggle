@@ -1,3 +1,4 @@
+const {viewportHeight} = require('../mobile-viewports.cjs');
 const {chromium}=require('playwright');
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const base=process.env.SITE||'http://127.0.0.1:3462/site/';
@@ -18,8 +19,8 @@ const roles={
  for(const lang of ['en','ta']){
  const p=await browser.newPage({serviceWorkers:'block',reducedMotion:'reduce'});
  await p.goto(base+(grade===12?'g12-preview/?lang='+lang+'#'+id:'?lang='+lang+'&class='+grade+'&question='+id));
- for(const width of [320,360,390,414,768,1280]){
- await p.setViewportSize({width,height:844});
+ for(const width of [360,390,412,768,1280]){
+ await p.setViewportSize({width,height:viewportHeight(width, 844)});
  for(const mode of ['exam','detailed']){
  await p.locator('.vp-toggle button[data-mode='+mode+']').click({timeout:8000});
  await p.evaluate(async()=>{await document.fonts.ready;scrollTo(0,0);document.activeElement.blur();await new Promise(requestAnimationFrame)});

@@ -1,4 +1,4 @@
-/* Grade 10 Chapter 4 Geometry — Interactive Concept Studio (Bond-light, 320px-safe, offline). */
+/* Grade 10 Chapter 4 Geometry — Interactive Concept Studio (Bond-light, mobile-first, offline). */
 .g10ch4-studio{
   display:grid;
   gap:12px;
@@ -372,4 +372,21 @@
   .g10ch4-card{padding:10px 8px}
   .g10ch4-studio .katex-display{font-size:0.78em;margin:0.15em 0}
   .g10ch4-tab,.g10ch4-chip-btn{font-size:12px;padding:8px 9px}
+}
+
+/* Keep the experiment together without shrinking labels or touch targets. */
+@media (max-width: 767px) {
+  .g10ch4-lab .g10ch4-metrics { margin-block: 4px; gap: 4px; }
+  .g10ch4-lab .g10ch4-metric { padding: 4px 6px; }
+  .g10ch4-lab .g10ch4-slider-row { margin-block: 2px; row-gap: 0; }
+  .g10ch4-lab .g10ch4-status { margin-top: 4px; padding: 4px 6px; }
+  .g10ch4-lab :is(.g10ch4-tabs,.g10ch4-preset-row) { margin-block: 4px; gap: 4px; }
+  .g10ch4-lab :is(.g10ch4-tab,.g10ch4-chip-btn) { padding-inline: 6px; }
+}
+@media (max-width: 767px) {
+  .g10ch4-lab.study-legacy-scene > .study-workspace-actions {
+    float: inline-end;
+    margin-inline-start: 6px;
+  }
+  .g10ch4-lab.study-legacy-scene > .g10ch4-lab-title + * { clear: both; }
 }

@@ -1,4 +1,6 @@
 # VER Triggle — Universal Concept Screen Contract
+
+Apply the permanent [GOLD / 637408 / ZEN MICRO standard](../AGENTS.md) to every interactive step at 360 × 802 (primary), 390 × 844 and 412 × 915 (secondary).
 **Applies to Grades 9–12; every chapter with published Concepts, English and Tamil when available.**
 **Decision:** 15 November 2026. **Audience:** children, including first-time low-bandwidth mobile users.
 
@@ -9,7 +11,7 @@
 3. **Deep understanding remains available.** Explain formulas, symbols, exact reasoning and common mistakes in a clearly named, optional “Understand the idea” section. Never delete teaching content just to reduce visual density.
 4. **One way back; one place for sequential movement.** Within an idea show only Back to concepts near the top and Previous idea / Next idea in one accessible bottom dock. Hide the parent Back to chapter control while the child Back to concepts control is present. On the final lesson, Next returns to the index. On the index, the dock is not shown.
 5. **No duplicate controls or passive metrics.** Do not show progress counters, “you have learned 0/8”, redundant chapter titles, scroll directions or separate navigation bars. A subtle checkmark on a completed index item is acceptable; local-only progress remains private and not required for studying.
-6. **Good on a low-cost phone.** Start the first interaction within the first viewport; targets at least 44 CSS px; portrait 360/393/430 px; no page-wide horizontal overflow, no math glyph clipping, and keyboard/screen-reader navigation. Offline cached content must work; no signup, premium prompt, remote analytics or autoplay.
+6. **Good on a low-cost phone.** Fit each complete interactive step within one viewport; targets at least 44 CSS px; portrait 360/390/412 px; no page-wide horizontal overflow, no math glyph clipping, and keyboard/screen-reader navigation. Offline cached content must work; no signup, premium prompt, remote analytics or autoplay.
 7. **Preserve source truth.** Keep chapter sequence and exact textbook exercise numbering, bilingual math, worked exercise solutions and source anchors. Concepts may use original diagrams and simplified explanations, but must never silently replace exam content.
 
 ## Rendering and navigation states

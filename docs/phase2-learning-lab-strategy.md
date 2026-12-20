@@ -90,7 +90,7 @@ Evaluate against a user-relevant baseline or comparable curriculum module before
 
 ## Next execution batches
 
-1. **Pilot hardening:** run code tests, 360px + 390px mobile/browser checks, Tamil font audit, offline reload, mathematical editorial review and notation screenshots; retain the existing interface.
+1. **Pilot hardening:** run code tests, 360/390/412px mobile/browser checks, Tamil font audit, offline reload, mathematical editorial review and notation screenshots; retain the existing interface.
 2. **Reusable concept schema:** authored EN/TA explanations, prerequisites, symbolic statements, illustrations, misconception feedback, answer validators, paper exercises and source-page locators.
 3. **Full Grade 9 content:** cover the real book subsections and exercises (9 chapters), not generic placeholders. Continue with Grade 10 (8), Grade 11 (12) and Grade 12 (12), with QA checkpoints each chapter.
 4. **Deep explanations for harder problems:** provide concise answer plus optional staged investigation: *What is given? Why this method? Calculation with no skipped logic. Independent check. Transfer problem.* Teacher-mode printable summary as a future feature.

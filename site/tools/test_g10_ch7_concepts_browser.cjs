@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight, assertSingleScreen} = require('../../tools/mobile-viewports.cjs');
 /* Real-browser Playwright checks for Grade 10 Chapter 7 Mensuration Concept Studio across mobile viewports (360/390/412px), EN/TA, KaTeX clipping, interactions, reduced motion & SW offline reload. */
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),http=require('node:http'),path=require('node:path');
@@ -22,6 +23,7 @@ function startServer(){
 }
 
 async function assertStudioAndLayout(page,label){
+  await assertSingleScreen(page.locator('.g10ch4-lab'), label);
   await page.waitForSelector('.g10ch4-studio');
   const metrics=await page.evaluate(()=>{
     const docOverflow=document.documentElement.scrollWidth-document.documentElement.clientWidth;
@@ -108,7 +110,7 @@ async function run(){
 
     /* 2. All 9 concepts across 360px, 390px, and 412px in EN + TA */
     for(const width of [360,390,412]){
-      const ctx=await browser.newContext({viewport:{width,height:740},serviceWorkers:'block',reducedMotion:'reduce'});
+      const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width)},serviceWorkers:'block',reducedMotion:'reduce'});
       const page=await ctx.newPage();
       const pageErrors=[];page.on('pageerror',err=>pageErrors.push(err.message));
 
@@ -151,7 +153,7 @@ async function run(){
       assert.match(await tamilButton.innerText(),/ஆங்கிலக் குரல்/);
       assert.match(await dialog.getByRole('heading').innerText(),/உருளை/);
       assert.equal(await video.evaluate(v=>v.controls&&v.playsInline&&v.paused&&!v.autoplay),true);
-      await page.setViewportSize({width:844,height:390});
+      await page.setViewportSize({width:390,height:844});
       assert.equal(await dialog.evaluate(d=>d.clientWidth>=d.scrollWidth),true,'Landscape dialog has no horizontal overflow');
       await dialog.getByRole('button',{name:'காணொளியை மூடு'}).click();
       assert.equal(await tamilButton.evaluate(b=>document.activeElement===b),true);

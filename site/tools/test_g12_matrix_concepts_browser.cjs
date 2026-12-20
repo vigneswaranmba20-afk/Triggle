@@ -1,4 +1,5 @@
 'use strict';
+const {viewportHeight} = require('../../tools/mobile-viewports.cjs');
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboard_test_support.cjs');
 const {execFileSync}=require('node:child_process'),os=require('node:os');
@@ -9,8 +10,8 @@ async function main(){
  execFileSync('python3',[path.resolve(__dirname,'../../development/g12/build.py'),build]);
  const app=await server(build),publicSite=await server(),browser=await chromium.launch(launchOptions());await fs.mkdir(shots,{recursive:true});
  try{
-  for(const width of [360,390,412,430,768,1280]){
-   const ctx=await browser.newContext({viewport:{width,height:width===360?640:844},serviceWorkers:'block',reducedMotion:'reduce'}),p=await ctx.newPage(),errors=[],missing=[];
+  for(const width of [360,390,412,768,1280]){
+   const ctx=await browser.newContext({viewport:{width,height:viewportHeight(width, 844)},serviceWorkers:'block',reducedMotion:'reduce'}),p=await ctx.newPage(),errors=[],missing=[];
    p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()===404)missing.push(r.url());});
    // Public routing stays frozen. The curriculum is exercised on another loopback origin.
    for(const grade of [11,12]){
@@ -63,7 +64,7 @@ async function main(){
     await go(6);await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.2-q1-i');await p.goBack();
     await go(7);await pick('method','inverse');await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.3-q1-i');await p.goBack();await go(8);
    }
-   if([360,390,430,1280].includes(width)){
+   if([360,390,412,1280].includes(width)){
     await go(0);await p.screenshot({path:path.join(shots,'g12-cofactor-'+width+'.png'),fullPage:true});
     await go(8);await p.screenshot({path:path.join(shots,'g12-consistency-'+width+'.png'),fullPage:true});
    }
@@ -81,10 +82,10 @@ async function main(){
    await p.locator('.brand').click();await p.locator('a[href="#chapter-2"]').click();await p.locator('a[href="#ex-2.9"]').waitFor();assert.equal(await p.locator('a[href^="#ex-2."]').count(),9);assert.equal(await p.locator('a[href^="#ex-1."]').count(),0);await p.locator('.brand').click();await p.locator('a[href="#chapter-1"]').click();await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),0);
    assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);await ctx.close();console.log('PASS all matrix interactions, predictions, proof, Back, refresh, exercises and EN/TA at '+width+'px');
   }
-  const large=await browser.newContext({viewport:{width:360,height:640},serviceWorkers:'block'}),largePage=await large.newPage();
+  const large=await browser.newContext({viewport:{width:360,height:802},serviceWorkers:'block'}),largePage=await large.newPage();
   await largePage.goto(app.base+route);await largePage.addStyleTag({content:'html{font-size:200%!important}'});
   for(let i=0;i<9;i++){if(i)await largePage.locator('[data-index-toggle]').click();await largePage.locator('[data-scene="'+i+'"]').click();await noOverflow(largePage);assert(await largePage.locator('.mc-stage').evaluate(el=>el.scrollWidth<=el.clientWidth+1));}
-  await large.close();console.log('PASS 200% text scaling at 360 × 640 with no clipped lesson stage');
+  await large.close();console.log('PASS 200% text scaling at 360 × 802 with no clipped lesson stage');
   // The lesson is static and cached with the rest of the existing offline shell.
   const ctx=await browser.newContext({viewport:{width:390,height:844}}),p=await ctx.newPage();await p.goto(app.base+route+'/1');
   await p.evaluate(async()=>{await navigator.serviceWorker.ready;await new Promise(resolve=>{if(navigator.serviceWorker.controller)resolve();else navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true});});});

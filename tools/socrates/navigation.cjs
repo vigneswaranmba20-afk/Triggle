@@ -46,7 +46,7 @@ async function testOffline(b,grade){
  const errors=[];
  try{
   for(const grade of [9,10,12]){
-    const p=await b.newPage({serviceWorkers:'block',viewport:{width:320,height:810}});
+    const p=await b.newPage({serviceWorkers:'block',viewport:{width:360,height:802}});
     p.setDefaultTimeout(6000);
     p.on('pageerror',e=>errors.push(e.message));
     for(const lang of ['en','ta'])for(let n=0;n<=(grade===9?9:grade===10?8:12);n++){

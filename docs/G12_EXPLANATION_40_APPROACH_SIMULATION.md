@@ -15,7 +15,7 @@ This is **not an actual psychological experiment**: there are no children, IQ me
 - **P4 High prior knowledge:** Can the full answer be reached immediately without a lecture?
 - **P5 Math anxiety:** Are errors explained without shaming/ability labels?
 - **P6 English/Tamil switching:** Is untranslated content flagged accurately, without false Tamil parity?
-- **P7 Small-screen reader:** Do large matrices scroll inside a container at 320px?
+- **P7 Small-screen reader:** Do large matrices scroll inside a container at 360 × 802?
 - **P8 Offline/assistive learner:** Does the experience work offline, by keyboard and with semantic MathML?
 
 ### Rubric (judgment only)
@@ -79,7 +79,7 @@ The H1 minimal version protects cognitive load but misses helpful visual groupin
 
 ### Pilot acceptance criteria (not measured in this audit)
 - Exact original question text, record IDs, calculations, final answer, student progress keys remain unchanged.
-- Browser screens at 320, 390 and desktop; keyboard tabs; screen-reader semantic structure; offline reload.
+- Browser screens at 360 × 802, 390 × 844, 412 × 915 and desktop; keyboard tabs; screen-reader semantic structure; offline reload.
 - No duplicative final answers and no claims of Tamil translation where pending.
 - In a future real pilot compare accuracy on **new related questions**, time, mistakes, confidence and subjective confusion. Collect only with appropriate school/family permission; avoid IQ labeling.
 
