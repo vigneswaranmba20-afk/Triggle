@@ -6,7 +6,7 @@ This standard builds upon, rather than replaces, Rajeswaran's GOLD-01–17, the 
 
 ## Source and transfer boundary
 
-DK, *How to Be Good at Maths: The Simplest-Ever Visual Guide* (2016), Carol Vorderman and contributors. Review of the supplied 322-page PDF: extracted available text and inspected a representative sample of visual lessons. Printed pages 14–17, 36–39 (patterns), 80–86, 110–112 (calculation), 168–173 (measurement), 230–238, 256–262 (geometry), 268–286 (statistics), 302–309 (algebra) support the visual-design synthesis below. The source is for primary-age learners; transfer of design techniques to Classes 10 and 12 is a design hypothesis, not a claim of proven effectiveness at those ages. Use original diagrams, wording, tasks and code; never reproduce the source PDF or its distinctive illustrations, mascots, layouts or protected expressions. Do not commit the supplied book, extracts or private Drive link.
+DK, *How to Be Good at Maths: The Simplest-Ever Visual Guide* (2016), Peter Clarke, Caroline Clissold and Cherri Moseley; Carol Vorderman's foreword. Review of the supplied 322-page PDF: extracted available text and inspected a representative sample of visual lessons. Printed pages 14–17, 36–39 (patterns), 80–86, 110–112 (calculation), 168–173 (measurement), 230–238, 256–262 (geometry), 268–286 (statistics), 302–309 (algebra) support the visual-design synthesis below. The source is for primary-age learners; transfer of design techniques to Classes 10 and 12 is a design hypothesis, not a claim of proven effectiveness at those ages. Use original diagrams, wording, tasks and code; never reproduce the source PDF or its distinctive illustrations, mascots, layouts or protected expressions. Do not commit the supplied book, extracts or private Drive link.
 
 ## Visual intelligence — VIS register
 
@@ -77,3 +77,8 @@ The prototypes are demonstrations, not an instruction to overwrite existing prod
 For a change, record applicable VIS/HUM IDs, before/after rationale, source evidence, mathematical cases, language checks, layout measurements, unresolved exceptions and approval status. Prefer observing independent problem completion, reasoning transfer and delayed recall in a small teacher-supervised, voluntary pilot. No new student tracking, sensitive data collection, emotion inference, clinical intervention, hidden profiling, forced timers, addictive reward loops or public comparisons. Do not claim research proves this particular app improves learning without local evidence. A design checklist score is not a learning outcome.
 
 For source conflicts: mathematical truth and official source fidelity take precedence; teacher-reviewed valid methodology is preserved; current owner release/access policy and all mandatory quality gates remain in force. This extension adds no video reactivation or deployment instruction.
+
+
+## Deep visual pedagogy follow-up
+
+The [systematic DK visual pedagogy audit](DK_VISUAL_PEDAGOGY_AUDIT.md) inventories 290 instructional pages and 184 topic bookmarks, screens the entire instructional layout at contact-sheet scale, and examines selected lessons closely. Its eight EVI patterns operationalize the existing VIS/HUM requirements for stable mathematical referents, prerequisite bridges, expanded-to-compact working, continuity across lessons, controlled contrasts, construction, independent transfer and purposeful engagement. They do not replace or renumber any existing standard or authorize production changes.
