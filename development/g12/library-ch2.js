@@ -527,7 +527,7 @@ window.ChapterTwoLibrary = (() => {
     return list;
   }
 
-  function adjacent(group, entries, i, top = false) {
+  function adjacent(group, entries, i, top = false, chapter = 2) {
     const nav = el('nav', '', 'book-pages' + (top ? ' calm-top-nav' : ''));
     nav.setAttribute('aria-label', top
       ? T('Previous and next topic', 'முந்தைய மற்றும் அடுத்த தலைப்பு')
@@ -536,12 +536,13 @@ window.ChapterTwoLibrary = (() => {
       const item = entries[i + offset];
       if (!item) continue;
       const next = offset === 1;
-      const a = link('', url(group, item), 'book-page');
+      const a = link('', 'library-' + chapter + '/' + group + '/' + item.id, 'book-page');
+      const name = translate(item.title || item);
       a.rel = next ? 'next' : 'prev';
       const direction = next ? T('Next →', 'அடுத்து →') : T('← Previous', '← முந்தையது');
-      a.setAttribute('aria-label', direction + ': ' + translate(item));
+      a.setAttribute('aria-label', direction + ': ' + name);
       if (top) a.append(direction);
-      else a.append(el('small', direction), translate(item));
+      else a.append(el('small', direction), name);
       nav.append(a);
     }
     return nav;
@@ -879,7 +880,9 @@ window.ChapterTwoLibrary = (() => {
       const title = el('header', '', 'calm-heading');
       title.append(el('p', item.badge || item.kind ? translate(item.badge || item.kind) : label(group), 'calm-kicker'),
         el('h1', heading));
-      shell.append(title, renderEntryPaper(group, item), reviewNotice(), adjacent(group, entries, i));
+      const paper = renderEntryPaper(group, item);
+      paper.querySelector('.calm-example').after(...ReferenceStudy.panels(route));
+      shell.append(title, paper, reviewNotice(), adjacent(group, entries, i));
     } else {
       shell.append(el('h1', heading), index(group, entries), reviewNotice());
     }
@@ -900,5 +903,5 @@ window.ChapterTwoLibrary = (() => {
     if (root.querySelector('.glee-shell')) document.title = originalTitle;
   }
 
-  return {tiles, accepts, render, leave, layoutMath};
+  return {tiles, accepts, render, leave, layoutMath, adjacent, disclosure, integerControl};
 })();

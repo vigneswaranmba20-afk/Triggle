@@ -205,6 +205,13 @@ def controls(page, lab, lesson, lang, shots):
         if zoom:
             page.evaluate("document.documentElement.style.removeProperty('font-size')")
     page.set_viewport_size(dict(width=390, height=844))
+    # The final iteration changed both viewport and root font size. Let the
+    # reader restore its KaTeX rows before Playwright measures the capture.
+    lab.evaluate('''async lab => {
+      await document.fonts.ready;
+      await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+      if (lab.scrollWidth > lab.clientWidth + 1) throw Error('Explore overflow after text reset');
+    }''')
     lab.screenshot(path=shots / f'gold-{lang}-{lesson}.png', style='body>header{position:static!important}')
     before, prev = drawing(), output()
     name, value = {9:('a',3),10:('x',1),11:('theta',-180),12:('n',8),13:('order',12)}[lesson]

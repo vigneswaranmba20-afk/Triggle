@@ -41,10 +41,10 @@ def install(out, rows, keep):
     (out / 'gold-data.js').write_text('window.GoldBooks=' + data + ';')
     subprocess.run(['node', str(HERE / 'check.cjs'), str(out / 'gold-data.js')], check=True)
     keep.add('gold-data.js')
-    for name in ('gold.js', 'gold.css', 'gold-figures.js'):
+    for name in ('gold.js', 'gold.css', 'reference-study.js', 'gold-figures.js'):
         shutil.copyfile(HERE / name, out / name)
         keep.add(name)
-    return videos(out, books, keep) + ''.join(f'<script src="{name}.js"></script>' for name in ('gold-data', 'gold-figures', 'gold'))
+    return videos(out, books, keep) + ''.join(f'<script src="{name}.js"></script>' for name in ('gold-data', 'gold-figures', 'reference-study', 'gold'))
 
 
 
