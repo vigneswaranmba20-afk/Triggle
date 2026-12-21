@@ -125,8 +125,8 @@ def refine_rows(rows):
                 "Identify the quadratic coefficients «a=1», «b=-2\\cos\\alpha», «c=1» and write the quadratic formula before substituting. The two solutions form the two-root set «x=\\cos\\alpha\\pm i\\sin\\alpha» (both «+i\\sin\\alpha» and «-i\\sin\\alpha» square to «-\\sin^2\\alpha»). Similarly, the second equation gives the two-root set «y=\\cos\\beta\\pm i\\sin\\beta».",
                 "இருபடிச் சமன்பாட்டின் கெழுக்கள் «a=1», «b=-2\\cos\\alpha», «c=1» என அடையாளம் கண்டு, பிரதியிடும் முன் இருபடிச் சூத்திரத்தை எழுதுக. இதன் இரு தீர்வுகளும் «x=\\cos\\alpha\\pm i\\sin\\alpha» என்ற இரு-மூலக் கணத்தைத் தருகின்றன («+i\\sin\\alpha», «-i\\sin\\alpha» இரண்டின் வர்க்கமும் «-\\sin^2\\alpha»). இதேபோல் இரண்டாம் சமன்பாட்டிலிருந்து «y=\\cos\\beta\\pm i\\sin\\beta» என்ற இரு-மூலக் கணம் கிடைக்கும்.",
                 r"x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}",
-                r"\begin{aligned}b^2-4ac&=(-2\cos\alpha)^2-4(1)(1)\\&=4\cos^2\alpha-4\end{aligned}",
-                r"4\cos^2\alpha-4=-4(1-\cos^2\alpha)=-4\sin^2\alpha",
+                r"\begin{aligned}b^2-4ac&=(-2\cos\alpha)^2-4(1)(1)\\&=4\cos^2\alpha-4=-4(1-\cos^2\alpha)\end{aligned}",
+                r"b^2-4ac=-4\sin^2\alpha",
                 r"\begin{aligned}x&=\frac{2\cos\alpha\pm\sqrt{-4\sin^2\alpha}}{2(1)}\\&=\frac{2\cos\alpha\pm 2i\sin\alpha}{2}\\&=\cos\alpha\pm i\sin\alpha\end{aligned}",
                 r"y=\cos\beta\pm i\sin\beta"),
             block(
@@ -263,7 +263,7 @@ def refine_rows(rows):
             block(
                 "Start from «z=2-2i» (so «x=2>0» and «y=-2<0»). Compute its modulus «|z|» and reference angle «\\alpha» once for all three subdivisions.",
                 "«z=2-2i»-லிருந்து தொடங்குக («x=2>0», «y=-2<0»). மூன்று உட்பிரிவுகளுக்கும் பொதுவாக இதன் மட்டு «|z|» மற்றும் ஆதாரக் கோணம் «\\alpha» ஆகியவற்றை ஒருமுறை காண்க.",
-                r"|z|=\sqrt{2^2+(-2)^2}=\sqrt{4+4}=\sqrt{8}=2\sqrt{2}",
+                r"\begin{aligned}|z|&=\sqrt{2^2+(-2)^2}\\&=\sqrt{4+4}=\sqrt{8}=2\sqrt{2}\end{aligned}",
                 r"\alpha=\tan^{-1}\left|\frac{-2}{2}\right|=\tan^{-1}(1)=\frac{\pi}{4}"),
             block(
                 "Since «x>0» and «y<0», «z» lies in the fourth quadrant, so its argument is «\\theta=-\\alpha=-\\dfrac{\\pi}{4}». Using Euler’s formula «e^{i\\theta}=\\cos\\theta+i\\sin\\theta», write «z» in polar and exponential forms.",
@@ -441,7 +441,7 @@ def refine_work(out):
                 "«k=0», «k=1», «k=2» ஆகியவற்றைத் தனித்தனியே பிரதியிட்டு, ஒவ்வொரு கோணம், சைன்/கோசைன் மதிப்பு மற்றும் «\\dfrac{5\\pi}{3}=2\\pi-\\dfrac{\\pi}{3}» சுருக்கத்தையும் காட்டுக.",
                 r"\begin{aligned}k=0:\;z_0&=3\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)\\&=3\left(\frac{1}{2}+i\frac{\sqrt3}{2}\right)=\frac{3}{2}(1+i\sqrt3)\end{aligned}",
                 r"\begin{aligned}k=1:\;z_1&=3(\cos\pi+i\sin\pi)\\&=3(-1+0i)=-3\end{aligned}",
-                r"\begin{aligned}k=2:\;z_2&=3\left(\cos\frac{5\pi}{3}+i\sin\frac{5\pi}{3}\right)\\&=3\left[\cos\left(2\pi-\frac{\pi}{3}\right)+i\sin\left(2\pi-\frac{\pi}{3}\right)\right]\\&=3\left(\cos\frac{\pi}{3}-i\sin\frac{\pi}{3}\right)\\&=3\left(\frac{1}{2}-i\frac{\sqrt3}{2}\right)=\frac{3}{2}(1-i\sqrt3)\end{aligned}",
+                r"\begin{aligned}k=2:\;z_2&=3\left(\cos\frac{5\pi}{3}+i\sin\frac{5\pi}{3}\right)\\&=3\biggl[\cos\left(2\pi-\frac{\pi}{3}\right)\\&\qquad+i\sin\left(2\pi-\frac{\pi}{3}\right)\biggr]\\&=3\left(\cos\frac{\pi}{3}-i\sin\frac{\pi}{3}\right)\\&=3\left(\frac{1}{2}-i\frac{\sqrt3}{2}\right)\\&=\frac{3}{2}(1-i\sqrt3)\end{aligned}",
                 r"z\in\left\{\frac{3}{2}(1+i\sqrt3),\;-3,\;\frac{3}{2}(1-i\sqrt3)\right\}",
                 at=1)],
         2: [_note(
@@ -536,7 +536,8 @@ def refine_work(out):
         3: [_note(
             "Substitute both simplified bases into LHS, evaluate «\\omega^6=(\\omega^3)^2=1» and «\\omega^{12}=(\\omega^3)^4=1» explicitly, and simplify to RHS.",
             "சுருக்கிய இரு அடிகளையும் இடப்பக்கத்தில் (LHS) பிரதியிட்டு, «\\omega^6=(\\omega^3)^2=1» மற்றும் «\\omega^{12}=(\\omega^3)^4=1» ஆகியவற்றை வெளிப்படையாகக் கணக்கிட்டு வலப்பக்கத்தைப் பெறுக.",
-            r"\omega^6=(\omega^3)^2=1^2=1,\quad \omega^{12}=(\omega^3)^4=1^4=1",
+            r"\omega^6=(\omega^3)^2=1^2=1",
+            r"\omega^{12}=(\omega^3)^4=1^4=1",
             r"\begin{aligned}\text{LHS}&=(-\omega-\omega)^6+(-\omega^2-\omega^2)^6\\&=(-2\omega)^6+(-2\omega^2)^6\\&=64(\omega^6+\omega^{12})\\&=64(1+1)=128=\text{RHS}\end{aligned}",
             replace=2)],
     })

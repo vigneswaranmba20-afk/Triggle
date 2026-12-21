@@ -1112,7 +1112,7 @@
   "g12-ch2-ex2.8-q5": {
     "status": "repaired",
     "reason": "Rajeswaran Ex 2.8 Q5 Detailed Mode: all three complete methods (De Moivre theorem, algebraic factorisation, cube roots of unity) presented under separate headings yielding the same three roots.",
-    "sha256": "25b37cfe8fe324a5e40e2c7224d749541c30bd31ddf5c0677ccbc72d0f2eb84d"
+    "sha256": "0fcf44b9495e6366cbb2dad8f6a69c77ce130c599bffd97eb81b74e36eb68e79"
   },
   "g12-ch2-ex2.8-q6": {
     "status": "repaired",
@@ -1127,7 +1127,7 @@
   "g12-ch2-ex2.8-q8-i": {
     "status": "repaired",
     "reason": "Rajeswaran Ex 2.8 Q8(i) Detailed Mode: grouped Q8(i)–(ii) with shared cube-root identities once, bracket rearrangement, and explicit ω⁶ and ω¹² simplification to 128.",
-    "sha256": "2c9a923af0e727a93f0ebb875f2ac4bef0ead73e943e65cf804a7468e294e171"
+    "sha256": "140a7495588c0f665baafcbc872b0a26a67124a3fdf15b03e40d5f3853c15f95"
   },
   "g12-ch2-ex2.8-q8-ii": {
     "status": "repaired",
@@ -1137,7 +1137,7 @@
   "g12-ch2-ex2.8-q9-i": {
     "status": "repaired",
     "reason": "Rajeswaran Ex 2.8 Q9(i) Detailed Mode: grouped Q9(i)–(iii) with one-time polar/exponential form of z=2−2i and distinct rotation symbol φ=π/3.",
-    "sha256": "f12485d42bcb50b5d7edaa1c163aef03d94d5c3dc7b6d4946c3b3334f6799dda"
+    "sha256": "327d0c1e1a5788285bdbc5d287ac646cfd8b98aee09fe64d02de24bd09090957"
   },
   "g12-ch2-ex2.8-q9-ii": {
     "status": "repaired",
@@ -1457,7 +1457,7 @@
   "g12-ch2-ex2.8-q4-i": {
     "status": "repaired",
     "reason": "Rajeswaran Ex 2.8 Q4(i) Detailed Mode: grouped Q4(i)–(iv) with one-time quadratic derivation, visible root-choice qualification, unit-modulus reciprocal relation, and division-plus-reciprocal proof (assessment hold preserved).",
-    "sha256": "8f693be2253eff2b8c38e437146241d830b988b54fa19761f83d326ada2f8719"
+    "sha256": "d09152c8064061f0c60499665611a90e4a2b0e6cd4d35eeba75101cd911a013f"
   },
   "g12-ch2-ex2.8-q4-ii": {
     "status": "repaired",
