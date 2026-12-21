@@ -1096,58 +1096,58 @@
   },
   "g12-ch2-ex2.8-q1": {
     "status": "repaired",
-    "reason": "Factor the difference of cubes. The first factor is nonzero, so the second must vanish. This gives the sum used after cancellation.",
-    "sha256": "9cd2c7179bcef3e679c5107ac4af284550b58492baa253aa0f59cc4ade0a7152"
+    "reason": "Rajeswaran Ex 2.8 Q1 Detailed Mode: visible fraction multipliers ω/ω and ω²/ω², denominator reduction, nonzero-denominator guard, and cancellation to −1.",
+    "sha256": "291ae247aa26e4a49acedfaee7ea73c764b9e36d0b7ecaa2249af69c78d70523"
   },
   "g12-ch2-ex2.8-q2": {
     "status": "repaired",
-    "reason": "Identify the cosine and sine separately. The imaginary coefficient changes sign under conjugation. The imaginary terms cancel. The remaining angle lies in quadrant II, where cosine is negative.",
-    "sha256": "93ffe25f795824e83743fb88ba15a4d173627a9b260acb071e4a5fd967e88393"
+    "reason": "Rajeswaran Ex 2.8 Q2 Detailed Mode: modulus, reference angle, quadrant, polar form, De Moivre fifth power and conjugate, explicit addition, and second-quadrant cosine reduction.",
+    "sha256": "1fe5d76aebad4a9c8aa483139bd51dc81b8fb8f902c2f5220ca33b111f203174"
   },
   "g12-ch2-ex2.8-q3": {
     "status": "repaired",
-    "reason": "Unit modulus makes the conjugate the reciprocal. The angle differs from a half turn, so the shared factor is nonzero.",
-    "sha256": "a8dc701407cf7bf44c597b9a35f5a871ecccf2773667e456533fdfce58d8f035"
+    "reason": "Rajeswaran Ex 2.8 Q3 Detailed Mode: printed sine-then-cosine z substitution, |z|=1 and z̄=1/z, fraction simplification to z¹⁰ with cancellation guard, cis conversion, and De Moivre evaluation to 1.",
+    "sha256": "9210e2a86285d7903d7cf7c54bf2926afb0cd892e594e7f1933191590991c33f"
   },
   "g12-ch2-ex2.8-q5": {
     "status": "repaired",
-    "reason": "Substitute the three consecutive indices. Cubing triples each angle to an odd multiple of pi and gives radius twenty-seven.",
-    "sha256": "7e0ca25019911372f6513beb304b59fc162f0f0e01a29bdfefc5fe8c26fa36a6"
+    "reason": "Rajeswaran Ex 2.8 Q5 Detailed Mode: all three complete methods (De Moivre theorem, algebraic factorisation, cube roots of unity) presented under separate headings yielding the same three roots.",
+    "sha256": "25b37cfe8fe324a5e40e2c7224d749541c30bd31ddf5c0677ccbc72d0f2eb84d"
   },
   "g12-ch2-ex2.8-q6": {
     "status": "repaired",
-    "reason": "For each unit root undo the substitution. Check by subtracting one and cubing. The three resulting cubes are equal.",
-    "sha256": "862bc9947505c1e426dd8b0f88a9d32ca6b22b56a9077d0c5870824858753650"
+    "reason": "Rajeswaran Ex 2.8 Q6 Detailed Mode: direct cube-roots-of-unity method via normalized ((z−1)/(−2))³=1 without trigonometry, solving all three cases explicitly.",
+    "sha256": "d4d9d852dcdb8ea29ad235819605c80e637d73507ee9021d046a6a9c1ea7207e"
   },
   "g12-ch2-ex2.8-q7": {
     "status": "repaired",
-    "reason": "Include the missing constant temporarily. Multiplying the sum by the ratio shifts every power up by one, so subtraction cancels all the middle terms.",
-    "sha256": "fc9baa9cf9b6af7ca0e026408f900a8cfc179893a2bc2550380e2be579cabc08"
+    "reason": "Rajeswaran Ex 2.8 Q7 Detailed Mode: supported sum of all 9 ninth roots of unity separating k=0 term explicitly to obtain −1; unrecovered second teacher photograph and unapproved GP alternative documented separately.",
+    "sha256": "251d18583fa0244b4e3c3c0385a625f51309e1e2412af5d825d4cbf64f8c304e"
   },
   "g12-ch2-ex2.8-q8-i": {
     "status": "repaired",
-    "reason": "Changing a plus to a minus subtracts the same term twice. Start with the zero sum in each bracket.",
-    "sha256": "92c19ffec397494c562b9d79ba9622f705dd6ead128389d4de5644583c34ad0f"
+    "reason": "Rajeswaran Ex 2.8 Q8(i) Detailed Mode: grouped Q8(i)–(ii) with shared cube-root identities once, bracket rearrangement, and explicit ω⁶ and ω¹² simplification to 128.",
+    "sha256": "2c9a923af0e727a93f0ebb875f2ac4bef0ead73e943e65cf804a7468e294e171"
   },
   "g12-ch2-ex2.8-q8-ii": {
     "status": "repaired",
-    "reason": "Exponents of the cube root repeat modulo three. Each doubling exchanges the two remainders, so twelve factors give six pairs.",
-    "sha256": "04c5b9f9694128588a09b54fe5802f7794393d89f755cd924839702e9fbe2f08"
+    "reason": "Rajeswaran Ex 2.8 Q8(ii) Detailed Mode: grouped under Q8 shared identities, reducing first four powers, counting 12 factors (2⁰ to 2¹¹) into 6 alternating pairs, and expanding each pair to 1.",
+    "sha256": "c259e50e4038ceea9fbbc862342293963514d08925e41fef37883118a4042ae2"
   },
   "g12-ch2-ex2.8-q9-i": {
     "status": "repaired",
-    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
-    "sha256": "2ba2d3e7940b00eab59a5bfd03ce9c332c183707b7aa87a9a731c10f9a55adcf"
+    "reason": "Rajeswaran Ex 2.8 Q9(i) Detailed Mode: grouped Q9(i)–(iii) with one-time polar/exponential form of z=2−2i and distinct rotation symbol φ=π/3.",
+    "sha256": "f12485d42bcb50b5d7edaa1c163aef03d94d5c3dc7b6d4946c3b3334f6799dda"
   },
   "g12-ch2-ex2.8-q9-ii": {
     "status": "repaired",
-    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
-    "sha256": "e5795f7c7db5706a76978546509e3bfb95868b884c3f4006e4574fc70ae7376f"
+    "reason": "Rajeswaran Ex 2.8 Q9(ii) Detailed Mode: grouped under Q9 common exponential form with rotation φ=2π/3 and common-denominator exponent sum.",
+    "sha256": "9ab60d85c58a2345b7bfa36b6f6e3acfd69f93297351ffc04690e0d36e2f1d82"
   },
   "g12-ch2-ex2.8-q9-iii": {
     "status": "repaired",
-    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
-    "sha256": "cdc62e68459ebc50910512c3149cfb20541d63b1886768394a3e0e096a51de58"
+    "reason": "Rajeswaran Ex 2.8 Q9(iii) Detailed Mode: grouped under Q9 common exponential form with rotation φ=3π/2 and coterminal angle note for 5π/4 and −3π/4.",
+    "sha256": "305325ad6909d155ed4dc441399d0e08493f406dfd623e0c2f241ec9da4be9e2"
   },
   "g12-ch2-ex2.9-q1": {
     "status": "repaired",
@@ -1456,23 +1456,23 @@
   },
   "g12-ch2-ex2.8-q4-i": {
     "status": "repaired",
-    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "c04e22e6fe6aa7256cfa5acb522cd38d9ca9f5df6b23a64ec3595f7aefcacc2d"
+    "reason": "Rajeswaran Ex 2.8 Q4(i) Detailed Mode: grouped Q4(i)–(iv) with one-time quadratic derivation, visible root-choice qualification, unit-modulus reciprocal relation, and division-plus-reciprocal proof (assessment hold preserved).",
+    "sha256": "8f693be2253eff2b8c38e437146241d830b988b54fa19761f83d326ada2f8719"
   },
   "g12-ch2-ex2.8-q4-ii": {
     "status": "repaired",
-    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "c20b193b082b5bdf30fca68ce9ca76c8aacd8114b793432291bf37025d3d62f3"
+    "reason": "Rajeswaran Ex 2.8 Q4(ii) Detailed Mode: grouped under Q4 common derivation and visible root-choice qualification, with parenthesized subtraction and sign distribution (assessment hold preserved).",
+    "sha256": "f05d021cdc3fd5886ebe527f03fcad28ee1182464af769a41504948f57f28520"
   },
   "g12-ch2-ex2.8-q4-iii": {
     "status": "repaired",
-    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "28a17d43978ec7938202ecf886565599ec9d2647453a1277168efca38a9b80a8"
+    "reason": "Rajeswaran Ex 2.8 Q4(iii) Detailed Mode: grouped under Q4 common derivation and visible root-choice qualification, using integer m,n and nβ in De Moivre powers (assessment hold preserved).",
+    "sha256": "8b956448456a328e415bf16187e50ecac80c700468a22522616b3e9bb862807b"
   },
   "g12-ch2-ex2.8-q4-iv": {
     "status": "repaired",
-    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "c5500beefa390a61c15575eab2a512006c26cdf60f9341315a64c1999b58236f"
+    "reason": "Rajeswaran Ex 2.8 Q4(iv) Detailed Mode: grouped under Q4 common derivation and visible root-choice qualification, using integer m,n and nβ in De Moivre powers (assessment hold preserved).",
+    "sha256": "e2d8e794ff4dc35b06bd5db2eeb063899c3daf5b26621558ac4513bb60d4eb0e"
   },
   "g12-ch2-ex2.9-q3": {
     "status": "repaired",

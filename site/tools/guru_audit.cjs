@@ -67,6 +67,7 @@ for(const grade of [9,10,12]){
       list(step).forEach(validate);
     }
     if(q.walkthroughs) q.walkthroughs.flat().forEach(validate);
+    if(q.detailCommon) q.detailCommon.forEach(validate);
     const rank = grade===12 && chapter===1 && q.echelonMethod;
     const alternate = rank ? [rank.plan,...rank.steps,...(rank.cases||[]),rank.why,rank.check] : [];
     if(rank) {
@@ -85,10 +86,10 @@ for(const grade of [9,10,12]){
     const overlayCopy = upper && item ? [{en:item.planEn,ta:item.planTa},{en:item.checkEn,ta:item.checkTa}] :
       [item?.understand,item?.plan,item?.verify].filter(x=>x?.en||x?.ta);
     const fields = {
-      guidance: overlayCopy,
+      guidance: [...overlayCopy,...list(q.detailPlan),...list(q.detailCheck),...list(q.detailCommonTitle)],
       prompt: upper ? q.prompt : [q.q],
       choices: list(q.options || q.choices).flat(),
-      work: q.walkthroughs?.flat() || [...detailedSteps,...list(q.deep),...additions.flatMap(([,v])=>list(v)),...alternate],
+      work: q.walkthroughs?.flat() || [...detailedSteps,...list(q.detailCommon),...list(q.deep),...additions.flatMap(([,v])=>list(v)),...alternate],
       final: upper || typeof q.answer==='object' ? [q.answer] : [{en:q.answer,ta:q.answerTa}],
     };
     for(const lang of ['en','ta']){
@@ -135,8 +136,8 @@ for(const grade of [9,10,12]){
         !pages.length?'Unmapped source':
         'Reasoning and translation review open');
       inventory.push({grade,chapter,id,lang,type,volume,pdf:pages.join('|'),baseSteps:steps.length,focus,
-        // The modulus proof presents its second method inline in Detailed Mode.
-        methods:rank||id==='g12-ch2-ex2.5-q7'?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
+        // Inline multi-method Detailed Mode proofs: Ex 2.5 Q7 (2 methods) and Ex 2.8 Q5 (3 methods).
+        methods:id==='g12-ch2-ex2.8-q5'?3:rank||id==='g12-ch2-ex2.5-q7'?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
       const k=[grade,chapter,lang].join('/');
       if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,excluded:0,holds:0,unmapped:0});
       const t=totals.get(k);

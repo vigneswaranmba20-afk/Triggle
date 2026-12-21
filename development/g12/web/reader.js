@@ -806,10 +806,10 @@ function chapterOne(q){
 function caseGroup(q){
   return chapterOne(q) && q.caseParent ? questions.filter(x=>chapterOne(x)&&x.caseParent===q.caseParent) : [];
 }
-// Keep the source records and deep links for each subdivision. Only these
-// two printed questions share one prompt, solution view and navigation slot.
+// Keep the source records and deep links for each subdivision. These
+// printed questions share one prompt, solution view and navigation slot.
 function complexParent(q){
-  return q.id.match(/^(g12-ch2-ex2\.(?:2-q1|4-q5))-[iv]+$/)?.[1];
+  return q.id.match(/^(g12-ch2-ex2\.(?:2-q1|4-q5|8-q4|8-q8|8-q9))-[iv]+$/)?.[1];
 }
 function complexParts(q){
   const parent=complexParent(q);
@@ -1150,6 +1150,9 @@ function complexPrompt(prompt,parts){
     button.setAttribute('aria-controls','part-'+child.id);
     button.onclick=()=>{
       const target=document.getElementById('part-'+child.id);
+      if(!target)return;
+      const disclosure=target.closest('details');
+      if(disclosure&&!disclosure.open){disclosure.open=true;queueFormulaLayout();}
       target.focus({preventScroll:true});
       target.scrollIntoView({block:'start'});
     };
@@ -1202,10 +1205,26 @@ function question(q,keepOpen=false){
     root.append(questionNav(q,false,chapterOne(q)&&vectorProofMode==='detailed'),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
     return;
   }
-  const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.examDisclosure??q.quick,'card quick');
+  const quickBlocks=parts.length
+    ? [parts[0].quick[0],...parts.flatMap(child=>{
+        const label='('+child.key.split('-')[1]+') ';
+        return child.quick.slice(1).map((step,i)=>i===0?{...step,en:label+step.en,ta:label+step.ta}:step);
+      })]
+    : (q.examDisclosure??q.quick);
+  const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),quickBlocks,'card quick');
   root.append(quick);
   const chapterWork=chapterOne(q)&&Boolean(q.detailCheck);
-  const answer=answerSection(q.answer);
+  const answer=parts.length ? (()=>{
+    const box=answerSection(q.answer);
+    box.querySelector('.step').remove();
+    for(const child of parts){
+      const row=el('div');
+      row.dataset.part=child.id;
+      row.append(el('strong','('+child.key.split('-')[1]+')'),answerSection(child.answer).querySelector('.step'));
+      box.append(row);
+    }
+    return box;
+  })() : answerSection(q.answer);
   if(!chapterWork)root.append(answer);
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
@@ -1215,8 +1234,33 @@ function question(q,keepOpen=false){
     d.append(textbookCorrection(q.detailCorrection),el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
   }
   if(chapterWork)d.append(el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
-  // Held questions retain the unscored disclosure and their original quick solution.
-  for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
+  if(parts.length){
+    if(parts[0].detailCommon?.length){
+      const common=el('section','','vp-stage guru-stage detail-common');
+      common.dataset.solutionStage='common';
+      if(parts[0].detailCommonTitle){
+        const heading=el('h3');
+        for(const [index,piece] of (parts[0].detailCommonTitle[lang]||parts[0].detailCommonTitle.en).split(/«([^»]+)»/).entries()){
+          heading.append(index%2 ? math(piece,false) : piece);
+        }
+        common.append(heading);
+      }
+      common.append(...parts[0].detailCommon.map(paragraph));
+      d.append(common);
+    }
+    for(const child of parts){
+      const partSection=el('section','','vp-stage guru-stage complex-held-part');
+      partSection.id='part-'+child.id;
+      partSection.tabIndex=-1;
+      partSection.append(el('h3','('+child.key.split('-')[1]+')'));
+      for(const notes of Object.values(child.derivations || {}))partSection.append(...notes.map(paragraph));
+      partSection.append(...child.deep.map(paragraph));
+      d.append(partSection);
+    }
+  }else{
+    // Held questions retain the unscored disclosure and their original quick solution.
+    for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
+  }
   if(chapterWork)d.append(answer,el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')));
   if(hasRasipuramDetail(q)){
     // Keep the original Quick Solution and its answer when the disclosure is closed.
@@ -1238,7 +1282,7 @@ function question(q,keepOpen=false){
     d.addEventListener('toggle',positionAnswer);
     positionAnswer();
   }
-  d.append(...q.deep.map(paragraph));
+  if(!parts.length)d.append(...q.deep.map(paragraph));
   if(chapterWork&&q.detailCheck)d.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),paragraph(q.detailCheck));
   if(q.figure){
     const figure=el('figure','','question-figure');

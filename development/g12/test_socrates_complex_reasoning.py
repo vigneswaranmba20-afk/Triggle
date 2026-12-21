@@ -292,3 +292,97 @@ class ComplexReasoning(unittest.TestCase):
         check(34,*[(x**3,-8j) for x in (r-j,2j,-r-j)])
         check(35,*[((2**(1/3)*cis(k*pi/18))**3,r+j) for k in (1,13,25)])
         check(36,((1+j*r)*w,-2),(-2*w,1-j*r))
+
+    def test_rajeswaran_ex2_8_detailed_mode(self):
+        """Rajeswaran Ex 2.8 Detailed Mode scope isolation, methods, and mathematical checks."""
+        from edition2025.ch2_ex2_8_to_2_9 import records
+        from edition2025.rasipuram_ex2_8 import PREFIX, TARGET_IDS
+        old_rows = {r['id']: r for r in records(refinements=False)}
+        new_rows = {r['id']: r for r in records()}
+        old_work = additions(ex2_8=False)
+        new_work = additions()
+        changed_rows = {rid for rid in old_rows if old_rows[rid] != new_rows[rid]}
+        changed_work = {rid for rid in old_work.keys() | new_work.keys()
+                        if old_work.get(rid) != new_work.get(rid)}
+        self.assertEqual(changed_work, TARGET_IDS)
+        self.assertEqual(len(TARGET_IDS), 15)
+        self.assertLessEqual(changed_rows, TARGET_IDS)
+        # Only Detailed Mode fields may differ on Exercise 2.8; Exam/quick/answer/hold/Ex 2.9 stay intact.
+        detail_keys = {'detailPlan', 'detailedSteps', 'detailCheck', 'detailCommon', 'detailCommonTitle'}
+        for rid in old_rows:
+            self.assertEqual(
+                {k: v for k, v in old_rows[rid].items() if k not in detail_keys},
+                {k: v for k, v in new_rows[rid].items() if k not in detail_keys}, rid)
+        # No fabricated Q10 in the 2025 textbook dataset.
+        self.assertNotIn(PREFIX + '10', self.rows)
+
+        def all_tex(key):
+            rid = PREFIX + key
+            chunks = [m for grp in new_work[rid].values() for n in grp for m in n['math']]
+            for blk in new_rows[rid].get('detailCommon', []):
+                chunks.extend(blk.get('math', []))
+            return '\n'.join(chunks)
+
+        def all_en(key):
+            rid = PREFIX + key
+            chunks = [n['en'] for grp in new_work[rid].values() for n in grp]
+            for blk in new_rows[rid].get('detailCommon', []):
+                chunks.append(blk['en'])
+            for k in ('detailPlan', 'detailCheck', 'detailCommonTitle'):
+                if k in new_rows[rid]:
+                    chunks.append(new_rows[rid][k]['en'])
+            for step in new_rows[rid].get('detailedSteps', {}).values():
+                chunks.append(step['en'])
+            return '\n'.join(chunks)
+
+        # Q1: visible fraction multipliers ω/ω and ω²/ω² + nonzero-denominator condition.
+        self.assertIn(r'\frac{\omega}{\omega}', all_tex('1'))
+        self.assertIn(r'\frac{\omega^2}{\omega^2}', all_tex('1'))
+        self.assertIn(r'b+c\omega+a\omega^2\ne0', all_tex('1'))
+        # Q2: modulus, reference angle, quadrant, De Moivre, conjugate, and 2 cos(5π/6) reduction.
+        self.assertIn(r'\tan^{-1}\frac{1}{\sqrt3}=\frac{\pi}{6}', all_tex('2'))
+        self.assertIn(r'2\cos\left(\pi-\frac{\pi}{6}\right)', all_tex('2'))
+        # Q3: sine-then-cosine order, (z+1)/z simplification, cis definition, final value 1.
+        self.assertIn(r'\frac{1+z}{\dfrac{z+1}{z}}', all_tex('3'))
+        self.assertIn(r'\operatorname{cis}\theta=\cos\theta+i\sin\theta', all_tex('3'))
+        self.assertIn(r'\boxed{1}', all_tex('3'))
+        # Q4: common quadratic derivation once on 4-i, exact root-choice qualification, nβ, integer m,n.
+        self.assertEqual(new_rows[PREFIX + '4-i']['assessmentHold'], ['en', 'ta'])
+        self.assertTrue(new_rows[PREFIX + '4-i'].get('detailCommon'))
+        for p in ('ii', 'iii', 'iv'):
+            self.assertNotIn('detailCommon', new_rows[PREFIX + '4-' + p])
+        self.assertIn(
+            'The following identities use the positive-sign roots shown above; the reciprocal equations alone allow the other roots as well.',
+            all_en('4-i'))
+        self.assertIn(r'x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}', all_tex('4-i'))
+        self.assertIn(r'y^n&=\cos n\beta+i\sin n\beta', all_tex('4-iii'))
+        self.assertIn(r'y^n&=\cos n\beta+i\sin n\beta', all_tex('4-iv'))
+        # Q5: all three methods under separate headings with identical root set.
+        q5_headings = [new_rows[PREFIX + '5']['detailedSteps'][i]['en'] for i in (1, 2, 3)]
+        self.assertTrue(all(f'Method {i}' in h for i, h in enumerate(q5_headings, 1)), q5_headings)
+        self.assertIn(r'a^3+b^3=(a+b)(a^2-ab+b^2)', all_tex('5'))
+        self.assertIn(r'a^3+b^3=(a+b)(a+b\omega)(a+b\omega^2)', all_tex('5'))
+        self.assertIn(r'\omega=\frac{-1+i\sqrt3}{2}', all_tex('5'))
+        # Q6: normalized cube equation and three explicit cases without trigonometry.
+        self.assertIn(r'\left(\frac{z-1}{-2}\right)^3=1', all_tex('6'))
+        self.assertNotIn(r'\cos', all_tex('6'))
+        self.assertNotIn(r'\sin', all_tex('6'))
+        # Q7: full 9-root sum separating k=0 explicitly; no unapproved GP claim.
+        self.assertIn(r'\sum_{k=0}^{8}', all_tex('7'))
+        self.assertIn(r'\cos 0+i\sin 0=1+0i=1', all_tex('7'))
+        self.assertNotIn('geometric progression', all_en('7').lower())
+        # Q8: shared identities once on 8-i; 12 factors = 6 pairs in 8-ii.
+        self.assertTrue(new_rows[PREFIX + '8-i'].get('detailCommon'))
+        self.assertNotIn('detailCommon', new_rows[PREFIX + '8-ii'])
+        self.assertIn(r'\omega^6=(\omega^3)^2=1^2=1', all_tex('8-i'))
+        self.assertIn(r'11-0+1=12=6\times 2', all_tex('8-ii'))
+        # Q9: common polar/exponential derivation once on 9-i, φ symbol, 5π/4 coterminal note.
+        self.assertTrue(new_rows[PREFIX + '9-i'].get('detailCommon'))
+        for p in ('ii', 'iii'):
+            self.assertNotIn('detailCommon', new_rows[PREFIX + '9-' + p])
+        self.assertIn(r'2\sqrt{2}\,e^{-i\pi/4}', all_tex('9-i'))
+        self.assertIn(r'\phi=\frac{\pi}{3}', all_tex('9-i'))
+        self.assertIn(r'\phi=\frac{2\pi}{3}', all_tex('9-ii'))
+        self.assertIn(r'\phi=\frac{3\pi}{2}', all_tex('9-iii'))
+        self.assertIn(r'\dfrac{5\pi}{4}', all_en('9-iii'))
+

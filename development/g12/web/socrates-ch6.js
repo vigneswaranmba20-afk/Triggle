@@ -295,6 +295,19 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     }
     for(const attr of ['role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
     if(parts.length){
+      if(!exam && parts[0].detailCommon?.length){
+        const common=el('section','','vp-stage guru-stage detail-common');
+        common.dataset.solutionStage='common';
+        if(parts[0].detailCommonTitle){
+          const title=el('h3');
+          for(const [index,piece] of (parts[0].detailCommonTitle[lang]||parts[0].detailCommonTitle.en).split(/«([^»]+)»/).entries()){
+            title.append(index%2 ? math(piece,false) : piece);
+          }
+          common.append(title);
+        }
+        common.append(...parts[0].detailCommon.map(paragraph));
+        panel.append(common);
+      }
       for(const child of parts){
         const section=el('section','','complex-part');
         section.id='part-'+child.id;
@@ -328,7 +341,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       if(q.detailCorrection)panel.append(textbookCorrection(q.detailCorrection));
       const plan=el('section','','vp-stage');
       plan.dataset.solutionStage='plan';
-      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),echelon?paragraph(echelon.plan):method===1?para(q.alternativePlan.en,q.alternativePlan.ta):scoped&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
+      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),echelon?paragraph(echelon.plan):method===1?para(q.alternativePlan.en,q.alternativePlan.ta):(scoped||complex)&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
       if(slot==='plan')plan.append(renderSocratesFigure(q,item));
       panel.append(plan);
       const carry=el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'));carry.className='sc6-work-heading';panel.append(carry);
@@ -367,7 +380,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       }
       const check=el('section','','vp-stage');
       check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),
-                   echelon?paragraph(echelon.check):scoped&&q.detailCheck?paragraph(q.detailCheck):para(item.checkEn,item.checkTa));
+                   echelon?paragraph(echelon.check):(scoped||complex)&&q.detailCheck?paragraph(q.detailCheck):para(item.checkEn,item.checkTa));
       panel.append(check);
     }else if(!parts.length||q===parts.at(-1)){
       const note=el('aside','','vp-key-note');

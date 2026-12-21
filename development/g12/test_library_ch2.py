@@ -614,7 +614,7 @@ def run(url, shots):
             exercises = page.locator('.exercise-tile')
             expect(exercises).to_have_count(9)
             assert exercises.evaluate_all('a => a.map(x => x.hash)') == [f'#ex-2.{i}' for i in range(1,10)]
-            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,11,12,15,25]
+            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,11,12,9,25]
             exercises.last.tap()
             expect(page.locator('main')).to_have_attribute('data-route', 'ex-2.9')
             expect(page.locator('a[href="#practice/2"]')).to_have_count(1)
