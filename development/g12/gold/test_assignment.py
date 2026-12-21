@@ -89,6 +89,15 @@ def check_reflow(build):
 
     for source, display in layouts:
         assert linear(source) == linear(display), (source, display)
+    # Example 3.13 must retain one shared equals-sign column on narrow screens.
+    discriminant = r'\begin{aligned}\Delta&=(-2p)^2-4(p^2-q^2+2qr-r^2)\\&=4p^2-4p^2+4q^2-8qr+4r^2\\&=4(q-r)^2=[2(q-r)]^2\end{aligned}'
+    display = dict(layouts)[discriminant]
+    assert display.startswith(r'\begin{aligned}\Delta&=(-2p)^2'), display
+    assert display.endswith(r'\end{aligned}'), display
+    assert r'\begin{gathered}' not in display, display
+    display_rows = display.removeprefix(r'\begin{aligned}').removesuffix(r'\end{aligned}').split(r'\\')
+    assert len(display_rows) == 6 and all(row.count('&') == 1 for row in display_rows), display
+    assert all(row.startswith('&=') or row.startswith(r'&\quad-') for row in display_rows[1:]), display
     print('PASS 59 narrow layouts preserve signs, factors, relations and text')
 
 
