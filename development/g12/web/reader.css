@@ -612,10 +612,14 @@ main[data-route^="g12-ch1-"] .answer .katex-display>.katex>.katex-html{white-spa
 
 /* The labelled operands jump to their working within one printed question. */
 .complex-parts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
-.complex-parts button{display:flex;align-items:center;gap:.42rem;min-height:44px;max-width:100%;padding:.3rem .55rem;cursor:pointer;text-align:start;color:var(--text-navigation);font:inherit;background:var(--bond-tint);border:1px solid var(--bond-border);border-radius:.6rem}
+.complex-parts button{display:flex;align-items:center;gap:.42rem;min-height:44px;max-width:100%;min-width:0;padding:.3rem .55rem;cursor:pointer;text-align:start;color:var(--text-navigation);font:inherit;background:var(--bond-tint);border:1px solid var(--bond-border);border-radius:.6rem}
+.complex-parts button .formula-inline{min-width:0;max-width:100%}
 .complex-parts .step,.complex-parts p{margin:0;min-width:0}
-.complex-part{scroll-margin-top:6rem}
-.complex-part+.complex-part{margin-top:1.2rem;border-top:2px solid var(--bond-border);padding-top:.8rem}
+.complex-part,.complex-held-part{scroll-margin-top:6rem}
+.complex-part+.complex-part,.complex-held-part+.complex-held-part{margin-top:1.2rem;border-top:2px solid var(--bond-border);padding-top:.8rem}
+.complex-held-part h3{margin:0 0 .35rem;font-size:1rem;color:var(--text-primary)}
+.detail-common{background:var(--bond-tint);border:1px solid var(--bond-border);border-inline-start:3px solid var(--brand-gold);border-radius:10px;padding:.7rem .8rem;margin:.45rem 0 .85rem}
+.detail-common h3{margin:0 0 .4rem;font-size:.98rem;line-height:1.4;color:var(--text-primary)}
 .answer [data-part]{display:flex;align-items:center;gap:.6rem}
 .answer [data-part] .step{flex:1;min-width:0}
 

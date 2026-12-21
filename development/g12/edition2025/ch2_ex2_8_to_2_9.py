@@ -2,7 +2,7 @@
 from content import block as b, ch2_item as q, textbook_source
 
 
-def records():
+def records(*, refinements=True):
     source = textbook_source("g12-ch2-ex2-9-2025.json")["questions"]
     root_branches = b(
         r"Each quadratic gives the two indicated sign choices. The printed result follows for the choices «x=e^{i\alpha}» and «y=e^{i\beta}».",
@@ -10,7 +10,7 @@ def records():
         r"x^2-2x\cos\alpha+1=0\quad\Rightarrow\quad x=e^{\pm i\alpha}",
         r"y^2-2y\cos\beta+1=0\quad\Rightarrow\quad y=e^{\pm i\beta}",
     )
-    return [
+    rows = [
         # --- Exercise 2.8 (EN p.92, TA p.98) ---
         q(8, "1", 92, 98,
           [b("If «\\omega \\neq 1» is a cube root of unity, show that «\\dfrac{a + b\\omega + c\\omega^2}{b + c\\omega + a\\omega^2} + \\dfrac{a + b\\omega + c\\omega^2}{c + a\\omega + b\\omega^2} = -1».",
@@ -66,8 +66,9 @@ def records():
 
         # The printed cosine equations leave the two root signs independent.
         q(8, "4-i", 92, 98,
-          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «\\dfrac{x}{y} + \\dfrac{y}{x} = 2\\cos(\\alpha - \\beta)».",
-             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «\\dfrac{x}{y} + \\dfrac{y}{x} = 2\\cos(\\alpha - \\beta)» என நிறுவுக.")],
+          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that",
+             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}», எனக் கொண்டு, கீழ்க்காண்பவைகளை நிறுவுக.",
+             r"\dfrac{x}{y} + \dfrac{y}{x} = 2\cos(\alpha - \beta)")],
           [
               root_branches,
               b("For the displayed choice, divide by subtracting the angles and add the quotient to its reciprocal.",
@@ -82,8 +83,9 @@ def records():
           assessmentHold=["en", "ta"]),
 
         q(8, "4-ii", 92, 98,
-          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «xy - \\dfrac{1}{xy} = 2i\\sin(\\alpha + \\beta)».",
-             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «xy - \\dfrac{1}{xy} = 2i\\sin(\\alpha + \\beta)» என நிறுவுக.")],
+          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that",
+             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}», எனக் கொண்டு, கீழ்க்காண்பவைகளை நிறுவுக.",
+             r"xy - \dfrac{1}{xy} = 2i\sin(\alpha + \beta)")],
           [
               root_branches,
               b("For the displayed choice, multiply the roots and subtract the reciprocal of the product.",
@@ -98,8 +100,9 @@ def records():
           assessmentHold=["en", "ta"]),
 
         q(8, "4-iii", 92, 98,
-          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «\\dfrac{x^m}{y^n} - \\dfrac{y^n}{x^m} = 2i\\sin(m\\alpha - n\\beta)».",
-             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «\\dfrac{x^m}{y^n} - \\dfrac{y^n}{x^m} = 2i\\sin(m\\alpha - n\\beta)» என நிறுவுக.")],
+          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that",
+             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}», எனக் கொண்டு, கீழ்க்காண்பவைகளை நிறுவுக.",
+             r"\dfrac{x^m}{y^n} - \dfrac{y^n}{x^m} = 2i\sin(m\alpha - n\beta)")],
           [
               root_branches,
               b("For the displayed choice and integers «m,n», use De Moivre’s theorem to take the powers, then subtract the reciprocal of the quotient.",
@@ -114,8 +117,9 @@ def records():
           assessmentHold=["en", "ta"]),
 
         q(8, "4-iv", 92, 98,
-          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «x^m y^n + \\dfrac{1}{x^m y^n} = 2\\cos(m\\alpha + n\\beta)».",
-             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «x^m y^n + \\dfrac{1}{x^m y^n} = 2\\cos(m\\alpha + n\\beta)» என நிறுவுக.")],
+          [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that",
+             "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}», எனக் கொண்டு, கீழ்க்காண்பவைகளை நிறுவுக.",
+             r"x^m y^n + \dfrac{1}{x^m y^n} = 2\cos(m\alpha + n\beta)")],
           [
               root_branches,
               b("For the displayed choice and integers «m,n», use De Moivre’s theorem to take the powers, then add the product and its reciprocal.",
@@ -179,8 +183,9 @@ def records():
           b("The sum is", "கூடுதல்", r"-1")),
 
         q(8, "8-i", 92, 98,
-          [b("If «\\omega \\neq 1» is a cube root of unity, show that «(1 - \\omega + \\omega^2)^6 + (1 + \\omega - \\omega^2)^6 = 128».",
-             "«\\omega \\neq 1» என்பது ஒன்றின் முப்படி மூலம் எனில், «(1 - \\omega + \\omega^2)^6 + (1 + \\omega - \\omega^2)^6 = 128» என நிறுவுக.")],
+          [b("If «\\omega \\neq 1» is a cube root of unity, show that",
+             "«\\omega \\neq 1» என்பது ஒன்றின் முப்படி மூலம் எனில், பின்வருவனவற்றை நிறுவுக.",
+             r"(1 - \omega + \omega^2)^6 + (1 + \omega - \omega^2)^6 = 128")],
           [
               b("Use «1 + \\omega + \\omega^2 = 0» to simplify inside each parenthesis.",
                 "«1 + \\omega + \\omega^2 = 0» பயன்படுத்தி அடைப்புக்குறிக்குள் சுருக்கவும்.",
@@ -195,8 +200,9 @@ def records():
           b("Shown: «128»", "நிறுவப்பட்டது: «128»", r"128")),
 
         q(8, "8-ii", 92, 98,
-          [b("If «\\omega \\neq 1» is a cube root of unity, show that «(1 + \\omega)(1 + \\omega^2)(1 + \\omega^4)(1 + \\omega^8)\\cdots(1 + \\omega^{2^{11}}) = 1».",
-             "«\\omega \\neq 1» என்பது ஒன்றின் முப்படி மூலம் எனில், «(1 + \\omega)(1 + \\omega^2)(1 + \\omega^4)(1 + \\omega^8)\\cdots(1 + \\omega^{2^{11}}) = 1» என நிறுவுக.")],
+          [b("If «\\omega \\neq 1» is a cube root of unity, show that",
+             "«\\omega \\neq 1» என்பது ஒன்றின் முப்படி மூலம் எனில், பின்வருவனவற்றை நிறுவுக.",
+             r"(1 + \omega)(1 + \omega^2)(1 + \omega^4)(1 + \omega^8)\cdots(1 + \omega^{2^{11}}) = 1")],
           [
               b("Reduce the exponents of «\\omega» modulo 3 using «2^2 \\equiv 1 \\pmod{3}».",
                 "«2^2 \\equiv 1 \\pmod{3}» என்பதால் «\\omega»-ன் அடுக்குகளை 3-ஆல் வகுத்துக் கிடைக்கும் மீதிகளைக் கொண்டு சுருக்கவும்.",
@@ -212,8 +218,9 @@ def records():
           b("Shown: product equals «1»", "நிறுவப்பட்டது: பெருக்கற்பலன் «1»", r"1")),
 
         q(8, "9-i", 92, 98,
-          [b("If «z = 2 - 2i», find the rotation of «z» by «\\theta = \\dfrac{\\pi}{3}» radians in the counter clockwise direction about the origin.",
-             "«z = 2 - 2i» எனில், ஆதியைப் பொறுத்து «z»-ஐ «\\theta = \\dfrac{\\pi}{3}» ரேடியன்கள் கடிகார திசைக்கு எதிர் திசையில் சுழற்றினால் «z»-ன் மதிப்பைக் காண்க.")],
+          [b("If «z = 2 - 2i», find the rotation of «z» by «\\theta» radians in the counter clockwise direction about the origin when",
+             "«z = 2 - 2i» எனில், ஆதியைப் பொறுத்து «z»-ஐ «\\theta» ரேடியன்கள் கடிகார திசைக்கு எதிர் திசையில் சுழற்றினால் அதன் மதிப்பைக் கீழ்க்காணும் கோணங்களுக்குக் காண்க.",
+             r"\theta = \dfrac{\pi}{3}")],
           [
               b("Write «z = 2 - 2i» in Euler form.", "«z = 2 - 2i»-ஐ ஆய்லர் வடிவில் எழுதுக.",
                 r"z = 2\sqrt{2}\left(\cos\left(-\frac{\pi}{4}\right) + i\sin\left(-\frac{\pi}{4}\right)\right) = 2\sqrt{2}\,e^{-i\frac{\pi}{4}}"),
@@ -228,8 +235,9 @@ def records():
           b("Rotated complex number", "சுழற்றப்பட்ட கலப்பெண்", r"2\sqrt{2}\,e^{\frac{i\pi}{12}}")),
 
         q(8, "9-ii", 92, 98,
-          [b("If «z = 2 - 2i», find the rotation of «z» by «\\theta = \\dfrac{2\\pi}{3}» radians in the counter clockwise direction about the origin.",
-             "«z = 2 - 2i» எனில், ஆதியைப் பொறுத்து «z»-ஐ «\\theta = \\dfrac{2\\pi}{3}» ரேடியன்கள் கடிகார திசைக்கு எதிர் திசையில் சுழற்றினால் «z»-ன் மதிப்பைக் காண்க.")],
+          [b("If «z = 2 - 2i», find the rotation of «z» by «\\theta» radians in the counter clockwise direction about the origin when",
+             "«z = 2 - 2i» எனில், ஆதியைப் பொறுத்து «z»-ஐ «\\theta» ரேடியன்கள் கடிகார திசைக்கு எதிர் திசையில் சுழற்றினால் அதன் மதிப்பைக் கீழ்க்காணும் கோணங்களுக்குக் காண்க.",
+             r"\theta = \dfrac{2\pi}{3}")],
           [
               b("Multiply «z = 2\\sqrt{2}\\,e^{-i\\pi/4}» by «e^{i2\\pi/3}».",
                 "«z = 2\\sqrt{2}\\,e^{-i\\pi/4}»-ஐ «e^{i2\\pi/3}»-ஆல் பெருக்கவும்.",
@@ -242,8 +250,9 @@ def records():
           b("Rotated complex number", "சுழற்றப்பட்ட கலப்பெண்", r"2\sqrt{2}\,e^{\frac{i5\pi}{12}}")),
 
         q(8, "9-iii", 92, 98,
-          [b("If «z = 2 - 2i», find the rotation of «z» by «\\theta = \\dfrac{3\\pi}{2}» radians in the counter clockwise direction about the origin.",
-             "«z = 2 - 2i» எனில், ஆதியைப் பொறுத்து «z»-ஐ «\\theta = \\dfrac{3\\pi}{2}» ரேடியன்கள் கடிகார திசைக்கு எதிர் திசையில் சுழற்றினால் «z»-ன் மதிப்பைக் காண்க.")],
+          [b("If «z = 2 - 2i», find the rotation of «z» by «\\theta» radians in the counter clockwise direction about the origin when",
+             "«z = 2 - 2i» எனில், ஆதியைப் பொறுத்து «z»-ஐ «\\theta» ரேடியன்கள் கடிகார திசைக்கு எதிர் திசையில் சுழற்றினால் அதன் மதிப்பைக் கீழ்க்காணும் கோணங்களுக்குக் காண்க.",
+             r"\theta = \dfrac{3\pi}{2}")],
           [
               b("Multiply «z = 2\\sqrt{2}\\,e^{-i\\pi/4}» by «e^{i3\\pi/2}».",
                 "«z = 2\\sqrt{2}\\,e^{-i\\pi/4}»-ஐ «e^{i3\\pi/2}»-ஆல் பெருக்கவும்.",
@@ -543,3 +552,7 @@ def records():
           b("Option (1): «1»", "விடை (1): «1»", r"1"),
           options=[b("«1»", "«1»"), b("«2»", "«2»"), b("«3»", "«3»"), b("«4»", "«4»")], correct=[1]),
     ]
+    if refinements:
+        from edition2025.rasipuram_ex2_8 import refine_rows
+        refine_rows(rows)
+    return rows

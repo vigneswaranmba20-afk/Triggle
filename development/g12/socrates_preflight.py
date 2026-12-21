@@ -207,7 +207,7 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
     expect(page.locator(".prompt")).to_be_visible()
     # The canonical question and final answer must survive the overlay intact.
     work = panel
-    if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-", "g12-ch2-ex2.6-q3-", "g12-ch2-ex2.6-q4-", "g12-ch2-ex2.6-q5-")):
+    if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-", "g12-ch2-ex2.6-q3-", "g12-ch2-ex2.6-q4-", "g12-ch2-ex2.6-q5-", "g12-ch2-ex2.8-q8-", "g12-ch2-ex2.8-q9-")):
         work = panel.locator(f'[id="part-{rid}"]')
         expect(work).to_be_visible()
         stem, *statements = row["prompt"]
@@ -273,8 +273,8 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
             toggle.locator('[data-mode="detailed"]').tap()
             expect(panel).to_have_attribute("data-mode", "detailed")
             expect(work.locator(".vp-mark")).to_have_count(0)
-            assert_socrates_paragraph(page, work.locator(".vp-stage").first, row["detailPlan"][language] if (rid.startswith("g12-ch1-") or row.get("sharedWorking")) and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
-            assert_socrates_paragraph(page, work.locator(".vp-stage").last, row["detailCheck"][language] if rid.startswith("g12-ch1-") and "detailCheck" in row else item["checkEn" if language == "en" else "checkTa"])
+            assert_socrates_paragraph(page, work.locator(".vp-stage").first, row["detailPlan"][language] if (rid.startswith(("g12-ch1-", "g12-ch2-")) or row.get("sharedWorking")) and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
+            assert_socrates_paragraph(page, work.locator(".vp-stage").last, row["detailCheck"][language] if rid.startswith(("g12-ch1-", "g12-ch2-")) and "detailCheck" in row else item["checkEn" if language == "en" else "checkTa"])
         expect(page.locator(".katex-error")).to_have_count(0)
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")

@@ -615,8 +615,8 @@ def run(url, shots):
             expect(exercises).to_have_count(9)
             assert exercises.evaluate_all('a => a.map(x => x.hash)') == [f'#ex-2.{i}' for i in range(1,10)]
             # Tiles count printed parents. Every original subdivision still has its own route.
-            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,5,6,15,25]
-            for exercise, records, parents in [('2.6', 11, 5), ('2.7', 12, 6)]:
+            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,5,6,9,25]
+            for exercise, records, parents in [('2.6', 11, 5), ('2.7', 12, 6), ('2.8', 15, 9)]:
                 keys = page.evaluate('ex => questions.filter(q => q.exercise === ex).map(q => q.key)', exercise)
                 assert len(set(keys)) == len(keys) == records, (exercise, keys)
                 assert {int(k.split('-')[0]) for k in keys} == set(range(1, parents + 1))

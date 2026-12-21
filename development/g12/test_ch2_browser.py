@@ -28,7 +28,8 @@ def check_layout(page):
 def check_grouped_questions(page, lang):
     for ex, number, parts, slot, count, following in (
             ('2.2', 1, 6, 1, 4, '2-i'), ('2.4', 5, 2, 9, 13, '6-i'),
-            ('2.6', 3, 4, 3, 5, '4-i'), ('2.6', 4, 3, 4, 5, '5-i')):
+            ('2.6', 3, 4, 3, 5, '4-i'), ('2.6', 4, 3, 4, 5, '5-i'),
+            ('2.8', 8, 2, 8, 9, '9-i'), ('2.8', 9, 3, 9, 9, None)):
         parent = f'g12-ch2-ex{ex}-q{number}'
         page.evaluate('location.hash="chapter-2"')
         tile = page.locator(f'a[href="#ex-{ex}"]')
@@ -46,13 +47,30 @@ def check_grouped_questions(page, lang):
             page.locator(f'.vp-toggle [data-mode="{mode}"]').tap()
             assert page.locator('.complex-part').evaluate_all('nodes=>nodes.map(n=>n.id)') == ['part-'+rid for rid in ids]
             assert page.locator('.answer [data-part]').evaluate_all('nodes=>nodes.map(n=>n.dataset.part)') == ids
+            if ex == '2.8':
+                expect(page.locator('.detail-common')).to_have_count(0 if mode == 'exam' else 1)
             page.locator('.complex-parts button').last.tap()
             expect(page.locator('.complex-part').last).to_be_focused()
-        page.locator('.nav a.next').last.tap()
-        expect(page.locator('main')).to_have_attribute('data-route', f'g12-ch2-ex{ex}-q{following}')
-        expect(page.locator('.question-position')).to_have_text(f'{slot+1} / {count}')
-        page.locator('.nav-top a').first.tap()
-        expect(page.locator('main')).to_have_attribute('data-route', ids[0])
+        if following:
+            page.locator('.nav a.next').last.tap()
+            expect(page.locator('main')).to_have_attribute('data-route', f'g12-ch2-ex{ex}-q{following}')
+            expect(page.locator('.question-position')).to_have_text(f'{slot+1} / {count}')
+            page.locator('.nav-top a').first.tap()
+            expect(page.locator('main')).to_have_attribute('data-route', ids[0])
+
+    # Exercise 2.8 Q4 is a held multi-part question: four subdivisions grouped with one common quadratic derivation.
+    page.evaluate('location.hash="g12-ch2-ex2.8-q4-i"')
+    expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch2-ex2.8-q4-i')
+    expect(page.locator('.question-heading h1')).to_have_text(('Question ' if lang == 'en' else 'வினா ') + '4')
+    expect(page.locator('.question-position')).to_have_text('4 / 9')
+    expect(page.locator('.vp-toggle')).to_have_count(0)
+    q4_ids = [f'g12-ch2-ex2.8-q4-{p}' for p in ('i', 'ii', 'iii', 'iv')]
+    assert page.locator('.answer [data-part]').evaluate_all('nodes=>nodes.map(n=>n.dataset.part)') == q4_ids
+    page.locator('.complex-parts button').last.tap()
+    expect(page.locator('#deep')).to_have_attribute('open', '')
+    expect(page.locator('#deep .detail-common')).to_have_count(1)
+    assert page.locator('#deep .complex-held-part').evaluate_all('nodes=>nodes.map(n=>n.id)') == ['part-'+rid for rid in q4_ids]
+    expect(page.locator('#deep .complex-held-part').last).to_be_focused()
 
 
 def check_prism(page, ctx, url):

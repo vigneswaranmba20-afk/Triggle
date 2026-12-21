@@ -2,7 +2,7 @@
 from content import block
 
 
-def additions(*, refinements=True):
+def additions(*, refinements=True, ex2_8=True):
     out = {}
 
     def add(key, step, en, ta, *math, at=0, replace=0):
@@ -202,4 +202,7 @@ def additions(*, refinements=True):
     if refinements:
         from edition2025.rasipuram_ch2_examples import refine_work
         refine_work(out)
+    if ex2_8:
+        from edition2025.rasipuram_ex2_8 import refine_work as refine_ex2_8
+        refine_ex2_8(out)
     return out

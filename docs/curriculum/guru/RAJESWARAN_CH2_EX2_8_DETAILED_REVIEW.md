@@ -1,0 +1,47 @@
+# Rajeswaran — Chapter 2, Exercise 2.8 Detailed Mode Review Record
+
+- **Code / Methodology**: `rasipuram` (Detailed Mode only) + [PROJECT GOLD — Rajeswaran’s Mathematical Teaching Methodology](../gold/README.md) (GOLD-01–GOLD-17).
+- **Academic contributor**: Rajeswaran (source: handoff package `Rajeswaran_Chapter2_Detailed_Mode_Handoff.zip`, baseline commit `e3cb35c`).
+- **Authorized scope**: Class 12, Chapter 2 (*Complex Numbers*), Exercise 2.8, Questions 1–9 (15 terminal records) in **Detailed Mode only**.
+- **Protected scope (unchanged)**: Exam Mode (`development/g12/web/socrates-ch6-data.js` SHA-256 unchanged), quick solutions, final answers, mark allocations, Exercises 2.1–2.7, Exercise 2.9, all 36 worked examples (including commit `ae96392`), all other chapters, stable question IDs, learner progress mapping, assessment holds, and retired public-exam / Grade 9 exclusions.
+
+## Direct 2025 Textbook Source Verification
+
+Both official 2025 Tamil Nadu State Board Class 12 Mathematics Volume I textbooks were inspected directly via the connected Google Drive source files and verified byte-for-byte against `docs/reference-library/2025-user-textbook-manifest.json`:
+
+| Medium | 2025 Textbook File | Verified SHA-256 | Exercise 2.8 | Answer Key |
+|---|---|---|---|---|
+| English | `Class_12_Mathematics_English_Volume_1_2025_Edition-www.tntextbooks.in.pdf` | `d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a` | Printed p. 92 (PDF p. 100) | Printed p. 284 (PDF p. 292) |
+| Tamil | `Class_12_Mathematics_Tamil_Volume_1_2025_Edition-www.tntextbooks.in (1).pdf` | `2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8` | Printed p. 98 (PDF p. 106) | Printed p. 312 (PDF p. 320) |
+
+### Key Source Observations
+
+1. **Q1–Q9 parity**: All 9 parent questions (15 terminal subdivisions) in both 2025 textbooks match the handoff transcriptions and answer keys (`3: 1`, `5: 3 cis(π/3), −3, 3 cis(5π/3)`, `7: −1`, `9: 2√2 e^(iπ/12), 2√2 e^(i5π/12), 2√2 e^(i5π/4)`).
+2. **Q3 printing check**: Both 2025 textbooks print `((1 + sin(π/10) + i cos(π/10))/(1 + sin(π/10) − i cos(π/10)))^10` with answer `1`. No printing error exists in either 2025 textbook (refuting the earlier assistant's unverified printing-error claim).
+3. **Q4 root-choice hypothesis**: Neither 2025 textbook states a hypothesis selecting the positive-sign roots `x = cos α + i sin α, y = cos β + i sin β` or integer `m, n`. Therefore `assessmentHold = ["en", "ta"]` and the existing counterexamples remain preserved alongside the required visible qualification.
+4. **Q8(ii) terminal exponent**: Both 2025 textbooks print the final factor as `(1 + ω^{2^{11}})`, confirming 12 factors (`2^0` through `2^{11}`) grouped into 6 alternating pairs.
+5. **Q10 blocker (source discrepancy)**: Both 2025 textbooks end Exercise 2.8 at **Question 9** and immediately begin Exercise 2.9 on the next page (EN p. 93 / PDF p. 101; TA p. 99 / PDF p. 107). The canonical repository (`development/g12/ch2_inventory.json`, `review_registry.json`) likewise has no `g12-ch2-ex2.8-q10`. Per `MASTER_PROMPT.md` and `AGENTS.md`, Q10 is **not fabricated** and remains blocked pending owner/teacher clarification.
+6. **Original teacher photographs**: The 21 original photographed images (`image-179778*.jpg`) referenced in `SOURCE_MANIFEST.json` were not included in the handoff archive or Drive; specifically `image-1797784714438.jpg` (Q3) and `image-1797785813882.jpg` (Q7 second method) remain unrecovered.
+
+## Question-by-Question Provenance and Attribution (Q1–Q10)
+
+| Q | Stable Route ID(s) | Teacher-Prescribed Method (Rajeswaran) | Independently Added Mathematical Safeguards | Status |
+|---|---|---|---|---|
+| Q1 | `g12-ch2-ex2.8-q1` | Start from LHS, visibly multiply first fraction by `ω/ω` and second by `ω²/ω²` while keeping numerator `a + bω + cω²` intact, reduce denominators via `ω³ = 1, ω⁴ = ω`, cancel common factor, finish with `ω + ω² = −1`. | Explicit nonzero-denominator condition (`b + cω + aω² ≠ 0`, `c + aω + bω² ≠ 0`) and counterexample `a = b = c = 1` where both fractions are undefined. | Implemented (EN/TA); live teacher review pending |
+| Q2 | `g12-ch2-ex2.8-q2` | Compute `r = 1`, reference angle `α = π/6`, first-quadrant argument `θ = π/6`, polar form of `z`, De Moivre for `z⁵`, conjugate property for `z̄⁵`, explicit LHS addition to `2 cos(5π/6)`, and second-quadrant reduction `cos(π − π/6) = −cos(π/6)` to `−√3`. | Explicit integer-exponent note for De Moivre's theorem and degree check (`150° = 180° − 30°`). | Implemented (EN/TA); live teacher review pending |
+| Q3 | `g12-ch2-ex2.8-q3` | Preserve printed sine-then-cosine order (`z = sin(π/10) + i cos(π/10)`), verify `|z| = 1` and `z̄ = 1/z`, show explicit fraction simplification `(1+z)/(1+1/z) = (1+z)/((z+1)/z) = z`, define `cis θ`, convert via complementary angles to `cis(4π/10)`, evaluate `z¹⁰ = cis(4π) = 1`. | Explicit `z ≠ 0` and `z ≠ −1` cancellation guard; direct 2025 textbook verification confirming no printing error. | Implemented (EN/TA); live teacher review pending |
+| Q4 | `g12-ch2-ex2.8-q4-i` .. `-iv` | Grouped `(i)–(iv)` under one parent card; common quadratic derivation shown once (`x² − (2 cos α)x + 1 = 0`, quadratic formula before substitution, discriminant `−4 sin² α`, `x = cos α ± i sin α`, `y = cos β ± i sin β`), unit-modulus reciprocal relation, and explicit LHS/parenthesized proofs for all four subdivisions using `nβ` in `(iii)` and `(iv)`. | Preserved `assessmentHold = ["en", "ta"]`, preserved per-subdivision counterexamples, explicit two-root set, exact required visible root-choice qualification, and explicit integer hypothesis `m, n ∈ ℤ`. | Implemented (EN/TA); live teacher review pending |
+| Q5 | `g12-ch2-ex2.8-q5` | All **three** complete methods presented inline under separate headings: Method 1 (De Moivre's theorem with `k = 0, 1, 2` and `5π/3 = 2π − π/3`), Method 2 (algebraic factorisation `a³ + b³ = (a+b)(a²−ab+b²)` + quadratic formula), Method 3 (cube roots of unity `(z+3)(z+3ω)(z+3ω²)=0` with explicit substitution of `ω` and `ω²`). | Explicit equivalence check showing all three methods yield the exact same three roots `{−3, 3/2(1 + i√3), 3/2(1 − i√3)}`. | Implemented (EN/TA); live teacher review pending |
+| Q6 | `g12-ch2-ex2.8-q6` | Direct cube-roots-of-unity method without unnecessary trigonometry: `(z − 1)³ = (−2)³`, cube roots `1, ω, ω²`, solve all three cases separately (`z = −1`, `1 − 2ω`, `1 − 2ω²`). | Normalized unit-cube step `((z−1)/(−2))³ = 1` avoiding ambiguous complex fractional powers, plus explicit substitution verification for all three roots. | Implemented (EN/TA); live teacher review pending |
+| Q7 | `g12-ch2-ex2.8-q7` | Supported Method 1: sum of all nine ninth roots of unity (`k = 0..8`) equals `0`; explicitly separate and evaluate the `k = 0` term `cos 0 + i sin 0 = 1`; subtract `1` to get `−1`. | Explicit warning against confusing the 9-root sum (`0`) with the 8-root sum (`−1`) and against adding angles when adding `cis` terms. **Conservative provenance**: unrecovered teacher second photograph (`image-1797785813882.jpg`) is NOT declared invalid; assistant-proposed geometric-progression alternative is NOT included as teacher-approved. | Implemented (Method 1 only, EN/TA); Method 2 photo unrecovered; live teacher review pending |
+| Q8 | `g12-ch2-ex2.8-q8-i`, `-ii` | Grouped `(i)–(ii)` under one parent card with shared cube-root identities once (`ω³ = 1`, `1 + ω + ω² = 0`). Part `(i)`: bracket rearrangements to `−2ω` and `−2ω²`, explicit `ω⁶` and `ω¹²` evaluation to `128`. Part `(ii)`: reduce `ω¹, ω², ω⁴, ω⁸`, group 12 factors (`2⁰..2¹¹`) into 6 pairs, expand `(1 + ω)(1 + ω²)` explicitly to `1`. | Explicit factor-count verification `11 − 0 + 1 = 12 = 6 × 2` (preventing the 11-factor off-by-one error). | Implemented (EN/TA); live teacher review pending |
+| Q9 | `g12-ch2-ex2.8-q9-i` .. `-iii` | Grouped `(i)–(iii)` under one parent card; common polar/exponential derivation of `z = 2 − 2i = 2√2 e^(−iπ/4)` shown once (`|z|`, `α = π/4`, fourth-quadrant `θ = −π/4`), followed by three separate anticlockwise rotations with common-denominator exponent addition. | Distinct rotation symbol `φ` (avoiding reuse of initial argument `θ`), modulus-preservation note, and coterminality verification (`5π/4 ≡ −3π/4 (mod 2π)`) plus `e^(i3π/2) = −i` check in `(iii)`. | Implemented (EN/TA); live teacher review pending |
+| Q10 | *None (absent in 2025 textbook & repo)* | Fourth roots of `−1` recorded in handoff (`z⁴ + 1 = 0`). | **Not implemented.** Verified absent from both 2025 TN Class 12 Vol I textbooks (Ex 2.8 ends at Q9; fourth roots of `−1` appear only as MCQ Ex 2.9 Q22) and canonical repository. | **Blocked** (source discrepancy) |
+
+## Fingerprint Reconciliation Policy
+
+Per `development/g12/REVIEW_GATE.md` and the owner's implementation-and-deployment authorization for teacher mobile review of Rajeswaran's Exercise 2.8 handoff:
+
+- Only the **15 Exercise 2.8 fingerprints** are updated in `development/g12/review_registry.json` and `docs/curriculum/guru/reviews.json`.
+- All 133 other Chapter 2 fingerprints, all 131 Chapter 1 fingerprints, Exam Mode data (`socrates-ch6-data.js`), and all other chapters remain byte-for-byte unchanged.
+- Updating fingerprints enables deployment through the authorized CI/release workflow so Rajeswaran can review the live mobile website; it does **not** certify completed post-deployment live-site teacher review.
