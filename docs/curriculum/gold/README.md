@@ -151,3 +151,34 @@ A useful per-case record includes: stable ID; source reference; parent/subparts;
 ## EUREKA 637408 — visual and human intelligence (21 December 2026)
 
 The [Visual & Human Intelligence extension](EUREKA_VISUAL_HUMAN_INTELLIGENCE.md) adds the separate VIS-01–12 and HUM-01–10 registers to the existing GOLD framework. Apply these research-informed, non-clinical principles to new or revised discovery/reference content and interactive mathematics; retain all existing Rajeswaran/GURU rules, mode boundaries and mandatory release gates. The extension is a standard for future authorized work, not a blanket order to rewrite content or reactivate videos.
+
+## GOLD — Preserve First Protocol (owner directive, 21 December 2026)
+
+**Improve what is defective. Preserve what is already correct. Fix the root cause, not merely the symptoms.**
+
+This cross-cutting engineering and academic assurance protocol applies to future authorized GOLD audits, correction assignments and implementation/refinement tasks, including the Chapters 2–6 master audit. It supplements, never replaces, the existing EUREKA, GURU, TRIGGLE, ZEN MICRO, source-fidelity and release requirements. It is not authorization to rewrite student content, expand access, merge an unverified implementation or deploy a pending correction batch. The PF identifiers are separate from the existing GOLD, VIS and HUM registers.
+
+| ID | Permanent requirement |
+|---|---|
+| PF-01 | Preserve correct work. Treat an audit flag, diagram verification task or target-list entry as a candidate for inspection, not proof of a defect. Keep explicit no-change items unchanged unless new evidence establishes a defect. |
+| PF-02 | Establish the authorized scope, stable item identifiers, current revision, affected language/mode and reproducible baseline evidence before editing. Distinguish confirmed defects, verification-only tasks, false positives and blocked observations. |
+| PF-03 | Group findings by underlying cause and investigate common mechanisms (structured mathematics, KaTeX, CSS, equation alignment, overflow, mode rendering and diagram presentation) before proposing question-specific changes. |
+| PF-04 | Fix the smallest safe shared mechanism first where evidence supports a common cause. Do not hide overflow, shrink readable mathematics, suppress tests or indiscriminately rewrite valid expressions to clear flags. |
+| PF-05 | Re-audit the entire affected inventory after shared fixes. Reconcile each original finding; close issues resolved by the shared mechanism without touching correct question content. |
+| PF-06 | Correct only residual verified defects in scope, prioritizing critical findings. Verify mathematical validity and source fidelity independently and retain the original question, identifiers, hierarchy, essential working and correct answer. |
+| PF-07 | Preserve Rajeswaran's approved valid solution methods, alternatives and pedagogical sequence, English/Tamil equivalence and Exam/Detailed Mode boundaries. Do not silently alter approved mathematics or claim new teacher approval. Escalate substantive changes to approved mathematics for teacher review/authorization; independently record genuine discrepancies and proposed remedies. |
+| PF-08 | Protect scope: do not modify definitions, theorems, formulas, videos, interactive activities, homepage, branding, navigation or chapter access/review restrictions unless explicitly included. Shared changes can affect other chapters or grades: identify and regression-test affected consumers without extending the content correction scope. Grade 9 stays retired and excluded from active work and tests. |
+| PF-09 | Use change-specific checks first, reuse existing components, batch coherent fixes and avoid redundant CI where possible. Cost/speed optimizations must never weaken mandatory quality gates, mathematical proof, accessibility, bilingual or regression coverage. |
+| PF-10 | Retain a traceable closure register, actual before/after evidence, diagram and visual verification, relevant approved portrait profiles and required integrated CI. Never merge with unresolved critical failures or missing mandatory evidence; report blockers truthfully. Merge/deploy only under the applicable explicit authorization and existing release safeguards. |
+
+### Required correction sequence
+
+1. Inventory and reproduce findings at the pinned source revision. Preserve original severity and stable identifiers; mark diagram checks separately from confirmed defects.
+2. Diagnose shared root causes; implement and test the minimum common repair before question-specific edits.
+3. Re-audit all affected items, including explicit no-change items, and regression-test other consumers of the shared component.
+4. Address evidence-backed residuals only. Apply each GOLD learning standard within its existing scope and require source/teacher verification as applicable.
+5. Run targeted validation followed by the repository-selected mandatory integrated checks. Inspect real browser output and relevant figures in both languages and modes at the approved mobile profiles; do not claim screenshot capture from a manifest alone.
+6. Reconcile every original correction ID with a disposition (shared fix, targeted fix, verified already correct/no change, verification passed, false positive/not applicable with rationale, or unresolved/blocked), evidence, affected files and test/review state. Report implementation, independent mathematical review, teacher approval, CI, merge and deployment separately.
+
+A standards-only change does not modify student content or authorize a release. Preserve historical audit evidence and do not count pending checks as passed.
+
