@@ -20,7 +20,7 @@
       "holds": [
         "g12-ch4-ex4.6-q10"
       ],
-      "sha256": "762f6fb697e2631c3e44c102bab79d76ed973bc3f35b842841f10d77e6de9732"
+      "sha256": "2551c60ea389fa7696fb4484b4386e4db63b43a1659c5de21467cde63d9765c4"
     },
     "5": {
       "count": 134,
@@ -29,7 +29,7 @@
         "g12-ch5-ex5.6-q15",
         "g12-ch5-ex5.6-q6"
       ],
-      "sha256": "c09131441f701779c9b7bf572e8146aa860a6d7ba3e81ed86e42d77fa64836ea"
+      "sha256": "822ec698cba04a71c630b8fb3bde31dc0f793b92fd69597addcbf6f43d32f070"
     },
     "6": {
       "count": 158,
@@ -38,7 +38,7 @@
         "g12-ch6-ex6.10-q4",
         "g12-ch6-ex6.10-q7"
       ],
-      "sha256": "baa2a5d65877350062ed31af3f86b2f1f2d6a7eace9ead5c6818af63ff139c39"
+      "sha256": "005345929bdaf296680d0033732ddc824a0bb342a6f226a3ca6cb305050044ec"
     }
   }
 }

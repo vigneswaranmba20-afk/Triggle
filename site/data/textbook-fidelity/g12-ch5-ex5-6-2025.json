@@ -903,7 +903,7 @@
       "taPage": 237,
       "prompt": [
         {
-          "en": "The circle passing through «(1,-2)» and touching the «x»-axis at «(3,0)» passes through the point",
+          "en": "The circle passing through «(1,-2)» and touching the axis of «x» at «(3,0)» passing through the point",
           "ta": "«(1,-2)» என்ற புள்ளி வழியாகவும் «(3,0)» என்ற புள்ளியில் «x»-அச்சைத் தொட்டுச் செல்வதுமான வட்டம் பின்வரும் புள்ளிகளில் எந்தப் புள்ளி வழியாகச் செல்லும்?",
           "math": []
         }

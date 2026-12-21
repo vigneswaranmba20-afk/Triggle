@@ -322,6 +322,31 @@ def parabola(h,k,a,vertical):
     return p
 
 
+CIRCLE_DESCRIPTIONS = {
+    '5.2': (
+        'The two circles meet at the ends of a common chord. That chord passes through C and is a diameter of the new circle.',
+        'இரு வட்டங்களும் பொது நாணின் முனைகளில் சந்திக்கின்றன. C வழியே செல்லும் அந்த நாண் புதிய வட்டத்தின் விட்டம்.'),
+    '5.3': (
+        'The line through the centre C cuts the circle at opposite ends of a diameter.',
+        'மையம் C வழியே செல்லும் கோடு வட்டத்தை ஒரு விட்டத்தின் இரு முனைகளில் வெட்டுகிறது.'),
+    '5.6': (
+        'A and B are opposite ends of a diameter. Its midpoint is C.',
+        'A, B ஆகியவை ஒரு விட்டத்தின் இரு முனைகள். அதன் நடுப்புள்ளி C.'),
+    '5.11': (
+        'The tangent at P is perpendicular to the radius CP. The normal passes through P and C.',
+        'P இல் தொடுகோடு CP என்ற ஆரத்திற்குச் செங்குத்து. செங்கோடு P, C வழியே செல்கிறது.'),
+    '5.12': (
+        'Two parallel tangents touch opposite sides of the circle. The radii from C to the contact points are perpendicular to the tangents.',
+        'இரு இணைத் தொடுகோடுகள் வட்டத்தின் எதிரெதிர்ப் பக்கங்களில் தொடுகின்றன. C இலிருந்து தொடுபுள்ளிகளுக்குச் செல்லும் ஆரங்கள் தொடுகோடுகளுக்குச் செங்குத்து.'),
+    'ex5.1-q7': (
+        'The two perpendicular diameters intersect at the centre C.',
+        'ஒன்றுக்கொன்று செங்குத்தான இரு விட்டங்கள் மையம் C இல் சந்திக்கின்றன.'),
+    'ex5.1-q8': (
+        'The circle lies between two parallel tangents. The perpendiculars from C to the tangents are equal radii.',
+        'இரு இணைத் தொடுகோடுகளுக்கு இடையில் வட்டம் உள்ளது. C இலிருந்து தொடுகோடுகளுக்கு வரையப்பட்ட செங்குத்துகள் சமமான ஆரங்கள்.'),
+}
+
+
 def geometry(add):
     # Circles: centre, radius, line (A,B,C) and points highlighted.
     for key,x,y,r,lines,pts in [
@@ -361,7 +386,7 @@ def geometry(add):
         elif key=='5.7':
             add(key,p,'CM bisects the chord at right angles. AM is half the chord.','CM நாணைச் செங்குத்தாக இருசமமாகப் பிரிக்கிறது. AM அரைநாண்.')
         else:
-            add(key,p,'Centre C and the specified line or lines.','மையம் C மற்றும் கொடுக்கப்பட்ட கோடுகளின் அமைப்பு.')
+            add(key,p,*CIRCLE_DESCRIPTIONS[key])
     for key,circles,pt,bounds in [
         ('ex5.1-q1',[(0,5,5),(0,-5,5)],O,(-7,7,-11,11)),
         ('ex5.1-q3',[(-10,-10,10),(-2,-2,2)],(-4,-2),(-21,2,-21,2)),
