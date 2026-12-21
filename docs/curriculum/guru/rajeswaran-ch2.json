@@ -1,0 +1,1679 @@
+{
+  "project": "PROJECT GURU / Samacheermaths",
+  "batch_title": "Rajeswaran workings — current conversation, Exercises 2.6–2.7",
+  "prepared_date": "2026-12-21",
+  "counts": {
+    "exercise_parent_targets": 10,
+    "worked_examples": 9,
+    "total_targets": 19
+  },
+  "counting_note": "Not a historical project-wide correction count, defect count, or count of child subdivisions.",
+  "handoff_status": "Teacher approval confirmed by the owner for all 19 implemented targets. Owner authorized merge and deployment subject to release checks.",
+  "supplementary_math_tests": {
+    "test_count": 18,
+    "result": "passed",
+    "scope": "transcribed exercise algebra and branch counterexamples only"
+  },
+  "excluded_from_this_batch": [
+    "Example 2.22",
+    "Exercise 2.8",
+    "Chapter 1 MCQ task",
+    "new corrections to unspecified Question 1/2 subdivisions",
+    "restoration of removed public-exam section",
+    "unrelated infrastructure changes"
+  ],
+  "records": [
+    {
+      "id": "R-26-Q02",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "2",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The exam working went directly to rearranged components. The longer proof also completed the square.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The exam working went directly to rearranged components. The longer proof also completed the square.",
+      "proposed_correction": "Conjugate and extract only the imaginary part.",
+      "source_group": "PHOTO-26-Q02",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.6-q2"
+      ],
+      "pages": {
+        "en": {
+          "printed": 75,
+          "pdf": 83
+        },
+        "ta": {
+          "printed": 81,
+          "pdf": 89
+        }
+      },
+      "teacher_instruction": "Conjugate and extract only the imaginary part.",
+      "gold": [
+        "GOLD-01",
+        "GOLD-04",
+        "GOLD-06",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        5,
+        13,
+        16,
+        19,
+        36,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Extract only the imaginary coefficient after conjugation. Reverse signs and exclude the pole i."
+    },
+    {
+      "id": "R-26-Q03",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "3",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "existing_solution": "Part (iii) jumped to squared distances. The other parts already used the correct components.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Part (iii) jumped to squared distances. The other parts already used the correct components.",
+      "proposed_correction": "Substitute explicitly in all four Cartesian conversions.",
+      "source_group": "PHOTO-26-Q03-Q05",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable. The sign in part (iii) is plus in both books. The handoff transcription differs.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.6-q3-i",
+        "g12-ch2-ex2.6-q3-ii",
+        "g12-ch2-ex2.6-q3-iii",
+        "g12-ch2-ex2.6-q3-iv"
+      ],
+      "pages": {
+        "en": {
+          "printed": 75,
+          "pdf": 83
+        },
+        "ta": {
+          "printed": 81,
+          "pdf": 89
+        }
+      },
+      "teacher_instruction": "Substitute explicitly in all four Cartesian conversions.",
+      "gold": [
+        "GOLD-01",
+        "GOLD-03",
+        "GOLD-06",
+        "GOLD-10",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15"
+      ],
+      "guru_principles": [
+        6,
+        16,
+        21,
+        23,
+        24,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Show substitution in all four cases. Both books give |z+i| = |z−1| in (iii), hence x+y=0. The bundle’s |z−i| would give a different line."
+    },
+    {
+      "id": "R-26-Q04",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "4",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "existing_solution": "The original comparison put the general circle rule after normalisation.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The original comparison put the general circle rule after normalisation.",
+      "proposed_correction": "Identify the centre and radius by direct circle comparison.",
+      "source_group": "PHOTO-26-Q03-Q05",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.6-q4-i",
+        "g12-ch2-ex2.6-q4-ii",
+        "g12-ch2-ex2.6-q4-iii"
+      ],
+      "pages": {
+        "en": {
+          "printed": 75,
+          "pdf": 83
+        },
+        "ta": {
+          "printed": 81,
+          "pdf": 89
+        }
+      },
+      "teacher_instruction": "Identify the centre and radius by direct circle comparison.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-05",
+        "GOLD-07",
+        "GOLD-10",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15"
+      ],
+      "guru_principles": [
+        2,
+        13,
+        15,
+        33,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3."
+    },
+    {
+      "id": "R-26-Q05",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.6",
+      "question_number": "5",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": "Part (i) ended at the squared circle. Part (ii) began with squared distances.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Part (i) ended at the squared circle. Part (ii) began with squared distances.",
+      "proposed_correction": "Restate the equation, substitute, rearrange, evaluate the modulus, square where needed and simplify.",
+      "source_group": "PHOTO-26-Q03-Q05",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.6-q5-i",
+        "g12-ch2-ex2.6-q5-ii"
+      ],
+      "pages": {
+        "en": {
+          "printed": 75,
+          "pdf": 83
+        },
+        "ta": {
+          "printed": 81,
+          "pdf": 89
+        }
+      },
+      "teacher_instruction": "Restate the equation, substitute, rearrange, evaluate the modulus, square where needed and simplify.",
+      "gold": [
+        "GOLD-01",
+        "GOLD-02",
+        "GOLD-06",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15"
+      ],
+      "guru_principles": [
+        6,
+        12,
+        14,
+        18,
+        23,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Expand the radius-16 circle through 16−256=−240. In (ii) subtract |z−1|² from |z−4|² to get −6x+15=16."
+    },
+    {
+      "id": "R-26-E218",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.18",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The points and lengths were present but compact in Exam Mode.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The points and lengths were present but compact in Exam Mode.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable. EN gives vertices. TA prints பக்கங்களாக. Figure 2.22 and both solutions assign vertices A, B and C.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "For z=3+2i, rotate and add in Cartesian coordinates. The squared distances 13, 13 and 26 give a right angle at B by the converse of Pythagoras.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.18"
+      ],
+      "pages": {
+        "en": {
+          "printed": 73,
+          "pdf": 81
+        },
+        "ta": {
+          "printed": 79,
+          "pdf": 87
+        }
+      },
+      "teacher_instruction": "Exercise 2.6 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-06",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        6,
+        25,
+        33,
+        34,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "For z=3+2i, rotate and add in Cartesian coordinates. The squared distances 13, 13 and 26 give a right angle at B by the converse of Pythagoras."
+    },
+    {
+      "id": "R-26-E219",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.19",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "Already used direct circle comparison, with slash fractions in explanatory working.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Already used direct circle comparison, with slash fractions in explanatory working.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "For |3z−5+i|=4 factor out three. The subtracted centre is (5/3,−1/3) and the radius is 4/3.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.19"
+      ],
+      "pages": {
+        "en": {
+          "printed": 74,
+          "pdf": 82
+        },
+        "ta": {
+          "printed": 80,
+          "pdf": 88
+        }
+      },
+      "teacher_instruction": "Exercise 2.6 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-05",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        13,
+        15,
+        33,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "For |3z−5+i|=4 factor out three. The subtracted centre is (5/3,−1/3) and the radius is 4/3."
+    },
+    {
+      "id": "R-26-E220",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.20",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The strict distance test was mostly inline.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The strict distance test was mostly inline.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Compare |z+2−i|=2 with the circle form, then restore <2. The open disk has centre (−2,1), radius 2 and excludes its boundary.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.20"
+      ],
+      "pages": {
+        "en": {
+          "printed": 74,
+          "pdf": 82
+        },
+        "ta": {
+          "printed": 80,
+          "pdf": 88
+        }
+      },
+      "teacher_instruction": "Exercise 2.6 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-05",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        33,
+        36,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Compare |z+2−i|=2 with the circle form, then restore <2. The open disk has centre (−2,1), radius 2 and excludes its boundary."
+    },
+    {
+      "id": "R-26-E221",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.6",
+      "question_number": null,
+      "example_number": "2.21",
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": "Both exam parts skipped the square-root equations.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Both exam parts skipped the square-root equations.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-26-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Convert |z|=|z−i| and |2z−3−i|=3 separately. Squaring gives 2y−1=0 and 4x²+4y²−12x−4y+1=0.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.21"
+      ],
+      "pages": {
+        "en": {
+          "printed": 74,
+          "pdf": 82
+        },
+        "ta": {
+          "printed": 80,
+          "pdf": 88
+        }
+      },
+      "teacher_instruction": "Exercise 2.6 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-06",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        6,
+        12,
+        23,
+        33,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Convert |z|=|z−i| and |2z−3−i|=3 separately. Squaring gives 2y−1=0 and 4x²+4y²−12x−4y+1=0."
+    },
+    {
+      "id": "R-27-Q01-IV",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "1",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "iv"
+      ],
+      "existing_solution": "The main rule was polar division. The conjugate appeared only in an explanation.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The main rule was polar division. The conjugate appeared only in an explanation.",
+      "proposed_correction": "Restate the quotient. Use the unit reciprocal, conjugate and negative angle, then polar multiplication. The denominator angle is π/3.",
+      "source_group": "TEXT-27-Q01-IV",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.7-q1-iv"
+      ],
+      "pages": {
+        "en": {
+          "printed": 83,
+          "pdf": 91
+        },
+        "ta": {
+          "printed": 89,
+          "pdf": 97
+        }
+      },
+      "teacher_instruction": "Restate the quotient. Use the unit reciprocal, conjugate and negative angle, then polar multiplication. The denominator angle is π/3.",
+      "gold": [
+        "GOLD-02",
+        "GOLD-03",
+        "GOLD-06",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        6,
+        11,
+        13,
+        35,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Restate the quotient after finding the numerator. Use the unit conjugate at π/3, convert to a negative angle, then multiply to obtain √2 at 5π/12."
+    },
+    {
+      "id": "R-27-Q02-II",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "2",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "ii"
+      ],
+      "existing_solution": "The existing negative angle led directly to a compact cis quotient.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The existing negative angle led directly to a compact cis quotient.",
+      "proposed_correction": "Use the negative angle in the numerator, then polar division.",
+      "source_group": "PHOTO-27-Q02-II",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.7-q2-ii"
+      ],
+      "pages": {
+        "en": {
+          "printed": 83,
+          "pdf": 91
+        },
+        "ta": {
+          "printed": 89,
+          "pdf": 97
+        }
+      },
+      "teacher_instruction": "Use the negative angle in the numerator, then polar division.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-07",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        13,
+        19,
+        35,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Explain even cosine and odd sine, divide moduli and subtract angles. The direction −π/2 gives −i/2."
+    },
+    {
+      "id": "R-27-Q03",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "3",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": "Part (i) skipped the radical product. Part (ii) already had an assessment hold and counterexample.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/complex_conditions.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Part (i) skipped the radical product. Part (ii) already had an assessment hold and counterexample.",
+      "proposed_correction": "Apply the product rules for modulus and argument directly.",
+      "source_group": "PHOTO-27-Q03",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable. Both editions omit a branch qualification in (ii). Retain the printed statement and both assessment holds.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed. Part (ii) uses an unscored disclosure."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.7-q3-i",
+        "g12-ch2-ex2.7-q3-ii"
+      ],
+      "pages": {
+        "en": {
+          "printed": 83,
+          "pdf": 91
+        },
+        "ta": {
+          "printed": 89,
+          "pdf": 97
+        }
+      },
+      "teacher_instruction": "Apply the product rules for modulus and argument directly.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-07",
+        "GOLD-10",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15"
+      ],
+      "guru_principles": [
+        5,
+        19,
+        20,
+        25,
+        35,
+        38,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Take moduli and square the radical product. Add arguments modulo 2π for nonzero factors. For defined slopes, principal inverse tangents agree modulo π. Three factors of 1+i disprove the unconditional printed 2kπ conclusion. Keep both holds."
+    },
+    {
+      "id": "R-27-Q04",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "4",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "Only the exponential proof was offered.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Only the exponential proof was offered.",
+      "proposed_correction": "Retain both the add-one trigonometric proof and the exponential proof.",
+      "source_group": "PHOTO-27-Q04",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "required_methods": [
+        "Trigonometric identities",
+        "Euler/exponential form"
+      ],
+      "routes": [
+        "g12-ch2-ex2.7-q4"
+      ],
+      "pages": {
+        "en": {
+          "printed": 83,
+          "pdf": 91
+        },
+        "ta": {
+          "printed": 89,
+          "pdf": 97
+        }
+      },
+      "teacher_instruction": "Retain both the add-one trigonometric proof and the exponential proof.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-06",
+        "GOLD-08",
+        "GOLD-10",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        14,
+        15,
+        19,
+        28,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Offer the add-one and Euler proofs in both modes. The premise excludes z=1 and cos θ=0, and both proofs give z=i tan θ."
+    },
+    {
+      "id": "R-27-Q05",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "5",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": "Separate exponential proofs repeated the cubic argument.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "Separate exponential proofs repeated the cubic argument.",
+      "proposed_correction": "Use one cubic identity, De Moivre and polar multiplication for both conclusions.",
+      "source_group": "PHOTO-27-Q05",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-ex2.7-q5-i",
+        "g12-ch2-ex2.7-q5-ii"
+      ],
+      "pages": {
+        "en": {
+          "printed": 83,
+          "pdf": 91
+        },
+        "ta": {
+          "printed": 89,
+          "pdf": 97
+        }
+      },
+      "teacher_instruction": "Use one cubic identity, De Moivre and polar multiplication for both conclusions.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-07",
+        "GOLD-09",
+        "GOLD-10",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15"
+      ],
+      "guru_principles": [
+        2,
+        15,
+        16,
+        25,
+        32,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Both child links use one proof with the full cubic identity and De Moivre. Compare real and imaginary parts to obtain both factors of three."
+    },
+    {
+      "id": "R-27-Q06",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "exercise",
+      "associated_exercise": "2.7",
+      "question_number": "6",
+      "example_number": null,
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The exam solution equated positive components immediately.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_ex2_5_to_2_7.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The exam solution equated positive components immediately.",
+      "proposed_correction": "Substitute and conjugate. Separate the parts, use the given argument and simplify.",
+      "source_group": "PHOTO-27-Q06",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "not applicable",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "deduplication_note": "Spoken Exercise 2.1 sixth sum resolved as Exercise 2.7 Question 6; repeated instruction counted once.",
+      "routes": [
+        "g12-ch2-ex2.7-q6"
+      ],
+      "pages": {
+        "en": {
+          "printed": 83,
+          "pdf": 91
+        },
+        "ta": {
+          "printed": 89,
+          "pdf": 97
+        }
+      },
+      "teacher_instruction": "Substitute and conjugate. Separate the parts, use the given argument and simplify.",
+      "gold": [
+        "GOLD-01",
+        "GOLD-03",
+        "GOLD-06",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15"
+      ],
+      "guru_principles": [
+        6,
+        16,
+        19,
+        35,
+        36,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Substitute and multiply by the conjugate. Take the ratio in quadrant I, expand, and keep 2y−x−2>0 on the circle, excluding −2 and i."
+    },
+    {
+      "id": "R-27-E223",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.23",
+      "subdivisions_in_scope": [
+        "i",
+        "ii"
+      ],
+      "existing_solution": "The exam solution stated the two angles directly.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The exam solution stated the two angles directly.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Convert −1−i and 1+i√3 by radius and reference angle. Quadrants III and I give −3π/4 and π/3, with radii √2 and 2.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.23"
+      ],
+      "pages": {
+        "en": {
+          "printed": 79,
+          "pdf": 87
+        },
+        "ta": {
+          "printed": 85,
+          "pdf": 93
+        }
+      },
+      "teacher_instruction": "Exercise 2.7 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        35,
+        38,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Convert −1−i and 1+i√3 by radius and reference angle. Quadrants III and I give −3π/4 and π/3, with radii √2 and 2."
+    },
+    {
+      "id": "R-27-E224",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.24",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The difference of arguments appeared in a single chain.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The difference of arguments appeared in a single chain.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Subtract the denominator angle from π for −2/(1+i√3). The result 2π/3 is already principal.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.24"
+      ],
+      "pages": {
+        "en": {
+          "printed": 80,
+          "pdf": 88
+        },
+        "ta": {
+          "printed": 86,
+          "pdf": 94
+        }
+      },
+      "teacher_instruction": "Exercise 2.7 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        35,
+        38,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Subtract the denominator angle from π for −2/(1+i√3). The result 2π/3 is already principal."
+    },
+    {
+      "id": "R-27-E225",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.25",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The product rule was mainly in the Detailed explanation.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The product rule was mainly in the Detailed explanation.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Multiply radii 3/2 and 6 and add angles π/3 and 5π/6. Quadrant III gives components −9√3/2 and −9/2.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.25"
+      ],
+      "pages": {
+        "en": {
+          "printed": 81,
+          "pdf": 89
+        },
+        "ta": {
+          "printed": 87,
+          "pdf": 95
+        }
+      },
+      "teacher_instruction": "Exercise 2.7 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        13,
+        16,
+        35,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Multiply radii 3/2 and 6 and add angles π/3 and 5π/6. Quadrant III gives components −9√3/2 and −9/2."
+    },
+    {
+      "id": "R-27-E226",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.26",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The exam solution abbreviated the double negative.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The exam solution abbreviated the double negative.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Divide 2 by 4 and subtract −3π/2 from 9π/4. Reducing 15π/4 by two turns gives −π/4 and components √2/4 and −√2/4.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.26"
+      ],
+      "pages": {
+        "en": {
+          "printed": 82,
+          "pdf": 90
+        },
+        "ta": {
+          "printed": 88,
+          "pdf": 96
+        }
+      },
+      "teacher_instruction": "Exercise 2.7 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        2,
+        13,
+        19,
+        38,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Divide 2 by 4 and subtract −3π/2 from 9π/4. Reducing 15π/4 by two turns gives −π/4 and components √2/4 and −√2/4."
+    },
+    {
+      "id": "R-27-E227",
+      "academic_source": "Rajeswaran",
+      "class": 12,
+      "chapter_number": 2,
+      "chapter_title": "Complex Numbers",
+      "target_type": "worked_example",
+      "associated_exercise": "2.7",
+      "question_number": null,
+      "example_number": "2.27",
+      "subdivisions_in_scope": [
+        "all"
+      ],
+      "existing_solution": "The positive-axis condition was correct but component extraction was condensed.",
+      "existing_source_path": [
+        "development/g12/edition2025/ch2_examples.py",
+        "development/g12/web/socrates-ch6-data.js",
+        "development/g12/edition2025/guru_complex.py",
+        "development/g12/edition2025/complex_reasoning.py",
+        "development/g12/edition2025/ch2_exam_revision.py",
+        "development/g12/edition2025/rasipuram_ch2_examples.py"
+      ],
+      "existing_solution_status": "Inspected staged baseline 04e5140ebd953bb4e723091235a67d44c546c5b2",
+      "identified_issue": "The positive-axis condition was correct but component extraction was condensed.",
+      "proposed_correction": "Apply the example-specific method recorded below in both languages and modes.",
+      "source_group": "TEXT-27-EXAMPLES",
+      "source_verification_status": "2025 Volume I English and Tamil question pages inspected. Original photographs unavailable.",
+      "teacher_approval_status": "requested teaching method or requested extension confirmed in conversation",
+      "final_implementation_teacher_review_status": "Approved by the teacher as confirmed by the owner.",
+      "implementation_status": "Implemented and approved. Existing assessment holds preserved.",
+      "languages_required": [
+        "English",
+        "Tamil"
+      ],
+      "modes_required": [
+        "Exam",
+        "Detailed"
+      ],
+      "example_to_method_mapping": "Conjugate (z−1)/(z+1) and separate components. At π/2 use zero real and positive imaginary parts, avoiding undefined tan(π/2). The unit circle requires y>0 and z≠±1.",
+      "implementation_diff": "development/g12/edition2025/rajeswaran.py",
+      "application_test_evidence": [
+        "development/g12/test_socrates_rajeswaran.py",
+        "development/g12/test_ch2_math.py",
+        "development/g12/test_examples_math.py",
+        "development/g12/test_rajeswaran.cjs"
+      ],
+      "visual_test_evidence": [
+        "Chromium and WebKit EN/TA 360×802, 390×844, 412×915. Exam and Detailed."
+      ],
+      "deployment_evidence": [],
+      "routes": [
+        "g12-ch2-example-2.27"
+      ],
+      "pages": {
+        "en": {
+          "printed": 82,
+          "pdf": 90
+        },
+        "ta": {
+          "printed": 88,
+          "pdf": 96
+        }
+      },
+      "teacher_instruction": "Exercise 2.7 extension. Apply the relevant method after inspecting the example. The specific mapping is an editorial decision.",
+      "gold": [
+        "GOLD-03",
+        "GOLD-11",
+        "GOLD-12",
+        "GOLD-13",
+        "GOLD-14",
+        "GOLD-15",
+        "GOLD-16"
+      ],
+      "guru_principles": [
+        5,
+        16,
+        19,
+        36,
+        41,
+        43,
+        44,
+        45
+      ],
+      "mathematical_justification_or_required_check": "Conjugate (z−1)/(z+1) and separate components. At π/2 use zero real and positive imaginary parts, avoiding undefined tan(π/2). The unit circle requires y>0 and z≠±1."
+    }
+  ],
+  "source_revision": "04e5140ebd953bb4e723091235a67d44c546c5b2",
+  "drive_ids": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "bundle_source_status": {
+    "original_photo_count": 15,
+    "original_photos_reopened": false,
+    "original_photos_included": false,
+    "full_worked_example_statements_available": false
+  },
+  "source_status": {
+    "edition": "Class 12 Mathematics, 2025 revision, Volume I",
+    "page_evidence": "Inspected both PDF page images for each parent. Printed page + 8 gives its PDF page in each language.",
+    "example_statements_verified": 9,
+    "original_photos_reopened": false,
+    "official_mark_scheme_alignment": "Unverified. Existing suggested practice allocations retained.",
+    "final_teacher_approval": "Confirmed by owner for the reviewed implementation, QA asset version 54407e1e9318ac75."
+  },
+  "reference_register": "docs/curriculum/guru/RAJESWARAN_CH2_EX2_6_2_7_REFERENCE_CASES.md",
+  "gold_register": "docs/curriculum/gold/README.md",
+  "guru_register": "docs/curriculum/guru/RASIPURAM_PRINCIPLES.md"
+}

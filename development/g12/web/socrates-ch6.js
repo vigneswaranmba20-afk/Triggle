@@ -146,7 +146,7 @@ function hasRasipuramDetail(q){
 function appendPracticeWorking(panel,q){
   const item=window.SocratesGrade12[q.id];
   panel.append(paragraph({en:item.planEn,ta:item.planTa}));
-  item.steps.forEach((step,i)=>{
+  (q.sharedWorking?q.examSteps:item.steps).forEach((step,i)=>{
     const block=el('div','','guru-stage');
     const expanded={...step,...q.detailedSteps?.[i+1]};
     block.append(paragraph({...expanded,math:[]}));
@@ -306,9 +306,13 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     queueFormulaLayout();
   }
   function showSolution(q,item,panel,exam){
+    if(q.alternativeMethod){
+      methodTabs();
+      if(method===1)q={...q,...q.alternativeMethod,detailPlan:null};
+    }
     const gold=exam && hasRasipuramDetail(q) && Array.isArray(q.examSteps);
     const zen=exam && q.id.startsWith('g12-ch2-') && Array.isArray(q.examSteps);
-    const steps=zen||gold ? q.examSteps : item.steps;
+    const steps=zen||gold||q.sharedWorking ? q.examSteps : item.steps;
     panel.classList.toggle('ch2-revision', Boolean(zen));
     panel.classList.toggle('gold-exam',gold);
     const total=steps.reduce((sum,s)=>sum+s.m,0);
@@ -328,7 +332,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       if(q.detailCorrection)panel.append(textbookCorrection(q.detailCorrection));
       const plan=el('section','','vp-stage');
       plan.dataset.solutionStage='plan';
-      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),echelon?paragraph(echelon.plan):method===1?para(q.alternativePlan.en,q.alternativePlan.ta):scoped&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
+      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),echelon?paragraph(echelon.plan):method===1&&q.alternativePlan?para(q.alternativePlan.en,q.alternativePlan.ta):(scoped||q.sharedWorking)&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
       if(slot==='plan')plan.append(renderSocratesFigure(q,item));
       panel.append(plan);
       const carry=el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'));carry.className='sc6-work-heading';panel.append(carry);
@@ -362,7 +366,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       if(!walk||scoped){
         const reason=el('section','','vp-stage');
         const why=echelon?[echelon.why]:(scoped||hasRasipuramDetail(q))&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
-        reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...why.map(paragraph));
+        reason.append(el('h3',q.sharedWorking?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...why.map(paragraph));
         panel.append(reason);
       }
       const check=el('section','','vp-stage');

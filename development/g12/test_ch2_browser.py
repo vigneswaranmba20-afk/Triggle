@@ -27,7 +27,8 @@ def check_layout(page):
 
 def check_grouped_questions(page, lang):
     for ex, number, parts, slot, count, following in (
-            ('2.2', 1, 6, 1, 4, '2-i'), ('2.4', 5, 2, 9, 13, '6-i')):
+            ('2.2', 1, 6, 1, 4, '2-i'), ('2.4', 5, 2, 9, 13, '6-i'),
+            ('2.6', 3, 4, 3, 5, '4-i'), ('2.6', 4, 3, 4, 5, '5-i')):
         parent = f'g12-ch2-ex{ex}-q{number}'
         page.evaluate('location.hash="chapter-2"')
         tile = page.locator(f'a[href="#ex-{ex}"]')
@@ -188,6 +189,8 @@ def run(build, shots):
                     assert all(text.strip() for text in answers.all_inner_texts()), r['id']
                     if r['id'] in overlays:
                         why = 'Why this works' if lang == 'en' else 'இம்முறை ஏன் பொருந்தும்?'
+                        if r.get('sharedWorking'):
+                            why = 'How it works' if lang == 'en' else 'இது எவ்வாறு செயல்படுகிறது?'
                         verify = 'Look back and verify' if lang == 'en' else 'மீண்டும் பார்த்துச் சரிபார்க்க'
                         assert answers.evaluate_all("""(nodes, [why, verify]) => nodes.every(answer => {
                             const reason = answer.nextElementSibling;

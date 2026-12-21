@@ -65,7 +65,7 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
     const answer=section.querySelector('.answer');
     const why=answer?.nextElementSibling?.querySelector('h3')?.textContent;
     check(section.querySelectorAll('.answer').length===1,'Rasipuram single final answer');
-    check(why===T('Why this works','இம்முறை ஏன் பொருந்தும்?'),'Rasipuram answer immediately above rationale');
+    check(why===(questions.find(q=>q.id===id).sharedWorking?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?')),'Rasipuram answer immediately above rationale');
   }
   check(document.documentElement.scrollWidth<=innerWidth+1,'overflow');
   for(const element of main.querySelectorAll('.formula')){
@@ -89,7 +89,7 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
     }
   }
   const expectedPairs = {'g12-ch2-ex2.7-q1-i':1,'g12-ch2-ex2.7-q1-ii':1,
-    'g12-ch2-ex2.7-q1-iii':1,'g12-ch2-ex2.7-q1-iv':4,'g12-ch2-ex2.7-q2-i':2}[id];
+    'g12-ch2-ex2.7-q1-iii':1,'g12-ch2-ex2.7-q1-iv':7,'g12-ch2-ex2.7-q2-i':2}[id];
   if(expectedPairs){
     for(const mode of ['exam','detailed']){
       main.querySelector('.vp-toggle [data-mode='+mode+']').click();
@@ -122,7 +122,7 @@ def run(build, evidence):
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
             for width in (360,390,412):
-                page=browser.new_page(viewport={'width':width,'height':860},is_mobile=True,
+                page=browser.new_page(viewport={'width':width,'height':{360:802,390:844,412:915}[width]},is_mobile=True,
                                       has_touch=True,service_workers='block',reduced_motion='reduce')
                 page.set_default_timeout(90000)
                 page.on("pageerror", lambda e: errors.append(str(e)))
