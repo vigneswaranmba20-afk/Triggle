@@ -284,7 +284,7 @@ GROUPS = {
         'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
     ]
 }
-WIDTHS = [(360, 640), (360, 802), (390, 844), (412, 870), (430, 932), (768, 1024), (1280, 900)]
+WIDTHS = [(360, 640), (360, 802), (390, 844), (412, 915), (430, 932), (768, 1024), (1280, 900)]
 
 
 def goto(page, route):
@@ -814,6 +814,8 @@ def run(url, shots):
             # 7. Verify Chapter 1 remains completely untouched
             page.set_viewport_size({'width': 390, 'height': 844})
             page.goto(url + '?lang=' + lang + '#chapter-1')
+            # The reader loads its question bank asynchronously after document load.
+            expect(page.locator('main[data-route="chapter-1"] .study-paths a')).to_have_count(4)
             assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
                 '#library-1/formulas', '#library-1/theorems', '#examples-1', '#practice/1'
             ]
