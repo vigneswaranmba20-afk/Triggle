@@ -356,7 +356,21 @@ console.log(`PASS ${rows.length} ledger rows, 30/30 book-back summary entries, 1
 // Absolute 1e-10 near zero, relative 1e-10 at larger scales. Tiny sign-sensitive
 // components are also checked relative to their own magnitude below.
 async function discoveryChecks() {
-  const {squareRoots, argument, rectangular, combine, power, roots} = await import('./discovery-labs.js');
+  const {squareRoots, argument, rectangular, combine, power, roots, targetLength} = await import('./discovery-labs.js');
+  // Independently enumerate perfect powers in the target slider domain.
+  for (let n = 1; n <= 12; n++) {
+    for (let r = 1; r <= 9; r++) {
+      const label = targetLength(r,n);
+      const exact = Array.from({length:9}, (_,i) => i+1).find(k => k ** n === r);
+      katex.renderToString(label, {throwOnError:true, trust:false});
+      if (exact) assert.equal(label, n === 1 ? raw`|w|=${r}` : raw`|w|=\sqrt[${n}]{${r}}=${exact}`);
+      else {
+        const [root, decimal] = label.split(raw`\approx `);
+        assert.equal(root, raw`|w|=\sqrt[${n}]{${r}}`);
+        assert.ok(Math.abs(Number(decimal)-Math.pow(r,1/n)) <= 0.00005);
+      }
+    }
+  }
   let checks = 0;
   const near = (a,b) => {
     checks++;
