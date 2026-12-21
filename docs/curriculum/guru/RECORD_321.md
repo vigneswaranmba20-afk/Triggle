@@ -1,6 +1,6 @@
 # Record 321 · Class 12 Chapter 2 · Detailed Mode
 
-Rajeswaran supplied the method requirements recorded in the owner handoff. Route mapping, mathematical checks, bilingual wording, transfer selection and domain safeguards are editorial. The internal GURU decisions do not confer teacher approval. The release registry is unchanged.
+Rajeswaran supplied the method requirements recorded in the owner handoff. Route mapping, mathematical checks, bilingual wording, transfer selection and domain safeguards are editorial. The owner confirmed Rajeswaran’s approval of the changes in QA build `5a6b2a028c809b9a` and requested production deployment. The 18 corresponding Chapter 2 fingerprints were updated after matching the approved build. Existing assessment holds remain in force.
 
 ## Source crosswalk
 
