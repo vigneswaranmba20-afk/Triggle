@@ -12,11 +12,15 @@ const read = file => fs.readFileSync(file,'utf8');
 const build = process.argv[2];
 assert(build, 'Supply the built Grade 12 directory');
 const out = 'docs/curriculum/guru';
+// A chapter review can run independently of the archived Grade 9 runtime.
+const batch = process.argv.includes('--rajeswaran') ?
+  new Set(require('../../docs/curriculum/guru/rajeswaran-ch2.json').records.flatMap(r=>r.routes)) : null;
+const chapterTwo = batch || process.argv.includes('--g12-ch2');
 const context = vm.createContext({window:{},console});
-for(const file of loadRuntime().loaded) vm.runInContext(read('site/'+file),context);
+if(!chapterTwo)for(const file of loadRuntime().loaded) vm.runInContext(read('site/'+file),context);
 vm.runInContext(read(path.join(build,'socrates-ch6-data.js')),context);
 const runtime = context.window;
-const classes = prepare(runtime);
+const classes = chapterTwo ? null : prepare(runtime);
 const questions = JSON.parse(read(path.join(build,'questions.json')));
 const books = require('../../docs/reference-library/2025-user-textbook-manifest.json').books;
 const tasks = require('../../docs/aegis/CURRICULUM_COMPLETION_LEDGER.json').tasks;
@@ -44,7 +48,7 @@ function validate(step) {
     formulas++;
   }
 }
-for(const grade of [9,10,12]){
+for(const grade of chapterTwo ? [12] : [9,10,12]){
   const rows = grade===12 ? questions : classes[grade].items.map(q=>
     grade===9 && runtime.TriggleG9Ch5Overrides?.get(q.id) || q);
   const locators = new Map(grade===12 ? [] :
@@ -52,13 +56,18 @@ for(const grade of [9,10,12]){
       .split('\n').map(line=>JSON.parse(line)).map(v=>[v.id,v]));
   for(const q of rows){
     const {id,chapter} = q;
+    if(chapterTwo && (chapter!==2 || (batch && !batch.has(id)))) continue;
     assert(!ids.has(id),id);
     ids.add(id);
     const source = locators.get(id);
     if(source) seen.add(id);
     const upper = grade===12;
     const item = upper ? runtime.SocratesGrade12[id] : runtime['TriggleG'+grade+'SocratesChapter'+chapter]?.[id];
-    const steps = upper ? item?.steps||q.quick : q.steps;
+    const steps = q.sharedWorking ? q.examSteps || q.examDisclosure : upper ? item?.steps||q.quick : q.steps;
+    if(q.alternativeMethod){
+      q.alternativeMethod.examSteps.forEach(validate);
+      Object.values(q.alternativeMethod.derivations).flat().forEach(validate);
+    }
     const detailedSteps = steps.map((step,i)=>({...step,...q.detailedSteps?.[i+1]}));
     const derivations = upper ? q.derivations : item?.derivations;
     const additions = Object.entries(derivations||{});
@@ -136,8 +145,8 @@ for(const grade of [9,10,12]){
         !pages.length?'Unmapped source':
         'Reasoning and translation review open');
       inventory.push({grade,chapter,id,lang,type,volume,pdf:pages.join('|'),baseSteps:steps.length,focus,
-        // Inline multi-method Detailed Mode proofs: Ex 2.5 Q7 (2 methods) and Ex 2.8 Q5 (3 methods).
-        methods:id==='g12-ch2-ex2.8-q5'?3:rank||id==='g12-ch2-ex2.5-q7'?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
+        // Inline multi-method Detailed Mode proofs: Ex 2.5 Q7 (2), Ex 2.7 Q4 (2), Ex 2.8 Q5 (3).
+        methods:id==='g12-ch2-ex2.8-q5'?3:rank||q.alternativeMethod||id==='g12-ch2-ex2.5-q7'?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
       const k=[grade,chapter,lang].join('/');
       if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,excluded:0,holds:0,unmapped:0});
       const t=totals.get(k);
@@ -148,6 +157,25 @@ for(const grade of [9,10,12]){
   for(const id of locators.keys())assert(seen.has(id),'Source inventory route absent from student data '+id);
 }
 const order = (a,b)=>a.grade-b.grade||a.chapter-b.chapter||a.lang.localeCompare(b.lang)||(a.id||'').localeCompare(b.id||'');
+if(chapterTwo){
+  assert.equal(ids.size,batch?27:148);
+  const byKey = new Map(inventory.map(row=>[row.id+','+row.lang,row]));
+  const file = path.join(out,'routes.csv');
+  const rows = read(file).split('\n').map(line=>{
+    if(!line.startsWith('12,2,'))return line;
+    const [,,id,lang]=line.split(',');
+    if(batch && !batch.has(id))return line;
+    const key=id+','+lang;
+    assert(byKey.has(key),key);
+    const row=byKey.get(key);
+    byKey.delete(key);
+    return Object.values(row).map(csv).join(',');
+  });
+  assert.equal(byKey.size,0);
+  fs.writeFileSync(file,rows.join('\n'));
+  console.log('PASS Chapter 2 GURU',ids.size,'routes,',formulas,'formula checks');
+  process.exit(0);
+}
 for(const id of Object.keys(reviews)) assert(ids.has(id),'Review route removed '+id);
 for(const id of excluded) assert(ids.has(id),'Excluded route removed '+id);
 const missing = tasks.filter(t=>!t.applicationCards.some(id=>ids.has(id)));

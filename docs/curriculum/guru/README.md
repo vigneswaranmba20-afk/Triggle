@@ -10,6 +10,25 @@ The active scope is Grade 10 and Class 12 under `AGENTS.md`; the Grade 9 instruc
 
 Applies to published mathematics in Grades 9, 10 and 12 in both languages. Read the repository source policy and notation standard first. Compare the actual prompt, figures and answer with both prescribed editions before editing. Record the route ID, volume, PDF page, language and any edition conflict. Never infer a sign, key or missing premise from a proposed answer. Preserve assessment holds and keep source diagnostics visible.
 
+## Exercise 2.6–2.7 implementation review
+
+The [correction register](rajeswaran-ch2.json) links the 19 reference cases to 27 existing route IDs. The method requests come from Rajeswaran’s handoff. The example mappings, source reconciliation and mathematical checks are editorial. The 2025 Volume I page images establish the statements in both languages. The original 15 photographs remain unavailable. The owner confirmed teacher approval of the 19 implemented cases in QA version `54407e1e9318ac75` and authorized release. The 27 corresponding fingerprints in the Chapter 2 registry cover the reviewed bilingual records. Existing assessment holds remain in force. Official mark-scheme alignment remains unverified.
+
+- In Exercise 2.6 Q3(iii) both textbooks print a plus sign inside the first modulus. The line is `x + y = 0`.
+- Exercise 2.7 Q3(ii) retains the printed claim and its unscored status. Actual arguments add modulo a full turn. Inverse tangents of defined slopes give only a half-turn congruence in general.
+- Both Q5 links in Exercise 2.7 lead to one derivation and two conclusions. The two Q4 methods use the same question ID and mark allocation.
+- The [example source record](../../../site/data/textbook-fidelity/g12-ch2-rajeswaran-examples-2025.json) preserves the wording difference in Example 2.18. Both solutions and Figure 2.22 identify the vertices.
+
+Run the following commands from the root with a local curriculum-check directory. The scoped audit updates only the language rows in the reference batch. The chapter audit checks all 148 records independently. Both are separate from the [teacher release gate](../../../development/g12/REVIEW_GATE.md).
+
+```sh
+python -m unittest discover -s development/g12 -p 'test_socrates_rajeswaran.py'
+node site/tools/guru_audit.cjs "$BUILD" --rajeswaran
+node site/tools/guru_audit.cjs "$BUILD" --g12-ch2
+```
+
+Serve the build on loopback for the mobile checks. Run `node development/g12/test_rajeswaran.cjs "$LOCAL_URL" "$EVIDENCE" chromium` and repeat with `webkit`. The results cover both languages and modes at 360 × 802, 390 × 844 and 412 × 915 CSS pixels. Keep the QA tree local.
+
 ## Authoring Detailed Mode
 
 1. Introduce the formula or theorem and explain why it fits the question. Give symbols, indices, quantities and units their meaning in context.

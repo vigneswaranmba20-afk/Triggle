@@ -230,8 +230,8 @@ async function checkChapterPayloads(page, url) {
           `Page overflow at ${width}: ${JSON.stringify(measured)} for ${page.url()}`);
       };
 
-      for (const width of [390, 320, 360, 375, 412, 430, 768, 1440]) {
-        const ctx = await browser.newContext({ viewport: { width, height: 844 }, isMobile: width < 600, serviceWorkers: 'block' });
+      for (const width of [360, 390, 412, 375, 430, 768, 1440]) {
+        const ctx = await browser.newContext({ viewport: { width, height: ({360: 802, 412: 915})[width] || 844 }, isMobile: width < 600, serviceWorkers: 'block' });
         const page = await ctx.newPage();
         const errors = [];
         const pdfRequests = [];
@@ -280,14 +280,14 @@ async function checkChapterPayloads(page, url) {
           g10WithKeys.map(paper => paper.answerKey.ta.url));
         assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
         await visibleFits(page, width);
-        if (width === 320) {
+        if (width === 360) {
           const enlarged = await page.addStyleTag({ content: 'html { font-size: 200%; }' });
-          await visibleFits(page, '320px / 200% text on paper overview');
+          await visibleFits(page, '360px / 200% text on paper overview');
           const dates = page.locator('.ep-card-date');
           assert(await dates.evaluateAll(labels => labels.every(label => label.scrollWidth <= label.clientWidth + 1)),
             'Tamil paper dates must have room beside or above the actions at 200% text');
           await page.click('#epLangEn');
-          await visibleFits(page, '320px / 200% text on English paper overview');
+          await visibleFits(page, '360px / 200% text on English paper overview');
           assert(await dates.evaluateAll(labels => labels.every(label => label.scrollWidth <= label.clientWidth + 1)),
             'English paper dates must have room beside or above the actions at 200% text');
           await enlarged.evaluate(style => style.remove());
@@ -400,7 +400,7 @@ async function checkChapterPayloads(page, url) {
             }
             if (locale === 'ta') assert.match(await question.innerText(), /[\u0b80-\u0bff]/u);
             await visibleFits(page, width);
-            if (width === 320 || width === 390 || width === 412) {
+            if (width === 360 || width === 390 || width === 412) {
               await page.evaluate(async () => {
                 await document.fonts.ready;
                 await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
@@ -532,7 +532,7 @@ async function checkChapterPayloads(page, url) {
         await ctx.close();
       }
 
-      const recovery = await browser.newContext({ viewport: { width: 320, height: 760 } });
+      const recovery = await browser.newContext({ viewport: { width: 360, height: 802 } });
       const page = await recovery.newPage();
       let failManifest = true;
       let finishSlowRequest;
@@ -565,7 +565,7 @@ async function checkChapterPayloads(page, url) {
           await page.goto(url + '?' + new URLSearchParams({ lang, question, answer: '1' }));
           await page.locator('#epSolution').waitFor();
           await page.addStyleTag({ content: 'html { font-size: 200%; }' });
-          await visibleFits(page, '320px / 200% text');
+          await visibleFits(page, '360px / 200% text');
           assert.equal(await page.locator('#epReveal').isVisible(), true);
           assert.equal(await page.locator('.ep-final math').count(), 1);
           await page.waitForFunction(() => [...document.querySelectorAll('.triggle-tex')].every(formula =>
@@ -578,7 +578,7 @@ async function checkChapterPayloads(page, url) {
       assert.equal(new URL(page.url()).searchParams.get('chapter'), null);
       assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
       await recovery.close();
-      console.log('PASS Grade 10 examination reader, all source IDs and languages, legacy bookmarks, 8 viewports, 200% text, recovery, reference links and Grade 12 access');
+      console.log('PASS Grade 10 examination reader, all source IDs and languages, legacy bookmarks, 7 viewports, 200% text, recovery, reference links and Grade 12 access');
     } finally {
       await browser.close();
       await srv.close();

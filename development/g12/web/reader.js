@@ -310,7 +310,7 @@ function math(tex,display=true,route=root.dataset.route){
     // Size both legacy and horizontal sources. Q1(iv)'s standalone
     // final answer repeats the last step and already fits without scaling.
     const generalForm=rendered.startsWith(String.raw`\begin{gathered}`) && rendered.includes(String.raw`\\k \in`);
-    const polarStep=rendered.includes(String.raw`\left[\cos`) && !rendered.startsWith(String.raw`\sqrt2\left[`);
+    const polarStep=!rendered.startsWith('=\\dfrac') && rendered.includes('\\left[\\cos') && !rendered.startsWith(String.raw`\sqrt2\left[`);
     if(generalForm || polarStep)
       n.classList.add('polar-pair');
   }
@@ -809,11 +809,20 @@ function caseGroup(q){
 // Keep the source records and deep links for each subdivision. These
 // printed questions share one prompt, solution view and navigation slot.
 function complexParent(q){
-  return q.id.match(/^(g12-ch2-ex2\.(?:2-q1|4-q5|8-q4|8-q8|8-q9))-[iv]+$/)?.[1];
+  return q.id.match(/^(g12-ch2-ex2\.(?:2-q1|4-q5|6-q[345]|8-q4|8-q8|8-q9))-[iv]+$/)?.[1];
 }
 function complexParts(q){
   const parent=complexParent(q);
   return parent ? questions.filter(x=>complexParent(x)===parent) : [];
+}
+// Q1–3 keep separate child pages. Q3(ii) is unscored. Q5 has one proof
+// and both conclusions. In either case, count just one parent in navigation.
+function linkedParent(q){
+  return q.id.match(/^(g12-ch2-ex2\.7-q[1235]-)[iv]+$/)?.[1];
+}
+function linkedParts(q){
+  const prefix=linkedParent(q);
+  return prefix?questions.filter(x=>x.id.startsWith(prefix)):[];
 }
 function complexQuestionCount(){
   return chapterTwoExercises().length;
@@ -824,7 +833,7 @@ function complexHeading(parts){
   return {...parts[0],key:parts[0].key.split('-')[0],difficulty};
 }
 function listedQuestion(q){
-  if(complexParent(q))return q.key.endsWith('-i');
+  if(complexParent(q)||linkedParent(q))return q.key.endsWith('-i');
   return !chapterOne(q) || !q.caseParent || q.key.endsWith('-i');
 }
 function exercise(ex){
@@ -862,7 +871,7 @@ function examplesView(ch){
 function populateGrid(g,heading,items,examples){
   for (const q of items) {
     const questionLink = link('', q.id);
-    const parts=complexParts(q);
+    const parts=complexParts(q).concat(linkedParts(q));
     const cases=parts.length?parts:caseGroup(q);
     const label=parts.length?complexHeading(parts):cases.length?{...q,key:q.key.split('-')[0]}:q;
     questionLink.append(textbookQuestionHeading(label));
@@ -882,7 +891,7 @@ function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   if(ch===2)grouped=true;
   const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx&&(!grouped||listedQuestion(x)));
-  const idx=sameCh.indexOf(grouped?complexParts(q)[0]||caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
+  const idx=sameCh.indexOf(grouped?complexParts(q)[0]||linkedParts(q)[0]||caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0){
     const previous=link(T('Previous',isEx?'முந்தைய எடுத்துக்காட்டு':'முந்தைய வினா'),sameCh[idx-1].id);
     previous.prepend(Jade.glyph('previous'));
@@ -1166,12 +1175,14 @@ function complexPrompt(prompt,parts){
 function question(q,keepOpen=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   const parts=complexParts(q);
-  const display=parts.length?complexHeading(parts):q;
+  const linked=linkedParts(q);
+  const first=parts[0]||linked[0]||q;
+  const display=parts.length?complexHeading(parts):linked.length?complexHeading(linked):q;
   const items = questions.filter(x => x.exercise === q.exercise && (ch!==2||listedQuestion(x)));
   const heading = el('div', '', 'question-heading');
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(display.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, display.difficulty, lang, 'div');
-  heading.append(metadata, el('p', (items.indexOf(parts[0]||q) + 1) + ' / ' + items.length, 'question-position'));
+  heading.append(metadata, el('p', (items.indexOf(first) + 1) + ' / ' + items.length, 'question-position'));
   root.append(
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
@@ -1186,6 +1197,16 @@ function question(q,keepOpen=false){
   const prompt=el('article','','card prompt');
   if(parts.length)complexPrompt(prompt,parts);
   else prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
+  if(linked.length && !q.key.startsWith('5-')){
+    // Keep the second part's source hold and unscored disclosure independent.
+    const links=el('div','','case-links');
+    for(const child of linked){
+      const a=link('('+child.key.split('-')[1]+')',child.id);
+      if(child===q)a.setAttribute('aria-current','location');
+      links.append(a);
+    }
+    prompt.append(links);
+  }
   root.append(prompt);
   if(showPracticeAttempt(q))return;
   if(q.assessmentNote?.[lang])root.append(el('p',q.assessmentNote[lang],'assessment-note'));
@@ -1211,7 +1232,7 @@ function question(q,keepOpen=false){
         return child.quick.slice(1).map((step,i)=>i===0?{...step,en:label+step.en,ta:label+step.ta}:step);
       })]
     : (q.examDisclosure??q.quick);
-  const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),quickBlocks,'card quick');
+  const quick=section(q.sharedWorking?T('Exam Mode','தேர்வு முறை'):T('Quick Solution','சுருக்கமான தீர்வு'),quickBlocks,'card quick');
   root.append(quick);
   const chapterWork=chapterOne(q)&&Boolean(q.detailCheck);
   const answer=parts.length ? (()=>{
@@ -1228,7 +1249,7 @@ function question(q,keepOpen=false){
   if(!chapterWork)root.append(answer);
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
-  d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
+  d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',q.sharedWorking?T('Detailed Mode','விரிவான முறை'):T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
   d.append(summary);
   if(q.detailCorrection){
     d.append(textbookCorrection(q.detailCorrection),el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
@@ -1262,9 +1283,9 @@ function question(q,keepOpen=false){
     for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
   }
   if(chapterWork)d.append(answer,el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')));
-  if(hasRasipuramDetail(q)){
+  if(hasRasipuramDetail(q)||q.sharedWorking){
     // Keep the original Quick Solution and its answer when the disclosure is closed.
-    const why=el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?'));
+    const why=el('h3',q.sharedWorking?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?'));
     const correction=q.detailCorrection;
     d.append(...(q.detailConditions||[]).map(paragraph),...(correction?.working||[]).map(paragraph),why);
     const detailedAnswer=correction?answerSection(correction.answer):answer;
@@ -1772,9 +1793,8 @@ const lockBtnInit=document.getElementById('lock-preview');
 if(lockBtnInit)lockBtnInit.onclick=lockPreview;
 document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focus();};
 language.onclick=()=>{
-  // Chapter 1 alternatives belong to the current solution, not to the language.
-  const secondMethod=root.dataset.route?.startsWith('g12-ch1-') &&
-    root.querySelector('.guru-tabs #method-1[aria-selected="true"]');
+  // Alternative methods belong to the current solution, not to the language.
+  const secondMethod=root.querySelector('.guru-tabs #method-1[aria-selected="true"]');
   const open=Boolean(document.querySelector('#deep')?.open);
   const revisionOpen=Boolean(root.querySelector('.infinity-revision')?.open);
   const practice=root.dataset.route?.startsWith('practice/');

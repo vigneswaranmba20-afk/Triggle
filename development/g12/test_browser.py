@@ -42,7 +42,7 @@ def open_detailed_solution(page, rid, overlays):
     exam.click()
     expect(exam).to_have_attribute('aria-pressed', 'true')
     expect(panel).to_have_attribute('data-mode', 'exam')
-    work = panel.locator(f'[id="part-{rid}"]') if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-", "g12-ch2-ex2.8-q8-", "g12-ch2-ex2.8-q9-")) else panel
+    work = panel.locator(f'[id="part-{rid}"]') if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-", "g12-ch2-ex2.6-q3-", "g12-ch2-ex2.6-q4-", "g12-ch2-ex2.6-q5-", "g12-ch2-ex2.8-q8-", "g12-ch2-ex2.8-q9-")) else panel
     assert [int(m) for m in work.locator('.vp-mark').evaluate_all('nodes => nodes.map(n => n.dataset.marks)')] == [
         step['m'] for step in CH2_EXAM.get(rid, overlays[rid]['steps'])
     ], rid

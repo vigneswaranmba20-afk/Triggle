@@ -41,7 +41,7 @@ export async function checkComplexSolutions(page, preview) {
       await page.evaluate(route => { location.hash = route; }, id);
       const main = page.locator(`main[data-route="${id}"]`);
       await main.locator('.vp-toggle').waitFor();
-      const parts = {'ex2.2-q1-i': 6, 'ex2.4-q5-i': 2}[key] || 0;
+      const parts = {'ex2.2-q1-i': 6, 'ex2.4-q5-i': 2, 'ex2.6-q4-i': 3, 'ex2.6-q4-ii': 3, 'ex2.6-q4-iii': 3, 'ex2.6-q5-i': 2}[key] || 0;
       for (const mode of ['exam', 'detailed']) {
         await main.locator(`.vp-toggle [data-mode="${mode}"]`).tap();
         const panel = main.locator(`.vp-panel[data-mode="${mode}"]`);
@@ -219,7 +219,8 @@ export async function checkPublicEntry(page, origin, lang) {
   await page.locator('a[href="#chapter-2"]').click();
   await page.locator('main[data-route="chapter-2"] a[href="#library-2/exercises"]').click();
   await page.locator('main[data-route="library-2/exercises"] a[href="#ex-2.7"]').click();
-  await page.locator('a[href="#g12-ch2-ex2.7-q1-iv"]').click();
+  await page.locator('.exercise-grid a[href="#g12-ch2-ex2.7-q1-i"]').click();
+  await page.locator('.case-links a[href="#g12-ch2-ex2.7-q1-iv"]').click();
   await page.locator('.vp-toggle [data-mode="detailed"]').click();
   const equations = page.locator('.vp-panel [data-solution-step="3"] .formula');
   await equations.first().waitFor();

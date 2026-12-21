@@ -1,0 +1,112 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "sourceReview": "Volume I page images compared in both languages. Existing reader transcription with mathematical spacing normalized. In 2.18 English says vertices, Tamil prints பக்கங்களாக. Figure 2.22 and both solutions identify A, B, C as vertices. Retain the printed distinction.",
+  "examples": {
+    "2.18": {
+      "enPage": 73,
+      "taPage": 79,
+      "prompt": [
+        {
+          "en": "Given the complex number «z = 3+2i», represent the complex numbers «z, iz», and «z+iz» in one Argand plane. Show that these complex numbers form the vertices of an isosceles right triangle.",
+          "ta": "«z = 3+2i» எனக்கொண்டு «z, iz», மற்றும் «z+iz» ஆகியவற்றை ஆர்கண்ட் தளத்தில் குறிக்க. இக்கலப்பெண்கள் ஓர் இரு சமபக்க செங்கோண முக்கோணத்தின் பக்கங்களாக அமையும் என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "2.19": {
+      "enPage": 74,
+      "taPage": 80,
+      "prompt": [
+        {
+          "en": "Show that «|3z - 5 + i| = 4» represents a circle, and find its centre and radius.",
+          "ta": "«|3z - 5 + i| = 4» என்ற சமன்பாடு வட்டத்தைக் குறிக்கிறது எனக்காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2.20": {
+      "enPage": 74,
+      "taPage": 80,
+      "prompt": [
+        {
+          "en": "Show that «|z + 2 - i| < 2» represents interior points of a circle. Find its centre and radius.",
+          "ta": "«|z + 2 - i| < 2» என்பது ஒரு வட்டத்தின் உட்பகுதியில் உள்ள புள்ளிகளைக் குறிக்கும் என காட்டுக. அவ்வட்டத்தின் மையம் மற்றும் ஆரத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2.21": {
+      "enPage": 74,
+      "taPage": 80,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian form of the locus of «z» in each of the following cases: (i) «|z| = |z - i|» (ii) «|2z - 3 - i| = 3».",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க. (i) «|z| = |z - i|» (ii) «|2z - 3 - i| = 3».",
+          "math": []
+        }
+      ]
+    },
+    "2.23": {
+      "enPage": 79,
+      "taPage": 85,
+      "prompt": [
+        {
+          "en": "Represent the complex number (i) «-1 - i» (ii) «1 + i\\sqrt{3}» in polar form.",
+          "ta": "(i) «-1 - i» (ii) «1 + i\\sqrt{3}» என்ற கலப்பெண்களை துருவ வடிவில் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2.24": {
+      "enPage": 80,
+      "taPage": 86,
+      "prompt": [
+        {
+          "en": "Find the principal argument «\\operatorname{Arg} z», when «z = \\dfrac{-2}{1 + i\\sqrt{3}}».",
+          "ta": "«z = \\dfrac{-2}{1 + i\\sqrt{3}}» எனில் முதன்மை வீச்சு «\\operatorname{Arg} z»-ஐ காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2.25": {
+      "enPage": 81,
+      "taPage": 87,
+      "prompt": [
+        {
+          "en": "Find the product «\\dfrac{3}{2}\\left(\\cos\\dfrac{\\pi}{3} + i\\sin\\dfrac{\\pi}{3}\\right) \\cdot 6\\left(\\cos\\dfrac{5\\pi}{6} + i\\sin\\dfrac{5\\pi}{6}\\right)» in rectangular form.",
+          "ta": "«\\dfrac{3}{2}\\left(\\cos\\dfrac{\\pi}{3} + i\\sin\\dfrac{\\pi}{3}\\right) \\cdot 6\\left(\\cos\\dfrac{5\\pi}{6} + i\\sin\\dfrac{5\\pi}{6}\\right)» என்ற பெருக்கத்தின் மதிப்பினை செவ்வக வடிவில் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2.26": {
+      "enPage": 82,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find the quotient «\\dfrac{2\\left(\\cos\\dfrac{9\\pi}{4} + i\\sin\\dfrac{9\\pi}{4}\\right)}{4\\left(\\cos\\left(\\dfrac{-3\\pi}{2}\\right) + i\\sin\\left(\\dfrac{-3\\pi}{2}\\right)\\right)}» in rectangular form.",
+          "ta": "«\\dfrac{2\\left(\\cos\\dfrac{9\\pi}{4} + i\\sin\\dfrac{9\\pi}{4}\\right)}{4\\left(\\cos\\left(\\dfrac{-3\\pi}{2}\\right) + i\\sin\\left(\\dfrac{-3\\pi}{2}\\right)\\right)}» என்ற வகுத்தலின் மதிப்பினை செவ்வக வடிவில் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2.27": {
+      "enPage": 82,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "If «z = x + iy» and «\\arg\\left(\\dfrac{z-1}{z+1}\\right) = \\dfrac{\\pi}{2}», show that «x^2 + y^2 = 1».",
+          "ta": "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z-1}{z+1}\\right) = \\dfrac{\\pi}{2}» எனில், «x^2 + y^2 = 1» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}
