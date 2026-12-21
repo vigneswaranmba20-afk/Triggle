@@ -133,6 +133,16 @@ SPANS = {
 
 # Brief reasons where equations alone would lose the proof, domain or model.
 LABELS = {
+    'ex4.6-q16': (r'Let «A=\tan^{-1}x».', r'«A=\tan^{-1}x» என்க.'),
+    'ex4.6-q20': (r'Let «A=\tan^{-1}x».', r'«A=\tan^{-1}x» என்க.'),
+    'ex5.6-q4': ('Centre «(1,k)», radius «|k|».', 'மையம் «(1,k)», ஆரம் «|k|».'),
+    'ex5.6-q5': ('Equal quadratic coefficients give «b=3». Divide by 3.',
+                  'இருபடிக் கெழுக்கள் சமம் என்பதால் «b=3». 3 ஆல் வகுக்கவும்.'),
+    'ex5.6-q13': ('Let «h» be the horizontal semi-axis of «E_2». Its vertical semi-axis is 4.',
+                   '«E_2»-ன் கிடைமட்ட அரை அச்சின் நீளம் «h» என்க. செங்குத்து அரை அச்சின் நீளம் 4.'),
+    'ex5.6-q22': ('Centre «(3,k)», radius «|k|».', 'மையம் «(3,k)», ஆரம் «|k|».'),
+    'ex6.10-q11': (r'Let «\mathbf u=\mathbf a\times\mathbf b», «\mathbf v=\mathbf b\times\mathbf c» and «\mathbf w=\mathbf c\times\mathbf a».',
+                    r'«\mathbf u=\mathbf a\times\mathbf b», «\mathbf v=\mathbf b\times\mathbf c», «\mathbf w=\mathbf c\times\mathbf a» என்க.'),
     '3.8': ('Real coefficients, conjugate root', 'மெய்க் கெழுக்கள், இணை மூலம்'),
     '3.9': ('Rational coefficients, conjugate root', 'விகிதமுறைக் கெழுக்கள், இணை மூலம்'),
     '3.15': ('Conjugate roots', 'இணை மூலங்கள்'),
@@ -320,6 +330,8 @@ def attach(rows):
                 forms = [inline[int(n)-1] for n in picks[i]]
             if name == 'ex6.1-q4':
                 forms.append(r'\overrightarrow{AB}=\mathbf u,\quad\overrightarrow{AD}=\mathbf v')
+            if name == '6.24:2':
+                forms.append(r'\vec{a}=\mathbf p,\quad \vec{b}=\mathbf d')
             if name == '3.28':
                 forms.append(r'x\ne0')
             if name == '3.21':

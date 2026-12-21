@@ -292,6 +292,94 @@ function goldPromptLayout(route,source){
   }
 }
 
+const reviewedBreaks=new Map([
+  ['4.4',/^-3 \\le -3x/],
+  ['4.13',/^\\sec\\theta = -.*\\implies/],
+  ['4.16',/^(\\sin\^\{-1\} x \+ 2\\cos|\\frac\{\\pi\}\{2\} \\le .*\\implies)/],
+  ['4.19',/^\\tan\(\\cos.*= \\tan\\theta/],
+  ['4.20',/^(\\sec\\theta = .*\\implies|\\sin\\left\[2\\sin.* = )/],
+  ['4.21',/^2\\tan.*; \\quad/],
+  ['4.22',/^(\(xy\+z\)|\\cos\(\\alpha\+\\beta\)).*\\implies/],
+  ['4.24',/^(\\frac\{\\pi\}\{4\} - .*\\implies|\\tan.* = \\tan.* - \\tan)/],
+  ['4.27',/^\\tan.*5x.*\\implies/],
+  ['4.29',/^(\\cos\\left\(\\sin.* = |\\frac\{1\}.*\\implies)/],
+  ['5.3',/^3 \+ \(-2\).*\\qquad/],
+  ['5.5',/^S_1 = 2\^2.*-11/],
+  ['5.6',/^x\(x - 4\).*\\implies/],
+  ['5.10',/^\\begin\{aligned\} -2g.*\\end\{aligned\} \\implies/],
+  ['5.13',/^x\^2 .*24x.*\\quad\\text\{and\}/],
+  ['5.23',/^4\(x \+ 3\).*\\implies/],
+  ['5.27',/^e = .*0\.9677/],
+  ['5.29',/^\\text\{Normal: \} y.*\\implies/],
+  ['5.31',/^\\text\{At \} x = 1\.5.*\\implies/],
+  ['5.37',/^a\^2 = 16.*\\implies/],
+  ['5.38',/^c = .*289 - 64/],
+  ['5.40',/^b\^2 = 300.*\\implies/],
+  ['6.26',/^\\vec\{r\} = \(-4.*\\qquad/],
+  ['6.27',/^\\vec\{r\} = \(-5.*\\quad/],
+]);
+
+// Break only at reviewed expression boundaries. Match before localizing labels,
+// and preserve the source annotation used by copy and accessibility tooling.
+function groupedSolution(route,tex){
+  const raw=String.raw;
+  const rows=parts=>raw`\begin{gathered}${parts.join('\\\\')}\end{gathered}`;
+  // Limit each rule to the checked step. Start a continuation with its
+  // relation, keeping each operand and each coordinate tuple intact.
+  const example=route?.match(/^g12-ch([456])-example-(\1\.\d+)$/)?.[2];
+  const boundary=reviewedBreaks.get(example);
+  if(boundary?.test(tex)){
+    if(example==='5.13')return rows(tex.split(raw`\quad`));
+    if(example==='5.3')return rows(tex.split(/\\qquad\s*| (?=\\iff)/));
+    if(example==='5.31')return rows(tex.split(/\\quad\s*| (?=\\implies)/));
+    if(example==='5.27')return rows(tex.split(/ (?== \\dfrac|\\approx 0\.9677)/));
+    if(example==='6.26'||example==='6.27')return rows(tex.split(/\\q?quad\s*|(?=\+\s*t\()/));
+    if(tex.includes(raw`\implies`) && example!=='4.13')return rows(tex.split(/ (?=\\implies)/));
+    return rows(tex.split(/ (?== |\\implies)|\\quad\s*/));
+  }
+  switch(route){
+    case 'g12-ch4-example-4.10':
+      if(tex.startsWith(raw`\tan^{-1}(-1)`) && tex.includes(raw`\quad \cos`))
+        return rows(tex.split(/(?<=,)\s*\\quad\s*/));
+      break;
+    case 'g12-ch4-example-4.21':
+      if(tex.endsWith(raw`= \tan^{-1}(1) = \frac{\pi}{4}`))
+        return rows(tex.split(/ (?== )/));
+      break;
+    case 'g12-ch5-example-5.11':
+    case 'g12-ch5-example-5.29':
+    case 'g12-ch5-example-5.30':
+      if(tex.startsWith(raw`\text{Tangent: }`) && tex.includes(raw`\qquad \text{Normal: }`))
+        return rows(tex.split(raw`\qquad`));
+      break;
+    case 'g12-ch5-example-5.21':
+    case 'g12-ch5-example-5.23':
+    case 'g12-ch6-example-6.24':
+      if(/\\text\{(?:Major axis|Vertices |\(ii\))/.test(tex) && /\\q?quad/.test(tex))
+        return rows(tex.split(/\\q?quad\s*/));
+      if(tex.startsWith(raw`\begin{aligned} \text{Centre}`) && tex.includes('(-3, 5)'))
+        return rows(tex.replace(/^\\begin\{aligned\}|\\end\{aligned\}$/g,'').replaceAll('&','').replace(' = (-3, 5)',raw`\\= (-3, 5)`).split('\\\\'));
+      break;
+    case 'g12-ch5-example-5.2':
+    case 'g12-ch5-example-5.25':
+    case 'g12-ch5-example-5.33':
+    case 'g12-ch5-example-5.36':
+      if(/^(3\\left\(-\\dfrac|\\dfrac\{x\^2\}\{16\}|20\^2 = )/.test(tex) && tex.includes(raw`\implies`))
+        return rows(tex.split(/ (?=\\implies)/));
+      break;
+    case 'g12-ch6-example-6.22':
+      if(tex.includes(raw`-35\hat{k},\qquad`))return rows(tex.split(raw`\qquad`));
+  }
+}
+
+const shortRelations=new Map([
+  ['g12-ch4-ex4.1-q1-i',String.raw`\sin x=0`],
+  ['g12-ch4-example-4.19',String.raw`|x| < 1, x \neq 0`],
+  ['g12-ch4-example-4.27','x = -1'],
+  ['g12-ch6-example-6.11',String.raw`\vec{r} = \overrightarrow{AO}`],
+  ['g12-ch6-example-6.21',String.raw`(\vec{a}\times\vec{b})\times(\vec{c}\times\vec{d})`],
+]);
+
 function math(tex,display=true,route=root.dataset.route){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
@@ -301,7 +389,9 @@ function math(tex,display=true,route=root.dataset.route){
   const gold=/^g12-ch[3-6]-/.test(route) && goldLayouts.get(source);
   if(narrow||(!display&&gold))n.classList.add('gold-multiline');
   const layout=narrow||gold||display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
-  let rendered=layout||source;
+  const grouped=display && groupedSolution(route,tex);
+  let rendered=grouped ? localizeTex(grouped) : layout||source;
+  if(!display && shortRelations.get(route)===tex)n.classList.add('math-unit');
   // Keep each cosine and sine pair on one line. The outer gathered row
   // for the integer parameter in Q1(i–iii) remains separate.
   if(display && /^g12-ch2-ex2\.7-q(?:1-(?:i|ii|iii|iv)|2-i)$/.test(route)){
@@ -1309,7 +1399,7 @@ function question(q,keepOpen=false){
     const figure=el('figure','','question-figure');
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];
     const caption=el('figcaption');caption.append(paragraph(q.figure.caption));
-    if(isEx)appendEnlargeableFigure(figure,image,caption,q.id);
+    if(isEx || (ch>=4 && ch<=6 && q.figure.placement==='deep'))appendEnlargeableFigure(figure,image,caption,q.id);
     else figure.append(image,caption);
     if(q.figure.placement==='quick'){
       const disclosure=el('details','','solution-figure');
@@ -1792,7 +1882,44 @@ async function lockPreview(){
 const lockBtnInit=document.getElementById('lock-preview');
 if(lockBtnInit)lockBtnInit.onclick=lockPreview;
 document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focus();};
+// Carry only the current attempt through a synchronous locale rebuild.
+// Route navigation starts a new attempt. Never persist answers or replay a held choice.
+function captureQuestionState(){
+  const route=root.dataset.route;
+  if(!/^g12-ch[456]-/.test(route))return;
+  const choice=[...root.querySelectorAll('.options button')].findIndex(b=>b.getAttribute('aria-pressed')==='true');
+  const hints=[...root.querySelectorAll('.independent-practice details')].map(d=>({open:d.open,hidden:d.hidden}));
+  const controls=root.querySelector('.vp-controls');
+  const angles=[...root.querySelectorAll('.vp-controls input[data-angle]')].map(input=>input.value);
+  const bounds=controls?.closest('figure').getBoundingClientRect();
+  const visible=bounds && bounds.top<innerHeight &&
+    bounds.bottom>document.querySelector('body>header').offsetHeight;
+  return {route,choice,hints,from:root.dataset.practiceFrom,angles,visible};
+}
+
+function restoreQuestionState(state){
+  if(!state || state.route!==root.dataset.route || state.from!==root.dataset.practiceFrom)return;
+  const button=root.querySelectorAll('.options button')[state.choice];
+  if(button && !button.disabled)button.click();
+  root.querySelectorAll('.independent-practice details').forEach((detail,index)=>{
+    const hint=state.hints[index];
+    if(hint){detail.hidden=hint.hidden;detail.open=hint.open;}
+  });
+  root.querySelectorAll('.vp-controls input[data-angle]').forEach((input,index)=>{
+    if(state.angles[index]===undefined)return;
+    input.value=state.angles[index];
+    input.dispatchEvent(new Event('input'));
+  });
+  if(state.visible){
+    const figure=root.querySelector('.vp-controls')?.closest('figure');
+    document.fonts.ready.then(()=>requestAnimationFrame(()=>{
+      if(figure?.isConnected)figure.scrollIntoView({block:'center'});
+    }));
+  }
+}
+
 language.onclick=()=>{
+  const attempt=captureQuestionState();
   // Alternative methods belong to the current solution, not to the language.
   const secondMethod=root.querySelector('.guru-tabs #method-1[aria-selected="true"]');
   const open=Boolean(document.querySelector('#deep')?.open);
@@ -1808,6 +1935,7 @@ language.onclick=()=>{
   lang=T('ta','en');
   save('g12-preview-language',lang);
   render(open);
+  restoreQuestionState(attempt);
   if(secondMethod){
     root.querySelector('.guru-tabs #method-1')?.click();
     language.focus({preventScroll:true});

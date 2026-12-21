@@ -8,6 +8,6 @@
   <circle cx="145" cy="30" r="3.2" fill="#792d40"/>
   <circle cx="145" cy="120" r="3.2" fill="#936324"/>
   <text x="153" y="34" font-family="serif" font-size="12" fill="#792d40">D(-1, 2, 3)</text>
-  <text x="145" y="138" text-anchor="middle" font-family="serif" font-size="12" fill="#936324">F (foot of perpendicular)</text>
+  <text x="145" y="138" text-anchor="middle" font-family="serif" font-size="12" fill="#936324">F</text>
   <text x="242" y="112" font-family="serif" font-size="11" fill="#936324" font-style="italic">L</text>
 </svg>

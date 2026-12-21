@@ -74,7 +74,7 @@ function socratesAuthoredDiagram(kind,id){
     line([25,110],[300,110]);line([78,205],[78,12]);vector(O,a,gold);vector(O,b,jade);
     node('path',{d:'M 113 110 A 35 35 0 0 0 102.75 85.25',fill:'none',stroke:gold,'stroke-width':1.5});node('path',{d:'M 113 110 A 35 35 0 0 1 108.31 127.5',fill:'none',stroke:jade,'stroke-width':1.5});
     node('path',{d:'M 155.94 155 A 90 90 0 0 0 141.64 46.36',fill:'none',stroke:wine,'stroke-width':1.5});
-    text([119,88],'α',gold);text([125,140],'β',jade);text([207,93],'α + β',wine);point(O,'O',[-13,17]);point(a,'u',[10,-10]);point(b,'v',[10,17]);text([305,105],'x');text([65,15],'y');
+    text([119,88],'α',gold);text([132,130],'β',jade);text([207,93],'α + β',wine);point(O,'O',[-13,17]);point(a,'u',[10,-10]);point(b,'v',[10,17]);text([305,105],'x');text([65,15],'y');
     capEn='Unit vectors at angles α and −β. The directed turn from v to u is α + β.';capTa='α, −β கோணங்களில் அலகு வெக்டர்கள். v-இலிருந்து u-விற்கான திசையுள்ள சுழற்சி α + β.';
   }else if(kind==='solid'){
     const altitude=id==='g12-ch6-ex6.2-q5';
