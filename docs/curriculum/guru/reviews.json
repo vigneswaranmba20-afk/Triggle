@@ -991,53 +991,53 @@
   },
   "g12-ch2-ex2.6-q2": {
     "status": "repaired",
-    "reason": "Compare with the circle equation. Reverse the steps for every point except the one with zero denominator. At the origin the original quotient is real.",
-    "sha256": "1aceede898849cb95fdc10f25dc31a6098abbe9c53e4a0d17028f48b8796d089"
+    "reason": "Extract only the imaginary coefficient after conjugation. Reverse signs and exclude the pole i.",
+    "sha256": "548166da18e0f8e939c016856ad38359c2d62fbf9ca357caa980b1b666c48b4c"
   },
   "g12-ch2-ex2.6-q3-i": {
     "status": "repaired",
-    "reason": "The real part comes from the term containing two imaginary units.",
-    "sha256": "769d75387c9b9492fab05b104c853bd1aa73feffd09bb7f4fe7f71bf2d4de423"
+    "reason": "Show substitution in all four cases. Both books give |z+i| = |z−1| in (iii), hence x+y=0. The bundle’s |z−i| would give a different line.",
+    "sha256": "f100b7ac855556ee734229cc112cedacda5e0a3d2cde285c2498958e970fc24b"
   },
   "g12-ch2-ex2.6-q3-ii": {
     "status": "repaired",
-    "reason": "The final one is real. Combine only terms containing a single i to find the imaginary coefficient.",
-    "sha256": "1518863ffe4c430266524ec400e8b095c88f0916018d72c1a51793877e1df5b6"
+    "reason": "Show substitution in all four cases. Both books give |z+i| = |z−1| in (iii), hence x+y=0. The bundle’s |z−i| would give a different line.",
+    "sha256": "35e65cb0b55043d650116983ed20f105f7ee74d3cc8bb2a150e6245bb5665b2b"
   },
   "g12-ch2-ex2.6-q3-iii": {
     "status": "repaired",
-    "reason": "Adding i changes the vertical coordinate. Subtracting one changes the horizontal coordinate. Both distances are nonnegative, so squaring is reversible. Expand the squares and cancel the common squared coordinates.",
-    "sha256": "075d22044e100a9e5ac2a7d4cf5431bef008b1ce9894928ea149e71d53ac8e7a"
+    "reason": "Show substitution in all four cases. Both books give |z+i| = |z−1| in (iii), hence x+y=0. The bundle’s |z−i| would give a different line.",
+    "sha256": "a221c6598528bd5b926a7b4d844e0dbd9431fbe9d4583604fb27be7e3998e846"
   },
   "g12-ch2-ex2.6-q3-iv": {
     "status": "repaired",
-    "reason": "Opposite cross terms cancel. Every point on this circle is nonzero, so dividing back by z is valid.",
-    "sha256": "b6c7fb2e713386331328581898c3d7f1cb741f2f9eb15eb84965ea2cdc41b0da"
+    "reason": "Show substitution in all four cases. Both books give |z+i| = |z−1| in (iii), hence x+y=0. The bundle’s |z−i| would give a different line.",
+    "sha256": "fc2bc1d3d099259ffb6c550825d08ad8ac0a77dd9f48273e9460b8ea6d6e0162"
   },
   "g12-ch2-ex2.6-q4-i": {
     "status": "repaired",
-    "reason": "Normalize the modulus equation before reading the centre and radius.",
-    "sha256": "92f4317359e2430bada3b7870df2c0764025c70cd560afc5e03f2d006a4f5900"
+    "reason": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3.",
+    "sha256": "fecdd852ae3373e91925d822f27e15643d8bacbe68d1cbe4472779258a266237"
   },
   "g12-ch2-ex2.6-q4-ii": {
     "status": "repaired",
-    "reason": "Normalize the modulus equation before reading the centre and radius.",
-    "sha256": "4349c6c51e19b242411dc243aff3f16873ce0d9db39230275f70523f8f9d798c"
+    "reason": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3.",
+    "sha256": "7f1d10807c13e9a58610a98f0146787a4f07e576b73634c03c90e4de16a4ea95"
   },
   "g12-ch2-ex2.6-q4-iii": {
     "status": "repaired",
-    "reason": "Normalize the modulus equation before reading the centre and radius.",
-    "sha256": "fec0566eda3af53aa335a13f2c940683f1f93dd3b2b6149fd8115c73788177c7"
+    "reason": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3.",
+    "sha256": "30cb94b5e0433aaceeee36998ca7ef0dd91493949c35d77aaa6f28b60480c86f"
   },
   "g12-ch2-ex2.6-q5-i": {
     "status": "repaired",
-    "reason": "Preserve both sides through substitution, rearrangement and squaring.",
-    "sha256": "fe2defd123ee1b673ae59a5cad8a314b4e687d4f5a07b694d4ee2714141b53d2"
+    "reason": "Expand the radius-16 circle through 16−256=−240. In (ii) subtract |z−1|² from |z−4|² to get −6x+15=16.",
+    "sha256": "d20df8d6d7cff67149729c4ef32b9dc1695c80c104fa415c0f95aed884546531"
   },
   "g12-ch2-ex2.6-q5-ii": {
     "status": "repaired",
-    "reason": "The vertical terms cancel. For the remaining difference of squares, compute the difference and sum of the two bases separately.",
-    "sha256": "811c45c825d3380f5ac5f889624c8405741d009689438edb697869da76efe6c9"
+    "reason": "Expand the radius-16 circle through 16−256=−240. In (ii) subtract |z−1|² from |z−4|² to get −6x+15=16.",
+    "sha256": "f029a37ba031c3163ea085fb2a0abbf996bea39e63cc3839a3bc5eca0013fe7c"
   },
   "g12-ch2-ex2.7-q1-i": {
     "status": "repaired",
@@ -1056,8 +1056,8 @@
   },
   "g12-ch2-ex2.7-q1-iv": {
     "status": "repaired",
-    "reason": "Use quadrant II for the numerator and subtract arguments in polar division.",
-    "sha256": "98cae7ddee7d2dde1c03c785d476e5e9379769526857434fb6144870cc7e12b4"
+    "reason": "Restate the quotient after finding the numerator. Use the unit conjugate at π/3, convert to a negative angle, then multiply to obtain √2 at 5π/12.",
+    "sha256": "64dab5ec80d7866028c93ce97166b0d6b03113faf6127ead75c67091ee041436"
   },
   "g12-ch2-ex2.7-q2-i": {
     "status": "repaired",
@@ -1066,33 +1066,33 @@
   },
   "g12-ch2-ex2.7-q2-ii": {
     "status": "repaired",
-    "reason": "A negative angle keeps the cosine and negates the sine. Divide the lengths and subtract the denominator angle.",
-    "sha256": "56b2bcecb9f788b1c5502ac3fb273a757caea4e74a51e9ed5d438007bf70dc11"
+    "reason": "Explain even cosine and odd sine, divide moduli and subtract angles. The direction −π/2 gives −i/2.",
+    "sha256": "b2c5911006b53ff876537c554f98616f0cc62ca51b4bcce92a88673215f291f8"
   },
   "g12-ch2-ex2.7-q3-i": {
     "status": "repaired",
-    "reason": "Conjugate a product factor by factor. Pair each number with its own conjugate. No division is needed, so a zero factor is allowed.",
-    "sha256": "adc9c4b39302e5f3d694584c84ca34192e32f288365d35106c1614c5e967be00"
+    "reason": "Take moduli and square the radical product. Add arguments modulo 2π for nonzero factors. For defined slopes, principal inverse tangents agree modulo π. Three factors of 1+i disprove the unconditional printed 2kπ conclusion. Keep both holds.",
+    "sha256": "18d8879119dbe6ed5774a5a77a32959d872e9cb8c2b5e7d081d7d95bab0399e8"
   },
   "g12-ch2-ex2.7-q4": {
     "status": "repaired",
-    "reason": "Multiply by the nonzero denominator. Add the term containing z on the right to both sides and subtract one. Multiply both parts of the fraction by the same nonzero exponential. The sum cannot vanish because the original denominator here was nonzero.",
-    "sha256": "b00175c8393dbebcda4397c4987093451f4cd989388c7a870d62fbbf3de3fbee"
+    "reason": "Offer the add-one and Euler proofs in both modes. The premise excludes z=1 and cos θ=0, and both proofs give z=i tan θ.",
+    "sha256": "2e46a8ed99f2bc1762dd2de16b9757df80c63d3dab8609f3a8ad7632aa0e018d"
   },
   "g12-ch2-ex2.7-q5-i": {
     "status": "repaired",
-    "reason": "Euler’s formula places the given cosine sum in the real part and the sine sum in the imaginary coefficient. Both vanish. Read the same component from each exponential on both sides. The factor three is real, so it stays outside.",
-    "sha256": "b9d244cefd8e98f07a9bf978708f355a8f2994090345a801393917f2b9376c9b"
+    "reason": "Both child links use one proof with the full cubic identity and De Moivre. Compare real and imaginary parts to obtain both factors of three.",
+    "sha256": "33afc3df7537487794eacb0103cddbf00149b0cc8e14e0c68a23696b1e8a3bdb"
   },
   "g12-ch2-ex2.7-q5-ii": {
     "status": "repaired",
-    "reason": "Euler’s formula places the given cosine sum in the real part and the sine sum in the imaginary coefficient. Both vanish. Read the same component from each exponential on both sides. The factor three is real, so it stays outside.",
-    "sha256": "ce91f5388f5c328eb85afdd7aa637911b542fa64767d67aff368526f2a139707"
+    "reason": "Both child links use one proof with the full cubic identity and De Moivre. Compare real and imaginary parts to obtain both factors of three.",
+    "sha256": "bf32ac609d922c2c7c3e1afbe99bdaa576199c63ba33a2a98a7c59ef59833d35"
   },
   "g12-ch2-ex2.7-q6": {
     "status": "repaired",
-    "reason": "Multiply by the conjugate over itself. The product of the two imaginary terms is real. The two cross terms supply the imaginary coefficient. The direction is in the first quadrant. Equality alone would also admit the opposite ray. Collect terms on the left.",
-    "sha256": "053e77d0823e7f04e7775bcd86d779e0cd8765407b74e4e8027ac8996823b4b0"
+    "reason": "Substitute and multiply by the conjugate. Take the ratio in quadrant I, expand, and keep 2y−x−2>0 on the circle, excluding −2 and i.",
+    "sha256": "b80a790d6aa56612ff299bc7e2aa4d78db2ed25b3d6b949fc24d3f6a9a2d4364"
   },
   "g12-ch2-ex2.8-q1": {
     "status": "repaired",
@@ -1356,23 +1356,23 @@
   },
   "g12-ch2-example-2.18": {
     "status": "repaired",
-    "reason": "Multiplying by i rotates the point through a right angle. The vertical coordinate becomes the negative of the new horizontal coordinate.",
-    "sha256": "adc005b20ba2914f9c1ee0c39d0396be144312177e92f4118049091bec07d4f9"
+    "reason": "For z=3+2i, rotate and add in Cartesian coordinates. The squared distances 13, 13 and 26 give a right angle at B by the converse of Pythagoras.",
+    "sha256": "340536a1dafe72419c92a987ce96dc533154cec075b5105004bbac15259e1056"
   },
   "g12-ch2-example-2.19": {
     "status": "repaired",
-    "reason": "Factor three from every term. The sign of the imaginary coordinate reverses inside the subtracted centre.",
-    "sha256": "db89526906068b3b11fc93669cfcd2cf6152aa60cc8e17c4d0f4ff9f6342b119"
+    "reason": "For |3z−5+i|=4 factor out three. The subtracted centre is (5/3,−1/3) and the radius is 4/3.",
+    "sha256": "89624acd1ce125a5801e1edb8bd40bd7107dbad845e4a038fb37018c30bfb597"
   },
   "g12-ch2-example-2.20": {
     "status": "repaired",
-    "reason": "Read the centre and radius from the modulus and exclude the boundary.",
-    "sha256": "adfb74c655ff1e046ad643d72f609e062ef155e067d87aac5d74325fcb66cc9d"
+    "reason": "Compare |z+2−i|=2 with the circle form, then restore <2. The open disk has centre (−2,1), radius 2 and excludes its boundary.",
+    "sha256": "f9588b442bd9bb4cb7fb13b6e597a9ea9e22888be48fdc5dec552306c8e5c2bd"
   },
   "g12-ch2-example-2.21": {
     "status": "repaired",
-    "reason": "Subtract i from the imaginary coordinate only. In the second expression double both coordinates before subtracting the constants.",
-    "sha256": "3f86a71ad5207f3adadfdc23147933d538369ee182deb51e6fc67345f764a486"
+    "reason": "Convert |z|=|z−i| and |2z−3−i|=3 separately. Squaring gives 2y−1=0 and 4x²+4y²−12x−4y+1=0.",
+    "sha256": "1a4a7c2c3761160796e33891b691d55f6a17f02665367726a4ff3c6e84d1e7cb"
   },
   "g12-ch2-example-2.22": {
     "status": "repaired",
@@ -1381,28 +1381,28 @@
   },
   "g12-ch2-example-2.23": {
     "status": "repaired",
-    "reason": "Adding a whole number of turns changes neither coordinate. The two principal angles therefore give the following complete families.",
-    "sha256": "560dfa3ad34e88c19dce23801fb3a64b0209706adb1e95fbcbae3adff6f97b92"
+    "reason": "Convert −1−i and 1+i√3 by radius and reference angle. Quadrants III and I give −3π/4 and π/3, with radii √2 and 2.",
+    "sha256": "c1058b149d352b5324d14371dab1aadb94d731c94bbcc1d5b8c327f2cecb477c"
   },
   "g12-ch2-example-2.24": {
     "status": "repaired",
-    "reason": "Check the quadrant independently by multiplying the fraction above and below by the conjugate.",
-    "sha256": "7e5d3f0de35a1568f895b5d387ca8c7aef89994f16f9a8cedcd0514ac8d8c056"
+    "reason": "Subtract the denominator angle from π for −2/(1+i√3). The result 2π/3 is already principal.",
+    "sha256": "d4933930c50ddeb8411cdf12025113ddc20c4b7567dea5b975c16c9624626747"
   },
   "g12-ch2-example-2.25": {
     "status": "repaired",
-    "reason": "Multiply the lengths and express the angles with a common denominator. The resulting angle is a half turn plus the reference angle.",
-    "sha256": "8defded5357cb4f419ffa2648b5d34068ee1ae72792ececbda3f42d7c7b0f0c9"
+    "reason": "Multiply radii 3/2 and 6 and add angles π/3 and 5π/6. Quadrant III gives components −9√3/2 and −9/2.",
+    "sha256": "55142669bdce93050d924043dc7c5fc1c804181fe50619adc7a7089bbc6213e5"
   },
   "g12-ch2-example-2.26": {
     "status": "repaired",
-    "reason": "Subtracting a negative angle adds its magnitude. Remove two whole turns to obtain the direction below the positive real axis.",
-    "sha256": "0b26ef084b00bdc6ca7647663e8f52e6f7c1aee2decfb2907c678d929fe4fbef"
+    "reason": "Divide 2 by 4 and subtract −3π/2 from 9π/4. Reducing 15π/4 by two turns gives −π/4 and components √2/4 and −√2/4.",
+    "sha256": "f8dca54befbda7f3f4d1e4385d195d0f02872fff7115711936d55912d5beaa4e"
   },
   "g12-ch2-example-2.27": {
     "status": "repaired",
-    "reason": "Expand the numerator after multiplying by the conjugate. The terms containing xy cancel, leaving twice y as the imaginary coefficient.",
-    "sha256": "1916b02cdac12a0ba58b2a0cdc473ca1141b7154aaadeb5aeb0138534f7dfe27"
+    "reason": "Conjugate (z−1)/(z+1) and separate components. At π/2 use zero real and positive imaginary parts, avoiding undefined tan(π/2). The unit circle requires y>0 and z≠±1.",
+    "sha256": "dcd59fd82c47213cef2e655d135c8fb631c8a26e3b30dadb67382f8b967a9aa3"
   },
   "g12-ch2-example-2.28": {
     "status": "repaired",
@@ -1451,8 +1451,8 @@
   },
   "g12-ch2-ex2.7-q3-ii": {
     "status": "repaired",
-    "reason": "Check three identical factors. The product lies in quadrant II, although its slope gives a negative inverse tangent.",
-    "sha256": "3c9724d7b58c3299471c6c70339ad3146343b26ba6b5dc21cca0fbb57f95cc4b"
+    "reason": "Take moduli and square the radical product. Add arguments modulo 2π for nonzero factors. For defined slopes, principal inverse tangents agree modulo π. Three factors of 1+i disprove the unconditional printed 2kπ conclusion. Keep both holds.",
+    "sha256": "b7df7f921123adf895ab755afd95891ffbb1a70247f3b0a126a53752711d2d77"
   },
   "g12-ch2-ex2.8-q4-i": {
     "status": "repaired",

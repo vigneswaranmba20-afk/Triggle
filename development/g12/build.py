@@ -100,6 +100,8 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
             align_work(row)
     if chapter_one or derivations or walkthroughs:
         raise ValueError(f"Missing GURU routes: {list(chapter_one | derivations | walkthroughs)}")
+    from edition2025 import rajeswaran
+    rajeswaran.attach(rows)
     from difficulty import textbook_difficulty
     difficulty, _ = textbook_difficulty(rows)
     for row in rows:

@@ -284,7 +284,7 @@ GROUPS = {
         'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
     ]
 }
-WIDTHS = [(360, 640), (360, 802), (390, 844), (412, 870), (430, 932), (768, 1024), (1280, 900)]
+WIDTHS = [(360, 640), (360, 802), (390, 844), (412, 915), (430, 932), (768, 1024), (1280, 900)]
 
 
 def goto(page, route):
@@ -614,7 +614,12 @@ def run(url, shots):
             exercises = page.locator('.exercise-tile')
             expect(exercises).to_have_count(9)
             assert exercises.evaluate_all('a => a.map(x => x.hash)') == [f'#ex-2.{i}' for i in range(1,10)]
-            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,11,12,15,25]
+            # Tiles count printed parents. Every original subdivision still has its own route.
+            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,5,6,15,25]
+            for exercise, records, parents in [('2.6', 11, 5), ('2.7', 12, 6)]:
+                keys = page.evaluate('ex => questions.filter(q => q.exercise === ex).map(q => q.key)', exercise)
+                assert len(set(keys)) == len(keys) == records, (exercise, keys)
+                assert {int(k.split('-')[0]) for k in keys} == set(range(1, parents + 1))
             exercises.last.tap()
             expect(page.locator('main')).to_have_attribute('data-route', 'ex-2.9')
             expect(page.locator('a[href="#practice/2"]')).to_have_count(1)
@@ -809,6 +814,8 @@ def run(url, shots):
             # 7. Verify Chapter 1 remains completely untouched
             page.set_viewport_size({'width': 390, 'height': 844})
             page.goto(url + '?lang=' + lang + '#chapter-1')
+            # The reader loads its question bank asynchronously after document load.
+            expect(page.locator('main[data-route="chapter-1"] .study-paths a')).to_have_count(4)
             assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
                 '#library-1/formulas', '#library-1/theorems', '#examples-1', '#practice/1'
             ]
