@@ -292,6 +292,38 @@ function goldPromptLayout(route,source){
   }
 }
 
+// 2025 Volume I uses arrows. Only these single-letter vector names and
+// zero vectors were checked in the mixed-notation examples in both media.
+// Keep the approved source intact, including scalar names and unit hats.
+const exampleVectorSymbols = new Map([
+  ['g12-ch6-example-6.1', '0abc'],
+  ['g12-ch6-example-6.4', '0abc'],
+  ['g12-ch6-example-6.6', 'bc'],
+  ['g12-ch6-example-6.10', 'Fd'],
+  ['g12-ch6-example-6.11', 'Fr'],
+  ['g12-ch6-example-6.17', 'abcuvw'],
+  ['g12-ch6-example-6.18', 'abcuvw'],
+  ['g12-ch6-example-6.19', 'Rabcuvwxyz'],
+  ['g12-ch6-example-6.20', 'Rabcuxyz'],
+  ['g12-ch6-example-6.21', 'Rabcdpqxyz'],
+  ['g12-ch6-example-6.22', 'abc'],
+  ['g12-ch6-example-6.23', 'Labcdpq'],
+  ['g12-ch6-example-6.24', '0dpr'],
+  ['g12-ch6-example-6.25', '0dpr'],
+  ['g12-ch6-example-6.26', 'dpr'],
+  ['g12-ch6-example-6.27', 'dr'],
+  ['g12-ch6-example-6.34', 'nruv'],
+  ['g12-ch6-example-6.38', 'nr'],
+  ['g12-ch6-example-6.39', 'nr'],
+  ['g12-ch6-example-6.40', 'nr'],
+  ['g12-ch6-example-6.41', 'npr'],
+  ['g12-ch6-example-6.43', 'npruv'],
+  ['g12-ch6-example-6.44', 'npruv'],
+  ['g12-ch6-example-6.45', 'dnp'],
+  ['g12-ch6-example-6.46', 'Nnpruvw'],
+  ['g12-ch6-example-6.49', '0n'],
+]);
+
 function math(tex,display=true,route=root.dataset.route){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
@@ -302,6 +334,9 @@ function math(tex,display=true,route=root.dataset.route){
   if(narrow||(!display&&gold))n.classList.add('gold-multiline');
   const layout=narrow||gold||display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   let rendered=layout||source;
+  const vectors=exampleVectorSymbols.get(route);
+  if(vectors)rendered=rendered.replace(/\\mathbf *([A-Za-z0-9])/g,
+    (token,symbol)=>vectors.includes(symbol)?'\\vec{'+symbol+'}':token);
   // Keep each cosine and sine pair on one line. The outer gathered row
   // for the integer parameter in Q1(i–iii) remains separate.
   if(display && /^g12-ch2-ex2\.7-q(?:1-(?:i|ii|iii|iv)|2-i)$/.test(route)){

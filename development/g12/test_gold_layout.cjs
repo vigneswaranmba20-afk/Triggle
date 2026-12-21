@@ -44,6 +44,27 @@ async function check(engine) {
         ]), width < 420 ? [0, 'region', 'auto', true] : [-1, null, 'visible', true]);
       }
     }
+    for (const lang of ['en', 'ta']) {
+      await page.goto(process.argv[2] + '?lang=' + lang + '#g12-ch6-example-6.1');
+      for (const number of [1, 4, 6, 10, 11, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 34, 38, 39, 40, 41, 43, 44, 45, 46, 49]) {
+        const id = 'g12-ch6-example-6.' + number;
+        await page.evaluate(id => location.hash = id, id);
+        await page.waitForFunction(id => document.querySelector('main').dataset.route === id, id);
+        for (const mode of ['exam', 'detailed']) {
+          await page.click('.vp-toggle [data-mode=' + mode + ']');
+          await settle();
+          const counts = await page.evaluate(() => {
+            const annotations = [...document.querySelectorAll('main annotation')].map(a => a.textContent);
+            return [
+              document.querySelectorAll('main .katex-html .accent-body .overlay').length,
+              annotations.join(' ').match(/\\(?:mathbf|vec)(?![A-Za-z])/g)?.length || 0,
+              document.querySelectorAll('main .katex-error').length,
+            ];
+          });
+          assert.ok(counts[1] > 0 && counts[0] === counts[1] && !counts[2], [id, lang, mode, ...counts].join(' '));
+        }
+      }
+    }
     assert.deepEqual(errors, []);
     console.log('PASS', engine.name(), 'bilingual mode switching, stage spacing and reversible inline scrolling');
   } finally {
