@@ -151,3 +151,17 @@ A useful per-case record includes: stable ID; source reference; parent/subparts;
 ## EUREKA 637408 — visual and human intelligence (21 December 2026)
 
 The [Visual & Human Intelligence extension](EUREKA_VISUAL_HUMAN_INTELLIGENCE.md) adds the separate VIS-01–12 and HUM-01–10 registers to the existing GOLD framework. Apply these research-informed, non-clinical principles to new or revised discovery/reference content and interactive mathematics; retain all existing Rajeswaran/GURU rules, mode boundaries and mandatory release gates. The extension is a standard for future authorized work, not a blanket order to rewrite content or reactivate videos.
+
+## Record 321 · Detailed Mode acceptance checks
+
+Apply these refinements to the existing GOLD rules. A beginner should be able to follow every necessary transition without reading the same proof twice. Rajeswaran’s Chapter 2 methods inform these checks. Individual release decisions remain separate.
+
+| Record | Existing standard | What to check |
+|---|---|---|
+| P01, P02, P04 | GOLD-01, 06 | Read consecutive lines as a pair. Name the operation on both sides first. Show the substitution, signs, common denominator and rearrangement that connect them. |
+| P03, P11 | GOLD-03, 16 | State the applicable property and its hypotheses. Lead with the teacher’s direct syllabus formula when it applies. Substitute the actual values, including any sign factor. |
+| P05, P06 | GOLD-04, 07 | Once a sufficient identity is proved, state its consequence and stop. Keep a check when it establishes sufficiency or rules out an invalid candidate. |
+| P07 | GOLD-09 | When one two-sided inequality suffices, identify both terms and simplify the two bounds together, retaining absolute values until the sign is clear. |
+| P08, P09 | GOLD-08, 10, 11 | Compare analogous examples and exercises in both languages. Transfer the method using each problem’s own givens. Keep distinct useful methods and all subdivisions under the original question. |
+| P10, P12 | GOLD-12 | Check denominators and formula domains before substitution or cancellation. Separate zero and other exceptional cases first. Verify every candidate when a step may lose equivalence. |
+| Equality addendum | GOLD-01, 06 | For equal complex numbers, write the complete equality in standard form before comparing real parts and imaginary coefficients. Show both rearrangements, elimination and back-substitution. |

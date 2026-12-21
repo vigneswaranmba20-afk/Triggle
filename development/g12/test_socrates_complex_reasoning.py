@@ -117,8 +117,8 @@ class ComplexReasoning(unittest.TestCase):
         self.assertIn(r'P=Q\overline{(z_1+z_2+z_3)}', exam)
         self.assertNotIn('504', ''.join(exam))
         method_two = self.work[rid][3]
-        self.assertIn('Method 2', method_two[0]['en'])
-        self.assertIn('முறை 2', method_two[0]['ta'])
+        self.assertIn('Alternative', method_two[0]['en'])
+        self.assertIn('மாற்று முறை', method_two[0]['ta'])
         self.assertIn('504+72S', ''.join(method_two[-1]['math']))
         self.assertEqual(method_two[-1]['math'][-1], r'|P|=\sqrt{36}=6')
 

@@ -102,6 +102,8 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         raise ValueError(f"Missing GURU routes: {list(chapter_one | derivations | walkthroughs)}")
     from edition2025 import rajeswaran
     rajeswaran.attach(rows)
+    from edition2025 import record321
+    record321.attach(rows)
     from difficulty import textbook_difficulty
     difficulty, _ = textbook_difficulty(rows)
     for row in rows:

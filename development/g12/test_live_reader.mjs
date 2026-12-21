@@ -41,8 +41,9 @@ export async function checkComplexSolutions(page, preview) {
       await page.evaluate(route => { location.hash = route; }, id);
       const main = page.locator(`main[data-route="${id}"]`);
       await main.locator('.vp-toggle').waitFor();
-      const parts = {'ex2.2-q1-i': 6, 'ex2.4-q5-i': 2, 'ex2.6-q4-i': 3, 'ex2.6-q4-ii': 3, 'ex2.6-q4-iii': 3, 'ex2.6-q5-i': 2}[key] || 0;
+      const sharedParts = {'ex2.2-q1-i': 6, 'ex2.4-q5-i': 2, 'ex2.6-q4-i': 3, 'ex2.6-q4-ii': 3, 'ex2.6-q4-iii': 3, 'ex2.6-q5-i': 2}[key] || 0;
       for (const mode of ['exam', 'detailed']) {
+        const parts = sharedParts || (mode === "detailed" ? {"ex2.4-q7-i":2, "ex2.5-q10-i":3, "ex2.5-q10-ii":3, "ex2.5-q10-iii":3}[key] : 0) || 0;
         await main.locator(`.vp-toggle [data-mode="${mode}"]`).tap();
         const panel = main.locator(`.vp-panel[data-mode="${mode}"]`);
         await panel.waitFor();
