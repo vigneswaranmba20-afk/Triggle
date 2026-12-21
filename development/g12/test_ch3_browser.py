@@ -121,7 +121,7 @@ def run(build):
     print('PASS all 55 Chapter 3 routes in EN/TA at 360/390/412px, exact source rendering, diagram, navigation and offline reload.')
 
 
-def assert_socrates_paragraph(page, stage, raw):
+def assert_socrates_paragraph(page, stage, raw, *, display_math=()):
     """Verify authored prose and every math span independently, not literal markup."""
     step = stage.locator(':scope > .step')
     expect(step).to_have_count(1)
@@ -137,7 +137,7 @@ def assert_socrates_paragraph(page, stage, raw):
         }"""
     )
     assert actual_prose == re.sub(r'\s+', '', prose), (actual_prose, prose)
-    expected_tex = page.evaluate('(forms)=>forms.map(localizeTex)', parts[1::2])
+    expected_tex = page.evaluate('(forms)=>forms.map(localizeTex)', [*parts[1::2], *display_math])
     assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == expected_tex, raw
     expect(step.locator('.katex-error')).to_have_count(0)
 
