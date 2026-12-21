@@ -72,6 +72,7 @@ async function run() {
               if (kind === 'proof')
                 return [el, el.querySelector('.vp-live') || document.querySelector('.vp-check')];
               if (kind === 'athena') return q(':scope>label,.observation');
+              if (kind === 'reference') return [el, ...q('.formula, .study-plot, .study-result, .study-actions')];
               if (kind === 'discovery') {
                 if (el.querySelector('.zen-instrument'))
                   return q(
@@ -431,6 +432,11 @@ async function run() {
           );
           await audit('discovery', '.glee-lab');
         }
+      for (const r of await p.evaluate(() => Object.keys(ReferenceStudy.routes))) {
+        await go(r);
+        await p.locator('details:has(> .reference-study) > summary').click();
+        await audit('reference', '.reference-study');
+      }
       await go('g12-ch6-ex6.1-q9');
       await p.locator('button[data-mode=detailed]').first().click();
       await audit('proof', '.vp-figure:has(input)');
@@ -470,7 +476,7 @@ async function run() {
     if (errors.length) throw Error(errors.join('\n'));
     const counts = new Map([
       ['10', 99],
-      ['public', 16],
+      ['public', 34],
       ['teacher', 72],
     ]);
     for (const [key, count] of counts) {

@@ -50,7 +50,11 @@ window.GoldLibrary = (() => {
     }
   }
   function proof(route,item) {
-    const section = el('section','','glee-proof-section');
+    const calm = route.startsWith('library-3/');
+    const advanced = calm && item.id === 'complete';
+    const section = calm ? ChapterTwoLibrary.disclosure(route+'/proof', advanced
+      ? T('Optional advanced proof · beyond the syllabus','விருப்ப உயர் நிலை நிரூபணம் · பாடத்திட்டத்திற்கு அப்பால்')
+      : T('Why it works','ஏன் இது சரி?'), 'glee-proof-section') : el('section','','glee-proof-section');
     const head = el('div','','glee-proof-head');
     const controls = el('div','','glee-mode-switch');
     controls.setAttribute('role','group');
@@ -65,7 +69,10 @@ window.GoldLibrary = (() => {
     }
     for (const mode of ['exam','detailed']) {
       const exam = mode === 'exam';
-      const button = el('button',exam ? T('Exam Mode','தேர்வு முறை') : T('Detailed Mode','விரிவான முறை'),'glee-mode-btn');
+      const label = calm
+        ? (exam ? T('Short proof','சுருக்கமான நிரூபணம்') : T('Guided steps','படிப்படியான விளக்கம்'))
+        : (exam ? T('Exam Mode','தேர்வு முறை') : T('Detailed Mode','விரிவான முறை'));
+      const button = el('button',label,'glee-mode-btn');
       button.type = 'button';
       button.dataset.proofMode = mode;
       button.onclick = () => change(mode);
@@ -92,15 +99,21 @@ window.GoldLibrary = (() => {
     const article = el('article','','book-paper glee-paper glee-paper-'+group);
     const tag = classification(n,group,item);
     const theorem = group === 'theorems';
-    if (tag) {
+    const calm = n === 3;
+    if (!calm && tag) {
       const meta = el('div','','glee-meta');
       meta.append(el('span',tag,'glee-badge glee-badge-'+(theorem?'theorem':group)));
       article.append(meta);
     }
     const section = el('section');
-    section.append(el('h2',theorem ? T('Statement','கூற்று') :
+    if (calm) section.className = 'calm-core';
+    section.append(el('h2',calm && item.id === 'complete' ? T('Textbook statement','பாடநூல் கூற்று') : theorem ? T('Statement','கூற்று') :
       group === 'formulas' ? T('Formula','சூத்திரம்') : T('Definition','வரையறை')));
-    blocks(section,item.main,true);
+    if (calm && item.id === 'complete') {
+      blocks(section,item.main.slice(0,1));
+      section.append(el('h2',T('Consequence of repeated division','தொடர் வகுத்தலின் விளைவு')));
+      blocks(section,item.main.slice(1),true);
+    } else blocks(section,item.main,true);
     const video = window.GoldVideo?.(route,lang);
     if (video) {
       if (theorem) section.append(video);
@@ -116,7 +129,7 @@ window.GoldLibrary = (() => {
       section.append(why);
     }
     article.append(section);
-    if (theorem) article.append(proof(route,item));
+    if (!calm && theorem) article.append(proof(route,item));
     const use = el('section','','glee-helps');
     use.append(el('h2',T('Application','பயன்பாடு')));
     blocks(use,item.apply);
@@ -126,8 +139,16 @@ window.GoldLibrary = (() => {
     for (const g of Object.keys(item.groups)) {
       if (g !== group) links.append(link(title(g),'library-'+n+'/'+g+'/'+item.id,'glee-link-pill'));
     }
-    use.append(links);
-    article.append(use,el('p',T('Mathematics XII · Vol. I · 2025 · p. ','கணிதவியல் XII · தொகுதி I · 2025 · ப. ')+item.pages[lang],'glee-ref'));
+    if (calm) {
+      use.className = 'calm-example';
+      const apply = ChapterTwoLibrary.disclosure(route+'/apply',T('Apply in Chapter 3','அத்தியாயம் 3-இல் பயன்படுத்துக'),'glee-helps');
+      apply.append(links);
+      article.append(use, ...ReferenceStudy.panels(route));
+      if (theorem) article.append(proof(route,item));
+      article.append(apply);
+    } else article.append(use);
+    if (!calm) use.append(links);
+    article.append(el('p',T('Mathematics XII · Vol. I · 2025 · p. ','கணிதவியல் XII · தொகுதி I · 2025 · ப. ')+item.pages[lang],'glee-ref'));
     return article;
   }
   function render(route) {
@@ -152,6 +173,16 @@ window.GoldLibrary = (() => {
     const top = el('div','','book-top');
     top.append(link('← '+(item ? T(...groups[group].slice(2)) : chapter),item ? index : 'chapter-'+n,'book-back'));
     if (item) top.append(el('span',(position+1)+' / '+list.length,'book-number'));
+    if (n === 3 && item) {
+      shell.classList.add('calm-reference');
+      const head = el('header','','calm-heading');
+      head.append(el('p',classification(n,group,item) || title(group),'calm-kicker'),el('h1',heading));
+      const nav = compact => ChapterTwoLibrary.adjacent(group,list,position,compact,n);
+      shell.append(top,nav(true),head,paper(n,group,item,route),
+        el('p',chapter+T(' reference library · Pending teacher review.',
+          ' குறிப்பு நூலகம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.'),'glee-review-note'),nav(false));
+      return;
+    }
     shell.append(top,el('h1',heading),el('p',chapter+T(' reference library · Pending teacher review.',
       ' குறிப்பு நூலகம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.'),'glee-review-note'));
     const nav = el('nav','',item ? 'book-pages' : 'book-list');

@@ -54,7 +54,8 @@ For a real quadratic with leading coefficient a nonzero, the discriminant D sepa
 
 FT1 complete 102 109-110 15 3.2
 Fundamental theorem of algebra|இயற்கணிதத்தின் அடிப்படைத் தேற்றம்
-Every nonconstant complex polynomial P of degree n has a complex zero. Repeated division then gives exactly n roots counted with multiplicity. Here a is the leading coefficient.|படி n உடைய மாறிலியல்லாத ஒவ்வொரு கலப்பெண் கோவைக்கும் ஒரு கலப்பெண் மூலம் உண்டு. தொடர்ந்து வகுக்க, மடங்கெண்களுடன் சரியாக n மூலங்கள் கிடைக்கும். a தலைமைக் கெழு.
+Every nonconstant complex polynomial P of degree n has a complex zero.|படி n உடைய மாறிலியல்லாத ஒவ்வொரு கலப்பெண் பல்லுறுப்புக்கோவைக்கும் குறைந்தது ஒரு கலப்பெண் மூலம் உண்டு.
+Each linear factor removed lowers the degree by one. Apply the theorem again while the quotient is nonconstant. This gives exactly n roots counted with multiplicity. Here a is the leading coefficient.|ஒவ்வொரு நேரிய காரணியையும் நீக்கும்போது படி ஒன்று குறையும். ஈவு மாறிலியாகும் வரை தேற்றத்தை மீண்டும் பயன்படுத்தினால் மடங்கெண்களுடன் சரியாக n மூலங்கள் கிடைக்கும். இங்கு a முதன்மைக் கெழு.
 =P(x)=a\prod_{j=1}^n(x-r_j),\quad a\ne0
 !The book states existence. For an extension proof, minimise the modulus. At a nonzero minimum choose a small increment making the first nonconstant term oppose the constant. Higher powers are smaller, a contradiction. Divide out each root.|நூலில் இருப்பு கூறப்பட்டுள்ளது. மேலதிக நிரூபணத்தில் மட்டு மதிப்பைச் சிறுமமாக்குக. அது பூச்சியமில்லை எனில் முதல் மாறும் உறுப்பு மாறிலிக்கு எதிர்திசையில் அமையச் சிறிய மாற்றம் எடுக்கலாம். உயர் அடுக்குகளின் பங்கு சிறிது என்பதால் முரண்பாடு. ஒவ்வொரு மூலத்தையும் பிரிக்கவும்.
 >Beyond the syllabus we use the extreme value theorem. Far from zero the leading term dominates, so outside a large disc the modulus exceeds its value at zero. Continuity gives a minimum at z in the closed disc.|பாடத்துக்கு அப்பாற்பட்ட மீப்பெரு மீச்சிறு மதிப்புத் தேற்றத்தைப் பயன்படுத்துவோம். தொலைவில் தலை உறுப்பு மேலோங்குவதால் பெரிய வட்டத்துக்கு வெளியே மட்டு மதிப்பு ஆதியிலுள்ளதை விட அதிகம். தொடர்ச்சியால் மூடிய வட்டில் z இல் சிறுமம் உண்டு.
@@ -62,6 +63,7 @@ Every nonconstant complex polynomial P of degree n has a complex zero. Repeated 
 =bu^k=-|b|;;\dfrac{P(z+tu)}{P(z)}=1-|b|t^k+t^{k+1}H(t)
 >The remaining polynomial H is bounded by M on the unit interval. For small positive t both inequalities below hold. The triangle inequality makes the ratio strictly smaller than one. Thus a zero exists. Division leaves degree one less until a constant remains.|மீதமுள்ள கோவை H இன் மட்டு அலகு இடைவெளியில் M ஐ மிகாது. சிறிய நேர்ம t க்கு கீழுள்ள இரு நிபந்தனைகளும் உண்டு. முக்கோணச் சமனின்மையால் விகிதத்தின் மட்டு ஒன்றைவிடக் குறையும். ஆகவே மூலம் உண்டு. வகுத்துப் படியைக் குறைத்தால் இறுதியில் மாறிலி எஞ்சும்.
 =Mt<|b|,\quad |b|t^k<1
+=\left|\dfrac{P(z+tu)}{P(z)}\right|;;\le 1-|b|t^k+Mt^{k+1};;=1-t^k(|b|-Mt)<1
 +Two distinct roots can account for all four places.|இரு வெவ்வேறு மூலங்களே நான்கு இடங்களையும் நிரப்பலாம்.
 =(x^2+1)^2=(x-i)^2(x+i)^2
 

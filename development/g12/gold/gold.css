@@ -33,3 +33,73 @@ main .gold-tiles .hub-tile-meta {
     }
   }
 }
+
+/* Calm reference instruments. Leave space for the result when predicting. */
+.reference-study {
+  max-width: 29rem;
+  margin: 0 auto 1rem;
+  text-align: center;
+  line-height: 1.45;
+  scroll-margin-top: 5rem;
+}
+.reference-study .study-prompt { font-weight: 600; }
+.calm-reference .reference-study .formula { padding: .15rem 0; margin: 0; }
+.reference-study .zen-integer { margin-bottom: .15rem; }
+.reference-study .zen-integer output { min-width: 3ch; }
+.study-plot { min-height: 180px; display: grid; place-items: center; }
+.study-plot svg {
+  width: 100%;
+  max-width: 280px;
+  display: block;
+  fill: none;
+  stroke: #166353;
+  stroke-width: 2.6;
+  background: #fafbf7;
+  border-radius: .8rem;
+}
+.study-plot .grid { stroke: #dfe6df; stroke-width: .75; }
+.study-plot .axes { stroke: #828c87; stroke-width: 1.3; }
+.study-plot .point { fill: #166353; }
+.study-plot .ring, .study-plot .accent { stroke: #793974; }
+.study-plot .guide { stroke: #596960; stroke-width: 1.6; stroke-dasharray: 4 3; }
+.study-plot .direct { stroke: #ccaa59; stroke-width: 8; }
+.study-plot text {
+  fill: #33443d;
+  stroke: #fafbf7;
+  stroke-width: 3;
+  paint-order: stroke;
+  text-anchor: middle;
+  font: 600 15px system-ui;
+}
+.study-result { min-height: 7rem; display: grid; align-content: center; }
+.study-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
+.reference-study .study-actions button {
+  min-width: 48px;
+  min-height: 44px;
+  padding: .3rem .7rem;
+  font: inherit;
+  font-weight: 600;
+  border: 1px solid var(--glee-border);
+  border-radius: .7rem;
+  color: var(--glee-accent);
+  background: white;
+  cursor: pointer;
+}
+.reference-study .study-actions button:is([aria-pressed=true],[aria-expanded]) {
+  background: var(--glee-accent);
+  color: white;
+}
+.reference-practice .reference-step summary {
+  padding: .6rem;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--glee-accent);
+  font-weight: 600;
+}
+.reference-step summary:focus-visible, .reference-study button:focus-visible {
+  outline: 3px solid #165e9c;
+}
+@media (max-height: 700px) {
+  .study-plot { min-height: 144px; }
+  .study-plot svg { max-width: 225px; }
+}

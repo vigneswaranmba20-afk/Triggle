@@ -1299,7 +1299,7 @@ window.ChapterTwoBook = (() => {
         guruPart('Given & to prove', 'கொடுக்கப்பட்டவையும் நிரூபிக்க வேண்டியதும்',
           p('Given non-zero @0 (@1) and positive integer @2, derive all @2 distinct solutions of @3. Then for @4 (@5), prove the sum of all @2 roots of unity is @6 and their product is @7.',
             'பூஜ்ஜியமற்ற @0 (@1) மற்றும் மிகை முழு எண் @2-க்கு @3-இன் @2 வெவ்வேறான தீர்வுகளை வருவிக்கவும். பின்னர் @4 (@5)-க்கு ஒன்றின் அனைத்து @2 மூலங்களின் கூட்டுத்தொகை @6 எனவும் பெருக்கற்பலன் @7 எனவும் நிரூபிக்கவும்.',
-            m`z=r(\cos\theta+i\sin\theta)`, 'r>0', 'n', 'w^n=z', 'z^n=1', m`n\ge 2`, '0', '(-1)^{n-1}')),
+            m`z=r(\cos\theta+i\sin\theta)`, 'r>0', 'n', 'w^n=z', m`z=1\implies w^n=1`, m`n\ge 2`, '0', '(-1)^{n-1}')),
         guruPart('Properties used & why applicable', 'பயன்படும் பண்புகளும் காரணமும்',
           p('Uses periodicity of @0 and @1 (period @2), De Moivre’s Theorem for positive integer @3, the geometric progression sum formula (applicable because @4 for @5), and Euler’s identity @6.',
             '@0, @1-இன் சுழற்சிப் பண்பு (கால அளவு @2), மிகை முழு எண் @3-க்கான டி மாய்வரின் தேற்றம், பெருக்குத் தொடர் கூட்டுத்தொகைச் சூத்திரம் (@5 எனும்போது @4 என்பதால் பொருந்தும்) மற்றும் ஆய்லர் முற்றொருமை @6 ஆகியவை பயன்படுத்தப்படுகின்றன.',

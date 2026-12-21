@@ -1,0 +1,350 @@
+'use strict';
+// Original reference illustrations. The route map doubles as the ZEN MICRO inventory.
+window.ReferenceStudy = (() => {
+  const {integerControl, disclosure} = ChapterTwoLibrary;
+  const routes = {
+    'library-2/definitions/imaginary-unit': 'turn',
+    'library-2/formulas/powers-of-i': 'turn',
+    'library-2/definitions/rectangular-form': 'point',
+    'library-2/definitions/argand-plane': 'point',
+    'library-2/definitions/conjugate': 'reflect',
+    'library-2/formulas/conjugation': 'reflect',
+    'library-2/definitions/modulus': 'length',
+    'library-2/formulas/modulus': 'length',
+    'library-2/formulas/complex-arithmetic': 'arithmetic',
+    'library-2/theorems/triangle-inequality': 'triangle',
+    'library-3/definitions/multiplicity': 'factors',
+    'library-3/formulas/multiplicity': 'factors',
+    'library-3/theorems/multiplicity': 'factors',
+    'library-3/formulas/vieta': 'coefficients',
+    'library-3/theorems/vieta': 'coefficients',
+    'library-3/formulas/discriminant': 'discriminant',
+    'library-3/theorems/discriminant': 'discriminant',
+    'library-3/formulas/transform': 'shift'
+  };
+  const memory = new Map();
+  const tex = String.raw;
+  const term = (n, unit='') => n ? (n>0?'+':'-') + (unit && Math.abs(n)===1?'':Math.abs(n)) + unit : '';
+  const complex = (a,b) => a ? a + term(b,'i') : term(b,'i').replace(/^\+/,'') || '0';
+  const factor = r => r ? `(x${term(-r)})` : 'x';
+  const radical = n => Number.isInteger(Math.sqrt(n)) ? String(Math.sqrt(n)) : tex`\sqrt{${n}}`;
+  const pair = (x,y) => `(${x},${y})`;
+  const origin = [0,0];
+
+  // The scale never follows the data. Invert y only at the SVG boundary.
+  function plane(kind, values, operation) {
+    const [a,b] = values;
+    const polynomial = ['factors','coefficients','discriminant','shift'].includes(kind);
+    const unit = kind==='turn' ? 64 : 17;
+    const xy = ([x,y]) => [150+x*unit,96-y*unit];
+    const line = (p,q,style='') => `<path class="${style}" d="M${xy(p)}L${xy(q)}"/>`;
+    const label = (x,y,t) => `<text x="${x}" y="${y}">${t}</text>`;
+    const mark = (p,ring=false) => {
+      const [x,y] = xy(p);
+      return `<circle class="${ring?'ring':'point'}" cx="${x}" cy="${y}" r="${ring?8:4.5}"/>`;
+    };
+    const vector = (p,q,style='') => {
+      const [x,y] = xy(q), [u,v] = xy(p);
+      if (x===u && y===v) return '';
+      const angle = Math.atan2(y-v,x-u)*180/Math.PI;
+      return line(p,q,style)+`<path class="${style}" transform="translate(${x} ${y}) rotate(${angle})" d="M-9 -5L0 0L-9 5"/>`;
+    };
+    let drawing = '', result, reason;
+    if (kind==='turn') {
+      const r = ((a%4)+4)%4, q = (a-r)/4;
+      const points = [[1,0],[0,1],[-1,0],[0,-1]];
+      const names = ['1','i','-1','-i'];
+      const sign = Math.sign(a);
+      drawing = '<circle class="guide" cx="150" cy="96" r="64"/>' +
+        label(227,85,'1') + label(166,24,'i') + label(68,85,'−1') + label(169,174,'−i') +
+        points.map(p=>mark(p)).join('') + line(origin,points[r]) + mark(points[r],true);
+      // Trace the last signed step, including the return at a multiple of four.
+      if (sign) drawing += `<g transform="rotate(${-90*r} 150 96)"><path class="accent" d="M150 ${96+64*sign}A64 64 0 0 ${sign<0?1:0} 214 96 M201 ${96+27*sign}L211 ${96+20*sign}L214 ${96+31*sign}"/></g>`;
+      result = [tex`${a}=4\cdot(${q})+${r}`,tex`i^{${a}}=${a===r?'':`i^{${r}}=`}${names[r]}`];
+      reason = a<0 ? T(`Quarter turns clockwise · ${-a}`,`கடிகாரத் திசையில் ${-a} கால் சுற்றுகள்.`)
+        : a ? T(`Quarter turns anticlockwise · ${a}`,`கடிகார எதிர்த்திசையில் ${a} கால் சுற்றுகள்.`)
+          : T('Zero turns. Start at 1.','சுற்றுகள் இல்லை. தொடக்கம் 1.');
+    } else if (polynomial) {
+      const shift = kind==='shift', disc = kind==='discriminant';
+      // Exact quadratic Bézier for x² + bx + c over [-5,5]. The middle control
+      // is at the intersection of the two endpoint tangents.
+      function curve(b,c,style='') {
+        const y = x => x*x+b*x+c;
+        return `<path class="${style}" d="M${xy([-5,y(-5)])}Q${xy([0,c-25])} ${xy([5,y(5)])}"/>`;
+      }
+      if (disc) {
+        drawing = curve(0,a) + mark([0,a]);
+        if (a<=0) drawing += mark([-Math.sqrt(-a),0],true) + (a ? mark([Math.sqrt(-a),0],true) : '');
+        const root = a ? tex`\pm ${a===1?'':radical(Math.abs(a))}${a>0?'i':''}` : '0';
+        result = [tex`P(x)=x^2${term(a)},\quad D=${-4*a}`, tex`x^2=${-a}\implies x=${root}`];
+        reason = a>0 ? T('No real intercepts. Two nonreal roots.','மெய் வெட்டுப்புள்ளி இல்லை. இரு மெய்யற்ற மூலங்கள்.')
+          : a ? T('Two crossings, two real roots.','இரு வெட்டுப்புள்ளிகள், இரு மெய் மூலங்கள்.')
+            : T('One contact, a double root.','ஒரு தொடுபுள்ளி, இரட்டை மூலம்.');
+      } else {
+        const r = shift ? a-1 : -1, s = shift ? a+2 : a;
+        const sum = r+s, product = r*s;
+        if (shift && a) drawing += curve(-1,-2,'guide');
+        drawing += curve(-sum,product) + mark([r,0]) + mark([s,0],true);
+        const factors = r===s ? `${factor(r)}^2` : factor(r)+factor(s);
+        const expanded = `x^2${term(-sum,'x')}${term(product)}`;
+        result = [shift ? `P(x${term(-a)})=${factors}` : `P(x)=${factors}`, `=${expanded}`,
+          shift ? tex`(-1,2)\to ${pair(r,s)}` : tex`r+s=${sum},\quad rs=${product}`];
+        reason = shift ? T('Both roots move by h. The gap stays 3.','இரு மூலங்களும் h அளவு நகரும். இடைவெளி 3.')
+          : r===s ? T('Double root at −1. The curve turns back.','−1 இரட்டை மூலம். வளைவு திரும்புகிறது.')
+          : T('The dot stays at −1. The ring marks s.','புள்ளி −1 இல் நிலைக்கும். வளையம் s ஐக் குறிக்கும்.');
+      }
+    } else if (kind==='triangle') {
+      const p = [2,0], end = [2+a,b];
+      const direct = radical((a+2)**2+b*b), second = radical(a*a+b*b);
+      drawing = line(origin,end,'direct') + vector(origin,p) + vector(p,end,'accent') + mark(end,true);
+      result = [tex`|z+w|\le |z|+|w|`,tex`${direct}${!b && a>=0?'=':'<'}2+${second}`];
+      reason = b ? T('The bent path is longer.','வளைந்த பாதை நீளமானது.')
+        : a<0 ? T('Backtracking makes the path longer.','எதிர்த்திசையில் செல்வதால் பாதை நீள்கிறது.')
+        : a ? T('Same direction gives equality.','ஒரே திசையில் சமம்.')
+        : T('A zero step also gives equality.','ஓர் அடி பூச்சியமானாலும் சமம்.');
+    } else {
+      const p = [a,b], z = complex(a,b);
+      drawing = line(origin,[a,0],'guide')+line([a,0],p,'guide')+vector(origin,p)+mark(p);
+      result = [tex`z=${z}\ \longleftrightarrow\ ${pair(a,b)}`];
+      reason = T('Read a across, then b vertically.','கிடைமட்டமாக a, செங்குத்தாக b.');
+      if (kind==='length') {
+        const n = a*a+b*b;
+        result.push(tex`|z|=\sqrt{${a*a}+${b*b}}=${radical(n)}`);
+        reason = T('Distance from zero is nonnegative.','ஆதியிலிருந்து தொலைவு எதிரற்றது.');
+      }
+      if (kind==='reflect' || kind==='arithmetic') {
+        const reflect = kind==='reflect';
+        const [expr,x,y] = reflect ? [tex`\bar z`,a,-b] : [
+          ['z+i',a,b+1],['z-i',a,b-1],['iz',-b,a],[tex`\dfrac{z}{i}`,b,-a]
+        ][operation];
+        drawing += vector(reflect || operation>=2 ? origin : p,[x,y],'accent') + mark([x,y],true);
+        result.push(tex`${expr}=${complex(x,y)}`);
+        reason = reflect ? T('The ring shows the reflection in the real axis.','வளையம் மெய் அச்சில் எதிரொளித்த புள்ளி.')
+          : [T('Move up one unit.','ஓரலகு மேலே நகர்க.'),T('Move down one unit.','ஓரலகு கீழே நகர்க.'),
+            T('Turn 90° anticlockwise.','கடிகார எதிர்த்திசையில் 90° திருப்புக.'),T('Turn 90° clockwise.','கடிகாரத் திசையில் 90° திருப்புக.')][operation];
+      }
+    }
+    const grid = Array.from({length:15},(_,k)=>k-7).map(k=>
+      line([k,-5],[k,5])+(Math.abs(k)<=5 ? line([-7,k],[7,k]) : '')).join('');
+    const axes = '<path class="axes" d="M12 96H288M150 6V186"/>' +
+      label(282,114,polynomial?'x':'Re') + label(polynomial ? 17 : 135,13,polynomial?'P(x)':'Im');
+    const ticks = kind==='turn' ? '' : [-4,-2,0,2,4].map(x=>label(150+x*unit,187,String(x))).join('') +
+      [-4,-2,2,4].map(y=>label(16,101-y*unit,String(y))).join('');
+    return {drawing:`<svg viewBox="0 0 300 192" role="img"><g class="grid">${grid}</g>${axes}${drawing}${ticks}</svg>`,result,reason};
+  }
+
+  // Each prompt varies one relationship. A prediction removes the whole answer
+  // (including the graph and MathML) while keeping inputs and the question.
+  function instrument(route, kind) {
+    const prompts = {
+      turn: T('Where does the power of i land?','i இன் அடுக்கு எந்தப் புள்ளியைத் தரும்?'),
+      point: T('Where is the point a + bi?','a + bi என்ற புள்ளி எங்கே?'),
+      reflect: T('Which coordinate changes sign?','எந்த ஆயத்தின் குறி மாறும்?'),
+      length: T('How far is a + bi from zero?','ஆதியிலிருந்து a + bi இன் தொலைவு என்ன?'),
+      arithmetic: T('How does i move the point?','i ஆல் புள்ளி எவ்வாறு நகரும்?'),
+      triangle: T('When is the direct path just as long?','நேர்ப் பாதையின் நீளம் எப்போது சமம்?'),
+      factors: T('When do the roots coincide?','மூலங்கள் எப்போது ஒன்றாகும்?'),
+      coefficients: T('How does s change the coefficients?','s மாறினால் கெழுக்கள் எப்படி மாறும்?'),
+      discriminant: T('How many real zeros?','எத்தனை மெய்ப் பூச்சியங்கள்?'),
+      shift: T('Where do the roots move?','மூலங்கள் எங்கே நகரும்?')
+    };
+    const fields = {
+      turn: [['n',-16,16,route.includes('powers')?-1:1]],
+      triangle: [['a',-3,3,1],['b',-3,3,2]],
+      factors: [['s',-3,3,2]], coefficients: [['s',-3,3,2]],
+      discriminant: [['c',-4,4,-1]], shift: [['h',-2,2,1]]
+    }[kind] || [['a',-3,3,2],['b',-3,3,-1]];
+    const state = memory.get(route) || {values:fields.map(f=>f[3]), predict:false, operation:0};
+    memory.set(route,state);
+    const panel = disclosure(route+'/study',T('Explore','ஆராய்க'),'reference-panel');
+    const box = el('div','','reference-study');
+    box.dataset.studyKind = kind;
+    const question = el('div',prompts[kind],'study-prompt');
+    const rule = {
+      turn: tex`i^4=1,\quad n=4q+r,\quad 0\le r<4`,
+      point: tex`a+bi\longleftrightarrow(a,b)`,
+      length: tex`|z|^2=a^2+b^2`,
+      reflect: tex`z=a+bi,\quad \bar z=a-bi`,
+      arithmetic: 'z=a+bi',
+      triangle: tex`z=2,\quad w=a+bi`,
+      factors: 'P(x)=(x+1)(x-s)',
+      coefficients: 'x^2-(r+s)x+rs,\\quad r=-1',
+      discriminant: 'P(x)=x^2+c,\\quad D=-4c',
+      shift: 'P(x)=(x+1)(x-2)'
+    }[kind];
+    const buttons = el('div','','study-actions');
+    const predict = el('button'), reset = el('button',T('Reset','மீட்டமை'));
+    predict.type = reset.type = 'button';
+    buttons.append(predict,reset);
+    const controls = fields.map(([name,min,max,initial],i)=>{
+      const control = integerControl(name,name,min,max,initial);
+      control.input.value = state.values[i];
+      control.input.dispatchEvent(new Event('input'));
+      control.input.oninput = () => {
+        state.values[i] = control.input.valueAsNumber;
+        update();
+      };
+      return control;
+    });
+    const operations = el('div','','study-actions');
+    if (kind==='arithmetic') {
+      for (const [i,sign] of ['+ i','− i','× i','÷ i'].entries()) {
+        const button = el('button',sign);
+        button.type = 'button';
+        button.onclick = () => { state.operation=i; update(); };
+        operations.append(button);
+      }
+    }
+    const plot = el('div','','study-plot');
+    const live = el('div','','study-result');
+    live.setAttribute('aria-live','polite');
+    live.setAttribute('aria-atomic','true');
+    function update() {
+      [...operations.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i===state.operation)));
+      predict.textContent = state.predict ? T('Reveal','காண்க') : T('Predict','கணிக்க');
+      predict.setAttribute('aria-expanded',String(!state.predict));
+      if (state.predict) {
+        plot.replaceChildren();
+        live.replaceChildren(T('Try it on paper, then reveal whenever you like.','தாளில் முயன்று விரும்பும்போது விடையைக் காண்க.'));
+      } else {
+        const {drawing,result,reason} = plane(kind,state.values,state.operation);
+        plot.innerHTML = drawing;
+        plot.firstChild.setAttribute('aria-label',reason);
+        live.replaceChildren(...result.map(x=>math(x)),el('div',reason));
+      }
+      queueFormulaLayout();
+    }
+    predict.onclick = () => { state.predict=!state.predict; update(); };
+    reset.onclick = () => {
+      state.predict=false;
+      state.operation=0;
+      for (const {input} of controls) {
+        input.value=input.dataset.initial;
+        input.dispatchEvent(new Event('input'));
+      }
+    };
+    box.append(question,math(rule),...controls.map(c=>c.row),operations,plot,live,buttons);
+    panel.append(box);
+    const support = {
+      turn: [T('One step back divides by i. Check by multiplying back.', 'ஓரடி பின்னே செல்ல i ஆல் வகுக்கவும். மீண்டும் பெருக்கிச் சரிபார்க்கவும்.'),tex`i(-i)=-i^2=1`],
+      arithmetic: [T('Multiplication by i swaps the coordinates and reverses the sign of the new real part.', 'i ஆல் பெருக்கினால் ஆயங்கள் இடம் மாறும். புதிய மெய்ப் பகுதியின் குறி மாறும்.'),tex`i(a+bi)=-b+ai`],
+      triangle: [T('Make b zero. Compare positive, negative and zero values of a. The ring marks the end of the second step.', 'b ஐப் பூச்சியமாக்கி a இன் மிகை, குறை, பூச்சிய மதிப்புகளை ஒப்பிடுக. வளையம் இரண்டாம் அடியின் முடிவு.'),tex`|2+a|\le 2+|a|`],
+      factors: [T('Set s to −1. Two copies of one factor give just one distinct root.', 's க்கு −1 இடுக. ஒரே காரணி இருமுறை வந்தாலும் ஒரே ஒரு வேறுபட்ட மூலம் கிடைக்கும்.'),tex`(x+1)(x+1)=(x+1)^2`],
+      coefficients: [T('Multiply the brackets. Combine the two linear terms before reading the coefficient.', 'அடைப்புக்குறிகளைப் பெருக்கி நேரிய உறுப்புகளைச் சேர்த்த பின் கெழுவைக் காண்க.'),tex`-sx-rx=-(r+s)x`],
+      discriminant: [T('Only c changes. The vertex moves through the axis when c reaches zero.', 'c மட்டுமே மாறும். c பூச்சியமாகும்போது உச்சிப்புள்ளி அச்சில் அமையும்.'),tex`D=0^2-4(1)c=-4c`],
+      shift: [T('The dashed curve is the original. To recover the old input, subtract the shift.', 'கோடிட்ட வளைவு தொடக்க வரைபடம். பழைய உள்ளீட்டைப் பெற நகர்வைக் கழிக்கவும்.'),tex`x-h=r\iff x=r+h`]
+    }[kind];
+    if (support) {
+      const step = disclosure(route+'/support',T('Need a starting point?','எப்படித் தொடங்குவது?'));
+      step.className = 'reference-step';
+      step.append(el('p',support[0]),math(support[1]));
+      panel.append(step);
+    }
+    update();
+    return panel;
+  }
+
+  // Optional original paper tasks. Hints stay independent of the answer.
+  function practice(id) {
+    const tasks = {
+      turn: [
+        T('Find the power without the circle.','வட்டமின்றி மதிப்பைக் காண்க.'),'i^{-11}',
+        T('Use a nonnegative remainder. Dividing by i reverses the turn.','எதிரற்ற மீதியைப் பயன்படுத்துக. i ஆல் வகுத்தால் சுழற்சித் திசை மாறும்.'),
+        tex`-11=4(-3)+1,\quad i^{-11}=i`],
+      point: [
+        T('Find the two real coordinates.','இரு மெய் ஆயங்களையும் காண்க.'),'z=-5-4i',
+        T('The imaginary part is the real coefficient of i.','i இன் மெய்க் கெழுவே கற்பனைப் பகுதி.'),
+        tex`(\Re z,\Im z)=(-5,-4)`],
+      reflect: [
+        T('When do reflection and negation agree?','இணைக் கலப்பெண்ணும் எதிரெண்ணும் எப்போது சமம்?'),'\\bar z=-z',
+        T('Compare the real parts first.','முதலில் மெய்ப் பகுதிகளை ஒப்பிடுக.'),
+        tex`a=-a\iff a=0,\quad b\in\mathbb R`],
+      length: [
+        T('Find the distance to zero.','ஆதியிலிருந்து தொலைவைக் காண்க.'),'z=-5+12i',
+        T('The sum of squares gives the squared distance.','வர்க்கங்களின் கூடுதல் தொலைவின் வர்க்கம்.'),
+        tex`|z|=\sqrt{25+144}=13`],
+      arithmetic: [
+        T('Divide and check by multiplying back.','வகுத்து, மீண்டும் பெருக்கிச் சரிபார்க்கவும்.'),tex`\dfrac{4-5i}{i}`,
+        T('The reciprocal of i is −i.','i இன் பெருக்கல் நேர்மாறு −i.'),
+        tex`\dfrac{4-5i}{i}=-5-4i`],
+      triangle: [
+        T('Are both bounds equalities?','இரு எல்லைகளிலும் சமம் வருமா?'),'z=3i,\\quad w=-2i',
+        T('Opposite directions give the lower bound. If either vector is zero, both bounds agree.','எதிர்த்திசைகளில் கீழ் எல்லை கிடைக்கும். ஏதேனும் ஒரு திசையன் பூச்சியமானால் இரு எல்லைகளும் சமம்.'),
+        tex`|3-2|=|3i-2i|=1<5`],
+      factors: [
+        T('Find each root and its multiplicity.','ஒவ்வொரு மூலத்தையும் அதன் மடங்கெண்ணையும் காண்க.'),'P(x)=(x-4)^3(x+2)',
+        T('Count copies of each factor. Even multiplicity turns back. Odd multiplicity crosses.','ஒவ்வொரு காரணியும் எத்தனை முறை வருகிறது என எண்ணுக. இரட்டை மடங்கெண்ணில் வளைவு திரும்பும். ஒற்றை மடங்கெண்ணில் கடக்கும்.'),
+        tex`r=4,\ m=3;\quad r=-2,\ m=1`],
+      coefficients: [
+        T('Recover both roots. Check by expansion.','இரு மூலங்களையும் கண்டு விரித்துச் சரிபார்க்கவும்.'),'x^2+7x+10=0',
+        T('The sum is −7. A positive product means equal signs here.','கூடுதல் −7. பெருக்கற்பலன் மிகை என்பதால் இரண்டுக்கும் ஒரே குறி.'),
+        tex`(x+2)(x+5)=0\implies x=-2,-5`],
+      discriminant: [
+        T('Predict the real intersections, then solve.','மெய் வெட்டுப்புள்ளிகளைக் கணித்துத் தீர்க்கவும்.'),'x^2-4x+5=0',
+        T('Complete the square. A graph can miss nonreal roots.','முழு வர்க்கமாக்குக. மெய்யற்ற மூலங்கள் மெய் வரைபடத்தில் தெரியாது.'),
+        tex`(x-2)^2=-1\implies x=2\pm i`],
+      shift: [
+        T('Shift both roots three units left.','இரு மூலங்களையும் மூன்று அலகுகள் இடப்புறம் நகர்த்துக.'),'P(x)=x(x-4)',
+        T('To move left, add 3 inside the argument.','இடப்புறம் நகர்த்த x உடன் 3 ஐக் கூட்டுக.'),
+        tex`P(x+3)=(x+3)(x-1)`],
+      complete: [
+        T('Count distinct roots and then count with multiplicity.','வெவ்வேறு மூலங்களையும் மடங்கெண்களுடன் மூலங்களையும் எண்ணுக.'),'(x^2+1)^3=0',
+        T('Factor over the complex numbers first.','முதலில் கலப்பெண்களில் காரணிப்படுத்துக.'),
+        tex`(x-i)^3(x+i)^3=0,\quad 3+3=6`],
+      rational: [
+        T('Is this candidate a root?','இந்த மதிப்பு ஒரு மூலமா?'),'P(x)=2x^2+x-3,\\quad x=-1',
+        T('Divisibility suggests candidates. Substitution decides.','வகுபடும் தன்மை வாய்ப்புகளைத் தரும். பிரதியிட்டு முடிவு செய்க.'),
+        tex`P(-1)=2-1-3=-2\ne0`],
+      signs: [
+        T('Do two changes force two positive roots?','இரு குறி மாற்றங்கள் இருந்தால் இரு மிகை மூலங்கள் கட்டாயமா?'),'x^2-4x+8=0',
+        T('Sign changes give an upper bound. Check the discriminant.','குறி மாற்றங்கள் மேல் எல்லையைத் தரும். D ஐச் சரிபார்க்கவும்.'),
+        tex`D=16-32=-16<0`],
+      conjugate: [
+        T('Build a monic real quadratic with this root.','இம்மூலம் கொண்ட தலைஒற்றை மெய்க்கெழு இருபடிக் கோவையை அமைக்கவும்.'),'r=1+3i',
+        T('Real coefficients require the conjugate root too.','மெய்க் கெழுக்களுக்கு இணைக் கலப்பெண்ணும் மூலமாகும்.'),
+        tex`(x-1)^2+9=x^2-2x+10`],
+      reciprocal: [
+        T('Find the other root.','மற்ற மூலத்தைக் காண்க.'),'3x^2-10x+3=0,\\quad r=3',
+        T('Check the product of the two roots.','இரு மூலங்களின் பெருக்கற்பலனைச் சரிபார்க்கவும்.'),
+        tex`rs=1,\quad s=\dfrac13`]
+    };
+    return tasks[id];
+  }
+
+  function panels(route) {
+    const id = route.split('/').pop();
+    const kind = routes[route];
+    const panels = [];
+    if (kind) panels.push(instrument(route,kind));
+    const unity = ['roots-of-unity','roots-and-unity','nth-roots-and-unity'].includes(id);
+    if (unity || id==='complete' || id==='polynomial') {
+      const bridge = disclosure(route+'/bridge',T('One equation, two viewpoints','ஒரு சமன்பாடு, இரு பார்வைகள்'));
+      bridge.append(
+        el('p',T('Four quarter turns give the fourth roots of unity. Each point supplies a linear factor.',
+          'கால் சுற்றுகளால் ஒன்றின் நான்காம் படிமூலங்கள் கிடைக்கும். ஒவ்வொரு புள்ளியும் ஒரு நேரிய காரணியைத் தரும்.')),
+        math(tex`w^4=1,\quad w=1,i,-1,-i`),
+        math(tex`w^4-1=(w-1)(w+1)(w-i)(w+i)`),
+        el('p',T('The real graph has only two crossings. The complex plane shows all four roots.',
+          'மெய் வரைபடம் இரு இடங்களில் மட்டுமே அச்சைக் கடக்கும். கலப்பெண் தளத்தில் நான்கு மூலங்களும் தெரியும்.')),
+        link(unity ? T('Count roots in Chapter 3 →','அத்தியாயம் 3 · மூலங்களை எண்ணுக →')
+          : T('See the square in Chapter 2 →','அத்தியாயம் 2 · சதுரத்தைக் காண்க →'),
+          unity ? 'library-3/theorems/complete' : 'library-2/definitions/roots-of-unity','glee-link-pill'));
+      panels.push(bridge);
+    }
+    const task = practice(kind || (route.startsWith('library-3/') && id));
+    if (task) {
+      const [prompt,given,help,answer] = task;
+      const panel = disclosure(route+'/practice',T('Try on paper','தாளில் முயல்க'),'reference-practice');
+      const hint = disclosure(route+'/hint',T('A hint','சிறு குறிப்பு'));
+      const check = disclosure(route+'/check',T('Check your work','சரிபார்க்க'));
+      // Nested steps keep their own state on language changes.
+      hint.className = check.className = 'reference-step';
+      hint.append(el('p',help));
+      check.append(math(answer));
+      panel.append(el('p',prompt),math(given),hint,check);
+      panels.push(panel);
+    }
+    return panels;
+  }
+  return {routes, panels};
+})();
