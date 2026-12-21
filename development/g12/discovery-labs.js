@@ -410,7 +410,7 @@ export function targetLength(r, n) {
 function generalRoots(order, integerControl) {
   const controls = el('div','','zen-parameters'), values = el('div','','zen-target');
   const local = integerControl('target-order', T('Order n','படி n'), +order.min, +order.max, +order.dataset.initial);
-  const picker = el('div','','glee-figure');
+  const picker = el('div','','zen-target-picker');
   picker.append(local.row);
   const radius = field(controls,'radius',T('Radius r','ஆரம் r'),8,0,9);
   const angle = field(controls,'angle',T('Angle θ (°)','கோணம் θ (°)'),180,-180,180,15);

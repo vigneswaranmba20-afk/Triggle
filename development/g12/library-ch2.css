@@ -316,7 +316,7 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   line-height: 1.4;
 }
 .zen-integer span { padding-inline-start: .3rem; }
-:is(.glee-figure, .reference-study) .zen-integer output {
+:is(.glee-figure, .reference-study, .zen-target-picker) .zen-integer output {
   margin: 0;
   min-width: 2ch;
   padding: .16rem .36rem;
@@ -326,7 +326,7 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   font-variant-numeric: tabular-nums;
   font-weight: 750;
 }
-.calm-reference :is(.glee-figure, .reference-study) .zen-integer button {
+.calm-reference :is(.glee-figure, .reference-study, .zen-target-picker) .zen-integer button {
   flex: 0 0 44px;
   min-height: 44px;
   padding: 0;
@@ -339,8 +339,8 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   cursor: pointer;
 }
 .zen-integer button[aria-disabled=true] { opacity: .45; cursor: default; }
-.calm-reference :is(.glee-figure, .reference-study) .zen-integer button[aria-disabled=false]:active { background: var(--glee-accent); color: white; }
-:is(.glee-figure, .reference-study) .zen-integer input {
+.calm-reference :is(.glee-figure, .reference-study, .zen-target-picker) .zen-integer button[aria-disabled=false]:active { background: var(--glee-accent); color: white; }
+:is(.glee-figure, .reference-study, .zen-target-picker) .zen-integer input {
   flex: 1 1 5rem;
   min-width: 5rem;
   height: 44px;
