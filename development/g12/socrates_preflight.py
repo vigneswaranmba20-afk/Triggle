@@ -272,9 +272,18 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         if mode == "detailed":
             toggle.locator('[data-mode="detailed"]').tap()
             expect(panel).to_have_attribute("data-mode", "detailed")
-            expect(work.locator(".vp-mark")).to_have_count(0)
+            # These questions group their parts only in Detailed Mode.
+            if rid.startswith(("g12-ch2-ex2.4-q7-", "g12-ch2-ex2.5-q10-")):
+                work = panel.locator(f'[id="part-{rid}"]')
+                expect(work).to_be_visible()
+            expect(panel.locator(".vp-mark")).to_have_count(0)
             assert_socrates_paragraph(page, work.locator(".vp-stage").first, row["detailPlan"][language] if (rid.startswith(("g12-ch1-", "g12-ch2-")) or row.get("sharedWorking")) and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
-            assert_socrates_paragraph(page, work.locator(".vp-stage").last, row["detailCheck"][language] if rid.startswith(("g12-ch1-", "g12-ch2-")) and "detailCheck" in row else item["checkEn" if language == "en" else "checkTa"])
+            check = row.get("detailCheck") if rid.startswith(("g12-ch1-", "g12-ch2-")) else None
+            assert_socrates_paragraph(
+                page, work.locator(".vp-stage").last,
+                check[language] if check else item["checkEn" if language == "en" else "checkTa"],
+                display_math=check.get("math", []) if check else (),
+            )
         expect(page.locator(".katex-error")).to_have_count(0)
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")

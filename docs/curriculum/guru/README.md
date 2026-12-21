@@ -41,7 +41,7 @@ Serve the build on loopback for the mobile checks. Run `node development/g12/tes
 
 ## Storage and evidence
 
-Grade 12 uses authored bilingual blocks in `development/g12/edition2025/guru.py`. The build attaches `walkthroughs` to an exact route or `derivations` to a one-based step. Only Exercise 1.1 questions 3, 8, 9 and 14 have two walkthroughs and an alternative plan. The Grade 9 and 10 overlays use `derivations` keyed by the zero-based original step index. A derivation has a nonempty list of structured equations and either paired prose or just the shared math. Keep the Grade 9 generator synchronized.
+Grade 12 uses authored bilingual blocks in `development/g12/edition2025/guru.py`. The build attaches `walkthroughs` to an exact route or `derivations` to a one-based step. Exercise 1.1 questions 3, 8, 9 and 14 and Exercise 2.5 Q7 have two walkthroughs and an alternative plan. See the [Record 321 crosswalk](RECORD_321.md) for the Chapter 2 changes and retained alternatives. The Grade 9 and 10 overlays use `derivations` keyed by the zero-based original step index. A derivation has a nonempty list of structured equations and either paired prose or just the shared math. Keep the Grade 9 generator synchronized.
 
 Run from the checkout root with a new output directory outside the checkout.
 

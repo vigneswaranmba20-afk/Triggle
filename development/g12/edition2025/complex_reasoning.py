@@ -188,8 +188,8 @@ def lengths(n):
       r'T=z_1+z_2+z_3,\quad |T|=1',
       r'\bar T=\bar z_1+\bar z_2+\bar z_3',
       r'|\bar T|^2=\bar T T=|T|^2=1',at=2)
-    n('5-q7',3,'Method 2. Expand the squared modulus of each sum. Pair each cross term with its conjugate to get twice its real part.',
-      'முறை 2. ஒவ்வொரு கூடுதலின் மட்டு மதிப்பையும் வர்க்கப்படுத்தி விரிக்க. ஒவ்வொரு குறுக்கு உறுப்பையும் அதன் இணையுடன் கூட்டினால் அதன் மெய்ப்பகுதியின் இருமடங்கு கிடைக்கும்.',
+    n('5-q7',3,'Alternative. Expand the squared modulus of each sum. Pair each cross term with its conjugate to get twice its real part.',
+      'மாற்று முறை. ஒவ்வொரு கூடுதலின் மட்டு மதிப்பையும் வர்க்கப்படுத்தி விரிக்க. ஒவ்வொரு குறுக்கு உறுப்பையும் அதன் இணையுடன் கூட்டினால் அதன் மெய்ப்பகுதியின் இருமடங்கு கிடைக்கும்.',
       r'T=z_1+z_2+z_3',
       r'B=z_1\bar z_2+z_1\bar z_3+z_2\bar z_3',
       r'S=\operatorname{Re}(B),\quad B+\bar B=2S',

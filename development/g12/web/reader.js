@@ -944,7 +944,12 @@ function complexParts(q){
 }
 // Q1–3 keep separate child pages. Q3(ii) is unscored. Q5 has one proof
 // and both conclusions. In either case, count just one parent in navigation.
+// These groups share Detailed working but keep one marked Exam panel per route.
+function detailParent(q){
+  return q.id.match(/^(g12-ch2-ex2\.(?:4-q7|5-q10)-)[iv]+$/)?.[1];
+}
 function linkedParent(q){
+  if(detailParent(q))return detailParent(q);
   return q.id.match(/^(g12-ch2-ex2\.7-q[1235]-)[iv]+$/)?.[1];
 }
 function linkedParts(q){
@@ -1292,6 +1297,7 @@ function complexPrompt(prompt,parts){
       target.focus({preventScroll:true});
       target.scrollIntoView({block:'start'});
     };
+    if(statement&&detailParent(child))button.append(math(stem.math[0]));
     if(statement)button.append(paragraph(statement));
     else button.append(math(stem.math[0],false));
     list.append(button);

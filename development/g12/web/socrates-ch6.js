@@ -174,6 +174,8 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     }
     return answer;
   }
+  const linkedDetail=complex&&detailParent(q)?linkedParts(q):null;
+  const examPrompt=linkedDetail?[...prompt.childNodes]:null;
   const answer=parts.length?groupedAnswer(parts):answerSection(q.answer);
   if(cases.length&&!root.dataset.caseMode)vectorProofMode='detailed';
   function presentCases(exam){
@@ -284,6 +286,12 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     controls.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode)));
     panel.replaceChildren();panel.dataset.mode=vectorProofMode;
     const exam=vectorProofMode==='exam';
+    if(linkedDetail){
+      parts=exam?[]:linkedDetail;
+      prompt.replaceChildren();
+      if(exam)prompt.append(...examPrompt);
+      else complexPrompt(prompt,parts);
+    }
     showTextbookPrompt(prompt,q,!exam);
     wrap.querySelector('.guru-tabs')?.remove();
     if(scoped){
@@ -355,8 +363,19 @@ function renderSocratesQuestion(q,prompt,parts=[]){
         const section=el('section','','vp-stage guru-stage');
         section.dataset.solutionStep=String(i+1);
         section.append(paragraph(step));
+        if(complex&&slot===i+1)section.append(renderSocratesFigure(q,item));
         panel.append(section);
       });
+      if(q.detailSupplement){
+        const more=el('details','','vp-stage');
+        more.append(el('summary',q.detailSupplement[lang]));
+        if(q.supplementDerivation){
+          more.append(...q.derivations[q.supplementDerivation].map(paragraph));
+        }else{
+          steps.forEach((step,i)=>stage(q,item,more,step[lang],step,i+1,false,false));
+        }
+        panel.lastElementChild.append(more);
+      }
     }else steps.forEach((s,i)=>{
       if(!exam&&scoped&&q.rankCases&&i>=(q.caseParent?.includes('ex1.6-')?2:1))return;
       const step=exam ? s : {...s,...q.detailedSteps?.[i+1]};
@@ -376,10 +395,11 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       }else if(complex||hasRasipuramDetail(q)){
         panel.append(parts.length?groupedAnswer([q]):answer);
       }
-      if(!walk||scoped){
+      const guided=complex&&walk&&q.detailWhy;
+      if(!walk||scoped||guided){
         const reason=el('section','','vp-stage');
-        const why=echelon?[echelon.why]:(scoped||hasRasipuramDetail(q))&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
-        reason.append(el('h3',q.sharedWorking?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...why.map(paragraph));
+        const why=echelon?[echelon.why]:(guided||scoped||hasRasipuramDetail(q))&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
+        reason.append(el('h3',q.sharedWorking||guided?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...why.map(paragraph));
         panel.append(reason);
       }
       const check=el('section','','vp-stage');

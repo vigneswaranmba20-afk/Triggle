@@ -13,7 +13,12 @@ const build = process.argv[2];
 assert(build, 'Supply the built Grade 12 directory');
 const out = 'docs/curriculum/guru';
 // A chapter review can run independently of the archived Grade 9 runtime.
-const batch = process.argv.includes('--rajeswaran') ?
+const record321 = process.argv.includes('--record-321');
+const batch = record321 ? new Set([
+  ...[2,8,12,13,15,16,17].map(n=>'example-2.'+n),
+  'ex2.2-q3','ex2.4-q7-i','ex2.4-q7-ii',
+  ...[2,4,5,6,7,'10-i','10-ii','10-iii'].map(n=>'ex2.5-q'+n),
+].map(k=>'g12-ch2-'+k)) : process.argv.includes('--rajeswaran') ?
   new Set(require('../../docs/curriculum/guru/rajeswaran-ch2.json').records.flatMap(r=>r.routes)) : null;
 const chapterTwo = batch || process.argv.includes('--g12-ch2');
 const context = vm.createContext({window:{},console});
@@ -145,8 +150,8 @@ for(const grade of chapterTwo ? [12] : [9,10,12]){
         !pages.length?'Unmapped source':
         'Reasoning and translation review open');
       inventory.push({grade,chapter,id,lang,type,volume,pdf:pages.join('|'),baseSteps:steps.length,focus,
-        // Inline multi-method Detailed Mode proofs: Ex 2.5 Q7 (2), Ex 2.7 Q4 (2), Ex 2.8 Q5 (3).
-        methods:id==='g12-ch2-ex2.8-q5'?3:rank||q.alternativeMethod||id==='g12-ch2-ex2.5-q7'?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
+        // Count optional working alongside the primary Detailed Mode methods.
+        methods:q.detailSupplement?q.walkthroughs.length+1:id==='g12-ch2-ex2.8-q5'?3:rank||q.alternativeMethod?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
       const k=[grade,chapter,lang].join('/');
       if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,excluded:0,holds:0,unmapped:0});
       const t=totals.get(k);
@@ -158,7 +163,7 @@ for(const grade of chapterTwo ? [12] : [9,10,12]){
 }
 const order = (a,b)=>a.grade-b.grade||a.chapter-b.chapter||a.lang.localeCompare(b.lang)||(a.id||'').localeCompare(b.id||'');
 if(chapterTwo){
-  assert.equal(ids.size,batch?27:148);
+  assert.equal(ids.size,record321?18:batch?27:148);
   const byKey = new Map(inventory.map(row=>[row.id+','+row.lang,row]));
   const file = path.join(out,'routes.csv');
   const rows = read(file).split('\n').map(line=>{

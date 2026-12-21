@@ -811,8 +811,8 @@
   },
   "g12-ch2-ex2.2-q3": {
     "status": "repaired",
-    "reason": "Compare real and imaginary parts, add the numbered equations and substitute x into (2).",
-    "sha256": "4bfb4db9039069c21b972a42fa52146cc2ef40d84163a258c5bc59223ea9f93a"
+    "reason": "Set the full expressions equal and add the two rearranged equations to eliminate y.",
+    "sha256": "dbd67f98d0d87860e726c74182fd9e54d91bb9d008251b9338920e441f01eeed"
   },
   "g12-ch2-ex2.3-q1-i": {
     "status": "repaired",
@@ -901,13 +901,13 @@
   },
   "g12-ch2-ex2.4-q7-i": {
     "status": "repaired",
-    "reason": "Conjugate the entire difference of powers to show that its real part is zero.",
-    "sha256": "83ebb532a52748f3047f4c4868b6bd07f2c2b35a18b5255eac645f2c3809a902"
+    "reason": "End the difference proof with the zero real part, without another Cartesian proof.",
+    "sha256": "114f0adf6c8e5c3aa23c1408084dec056b1e0875cb7194ed4f522ee640d2c4ee"
   },
   "g12-ch2-ex2.4-q7-ii": {
     "status": "repaired",
-    "reason": "Here the imaginary terms have opposite signs, so their product adds thirty to the real part.",
-    "sha256": "1c948b8706b58da0b382cb2a11c39253c53afeb380e71bb4541bd4b28fa4d267"
+    "reason": "Rationalise both bases and distribute conjugation over the sum and powers.",
+    "sha256": "5d37fbd7d5aa12d56d65232102f22ba9c87c6557b79f96b948167dc72a539738"
   },
   "g12-ch2-ex2.5-q1-i": {
     "status": "repaired",
@@ -931,8 +931,8 @@
   },
   "g12-ch2-ex2.5-q2": {
     "status": "repaired",
-    "reason": "Both unit numbers are nonzero. Multiply the top and bottom by their product. The given restriction ensures that the new denominator is nonzero.",
-    "sha256": "14b6745dd05a9a10db3d243a0bbad873d1d16ae9d8b330eb9ca922250d5ed7fe"
+    "reason": "Derive both unit reciprocals before clearing the nested fractions in the conjugate.",
+    "sha256": "7291042cce0b46b14fb5f442e966798c6f5e32b020d0ef868fe337823af41c8f"
   },
   "g12-ch2-ex2.5-q3": {
     "status": "repaired",
@@ -941,23 +941,23 @@
   },
   "g12-ch2-ex2.5-q4": {
     "status": "repaired",
-    "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
-    "sha256": "0d7f35974d659856d9b6a187315be2c4caf6eefcf5c254354cd0443e160526c6"
+    "reason": "Apply both triangle bounds together and check the endpoints.",
+    "sha256": "55b6c3289731b81a8753bb232be0e37455e65dc226a6e1e3d926b994b30d3180"
   },
   "g12-ch2-ex2.5-q5": {
     "status": "repaired",
-    "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
-    "sha256": "aa0fa646312ff3d597b6e7a1291578feca30035d9ee585641832d10f6d2e969b"
+    "reason": "Apply both triangle bounds together and check the endpoints.",
+    "sha256": "1b24cd499ffe6cf974a7578a668725c10588406048c9badcf77c59af11b76e6f"
   },
   "g12-ch2-ex2.5-q6": {
     "status": "repaired",
-    "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
-    "sha256": "a46c91384ad903a5a50fa79068ea6a88d450610c5a8f968854b3d43deb1c5099"
+    "reason": "Apply both triangle bounds together and check the endpoints.",
+    "sha256": "a589ed7c98bbf38043cc15d882e241d3effc2f35f14495f9b3f58058326aec94"
   },
   "g12-ch2-ex2.5-q7": {
     "status": "repaired",
-    "reason": "Factor out the product using conjugates, then independently expand the squared modulus.",
-    "sha256": "0830ebaeedd101754887a91976a9c73df2ffc74da1b6e1a558a4e165d35178ea"
+    "reason": "Separate reciprocal substitution and direct factorisation. Retain the squared-modulus proof.",
+    "sha256": "8a627c562d54b06b6b66ecc2c2adb715c8522ae9ce7099ace6f6de42dda352d6"
   },
   "g12-ch2-ex2.5-q8": {
     "status": "repaired",
@@ -971,18 +971,18 @@
   },
   "g12-ch2-ex2.5-q10-i": {
     "status": "repaired",
-    "reason": "Solve for squared components, pair their signs using 2xy and square both roots.",
-    "sha256": "d5412f34e4e0ccc816f3939f368fca5422dffd5ff73b0751e6fdffe215e9d3b6"
+    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
+    "sha256": "a7613a8858efd0d6d020c9d87080b0526beedb42eedacf554489a69011387d0d"
   },
   "g12-ch2-ex2.5-q10-ii": {
     "status": "repaired",
-    "reason": "Solve for squared components, pair their signs using 2xy and square both roots.",
-    "sha256": "9fc5c2a5ec65e3ec98c20b2ea4cebd205902caf0a6947c443d7d3153549a44c2"
+    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
+    "sha256": "62cdea3234f148bfada393df934c72ca66a8ccc8e1d51108640c2ab85906f12e"
   },
   "g12-ch2-ex2.5-q10-iii": {
     "status": "repaired",
-    "reason": "Solve for squared components, pair their signs using 2xy and square both roots.",
-    "sha256": "1df356c585b9093040dad8fcf3f26c111647ba955165cfe3c91f3e4d777f4164"
+    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
+    "sha256": "73edfce6d2461545490851f4dca49848ef1f63696578177eadcc5a3d60220b9e"
   },
   "g12-ch2-ex2.6-q1": {
     "status": "repaired",
@@ -1276,8 +1276,8 @@
   },
   "g12-ch2-example-2.2": {
     "status": "repaired",
-    "reason": "Subtract the entire second equation. The negative coefficient of y changes sign.",
-    "sha256": "6c582a6594d7ce579e74b82a7d2e82337b8ac89ac3d3eee2b7f740e9f913c147"
+    "reason": "Set the full expressions equal before comparing components and eliminating x.",
+    "sha256": "dc753fed05af3398b8fb246fbf46e56c7a446f505e4975b57ed09fe5de838e9b"
   },
   "g12-ch2-example-2.3": {
     "status": "repaired",
@@ -1306,8 +1306,8 @@
   },
   "g12-ch2-example-2.8": {
     "status": "repaired",
-    "reason": "Conjugating a power conjugates its base. Subtraction cancels the equal real parts.",
-    "sha256": "bf74397b8f51a88533094934c445520a4b66165774c3b9b974caa04f408022cf"
+    "reason": "Apply the sum and difference identities to conjugate powers, simplifying both quotients first in part ii.",
+    "sha256": "50d8f15041d6e9d92b4d82ec55132934d8df1fed1958a61784834d24787f054a"
   },
   "g12-ch2-example-2.9": {
     "status": "repaired",
@@ -1326,13 +1326,13 @@
   },
   "g12-ch2-example-2.12": {
     "status": "repaired",
-    "reason": "Add the conjugates by adding their real parts and negating the entire sum of imaginary coefficients. Squaring the sign shows why the modulus stays fixed.",
-    "sha256": "66b3e1d6e5b7908771caaa67d4ebbc0efc6964d755f3b9331271dd1d75c7ae1a"
+    "reason": "Derive all three unit reciprocals before combining conjugates and taking the modulus.",
+    "sha256": "3d1fb68a74c6ae0b9efd160ab855d1c7219831d5a9180b5476bd40975ac82f8d"
   },
   "g12-ch2-example-2.13": {
     "status": "repaired",
-    "reason": "Subtract z from the sum to recover the fixed vector. Applying the triangle inequality again gives the lower bound.",
-    "sha256": "d1583e8714650c73f51cc13dbec4c1cdeeb89268ba313271b51f545318b36141"
+    "reason": "Apply both triangle bounds together and check the endpoints.",
+    "sha256": "4dd1d2fb988e5b36cb77680a6a27ca4016dba249e17aba708bc5261cbaf27a19"
   },
   "g12-ch2-example-2.14": {
     "status": "repaired",
@@ -1341,18 +1341,18 @@
   },
   "g12-ch2-example-2.15": {
     "status": "repaired",
-    "reason": "Use the product of the three conjugates as the common denominator. Each fraction then contributes the two missing factors.",
-    "sha256": "d2619e41d7732f83d08ce89443b4f10cc72512b6a6ef83aaa798cc52b7579d17"
+    "reason": "Use one conjugate denominator and the nonzero sum to obtain the quotient modulus.",
+    "sha256": "bf62564c9a852cbd8bd3c39f6e56311e104e5200870620ea566da151d967736e"
   },
   "g12-ch2-example-2.16": {
     "status": "repaired",
-    "reason": "Substitute both signs of the quadratic formula. Each nonreal root squares to its conjugate. Check the real solutions separately.",
-    "sha256": "9855ccf30ce7c63e2ef893c78ee0ac5789e9f6414d73c2b3b9f022576f27e34b"
+    "reason": "Retain zero and verify all three unit roots in the original equation.",
+    "sha256": "fa6f673596f8e4938b0bb88801076bb980be7dfa218eafe445e6375512f4e57f"
   },
   "g12-ch2-example-2.17": {
     "status": "repaired",
-    "reason": "Use the same component equations and sign check as Exercise 2.5 Q10.",
-    "sha256": "3c1e136f108e06451f60d1848aa8ebdee71a9b5bdf4bd3965e0fe95dafa90254"
+    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
+    "sha256": "7ff39fe8482fb3a9febd52fd860f606aa11ca8665a9c0431a878ba989f974668"
   },
   "g12-ch2-example-2.18": {
     "status": "repaired",
