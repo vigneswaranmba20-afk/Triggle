@@ -147,3 +147,7 @@ A useful per-case record includes: stable ID; source reference; parent/subparts;
 - [EUREKA Gold II](../grade-12/gold-ii/README.md), [GOLD ZEN AID](../grade-12/ch2-library/Gold-Zen-Aid.md) and [Attention & Discovery evidence](../../../development/g12/eureka/README.md).
 - [ZEN MICRO](../../engineering/zen-micro-v2.md) and [mathematical notation](../../CHATGPT_STYLE_MATH_NOTATION_STANDARD.md), subject to the current owner scope and viewport rules above.
 - [Grade 12 release operations](../../../development/g12/REVIEW_GATE.md).
+
+## EUREKA 637408 — visual and human intelligence (21 December 2026)
+
+The [Visual & Human Intelligence extension](EUREKA_VISUAL_HUMAN_INTELLIGENCE.md) adds the separate VIS-01–12 and HUM-01–10 registers to the existing GOLD framework. Apply these research-informed, non-clinical principles to new or revised discovery/reference content and interactive mathematics; retain all existing Rajeswaran/GURU rules, mode boundaries and mandatory release gates. The extension is a standard for future authorized work, not a blanket order to rewrite content or reactivate videos.
