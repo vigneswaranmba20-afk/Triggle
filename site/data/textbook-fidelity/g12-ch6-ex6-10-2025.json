@@ -462,7 +462,7 @@
       "prompt": [
         {
           "en": "Consider the vectors «\\mathbf a,\\mathbf b,\\mathbf c,\\mathbf d» such that «(\\mathbf a\\times\\mathbf b)\\times(\\mathbf c\\times\\mathbf d)=\\mathbf0». Let «P_1» and «P_2» be the planes determined by the pairs of vectors «\\mathbf a,\\mathbf b» and «\\mathbf c,\\mathbf d» respectively. Then the angle between «P_1» and «P_2» is",
-          "ta": "«\\mathbf a,\\mathbf b,\\mathbf c,\\mathbf d» என்பன «(\\mathbf a\\times\\mathbf b)\\times(\\mathbf c\\times\\mathbf d)=\\mathbf0» எனுமாறுள்ள வெக்டர்கள் என்க. «\\mathbf a,\\mathbf b» என்ற ஒரு ஜோடி வெக்டர்களாலும் மற்றும் «\\mathbf c,\\mathbf d» என்ற ஒரு ஜோடி வெக்டர்களாலும் அமைக்கப்படும் தளங்கள் முறையே «P_1» மற்றும் «P_2» எனில், இத்தளங்களுக்கு இடைப்பட்ட கோணம்",
+          "ta": "«\\mathbf a,\\mathbf b,\\mathbf c,\\mathbf d» என்பன «(\\mathbf a\\times\\mathbf b)\\times(\\mathbf c\\times\\mathbf d)=\\mathbf0» எனுமாறுள்ள வெக்டர்கள் என்க. «\\mathbf a,\\mathbf b» என்ற ஒரு ஜோடி வெக்டர்களாலும் மற்றும் «\\mathbf c,\\mathbf d» என்ற ஒரு ஜோடி வெக்டர்களாலும் அமைக்கப்படும் தளங்கள் முறையே «P_1» மற்றும் «P_2» எனில், இத்தளங்களுக்கு («P_1», «P_2») இடைப்பட்ட கோணம்",
           "math": []
         }
       ],

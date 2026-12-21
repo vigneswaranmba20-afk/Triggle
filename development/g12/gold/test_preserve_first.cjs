@@ -41,6 +41,16 @@ async function check(browser, origin, lang) {
   await visit('6-ex6.10-q19');
   const prompt = await page.locator('main').innerText();
   assert(prompt.includes(lang === 'en' ? 'Distance from the origin to the plane' : 'ஆதிப்புள்ளியிலிருந்து'));
+  await visit('6-ex6.10-q12');
+  for (const name of ['P_1', 'P_2']) {
+    const tags = await page.locator('.prompt annotation').allTextContents();
+    assert.equal(tags.filter(t => t === name).length, 2);
+  }
+  await page.setViewportSize({width:412, height:915});
+  await visit('6-ex6.10-q17');
+  await page.evaluate(() => document.fonts.ready);
+  assert(await page.locator('.prompt .formula').evaluate(n => n.scrollWidth <= n.clientWidth + 1));
+  await page.setViewportSize({width:360, height:802});
   await visit('6-ex6.1-q9');
   await detailed();
   await page.locator('[data-angle=alpha]').press('End');
