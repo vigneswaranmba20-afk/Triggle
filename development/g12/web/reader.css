@@ -403,13 +403,13 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .concept-nav > .next {margin-inline-start:0}
 .concept-nav > button:disabled {color:var(--text-secondary);background:var(--bond-tint);border-color:var(--bond-border);cursor:default}
 .workshop-journey :is(.sp2-detail-navigation,.mc-navigation,.mc-scene-kicker) {display:none}
-.formula.formula-scroll, :is(.infinity-panel,main[data-route*="-example-"]) .formula-inline.formula-scroll {
+.formula.formula-scroll, :is(.infinity-panel,main[data-route*="-example-"],main[data-route^="g12-ch2-"],main[data-route^="g12-ch3-"],main[data-route^="g12-ch4-"],main[data-route^="g12-ch5-"],main[data-route^="g12-ch6-"]) .formula-inline.formula-scroll {
   max-width:100%;
   padding-block:.28em;
   overflow-x:auto;
   overscroll-behavior-x:contain;
 }
-:is(.infinity-panel,main[data-route*="-example-"]) .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
+:is(.infinity-panel,main[data-route*="-example-"],main[data-route^="g12-ch2-"],main[data-route^="g12-ch3-"],main[data-route^="g12-ch4-"],main[data-route^="g12-ch5-"],main[data-route^="g12-ch6-"]) .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
 .formula-inline:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}
 
 
@@ -637,3 +637,14 @@ main:is([data-route^="g12-ch3-"],[data-route^="g12-ch4-"],[data-route^="g12-ch5-
 }
 /* Compact the gaps in the four-column discriminant sign table. */
 main[data-route="g12-ch3-example-3.7"] .mtable .arraycolsep{width:.26em!important}
+
+/* Break only between KaTeX bases. Arrays and authored alignment stay atomic. */
+main:is([data-route^="g12-ch2-"],[data-route^="g12-ch3-"],[data-route^="g12-ch4-"],[data-route^="g12-ch5-"],[data-route^="g12-ch6-"]) {
+  & .formula .katex-display > .katex > .katex-html,
+  & .math-unit, & .math-unit :is(.formula-inline,.katex,.katex-html) {white-space:normal}
+  & .gold-multiline {padding-inline:.18em}
+  & .formula-inline:is(.gold-multiline,.formula-scroll) {margin-inline:0}
+  /* Headings and whitespace separate the working inside the outer card. */
+  & :is(.quick,#deep) :is(.vp-stage:not(.complex-held-part),.vp-key-note,.step + .step) {border-top:0}
+  & .answer {border-inline-start-width:1px}
+}

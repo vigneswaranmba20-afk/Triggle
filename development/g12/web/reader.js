@@ -341,7 +341,8 @@ function queueFormulaLayout(){
     formulaFrame=0;
     if (/^library-[2-6]\//.test(root.dataset.route)) window.ChapterTwoLibrary?.layoutMath();
     const chapterOneQuestion=/^g12-ch1-(?:ex1\.|example-1\.)/.test(root.dataset.route);
-    const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline, .glee-paper .formula-inline');
+    const goldQuestion=/^g12-ch[2-6]-/.test(root.dataset.route);
+    const formulas=root.querySelectorAll(chapterOneQuestion||goldQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline, .glee-paper .formula-inline');
     const changes=[];
     for(const formula of formulas){
       if(!formula.getClientRects().length)continue;
@@ -352,6 +353,7 @@ function queueFormulaLayout(){
       const unit=chapterOneQuestion && !block && formula.closest('.prompt,.vp-panel[data-mode="detailed"]');
       const wide=unit ? formula.querySelector('.katex-html').getBoundingClientRect().width>width+1 :
         block?formula.scrollWidth>width+1:
+        goldQuestion && formula.classList.contains('gold-multiline') ? formula.scrollWidth>width+1 :
         [...content].some(part=>part.getBoundingClientRect().width>width+1);
       if(wide!==formula.classList.contains('formula-scroll'))changes.push([formula,wide]);
     }
