@@ -699,7 +699,7 @@ window.ChapterTwoLibrary = (() => {
       try {
         const {mount} = await import(releaseAsset('./discovery-labs.js'));
         if (lab.isConnected && lab.open && lab.childElementCount === 1) {
-          mount(lab, asset.id, unityFigure);
+          mount(lab, asset.id, unityFigure, integerControl);
         }
       } catch (error) {
         lab.append(el('p', T('Lab unavailable. Continue with the explanation below.',

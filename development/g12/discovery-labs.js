@@ -397,15 +397,32 @@ function cancellation(vectors) {
   return fig;
 }
 
-function generalRoots(order) {
+// The target sliders use integer radii and degrees. Test exactness by
+// reversing the power, never by rounding an irrational result into equality.
+export function targetLength(r, n) {
+  const length = r ** (1/n);
+  const candidate = Math.round(length);
+  if (n === 1) return tex`|w|=${r}`;
+  if (candidate ** n === r) return tex`|w|=\sqrt[${n}]{${r}}=${candidate}`;
+  return tex`|w|=\sqrt[${n}]{${r}}\approx ${number(length)}`;
+}
+
+function generalRoots(order, integerControl) {
   const controls = el('div','','zen-parameters'), values = el('div','','zen-target');
-  const radius = field(controls,'radius',T('Target radius r','கொடுக்கப்பட்ட எண்ணின் ஆரம் r'),8,0,9);
-  const angle = field(controls,'angle',T('Target angle θ (°)','கொடுக்கப்பட்ட கோணம் θ (°)'),180,-180,180,15);
-  const turns = field(controls,'turns',T('Extra whole turns','கூடுதல் முழுச் சுற்றுகள்'),0,0,1);
-  const details = fold(T('Change the target z','z-ஐ மாற்றுங்கள்'),controls,values);
+  const local = integerControl('target-order', T('Order n','படி n'), +order.min, +order.max, +order.dataset.initial);
+  const picker = el('div','','zen-target-picker');
+  picker.append(local.row);
+  const radius = field(controls,'radius',T('Radius r','ஆரம் r'),8,0,9);
+  const angle = field(controls,'angle',T('Angle θ (°)','கோணம் θ (°)'),180,-180,180,15);
+  const turns = field(controls,'turns',T('Extra turns','முழுச் சுற்றுகள்'),0,0,1);
+  const details = fold(T('Change the target z','z-ஐ மாற்றுங்கள்'),picker,controls,values);
   values.setAttribute('aria-live','polite');
   function update() {
     const n = +order.value, r = +radius.value, t = +angle.value + 360*turns.value;
+    if (local.input.value !== order.value) {
+      local.input.value = order.value;
+      local.input.dispatchEvent(new Event('input'));
+    }
     for (const input of [radius,angle,turns]) input.previousElementSibling.value = input.value;
     values.replaceChildren(eq(`n=${n}`),eq('z='+cis(r,t)));
     if (!r) {
@@ -418,18 +435,28 @@ function generalRoots(order) {
     values.append(plane(ring(70)+dots+line([120,104],pos(points[0],70/length),wine),
       T('The ray marks k = 0. Adding a full turn picks the next starting root and keeps the same set.',
         'கதிர் k = 0-ஐக் குறிக்கும். ஒரு முழுச் சுற்றைக் கூட்டினால் அடுத்த மூலம் தொடக்கமாகும். மூலங்களின் கணம் மாறாது.')),
-      eq(tex`|w|=\sqrt[n]r\approx ${number(length)}`),eq(tex`\theta_k=\dfrac{\theta+2k\pi}{n}`),
+      eq(targetLength(r,n)), eq(tex`180^\circ=\pi\,\mathrm{rad}`),
+      eq(tex`\theta_k=\dfrac{${t}^\circ+360^\circ k}{${n}}`),
       eq(tex`k=0,\ldots,n-1`),eq(tex`w_k=\sqrt[n]r\operatorname{cis}\theta_k`),
       p('Raising to n restores the radius r and the original angle up to full turns.',
         'n-ஆம் அடுக்கிற்கு உயர்த்தினால் ஆரம் r கிடைக்கும். கோணம் முழுச் சுற்றுகளால் மட்டுமே வேறுபடும்.'));
   }
+  local.input.addEventListener('input', () => {
+    if (order.value === local.input.value) return;
+    const top = picker.getBoundingClientRect().top;
+    order.value = local.input.value;
+    order.dispatchEvent(new Event('input', {bubbles:true}));
+    // The unity caption above can change height. Keep the slider under the finger.
+    const shift = picker.getBoundingClientRect().top - top;
+    if (shift) window.scrollBy({top:shift,behavior:'instant'});
+  });
   controls.addEventListener('input',update);
   order.addEventListener('input',update);
   update();
   return details;
 }
 
-function polygon(box, lab, unityFigure) {
+function polygon(box, lab, unityFigure, integerControl) {
   // Move the existing teaching figure into the open lab and restore it on close.
   const original = lab.closest('article').querySelector('.glee-figure');
   const figure = original || unityFigure();
@@ -440,15 +467,18 @@ function polygon(box, lab, unityFigure) {
     queueFormulaLayout();
   });
   const order = figure.querySelector('input[name=order]');
-  const explore = generalRoots(order);
+  const explore = generalRoots(order, integerControl);
+  box.addEventListener('reset', () => {
+    for (const input of explore.querySelectorAll('.zen-parameters input')) input.value = input.dataset.initial;
+    explore.querySelector('[name=radius]').dispatchEvent(new Event('input',{bubbles:true}));
+  });
   return (ask,result,show) => {
     const n = +order.value;
     figure.classList.toggle('predicting',!show);
     if (!show) ask.append(p('Predict the shape, sum and product for the roots of 1.', 'ஒன்றின் மூலங்களின் வடிவம், கூடுதல், பெருக்கற்பலன் ஆகியவற்றை ஊகிக்கவும்.'));
-    if (!show) {
-      // The target controls are detached during prediction. Preserve their state.
-      return;
-    }
+    // Keep the slider mounted while the unity plot redraws during a drag.
+    if (!show) { explore.remove(); return; }
+    if (!explore.isConnected) result.after(explore);
     result.append(p('Start at 1. Move anticlockwise by one equal step each time.',
       '1-இல் தொடங்குக. கடிகார எதிர்த்திசையில் ஒவ்வொரு முறையும் சம கோணம் சுழல்க.'),
       eq(tex`\theta_k=\dfrac{2k\pi}{n}`),eq(tex`w_k=\omega^k`),
@@ -458,19 +488,19 @@ function polygon(box, lab, unityFigure) {
     result.append(why(p('Add the angles when multiplying the roots. The index sum gives the total turn.',
       'மூலங்களைப் பெருக்கும்போது கோணங்களைக் கூட்டுக. குறியீடுகளின் கூடுதலால் மொத்தச் சுழற்சி கிடைக்கும்.'),
       eq(tex`\sum_{k=0}^{n-1}k=\dfrac{n(n-1)}2`),eq(tex`\sum_k\theta_k=(n-1)\pi`),eq('P=(-1)^{n-1}')),
-      explore, challenge(eq('w^3=-8'), eq(tex`|w|=\sqrt[3]8=2`),eq(tex`60^\circ,\ 180^\circ,\ 300^\circ`),
+      challenge(eq('w^3=-8'), eq(tex`|w|=\sqrt[3]8=2`),eq(tex`60^\circ,\ 180^\circ,\ 300^\circ`),
         eq(tex`-2,\ 1\pm i\sqrt3`)));
   };
 }
 
-export function mount(lab, id, unityFigure) {
+export function mount(lab, id, unityFigure, integerControl) {
   const box = el('div','','discovery-controls');
   const ask = el('div','','zen-question'), result = el('div','','discovery-result');
   const actions = el('div','','discovery-buttons');
   const status = el('div','','discovery-status');
   status.setAttribute('role','status');
   result.setAttribute('aria-live','polite');
-  const draw = ({9:twoRoots,10:compass,11:polar,12:powers,13:polygon})[id](box,lab,unityFigure);
+  const draw = ({9:twoRoots,10:compass,11:polar,12:powers,13:polygon})[id](box,lab,unityFigure,integerControl);
   const objectives = {
     9: ['Compare the signs of the two square roots.', 'இரு வர்க்கமூலங்களின் குறிகளை ஒப்பிடுங்கள்.'],
     10: ['Compare I and III. Both slopes are 1. How does reversing the ray change the principal angle?', 'I, III கால்பகுதிகளை ஒப்பிடுங்கள். இரு சாய்வுகளும் 1. கதிரின் திசை மாறும்போது முதன்மை வீச்சு எப்படி மாறும்?'],
@@ -495,7 +525,6 @@ export function mount(lab, id, unityFigure) {
       if (input.closest('.zen-integer')) input.dispatchEvent(new Event('input'));
     }
     for (const input of result.querySelectorAll('input')) input.value = input.dataset.initial;
-    result.querySelector('input[name="radius"]')?.dispatchEvent(new Event('input',{bubbles:true}));
     box.dispatchEvent(new Event('reset'));
     update();
   });
