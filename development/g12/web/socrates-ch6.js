@@ -224,7 +224,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
   const para=(en,ta)=>paragraph({en,ta,math:[]});
   function stage(q,item,panel,name,step,number,exam,withFigure){
     const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. ');
-    if(complex){
+    if(usesPlatinumReader(chapterOf(q))){
       const badge=el('span','','platinum-number');
       badge.append(title.firstChild);
       title.append(badge);
