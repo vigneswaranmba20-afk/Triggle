@@ -90,3 +90,13 @@ main .book-tile .hub-tile-title {overflow-wrap:anywhere; text-wrap:balance; line
 .mx-study .mx-live .formula .katex-display > .katex {text-align:center}
 .mx-study .mx-live {min-height:16rem}
 .mx-study[data-scene=consistency] .mx-live,.mx-study[data-scene=orthogonal] .mx-live {min-height:22rem}
+
+/* Chapter 1 entry navigation above the heading. */
+.ch1-top-nav {margin-top:.5rem;gap:.5rem}
+.ch1-top-nav .book-page {
+  display:flex;align-items:center;min-height:44px;box-sizing:border-box;
+  padding:.35rem .65rem;border:1px solid var(--book-line);border-radius:.65rem;
+  background:var(--surface-content);overflow-wrap:anywhere;
+}
+.ch1-top-nav .book-page:last-child {justify-content:flex-end;text-align:right}
+.ch1-top-nav [aria-disabled=true] {background:transparent;color:var(--text-secondary);border-color:transparent}

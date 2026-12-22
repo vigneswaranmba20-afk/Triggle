@@ -535,18 +535,38 @@ window.ChapterOneLibrary = (() => {
       article.append(section);
       if (prototype && part === entries[i].sections[1]) section.append(recall(id==='adjoint'));
     }
-    const nav = el('nav','','book-pages');
-    nav.setAttribute('aria-label',T('Adjacent entries','அடுத்தடுத்த பகுதிகள்'));
+    return [article,adjacent(group,entries,i)];
+  }
+
+  function adjacent(group, entries, i, top=false) {
+    const nav = el('nav','',top ? 'book-pages ch1-top-nav' : 'book-pages');
+    nav.setAttribute('aria-label',top
+      ? T('Previous and next','முந்தையது மற்றும் அடுத்து')
+      : T('Adjacent entries','அடுத்தடுத்த பகுதிகள்'));
     for (const offset of [-1,1]) {
       const item = entries[i + offset];
-      if (!item) continue;
       const next = offset === 1;
+      const direction = next ? T('Next →','அடுத்து →') : T('← Previous','← முந்தையது');
+      if (!item) {
+        if (top) {
+          const disabled = el('span',direction,'book-page');
+          disabled.setAttribute('role','link');
+          disabled.setAttribute('aria-disabled','true');
+          nav.append(disabled);
+        }
+        continue;
+      }
       const a = link('',url(group,item),'book-page');
       a.rel = next ? 'next' : 'prev';
-      a.append(el('small',next ? T('Next →','அடுத்து →') : T('← Previous','← முந்தையது')),translate(item));
+      if (top) {
+        a.textContent = direction;
+        a.setAttribute('aria-label',direction+' · '+translate(item));
+      } else {
+        a.append(el('small',direction),translate(item));
+      }
       nav.append(a);
     }
-    return [article,nav];
+    return nav;
   }
 
   function render(route) {
@@ -560,7 +580,9 @@ window.ChapterOneLibrary = (() => {
     const back = item ? T(...groups[group].slice(2)) : T('Chapter 1','அத்தியாயம் 1');
     top.append(link('← '+back, item ? url(group) : 'chapter-1','book-back'));
     if (item) top.append(el('span',(i+1)+' / '+entries.length,'book-number'));
-    shell.append(top,el('h1',heading));
+    shell.append(top);
+    if (item) shell.append(adjacent(group,entries,i,true));
+    shell.append(el('h1',heading));
     shell.append(...(item ? reader(group,entries,i) : [index(group,entries)]));
     root.append(shell);
     document.title = heading + ' · ' + T('Chapter 1','அத்தியாயம் 1') + ' · Samacheer Maths';
