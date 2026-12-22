@@ -704,6 +704,10 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
     margin:0;
   }
   & .prompt {margin-bottom:1rem}
+  /* Short expressions travel to the next line together. Longer ones retain
+     KaTeX breakpoints and the reader's accessible overflow handling. */
+  & .prompt .formula-inline:not(.formula-scroll,.gold-multiline),
+  & .platinum-part {display:inline-block;max-width:100%;vertical-align:baseline}
   & .prompt .prose {font-size:1rem;font-weight:450;line-height:1.58;margin:0}
   &:lang(ta) .prompt .prose {font-size:.95rem;line-height:1.75}
   & .vp-toggle {border:0}

@@ -1344,6 +1344,19 @@ function question(q,keepOpen=false){
   const prompt=el('article','','card prompt');
   if(parts.length)complexPrompt(prompt,parts);
   else prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
+  if(platinum){
+    // Move the existing label and formula together without changing their text.
+    for(const formula of prompt.querySelectorAll('.prose > :is(.formula-inline,.math-unit)')){
+      const prior=formula.previousSibling;
+      if(prior?.nodeType!==Node.TEXT_NODE)continue;
+      const label=prior.data.match(/\([ivx]+\)\s*$/i);
+      if(!label)continue;
+      const group=el('span','','platinum-part');
+      const suffix=prior.splitText(label.index);
+      suffix.before(group);
+      group.append(suffix,formula);
+    }
+  }
   if(linked.length && !q.key.startsWith('5-')){
     // Keep the second part's source hold and unscored disclosure independent.
     const links=el('div','','case-links');
