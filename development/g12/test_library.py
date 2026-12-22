@@ -48,15 +48,16 @@ def audit(page, label, shots, capture=False):
 
 
 
-def audit_matrix_prototypes(page, lang, shots):
+def audit_matrix_topics(page, lang, shots):
     # Exercise the public reference pages independently of the teacher lab.
     for width, height in [(360,802), (390,844), (412,915)]:
         page.set_viewport_size({'width':width,'height':height})
-        for topic in ['adjoint','inverse']:
+        for topic in FORMULAS:
             goto(page,'library-1/formulas/'+topic)
             page.locator('.mx-panel > summary').tap()
             lab = page.locator('.mx-lab')
             expect(lab.locator('.mx-reset')).to_be_visible()
+            expect(lab.locator('.mx-live annotation').first).to_be_attached()
             def check():
                 result = lab.evaluate("""async el => {
                   await document.fonts.ready;
@@ -77,6 +78,33 @@ def audit_matrix_prototypes(page, lang, shots):
                     assert check()[-1]==rf'(\operatorname{{adj}} A)_{{{j+1}{i+1}}}=A_{{{i+1}{j+1}}}={adj[j][i]}'
                     expect(lab.locator('.mx-target span').nth(3*j+i)).to_have_class('mx-hit')
                     expect(lab.locator('.mx-cut')).to_have_count(4)
+            elif topic!='inverse':
+                buttons=lab.locator('.mx-options button')
+                expected={
+                    'orthogonal':['(2,0)','(0,-2)','(-2,0)','(0,2)'],
+                    'coding':['17&26','22&37','9&10'],
+                    'transformations':[r'2&3&8\\1&1&3',r'2&2&6\\2&3&8',r'1&1&3\\0&1&2'],
+                    'echelon':[r'2&3&8',r'0&\boxed{1}&2',r'0&0&0'],
+                    'rank':[r'|A|=0,\quad\rho(A)=2',r'|A|=1,\quad\rho(A)=3',r'|A|=2,\quad\rho(A)=3'],
+                    'elementary':[r'1&1\\1&2',r'1&0\\-1&1',r'2&-1\\-1&1'],
+                    'systems':['2-1=1','1-2=-1','3-0=3'],
+                    'consistency':['-2y=-2','0=0','0=2'],
+                    'homogeneous':['(x,y)=(0,0)','(x,y)=(-1,1)','(x,y)=(1,-1)']
+                }.get(topic,['(x,y)=(2,1)','(x,y)=(1,2)','(x,y)=(3,0)'])
+                expect(buttons).to_have_count(len(expected))
+                expect(page.locator('.mx-recall p')).to_be_hidden()
+                for k,token in enumerate(expected):
+                    if k==1:
+                        buttons.nth(k).press('Enter')
+                    else:
+                        buttons.nth(k).tap()
+                    expect(buttons.nth(k)).to_have_attribute('aria-pressed','true')
+                    eq=check()
+                    assert token in '\n'.join(eq), (topic, k, eq)
+                    if k:
+                        assert eq!=initial
+                    if topic in ('orthogonal','consistency'):
+                        expect(lab.locator('svg[role=img]')).to_be_visible()
             else:
                 undo=lab.locator(':scope > button').first
                 for t in [2,1,0]:
@@ -146,7 +174,7 @@ def run(url, shots):
                             assert a.get_attribute('href')=='#'+links[target]
                         else:
                             assert not a.count()
-                    assert page.locator('.mx-panel').count()==int(group=='formulas' and ids[i] in ('adjoint','inverse'))
+                    assert page.locator('.mx-panel').count()==int(group=='formulas')
                     tokens=page.locator('main annotation').all_text_contents()
                     if lang=='en':
                         math[route]=tokens
@@ -171,7 +199,7 @@ def run(url, shots):
                 goto(page,start+'/unknown')
                 expect(page.locator('.book-row')).to_have_count(14)
                 page.locator('.book-back').tap()
-            audit_matrix_prototypes(page, lang, shots)
+            audit_matrix_topics(page, lang, shots)
             for w,h in WIDTHS+[(360,800)]:
                 page.set_viewport_size({'width':w,'height':h})
                 zoom=h==800 and w==360
