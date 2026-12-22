@@ -40,6 +40,8 @@ def open_detailed_solution(page, rid, overlays):
     exam = toggle.locator('[data-mode="exam"]')
     detailed = toggle.locator('[data-mode="detailed"]')
     exam.click()
+    if rid.startswith('g12-ch1-'):
+        expect(page.locator('.nav-top .question-position')).to_have_count(1)
     expect(exam).to_have_attribute('aria-pressed', 'true')
     expect(panel).to_have_attribute('data-mode', 'exam')
     work = panel.locator(f'[id="part-{rid}"]') if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-", "g12-ch2-ex2.6-q3-", "g12-ch2-ex2.6-q4-", "g12-ch2-ex2.6-q5-", "g12-ch2-ex2.8-q8-", "g12-ch2-ex2.8-q9-")) else panel
@@ -50,6 +52,9 @@ def open_detailed_solution(page, rid, overlays):
     expect(detailed).to_have_attribute('aria-pressed', 'true')
     expect(panel).to_have_attribute('data-mode', 'detailed')
     expect(panel.locator('.vp-mark')).to_have_count(0)
+    if rid.startswith('g12-ch1-'):
+        expect(page.locator('.nav-top .question-position')).to_have_count(1)
+        assert page.locator('.nav-top').evaluate('n => n.offsetHeight <= 48'), rid
     return panel
 
 
