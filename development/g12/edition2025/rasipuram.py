@@ -76,6 +76,12 @@ def attach(rows):
             raise ValueError(f'Missing mathematical check for {rid}')
         if 'derivations' in q or 'walkthroughs' in q:
             raise ValueError(f'Existing GURU content for {rid}')
+        if q['chapter'] == 5:
+            rasipuram_examples5.refine(q)
+            if rid == 'g12-ch5-ex5.6-q20':
+                q['detailWhy'] = block(
+                    r'The focus is «(3,4)» and the directrix is the «x»-axis. The coefficient of «y^2» is «e^2», so take its positive square root.',
+                    r'குவியம் «(3,4)», இயக்குவரை «x»-அச்சு. «y^2»-இன் கெழு «e^2» என்பதால் அதன் நேர்ம வர்க்கமூலத்தை எடுக்க.')
         if q['chapter'] == 4:
             rasipuram_trigonometry.refine(q)
         if q['chapter'] == 3:

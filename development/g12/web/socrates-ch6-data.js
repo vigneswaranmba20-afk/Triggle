@@ -38524,8 +38524,8 @@ window.SocratesGrade12 = {
       },
       {
         "m": 1,
-        "en": "Use the squared-distance difference to select the left branch.",
-        "ta": "தொலைவு வர்க்கங்களின் வித்தியாசத்தால் இடப்புறக் கிளையைத் தேர்ந்தெடுக்கவும்.",
+        "en": "Read the focal distance and the constant difference.",
+        "ta": "குவியத் தொலைவையும் மாறாத தொலைவு வேறுபாட்டையும் காண்க.",
         "math": [
           "r_B^2-r_A^2=-20x",
           "6(r_A+r_B)=-20x",
@@ -38534,16 +38534,16 @@ window.SocratesGrade12 = {
       },
       {
         "m": 1,
-        "en": "Solve for the distance to the nearer focus.",
-        "ta": "அருகிலுள்ள குவியத்திற்கான தொலைவைக் காண்க.",
+        "en": "Find the other denominator.",
+        "ta": "இரண்டாவது பின்னத்தின் பகுதியைக் காண்க.",
         "math": [
           "r_A=-\\dfrac{5x}{3}-3"
         ]
       },
       {
         "m": 1,
-        "en": "Square the distance and simplify the conic equation.",
-        "ta": "தொலைவை வர்க்கப்படுத்திக் கூம்பு வெட்டுச் சமன்பாட்டைச் சுருக்குக.",
+        "en": "Write the horizontal hyperbola.",
+        "ta": "கிடைமட்ட குறுக்கச்சுள்ள அதிபரவளையத்தின் சமன்பாட்டை எழுதுக.",
         "math": [
           "(x+5)^2+y^2=\\left(-\\dfrac{5x}{3}-3\\right)^2",
           "\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1"
@@ -38551,8 +38551,8 @@ window.SocratesGrade12 = {
       },
       {
         "m": 1,
-        "en": "Verify the signed difference and state the locus.",
-        "ta": "குறியுடன் கூடிய தொலைவு வித்தியாசத்தைச் சரிபார்த்து நியமப்பாதையை எழுதுக.",
+        "en": "Choose the branch closer to A.",
+        "ta": "A-க்கு அருகிலுள்ள கிளையைத் தேர்ந்தெடுக்க.",
         "math": [
           "r_B=-\\dfrac{5x}{3}+3,\\quad r_B-r_A=6",
           "\\boxed{\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1,\\quad x\\le-3}"
@@ -39150,15 +39150,15 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-ex5.6-q20": {
     "diagram": null,
-    "planEn": "Collect the vertical terms and complete the square before reading the semiaxes.",
-    "checkEn": "The squared semiaxes differ by one quarter, so the focal distance is one half. The semimajor axis is three halves, giving the stated ratio.",
-    "planTa": "அரை அச்சுகளைக் காணும் முன் செங்குத்து உறுப்புகளைத் தொகுத்து வர்க்க நிறைவு செய்க.",
-    "checkTa": "அரை அச்சுகளின் வர்க்க வேறுபாடு நான்கில் ஒன்று. எனவே குவியத் தொலைவு அரை. அரை நெட்டச்சு மூன்று அரைகள் என்பதால் கூறிய விகிதம் கிடைக்கிறது.",
+    "planEn": "Read the two sides as squared distances to a fixed point and a fixed line, with a constant factor.",
+    "checkEn": "At «P=(3,3)», the distance to the focus is 1 and the distance to the directrix is 3. Their ratio is one third.",
+    "planTa": "சமன்பாட்டின் இரு பக்கங்களிலும் ஒரு நிலைப்புள்ளிக்கும் ஒரு நிலைக்கோட்டிற்கும் உள்ள தொலைவுகளின் வர்க்கங்களைக் கண்டறிக.",
+    "checkTa": "«P=(3,3)» எனில் குவியத்திற்கான தொலைவு 1, இயக்குவரைக்கான தொலைவு 3. இவற்றின் விகிதம் மூன்றில் ஒன்று.",
     "steps": [
       {
         "m": 1,
-        "en": "Use the larger squared semiaxis in the eccentricity formula. Choice 2.",
-        "ta": "மையத்தொலைத்தகவுச் சூத்திரத்தில் பெரிய அரை அச்சின் வர்க்கத்தைப் பயன்படுத்துக. விடை 2.",
+        "en": "Use the focus and directrix to find the eccentricity.",
+        "ta": "குவியத்தையும் இயக்குவரையையும் கொண்டு மையத்தொலைத் தகவைக் காண்க.",
         "math": [
           "(x-3)^2+\\dfrac89\\left(y-\\dfrac92\\right)^2=2",
           "a^2=\\dfrac94,\\quad b^2=2",
