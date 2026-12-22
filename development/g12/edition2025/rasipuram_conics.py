@@ -498,15 +498,15 @@ def contact(add):
     add('5.4/4', 1, '2 6 13 19 33',
         'Write the given line in slope form. Its finite slope is nonzero, so the perpendicular slope is its negative reciprocal.',
         'கோட்டைச் சாய்வு வடிவில் எழுதுக. அதன் சாய்வு வரையறுக்கப்பட்டுப் பூச்சியமல்ல என்பதால் செங்குத்துக் கோட்டின் சாய்வு அதன் எதிர்மத் தலைகீழி.',
-        r'y=-x-\dfrac32,\quad m=-\dfrac1{-1}=1',
+        r'y=-x-\dfrac32,\quad m_{\mathrm{line}}=-1',
+        r'm=-\dfrac1{m_{\mathrm{line}}}=-\dfrac1{-1}=1', replace=1,
         check='Only slope 1 is perpendicular to the given line. With c=4 substitution gives the double root x=4 and contact (4,8).')
-    add('5.4/4', 2, '2 6 12 19 29',
-        'To see why the tangent formula applies, substitute a line with this nonzero slope and require a double root. Here «a» is also nonzero.',
-        'தொடுகோட்டுச் சூத்திரம் ஏன் பொருந்துகிறது என அறிய, இப்பூச்சியமற்ற சாய்வுடைய கோட்டைப் பிரதியிட்டு இரட்டை மூலத்திற்கான நிபந்தனையைப் பயன்படுத்துக. இங்கு «a» உம் பூச்சியமல்ல.',
-        r'4a=16\Rightarrow a=4', r'(mx+c)^2=4ax',
-        r'm^2x^2+(2mc-4a)x+c^2=0',
-        r'\begin{aligned}\Delta&=(2mc-4a)^2-4m^2c^2\\&=16a(a-mc)=0\end{aligned}',
-        r'c=\dfrac am=\dfrac41=4')
+    add('5.4/4', 2, '2 5 6 12 19',
+        r'Compare with «y^2=4ax». Since the slope is nonzero, use the tangent in slope form.',
+        r'«y^2=4ax» உடன் ஒப்பிடுக. சாய்வு பூச்சியமல்ல என்பதால் தொடுகோட்டின் சாய்வு வடிவைப் பயன்படுத்துக.',
+        r'4a=16\Rightarrow a=4',
+        r'y=mx+\dfrac am',
+        r'y=1\cdot x+\dfrac41=x+4', replace=1)
     add('5.4/5', 1, '2 4 6 11 33',
         'Compare the coefficient with «4a». In the parametric point the first coordinate uses the square of the parameter, the second its first power.',
         'கெழுவை «4a» உடன் ஒப்பிடுக. துணையலகுப் புள்ளியின் முதல் ஆயத்தில் துணையலகின் வர்க்கமும் இரண்டாம் ஆயத்தில் அதன் முதல் அடுக்கும் வரும்.',
@@ -708,32 +708,25 @@ def applications(add):
         r'The launch is forwards and upwards, so the angle «\theta» with the positive horizontal is acute. Tangent is one-to-one on this interval.',
         r'எறிதிசை முன்னோக்கியும் மேல்நோக்கியும் உள்ளதால் நேர்ம கிடைமட்டத் திசையுடன் அமையும் கோணம் «\theta» குறுங்கோணம். இந்த இடைவெளியில் டேன்ஜென்ட் ஒன்றுக்கொன்று சார்பு.',
         r'0<\theta<\dfrac\pi2,\quad \tan\theta=\dfrac{12-2(0)}9=\dfrac43')
-    add('5.5/10', 2, '2 4 6 11 13 14',
-        'Let the explosion be at «P=(x,y)». Subtract the squared distances in the same order as the signed difference. Both squared ordinates cancel.',
-        'வெடிப்பு நடந்த இடம் «P=(x,y)» என்க. குறியுடன் கூடிய தொலைவு வேறுபாட்டின் அதே வரிசையில் வர்க்கங்களைக் கழிக்க. இரண்டாம் ஆயத்தின் வர்க்கங்கள் நீங்கும்.',
-        r'r_B^2=(x-5)^2+y^2', r'r_A^2=(x+5)^2+y^2',
-        r'\begin{aligned}r_B^2-r_A^2&=(x-5)^2-(x+5)^2\\&=-10x-10x=-20x\end{aligned}', replace=1,
-        check='On the left branch PB²=(−5x/3+3)² and PA²=(−5x/3−3)² with both bases positive. Thus PB−PA=6, including x=−3. The other branch reverses the sign.')
-    add('5.5/10', 2, '2 6 11 13 15 18 36',
-        r'Factor the difference of squares. The broken path «A» to «P» to «B» is at least as long as «AB». Dividing the resulting inequality by «-20» reverses its direction.',
-        r'வர்க்க வேறுபாட்டைக் காரணிப்படுத்துக. «A» இலிருந்து «P» வழியாக «B» செல்லும் தொலைவு குறைந்தபட்சம் «AB» ஆகும். கிடைக்கும் சமனின்மையை «-20» ஆல் வகுக்கும்போது அதன் திசை மாறும்.',
-        r'(r_B-r_A)(r_B+r_A)=-20x', r'r_A+r_B\ge AB=10',
-        r'-20x=6(r_B+r_A)\ge6(10)=60', r'x\le\dfrac{60}{-20}=-3', at=1, replace=2)
-    add('5.5/10', 3, '6 11 12 13 14',
-        'Subtract the difference from the sum to eliminate the larger distance.',
-        'தொலைவுகளின் கூடுதலிலிருந்து அவற்றின் வித்தியாசத்தைக் கழித்தால் பெரிய தொலைவு நீங்கும்.',
-        r'r_B+r_A=\dfrac{-20x}6=-\dfrac{10x}3',
-        r'2r_A=(r_B+r_A)-(r_B-r_A)', r'2r_A=-\dfrac{10x}3-6')
-    add('5.5/10', 4, '11 12 13 14 18',
-        'Both expansions have the same cross term «10x». Cancel it, collect the squared terms and divide by the constant on the right.',
-        'இருபுறமும் விரிக்கும்போது குறுக்குப் பெருக்கல் உறுப்பு «10x». அதை நீக்கி, வர்க்க உறுப்புகளைத் தொகுத்து வலப்புற மாறிலியால் வகுக்க.',
-        r'\begin{aligned}x^2+10x+25+y^2&\\{}=\dfrac{25x^2}9+10x+9&\end{aligned}',
-        r'\left(\dfrac{25}9-1\right)x^2-y^2=25-9',
-        r'\dfrac{16}9x^2-y^2=16', at=1)
-    add('5.5/10', 5, '5 21 23 30 31 36',
-        r'Conversely, use the curve equation to recover both squared distances. On «x\le-3» both expressions inside the squares are positive, so the original distances have the required order.',
-        r'மறுதலையாக, வளைவரைச் சமன்பாட்டிலிருந்து இரு தொலைவுகளின் வர்க்கங்களையும் காண்க. «x\le-3» எனில் வர்க்கப்படுத்திய இரு கோவைகளும் நேர்மம். எனவே மூலத் தொலைவுகளின் வரிசை சரியாக அமையும்.',
-        r'y^2=\dfrac{16x^2}9-16', r'-\dfrac{5x}3\ge5>3',
-        r'\begin{aligned}r_A^2&=\dfrac{25x^2}9+10x+9\\&=\left(-\dfrac{5x}3-3\right)^2\end{aligned}',
-        r'\begin{aligned}r_B^2&=\dfrac{25x^2}9-10x+9\\&=\left(-\dfrac{5x}3+3\right)^2\end{aligned}',
-        r'r_B-r_A=3-(-3)=6', replace=1)
+    add('5.5/10', 2, '2 5 6 11 33',
+        r'The positive difference is less than the distance between the stations. This gives a hyperbola with foci «A,B». The focal separation is «2c» and the absolute difference is «2a».',
+        r'தொலைவுகளின் நேர்ம வேறுபாடு இரு நிலையங்களின் இடைவெளியைவிடக் குறைவு. எனவே «A,B» குவியங்களைக் கொண்ட அதிபரவளையம் கிடைக்கும். குவியங்களின் இடைவெளி «2c», தொலைவுகளின் வேறுபாட்டின் தனிமதிப்பு «2a».',
+        r'2c=AB=10\Rightarrow c=5',
+        r'2a=|PB-PA|=6\Rightarrow a=3', replace=3,
+        check='At the left vertex the difference is 8−2=6. The right branch reverses the sign.')
+    add('5.5/10', 3, '5 6 12',
+        'For a hyperbola subtract the squared transverse semiaxis from the squared focal distance.',
+        'அதிபரவளையத்தில் குவியத் தொலைவின் வர்க்கத்திலிருந்து அரைக் குறுக்கச்சின் வர்க்கத்தைக் கழிக்க.',
+        r'c^2=a^2+b^2',
+        r'b^2=c^2-a^2=25-9=16', replace=1)
+    add('5.5/10', 4, '2 5 6 33',
+        'The midpoint is the origin and both foci lie on the horizontal axis. The horizontal term is positive.',
+        'குவியங்களின் நடுப்புள்ளி ஆதிப்புள்ளி. இரு குவியங்களும் கிடை அச்சில் உள்ளதால் கிடை ஆயத்தின் வர்க்க உறுப்பு நேர்மம்.',
+        r'\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1',
+        r'\dfrac{x^2}{9}-\dfrac{y^2}{16}=1', replace=2)
+    add('5.5/10', 5, '5 11 19 30 36',
+        r'The perpendicular bisector is «x=0». Points nearer «A» lie to its left. The equation also bounds the distance from this line.',
+        r'«AB»-இன் செங்குத்து இருசமவெட்டி «x=0». «A»-க்கு அருகிலுள்ள புள்ளிகள் அதன் இடப்புறம் அமையும். சமன்பாட்டிலிருந்து இக்கோட்டுக்கான குறைந்தபட்சத் தொலைவைக் காணலாம்.',
+        r'PA<PB\Rightarrow x<0',
+        r'\dfrac{x^2}{9}=1+\dfrac{y^2}{16}\ge1',
+        r'|x|\ge3,\quad x<0\Rightarrow x\le-3', replace=1)

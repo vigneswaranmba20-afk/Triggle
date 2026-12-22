@@ -58,9 +58,11 @@ def contribute(add):
         'எதிர்ம ஆயத்தை அடைப்புக்குறிக்குள் எழுதுக. தொடுகோட்டுச் சமன்பாட்டைப் பொது வடிவில் எழுதும்போது எல்லாக் குறிகளையும் மாற்றுக.',
         r'-3x+4y=25', r'3x-4y+25=0', r'4x-(-3)y=4x+3y=0', replace=1,
         check='Both lines contain (−3,4). Their normals have dot product 12−12=0.')
-    add('E5.12', 1, '5 21 23 29 33', 'A tangent is exactly one radius from the centre. Both signs of the intercept give the same distance, on opposite sides.',
-        'மையத்திலிருந்து தொடுகோட்டின் தொலைவு ஆரத்திற்குச் சமம். வெட்டுத்துண்டின் இரு குறிகளும் எதிரெதிர்ப் பக்கங்களில் ஒரே தொலைவைத் தரும்.',
-        r'\dfrac{|4(0)-0+c|}{\sqrt{4^2+(-1)^2}}=3', r'|c|=3\sqrt{17}',
+    add('E5.12', 1, '5 6 12 21 33',
+        'Both signs give tangents because the intercept is squared.',
+        'வெட்டுத்துண்டின் வர்க்கம் கொடுக்கப்பட்டுள்ளதால் நேர்ம, எதிர்ம மதிப்புகள் இரண்டுமே பொருந்தும்.',
+        r'c^2=9(1+4^2)=9(17)',
+        r'c=\pm\sqrt{9\cdot17}=\pm3\sqrt{17}', replace=1,
         check='The substituted quadratic has discriminant 64c²−68(c²−9)=0 for both signs.')
     add('E5.13', 2, '6 12 33 34 36 41', 'With distances in metres, subtract the squared radius from each squared centre abscissa. Keep only the part above water.',
         'தொலைவுகளை மீட்டரில் எடுத்து ஒவ்வொரு மையத்தின் கிடை ஆய வர்க்கத்திலிருந்தும் ஆரத்தின் வர்க்கத்தைக் கழிக்க. நீர்மட்டத்திற்கு மேலுள்ள பகுதியை மட்டும் கொள்க.',
@@ -78,10 +80,13 @@ def contribute(add):
     add('E5.15', 2, '20 33 36', 'For a vertical major axis, hold the second coordinate fixed instead. Equal semiaxes give a circle with a diameter through the common focus.',
         'நெட்டச்சு செங்குத்தாக இருந்தால் இரண்டாம் ஆயத்தை நிலையாக வைக்க. அரை அச்சுகள் சமமெனில் வட்டம் கிடைக்கும். ஒன்றிய குவியங்கள் வழியே செல்லும் நாண் விட்டமாகும்.',
         r'b>a:\quad y=be,\quad x=\pm\dfrac{a^2}{b}', r'a=b:\quad LL^\prime=2a', at=1)
-    add('E5.16', 1, '11 13 23 33 34', 'The midpoint has first coordinate zero. Equate the nonnegative distances to the focus and to the vertical line. Squaring is reversible here.',
-        'நடுப்புள்ளியின் முதல் ஆயம் பூச்சியம். குவியத்திற்கும் செங்குத்துக் கோட்டிற்கும் உள்ள தொலைவுகளைச் சமப்படுத்துக. இரண்டும் எதிர்மமற்றதால் வர்க்கப்படுத்தியும் சமத்துவம் இருவழியிலும் பொருந்தும்.',
-        r'\dfrac{-\sqrt2+\sqrt2}{2}=0', r'(x+\sqrt2)^2+y^2=(x-\sqrt2)^2',
-        r'y^2=(-2\sqrt2)(2x)', check='Subtracting the squared distances gives y²+4√2x=0, forcing x≤0.')
+    add('E5.16', 1, '5 11 13 33 34',
+        r'The foot on the directrix is «(\sqrt2,0)». The vertex lies halfway to it from the focus. For a left-opening parabola the focus is «(-a,0)» and the directrix is «x=a».',
+        r'இயக்குவரையில் செங்குத்தின் அடி «(\sqrt2,0)». இதற்கும் குவியத்திற்கும் இடையிலுள்ள நடுப்புள்ளியே முனை. இடப்புறம் திறக்கும் இப்பரவளையத்தின் குவியம் «(-a,0)», இயக்குவரை «x=a».',
+        r'V=\left(\dfrac{-\sqrt2+\sqrt2}{2},0\right)=(0,0)',
+        r'a=\sqrt2,\quad y^2=-4ax',
+        r'y^2=-4\sqrt2\,x', replace=1,
+        check='Subtracting the squared distances gives y²+4√2x=0, forcing x≤0.')
 
 
     add('E5.17', 1, '4 13 33 34', 'Subtract the vertex coordinates. The focal distance is positive, but the leftward displacement is negative.',
@@ -117,10 +122,20 @@ def contribute(add):
         'இருபடிக் கெழுக்களை வெளியே எடுத்தபின் மீதமுள்ள நேரியல் கெழுக்களின் பாதியை வர்க்கமாக்குக.',
         r'4(x^2+10x)+36(y^2-8y)=-532', r'4(5^2)=100,\quad36(-4)^2=576',
         check='The squared focal distance is 36−4=32. The endpoints at y=4 differ by 12.')
+    add('E5.22', 2, '2 5 6 12 33',
+        'The distance from the centre to each focus is the positive square root of the difference of the squared semiaxes.',
+        'மையத்திலிருந்து ஒவ்வொரு குவியத்திற்குமான தொலைவைக் காண அரை அச்சுகளின் வர்க்கங்களைக் கழித்து நேர்ம வர்க்கமூலம் எடுக்க.',
+        r'c^2=a^2-b^2=6^2-2^2=36-4=32',
+        r'c=\sqrt{32}=\sqrt{16\cdot2}=4\sqrt2')
     add('E5.23', 1, '11 12 33 34', 'The horizontal square carries a factor of four. Add its full correction and the vertical correction to both sides.',
         'கிடை ஆய வர்க்கத்தின் கெழு நான்கு. அதற்குரிய முழுத் திருத்தத்தையும் செங்குத்து ஆயத் திருத்தத்தையும் இருபுறமும் கூட்டுக.',
         r'4(x^2+6x)+y^2-2y=-21', r'-21+4(3^2)+(-1)^2=16',
         check='At either focal ordinate, (x+3)²/4=1−12/16=1/4, giving chord length 2.')
+    add('E5.23', 2, '2 5 6 12 33',
+        'The distance from the centre to each focus is the positive square root of the difference of the squared semiaxes.',
+        'மையத்திலிருந்து ஒவ்வொரு குவியத்திற்குமான தொலைவைக் காண அரை அச்சுகளின் வர்க்கங்களைக் கழித்து நேர்ம வர்க்கமூலம் எடுக்க.',
+        r'c^2=a^2-b^2=4^2-2^2=16-4=12',
+        r'c=\sqrt{12}=\sqrt{4\cdot3}=2\sqrt3')
     add('E5.24', 1, '2 5 33', 'Use the positive term for the transverse axis. The foci lie beyond the vertices, so the other squared semiaxis is positive.',
         'குறுக்கச்சுக்குரிய உறுப்பை நேர்மமாக எழுதுக. குவியங்கள் முனைகளுக்கு அப்பால் உள்ளதால் மற்ற அரை அச்சின் வர்க்கம் நேர்மம்.',
         r'\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1,\quad c^2=a^2+b^2', r'c=6>4=a',
@@ -150,6 +165,11 @@ def contribute(add):
         'முனையை ஆதியாக மாற்றுமுன் ஒன்பதைக் கூட்டுக. தொடுகோட்டுச் சூத்திரத்தைப் பயன்படுத்துமுன் புதிய ஆயங்கள் வளைவரையை நிறைவு செய்வதைச் சோதிக்க.',
         r'x^2+6x+9=-4y-5+9', r'X_1=1+3=4,\quad Y_1=-3-1=-4', r'4^2=-4(-4)=16',
         check='Substituting y=−2x−1 produces (x−1)²=0. Normal slope 1/2 gives product −1.')
+    add('E5.29', 1, '2 5 6 11 33',
+        r'Translation keeps the axes parallel. For «X^2=-4aY» the tangent at «(X_1,Y_1)» uses the same negative sign. Compare the coefficient of «Y».',
+        r'அச்சுகளை இணையாக நகர்த்தியுள்ளோம். «X^2=-4aY» என்ற பரவளையத்தின் «(X_1,Y_1)» புள்ளியில் தொடுகோட்டுச் சமன்பாட்டிலும் எதிர்மக் குறியே வரும். «Y»-இன் கெழுவை ஒப்பிடுக.',
+        r'XX_1=-2a(Y+Y_1)',
+        r'-4a=-4\Rightarrow a=1,\quad -2a=-2')
     add('E5.30', 1, '2 5 6 19 33 41', 'Write the tangent at the parametric point, then the normal. Both trigonometric divisors are nonzero here.',
         'அளபுரிப் புள்ளியில் முதலில் தொடுகோட்டையும் பின்னர் செங்கோட்டையும் எழுதுக. இங்கு இரு முக்கோணவியல் வகுத்திகளும் பூச்சியமற்றவை.',
         r'\cos\theta=\sin\theta=\dfrac1{\sqrt2}\ne0',
@@ -190,6 +210,11 @@ def contribute(add):
         'பெரிய பகுதி கிடை ஆயத்திற்கு உரியது. பொதுக் குவியம் வலப்புறமுள்ளதால் நேர்ம ஆயத்தைத் தேர்க.',
         r'c^2=a^2-b^2,\quad F=(\pm c,0)', r'c=\sqrt{16-9}=\sqrt7,\quad F_R=(\sqrt7,0)', replace=1,
         check='Parabolic coefficient divided by four equals the positive elliptical focal distance √7.')
+    add('E5.37', 2, '2 5 6 33',
+        'For a right-opening parabola with vertex at the origin, use the distance to its focus.',
+        'முனை ஆதியில் அமைந்து வலப்புறம் திறக்கும் பரவளையத்திற்கு முனையிலிருந்து குவியத்திற்கான தொலைவைப் பயன்படுத்துக.',
+        r'y^2=4a_{\text{par}}x,\quad a_{\text{par}}=\sqrt7',
+        r'y^2=4(\sqrt7)x=4\sqrt7\,x', replace=1)
     add('E5.38', 1, '4 6 21 33', 'Place the centre at the midpoint of the floor. The ceiling covers only the upper half, so its height is already the vertical semiaxis.',
         'தரையின் நடுப்புள்ளியை மையமாக்குக. கூரை மேற்பாதி மட்டுமே என்பதால் அதன் உயரமே செங்குத்து அரை அச்சு.',
         r'a=\dfrac{34}2=17,\quad b=8,\quad F=(\pm c,0)',
@@ -208,3 +233,20 @@ def contribute(add):
         'முதலில் பரவளைய முனையிலிருந்து உயரங்களை அளக்க. குவியங்களின் நடுப்புள்ளி உயரத்தைக் கழித்து அதிபரவளைய மையத்தை ஆதியாக்குக.',
         r'H=\dfrac{14+2}{2}=8', r'y_1=14-8=6,\quad y_2=2-8=-6', r'y_V=14-1-8=5',
         check='At the upper vertex focal distances are 1 and 11, differing by 10=2a.')
+
+
+def refine(q):
+    """Keep the bilingual heading before the calculation, without giving away its result."""
+    headings = {
+        '5.16': (1, 'Locate the vertex and choose the opening direction.',
+                 'முனையையும் பரவளையம் திறக்கும் திசையையும் காண்க.'),
+        '5.22': (2, r'The centre is «(-5,4)». The longer axis is horizontal, with «a=6» and «b=2».',
+                 r'மையம் «(-5,4)». நெட்டச்சு கிடைமட்டமாக உள்ளது. இங்கு «a=6», «b=2».'),
+        '5.23': (2, r'Since «16>4», the longer axis is vertical, with «a=4» and «b=2».',
+                 r'«16>4» என்பதால் நெட்டச்சு செங்குத்தாக உள்ளது. இங்கு «a=4», «b=2».'),
+        '5.37': (2, r'The parabola opens right from «(0,0)» towards the shared focus.',
+                 r'பரவளையம் «(0,0)» என்ற முனையிலிருந்து பொதுக் குவியத்தை நோக்கி வலப்புறம் திறக்கிறது.'),
+    }
+    if q.get('kind') == 'textbook-example' and q['key'] in headings:
+        step, en, ta = headings[q['key']]
+        q['detailedSteps'] = {step: dict(en=en, ta=ta)}
