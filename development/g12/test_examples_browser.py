@@ -82,7 +82,9 @@ def run(build: Path):
                     if q['id'].startswith('g12-ch2-example-2.'):
                         assert page.locator('.nav-top .question-position').count() == 1
                         assert page.locator('.nav-top').evaluate('n => n.offsetHeight <= 48'), q['id']
-                        assert page.locator('.vp-panel .platinum-number').count() > 0, q['id']
+                        headings = page.locator('.vp-panel .vp-stage-heading').count()
+                        assert headings or page.locator('.vp-panel .guru-stage[data-solution-step]').count(), q['id']
+                        assert page.locator('.vp-panel .platinum-number').count() == headings, q['id']
                     if 'figure' in q:
                         if page.locator('.solution-figure').count():
                             page.locator('.solution-figure').evaluate('d => d.open = true')
