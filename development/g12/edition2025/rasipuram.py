@@ -76,6 +76,8 @@ def attach(rows):
             raise ValueError(f'Missing mathematical check for {rid}')
         if 'derivations' in q or 'walkthroughs' in q:
             raise ValueError(f'Existing GURU content for {rid}')
+        if q['chapter'] == 4:
+            rasipuram_trigonometry.refine(q)
         if q['chapter'] == 3:
             rasipuram_equations.refine(q)
         if rid == 'g12-ch6-ex6.3-q4-i':
