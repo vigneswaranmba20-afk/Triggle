@@ -69,6 +69,7 @@ async function run() {
             // Measure the entire active span, including controls outside the plot.
             // Follow-up proofs, prose and recall forms have no bearing on this span.
             const essential = () => {
+              if (kind === 'matrix-reference') return [el, ...q('.mx-live,.formula,.mx-pair,.mx-plane')];
               if (kind === 'proof')
                 return [el, el.querySelector('.vp-live') || document.querySelector('.vp-check')];
               if (kind === 'athena') return q(':scope>label,.observation');
@@ -422,6 +423,12 @@ async function run() {
       group = '12';
       await p.goto(base + '?lang=' + lang + '#chapter-2');
       await p.waitForSelector('.study-paths');
+      for (const topic of ['adjoint', 'inverse']) {
+        await go('library-1/formulas/' + topic);
+        await p.locator('.mx-panel > summary').click();
+        await p.waitForSelector('.mx-lab .mx-reset');
+        await audit('matrix-reference', '.mx-lab');
+      }
       for (let lab of await p.evaluate(() => G12Release.discovery))
         for (let r of lab.routes) {
           await go(r);
@@ -476,7 +483,7 @@ async function run() {
     if (errors.length) throw Error(errors.join('\n'));
     const counts = new Map([
       ['10', 99],
-      ['public', 34],
+      ['public', 36],
       ['teacher', 72],
     ]);
     for (const [key, count] of counts) {
