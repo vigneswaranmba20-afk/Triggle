@@ -50,3 +50,32 @@ main .book-tile .hub-tile-title {overflow-wrap:anywhere; text-wrap:balance; line
 @container (max-width:16rem) {
   main .book-tile {grid-column:1/-1;min-height:0}
 }
+
+/* Only the two Chapter 1 matrix explorations. */
+.mx-panel {margin-top:.8rem;border-block:1px solid var(--book-line);color:var(--text-primary)}
+.mx-panel > summary {color:var(--book-green);gap:.5rem;line-height:1.55;padding:.35rem 0}
+.mx-panel > summary::before {content:'+';font-size:1.2rem}
+.mx-panel[open] > summary::before {content:'−'}
+.mx-lab {
+  display:flex;flex-direction:column;align-items:stretch;gap:.45rem;
+  text-align:center;line-height:1.45;padding-block:.45rem;overflow-anchor:none;
+  font-size:.95rem;font-variant-numeric:tabular-nums;
+}
+.mx-lab:lang(ta) {line-height:1.6}
+.mx-lab button {min-width:44px;min-height:44px;padding:.25rem;color:#164635}
+.mx-lab button[aria-pressed=true],.mx-hit {background:#075942;color:white;font-weight:750}
+.mx-lab button:disabled {background:#f2f3f2;color:#545b57;cursor:default}
+.mx-lab .mx-reset {color:#455850;border-color:transparent;text-decoration:underline}
+.mx-pair,.mx-options {display:flex;align-items:center;justify-content:center;gap:.8rem;flex-wrap:wrap}
+.mx-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:.25rem;padding:3px 4px;
+  border-inline:2px solid #27473a;border-radius:5px}
+.mx-source button {width:44px;height:44px;padding:0}
+.mx-source .mx-cut {background:#f4efea;color:#795641;text-decoration:line-through}
+.mx-target span {display:grid;place-items:center;min-width:1.8rem;height:2.1rem;border-radius:6px}
+.mx-lab .mx-live {background:#edf6f1;border-radius:.65rem;padding:.25rem;line-height:inherit}
+.mx-lab .mx-live .formula {font-size:1rem;padding:.12rem 0;margin:.15rem 0}
+.mx-plane svg {display:block;margin:auto;width:min(100%,226px);height:122px}
+.mx-options button {flex:1}
+.mx-lab[data-scene=inverse] .mx-live {min-height:10.5rem;display:grid;align-content:center}
+.mx-recall {margin-top:.75rem}
+.mx-recall summary {line-height:1.6;display:list-item;padding:.5rem 0}

@@ -47,6 +47,59 @@ def audit(page, label, shots, capture=False):
     return result['wide']
 
 
+
+def audit_matrix_prototypes(page, lang, shots):
+    # Exercise the public reference pages independently of the teacher lab.
+    for width, height in [(360,802), (390,844), (412,915)]:
+        page.set_viewport_size({'width':width,'height':height})
+        for topic in ['adjoint','inverse']:
+            goto(page,'library-1/formulas/'+topic)
+            page.locator('.mx-panel > summary').tap()
+            lab = page.locator('.mx-lab')
+            expect(lab.locator('.mx-reset')).to_be_visible()
+            def check():
+                result = lab.evaluate("""async el => {
+                  await document.fonts.ready;
+                  await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+                  const rect=el.getBoundingClientRect();
+                  const overflow=[...el.querySelectorAll('.formula,button,.mx-grid')].some(n=>n.scrollWidth>n.clientWidth+1);
+                  const small=[...el.querySelectorAll('button')].some(n=>n.offsetHeight<44 || n.offsetWidth<44);
+                  return [Math.round(rect.top),Math.round(rect.bottom),overflow,small,document.documentElement.scrollWidth];
+                }""")
+                assert result[0]>=0 and result[1]<=height and not any(result[2:4]) and result[4]<=width+1, (topic,lang,width,result)
+                return lab.locator('.mx-live annotation').all_text_contents()
+            initial = check()
+            if topic=='adjoint':
+                adj = [[1,-1,2],[-1,2,-4],[1,-2,5]]
+                for k in range(9):
+                    i,j=divmod(k,3)
+                    lab.locator('.mx-source button').nth(k).tap()
+                    assert check()[-1]==rf'(\operatorname{{adj}} A)_{{{j+1}{i+1}}}=A_{{{i+1}{j+1}}}={adj[j][i]}'
+                    expect(lab.locator('.mx-target span').nth(3*j+i)).to_have_class('mx-hit')
+                    expect(lab.locator('.mx-cut')).to_have_count(4)
+            else:
+                undo=lab.locator(':scope > button').first
+                for t in [2,1,0]:
+                    lab.locator('.mx-options button').nth(t).tap()
+                    eq=check()
+                    assert eq[0].endswith('='+str(2*t))
+                    if t:
+                        assert eq[1]==rf'A^{{-1}}=\dfrac{{1}}{{{2*t}}}\begin{{bmatrix}}{t}&-1\\0&2\end{{bmatrix}}'
+                        undo.press('Enter')
+                        assert check()[-1]==r'A^{-1}A=AA^{-1}=I_2'
+                        undo.tap()
+                        assert check()==eq
+                    else:
+                        expect(undo).to_be_disabled()
+                        assert eq[-1]==r'A\binom{1}{0}=A\binom{0}{2}=\binom{2}{0}'
+            page.screenshot(path=shots/f'{topic}-{lang}-{width}.png')
+            lab.locator('.mx-reset').tap()
+            assert check()==initial
+            page.locator('.mx-recall summary').tap()
+            expect(page.locator('.mx-recall p')).to_be_visible()
+            assert not page.locator('.katex-error,.math-fallback').count()
+    page.set_viewport_size({'width':390,'height':844})
+
 def run(url, shots):
     shots.mkdir(exist_ok=True, parents=True)
     errors, evidence, math = [], {}, {}
@@ -93,6 +146,7 @@ def run(url, shots):
                             assert a.get_attribute('href')=='#'+links[target]
                         else:
                             assert not a.count()
+                    assert page.locator('.mx-panel').count()==int(group=='formulas' and ids[i] in ('adjoint','inverse'))
                     tokens=page.locator('main annotation').all_text_contents()
                     if lang=='en':
                         math[route]=tokens
@@ -117,6 +171,7 @@ def run(url, shots):
                 goto(page,start+'/unknown')
                 expect(page.locator('.book-row')).to_have_count(14)
                 page.locator('.book-back').tap()
+            audit_matrix_prototypes(page, lang, shots)
             for w,h in WIDTHS+[(360,800)]:
                 page.set_viewport_size({'width':w,'height':h})
                 zoom=h==800 and w==360
