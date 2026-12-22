@@ -1019,7 +1019,7 @@ function textbookQuestionHeading(q) {
   return window.TriggleGrade12Question.heading(chapterOf(q), el('span',number,'jade-label'), q.difficulty, lang);
 }
 
-function usesPlatinumReader(ch){return [2,3,4,5].includes(ch);}
+function usesPlatinumReader(ch){return [2,3,4,5,6].includes(ch);}
 function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   if(ch===2)grouped=true;
@@ -1199,7 +1199,20 @@ function vectorProofPilot(q){
     comp:String.raw`\begin{aligned}\hat a\cdot\hat b&=\cos\alpha\cos\beta\\&\quad+\sin\alpha\sin\beta\end{aligned}`,
     identity:String.raw`\begin{aligned}\cos(\alpha-\beta)&=\cos\alpha\cos\beta\\&\quad+\sin\alpha\sin\beta\end{aligned}`
   };
-  const stage=(en,ta,mark,...children)=>{const block=el('section','','vp-stage'),head=el('div','','vp-stage-heading');head.append(el('h3',T(en,ta)));if(mark){const tag=el('span',T('1 mark','1 மதிப்பெண்'),'vp-mark');tag.dataset.marks='1';head.append(tag);}block.append(head,...children);panel.append(block);};
+  const stage=(en,ta,mark,...children)=>{
+    const block=el('section','','vp-stage'),head=el('div','','vp-stage-heading');
+    const label=T(en,ta),title=el('h3'),prefix=label.match(/^\d+\.\s+/);
+    if(prefix)title.append(el('span',prefix[0],'platinum-number'));
+    title.append(label.slice(prefix ? prefix[0].length : 0));
+    head.append(title);
+    if(mark){
+      const tag=el('span',T('1 mark','1 மதிப்பெண்'),'vp-mark');
+      tag.dataset.marks='1';
+      head.append(tag);
+    }
+    block.append(head,...children);
+    panel.append(block);
+  };
   function show(){
     for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode));
     panel.dataset.mode=vectorProofMode;panel.replaceChildren();

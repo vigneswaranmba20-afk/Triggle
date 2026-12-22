@@ -133,7 +133,7 @@ def run(build: Path):
                     assert page.locator(".katex-error").count() == 0, f"KaTeX error on {q['id']} ({lang})"
                     assert page.locator(".answer").inner_text().strip(), f"Empty answer on {q['id']} ({lang})"
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"Overflow on {q['id']} ({lang})"
-                    if q["chapter"] == 5:
+                    if q["chapter"] in (5, 6):
                         expect(page.locator(".nav-top .question-position")).to_have_count(1)
                         expect(page.locator("main > .breadcrumb")).to_have_count(1)
                         assert page.locator(".nav-top").evaluate("n => n.offsetHeight <= 48"), q["id"]
