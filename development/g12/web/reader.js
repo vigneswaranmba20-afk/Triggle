@@ -1019,6 +1019,7 @@ function textbookQuestionHeading(q) {
   return window.TriggleGrade12Question.heading(chapterOf(q), el('span',number,'jade-label'), q.difficulty, lang);
 }
 
+function usesPlatinumReader(ch){return ch===2 || ch===3;}
 function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   if(ch===2)grouped=true;
@@ -1026,7 +1027,7 @@ function questionNav(q,top=false,grouped=false){
   const idx=sameCh.indexOf(grouped?complexParts(q)[0]||linkedParts(q)[0]||caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0){
     const previous=link(T('Previous',isEx?'முந்தைய எடுத்துக்காட்டு':'முந்தைய வினா'),sameCh[idx-1].id);
-    if(ch===2 && lang==='ta'){
+    if(usesPlatinumReader(ch) && lang==='ta'){
       previous.setAttribute('aria-label',previous.textContent);
       previous.textContent='முந்தைய';
     }
@@ -1035,7 +1036,7 @@ function questionNav(q,top=false,grouped=false){
   }
   if(idx+1<sameCh.length){
     const next=link(T('Next',isEx?'அடுத்த எடுத்துக்காட்டு':'அடுத்த வினா'),sameCh[idx+1].id,'link next');
-    if(ch===2 && lang==='ta'){
+    if(usesPlatinumReader(ch) && lang==='ta'){
       next.setAttribute('aria-label',next.textContent);
       next.textContent='அடுத்த';
     }
@@ -1324,7 +1325,7 @@ function question(q,keepOpen=false){
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(display.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, display.difficulty, lang, 'div');
   const position=el('p', (items.indexOf(first) + 1) + ' / ' + items.length, 'question-position');
-  const platinum=ch===2;
+  const platinum=usesPlatinumReader(ch);
   const topNav=questionNav(q,true);
   const crumbs=breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},

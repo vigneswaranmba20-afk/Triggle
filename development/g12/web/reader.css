@@ -657,8 +657,9 @@ main[data-route] .math-unit.gold-short,
 main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowrap}
 
 /* Platinum keeps the shared reader, figure assets and formula fitting intact.
-   Only Chapter 2 exercise and worked-example readers use this treatment. */
-#main:is([data-route^="g12-ch2-example-2."],[data-route^="g12-ch2-ex2."]) {
+   Limit the layout to worked examples and exercises in Chapters 2 and 3. */
+#main:is([data-route^="g12-ch2-example-2."],[data-route^="g12-ch2-ex2."],
+         [data-route^="g12-ch3-example-3."],[data-route^="g12-ch3-ex3."]) {
   --platinum-ink:#152e29;
   --platinum-green:#065d4d;
   --platinum-line:#dbe4de;
@@ -764,10 +765,13 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   }
   & .case-links [aria-current] {background:var(--platinum-green);color:white}
   & .complex-part + .complex-part {border-color:var(--platinum-line)}
+  & .answer .polar-pair .katex {font-size:clamp(.83rem,4.7cqi,1.03em)}
+}
+
+#main:is([data-route^="g12-ch2-ex2."],[data-route^="g12-ch3-ex3."]) {
   & .options {margin-block:.75rem 1rem}
   & > .quick {margin-block:1rem}
-  /* Fit long polar answers and unscored derivations without splitting terms. */
-  & .answer .polar-pair .katex {font-size:clamp(.83rem,4.7cqi,1.03em)}
+  /* Fit unscored derivations without splitting terms. */
   @media (max-width:389px) {
     & > .quick .formula {font-size:.92rem}
   }
