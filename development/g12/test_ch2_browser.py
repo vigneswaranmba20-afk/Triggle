@@ -201,6 +201,11 @@ def run(build, shots):
                     p.evaluate('(id) => location.hash = id', r['id'])
                     p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=r['id'])
                     open_detailed_solution(p, r['id'], overlays)
+                    expect(p.locator('.nav-top .question-position')).to_have_count(1)
+                    expect(p.locator('main > .breadcrumb')).to_have_count(1)
+                    assert p.locator('.nav-top').evaluate('n => n.offsetHeight <= 48'), r['id']
+                    headings = p.locator('.vp-panel .vp-stage-heading').count()
+                    assert p.locator('.vp-panel .platinum-number').count() == headings, r['id']
                     answers = p.locator('main .answer')
                     parts = p.locator('.complex-part').count()
                     expect(answers).to_have_count(parts or 1)
