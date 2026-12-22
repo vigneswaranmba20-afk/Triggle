@@ -147,7 +147,7 @@ def check_source(page, source, lang, width, overflows):
         qid = f"g12-ch{source['chapter']}-ex{source['exercise']}-q{key}"
         page.evaluate('(id) => location.hash = id', qid)
         expect(page.locator('main')).to_have_attribute('data-route', qid)
-        if source['chapter'] in (3, 4):
+        if source['chapter'] in (3, 4, 5):
             expect(page.locator('.nav-top .question-position')).to_have_count(1)
             expect(page.locator('main > .breadcrumb')).to_have_count(1)
             assert page.locator('.nav-top').evaluate('n => n.offsetHeight <= 48'), qid

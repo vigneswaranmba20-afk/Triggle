@@ -657,10 +657,11 @@ main[data-route] .math-unit.gold-short,
 main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowrap}
 
 /* Platinum keeps the shared reader, figure assets and formula fitting intact.
-   Limit the layout to worked examples and exercises in Chapters 2–4. */
+   Limit the layout to worked examples and exercises in Chapters 2–5. */
 #main:is([data-route^="g12-ch2-example-2."],[data-route^="g12-ch2-ex2."],
          [data-route^="g12-ch3-example-3."],[data-route^="g12-ch3-ex3."],
-         [data-route^="g12-ch4-example-4."],[data-route^="g12-ch4-ex4."]) {
+         [data-route^="g12-ch4-example-4."],[data-route^="g12-ch4-ex4."],
+         [data-route^="g12-ch5-example-5."],[data-route^="g12-ch5-ex5."]) {
   --platinum-ink:#152e29;
   --platinum-green:#065d4d;
   --platinum-line:#dbe4de;
@@ -769,7 +770,8 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   & .answer .polar-pair .katex {font-size:clamp(.83rem,4.7cqi,1.03em)}
 }
 
-#main:is([data-route^="g12-ch2-ex2."],[data-route^="g12-ch3-ex3."],[data-route^="g12-ch4-ex4."]) {
+#main:is([data-route^="g12-ch2-ex2."],[data-route^="g12-ch3-ex3."],
+         [data-route^="g12-ch4-ex4."],[data-route^="g12-ch5-ex5."]) {
   & .options {margin-block:.75rem 1rem}
   & > .quick {margin-block:1rem}
   /* Fit unscored derivations without splitting terms. */
