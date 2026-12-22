@@ -1019,7 +1019,7 @@ function textbookQuestionHeading(q) {
   return window.TriggleGrade12Question.heading(chapterOf(q), el('span',number,'jade-label'), q.difficulty, lang);
 }
 
-function usesPlatinumReader(ch){return ch===2 || ch===3;}
+function usesPlatinumReader(ch){return ch===2 || ch===3 || ch===4;}
 function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   if(ch===2)grouped=true;
