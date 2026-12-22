@@ -423,10 +423,14 @@ async function run() {
       group = '12';
       await p.goto(base + '?lang=' + lang + '#chapter-2');
       await p.waitForSelector('.study-paths');
-      for (const topic of ['adjoint', 'inverse']) {
+      for (const topic of [
+        'adjoint', 'inverse', 'orthogonal', 'coding', 'transformations', 'echelon', 'rank',
+        'elementary', 'systems', 'inversion', 'cramer', 'gaussian', 'consistency', 'homogeneous',
+      ]) {
         await go('library-1/formulas/' + topic);
         await p.locator('.mx-panel > summary').click();
         await p.waitForSelector('.mx-lab .mx-reset');
+        await p.waitForSelector('.mx-lab .mx-live .katex');
         await audit('matrix-reference', '.mx-lab');
       }
       for (let lab of await p.evaluate(() => G12Release.discovery))
@@ -483,7 +487,7 @@ async function run() {
     if (errors.length) throw Error(errors.join('\n'));
     const counts = new Map([
       ['10', 99],
-      ['public', 36],
+      ['public', 48],
       ['teacher', 72],
     ]);
     for (const [key, count] of counts) {

@@ -51,7 +51,7 @@ main .book-tile .hub-tile-title {overflow-wrap:anywhere; text-wrap:balance; line
   main .book-tile {grid-column:1/-1;min-height:0}
 }
 
-/* Only the two Chapter 1 matrix explorations. */
+/* Chapter 1 matrix explorations. */
 .mx-panel {margin-top:.8rem;border-block:1px solid var(--book-line);color:var(--text-primary)}
 .mx-panel > summary {color:var(--book-green);gap:.5rem;line-height:1.55;padding:.35rem 0}
 .mx-panel > summary::before {content:'+';font-size:1.2rem}
@@ -79,3 +79,14 @@ main .book-tile .hub-tile-title {overflow-wrap:anywhere; text-wrap:balance; line
 .mx-lab[data-scene=inverse] .mx-live {min-height:10.5rem;display:grid;align-content:center}
 .mx-recall {margin-top:.75rem}
 .mx-recall summary {line-height:1.6;display:list-item;padding:.5rem 0}
+
+.mx-study .mx-live {display:grid;grid-template-columns:minmax(0,1fr);align-content:center;gap:.2rem;padding:.45rem}
+.mx-study .mx-live > svg {width:100%;height:130px;display:block}
+.mx-study .mx-live > .formula {width:100%;box-sizing:border-box}
+.mx-study .mx-options {gap:.35rem}
+.mx-study .mx-options button {flex:1 1 auto;overflow-wrap:anywhere}
+.mx-study .mx-options button:focus-visible {outline-offset:1px}
+.mx-study .mx-live .formula .katex-display {margin:.08rem 0}
+.mx-study .mx-live .formula .katex-display > .katex {text-align:center}
+.mx-study .mx-live {min-height:16rem}
+.mx-study[data-scene=consistency] .mx-live,.mx-study[data-scene=orthogonal] .mx-live {min-height:22rem}
