@@ -160,6 +160,7 @@ def run(url, shots):
                 expect(page.locator('.book-row')).to_have_count(len(ids))
                 links = page.locator('.book-row').evaluate_all('a=>a.map(x=>x.hash.slice(1))')
                 assert links == [start+'/'+k for k in ids]
+                expect(page.locator('.ch1-top-nav')).to_have_count(0)
                 for i, route in enumerate(links):
                     page.locator('.book-row').nth(i).tap()
                     expect(page.locator('main')).to_have_attribute('data-route',route)
@@ -168,12 +169,20 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href')=='#'+start
                     if group=='theorems':
                         assert page.locator('.book-paper section').count()==(2 if i<10 else 1)
-                    for rel, target in [('prev',i-1),('next',i+1)]:
-                        a=page.locator('.book-page[rel='+rel+']')
+                    top=page.locator('.ch1-top-nav')
+                    expect(page.locator('.book-top + .ch1-top-nav + h1')).to_be_visible()
+                    labels=['← Previous','Next →'] if lang=='en' else ['← முந்தையது','அடுத்து →']
+                    expect(top.locator('.book-page')).to_have_text(labels)
+                    for slot,(rel,target) in enumerate([('prev',i-1),('next',i+1)]):
+                        bottom=page.locator('.book-paper + .book-pages a[rel='+rel+']')
+                        action=top.locator('.book-page').nth(slot)
                         if target in range(len(ids)):
-                            assert a.get_attribute('href')=='#'+links[target]
+                            assert action.get_attribute('rel')==rel
+                            assert action.get_attribute('href')==bottom.get_attribute('href')=='#'+links[target]
                         else:
-                            assert not a.count()
+                            assert action.get_attribute('aria-disabled')=='true'
+                            assert action.get_attribute('href') is None
+                            assert not bottom.count()
                     assert page.locator('.mx-panel').count()==int(group=='formulas')
                     tokens=page.locator('main annotation').all_text_contents()
                     if lang=='en':
@@ -184,8 +193,12 @@ def run(url, shots):
                 page.locator('.book-row').first.focus()
                 page.keyboard.press('Enter')
                 expect(page.locator('main')).to_be_focused()
-                page.locator('[rel=next]').tap()
-                page.locator('[rel=prev]').tap()
+                page.locator('.ch1-top-nav [rel=next]').tap()
+                expect(page.locator('main')).to_have_attribute('data-route',links[1])
+                page.locator('.ch1-top-nav [rel=prev]').tap()
+                expect(page.locator('main')).to_have_attribute('data-route',links[0])
+                page.locator('.book-paper + .book-pages [rel=next]').tap()
+                page.locator('.book-paper + .book-pages [rel=prev]').tap()
                 page.go_back()
                 expect(page.locator('main')).to_have_attribute('data-route',links[1])
                 page.go_forward()
