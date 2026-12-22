@@ -176,10 +176,9 @@ def tangent(add):
         r'-\dfrac\pi2<\tan^{-1}(1-x^2)<\dfrac\pi2', at=1,
         check='1−x² may be arbitrarily negative. The whole interval (−∞,1] still lies within the real arctangent domain.')
     add('4.3/2-i', 1, '5 13 19 35 38',
-        'In the third quadrant sine and cosine are both negative. A half-turn changes both signs, leaving the quotient unchanged.',
-        'மூன்றாம் கால்பகுதியில் சைனும் கொசைனும் எதிர்மம். அரைச்சுற்றில் இரு குறிகளும் மாறுவதால் ஈவு மாறாது.',
-        r'\cos\dfrac{5\pi}4=-\dfrac1{\sqrt2}\ne0',
-        r'\tan\dfrac{5\pi}4=\dfrac{-\frac1{\sqrt2}}{-\frac1{\sqrt2}}=1',
+        'A half-turn changes both signs, so their quotient, the tangent, stays the same.',
+        'அரைச்சுற்றில் சைன், கொசைன் இரண்டின் குறிகளும் மாறுவதால் அவற்றின் ஈவான டேன்ஜென்ட் மாறாது.',
+        r'\tan(t+\pi)=\tan t\quad(\cos t\ne0)',
         check='tan(π/4)=1=tan(5π/4), with π/4 strictly inside the open principal branch.')
     add('4.3/2-ii', 1, '5 19 35 40',
         'The cosine is positive here, so the tangent exists. The negative sign agrees with an angle below zero on the principal branch.',
@@ -764,13 +763,11 @@ def bounds_and_branches(add):
         r'0<\theta<\dfrac\pi2\implies \theta=\sin^{-1}\dfrac35',
         replace=1, check='Both acute angles have sine 3/5 and cosine 4/5. The addition formula gives (12+12)/25=24/25.')
     add('E4.20', 2, '2 5 6 11 12 29 35',
-        'Compare the squares of the positive sines. The doubled angle stays in the principal sine interval, which justifies using inverse sine after the double-angle formula.',
-        'நேர்மச் சைன் மதிப்புகளின் வர்க்கங்களை ஒப்பிடுக. இரட்டைக் கோணம் சைனின் முதன்மை இடைவெளியில் உள்ளதால் இரட்டைக் கோணச் சூத்திரத்திற்குப் பின் நேர்மாறு சைனைப் பயன்படுத்தலாம்.',
-        r'\dfrac9{25}<\dfrac12=\sin^2\dfrac\pi4',
-        r'0<\theta<\dfrac\pi4\implies 0<2\theta<\dfrac\pi2',
+        r'Both angles equal «\theta». Use the double-angle formula with the sine and cosine found above.',
+        r'இரு கோணங்களும் «\theta» என்பதால் அவற்றின் கூடுதல் «2\theta». மேலே கண்ட சைன், கொசைன் மதிப்புகளை இரட்டைக் கோணச் சூத்திரத்தில் பிரதியிடுக.',
+        r'\sin\left(\sin^{-1}\dfrac35+\sec^{-1}\dfrac54\right)=\sin(2\theta)',
         r'\sin(2\theta)=2\sin\theta\cos\theta',
-        r'2\theta=\sin^{-1}\left(2\cdot\dfrac35\cdot\dfrac45\right)',
-        r'\sin(2\theta)=\sin\left(\sin^{-1}\dfrac{24}{25}\right)=\dfrac{24}{25}',
+        r'=2\cdot\dfrac35\cdot\dfrac45=\dfrac{24}{25}',
         replace=1)
 
 
@@ -916,3 +913,26 @@ def proofs_and_equations(add):
         r'1+x^2=\dfrac{25}{16}\iff x^2=\dfrac{25-16}{16}=\dfrac9{16}',
         r'x=\pm\dfrac34,\quad \dfrac1{\sqrt{1+\frac9{16}}}=\dfrac45',
         replace=1)
+
+
+def refine(q):
+    """Detailed headings only. The original steps also supply the exam script."""
+    if q.get('kind') != 'textbook-example':
+        return
+    addition = r'«\tan^{-1}u+\tan^{-1}v=\tan^{-1}\left(\dfrac{u+v}{1-uv}\right)»'
+    headings = {
+        '4.5': r'«\cos^{-1}\left(\frac{\sqrt3}{2}\right)=y» என்க. எனவே «\cos y=\frac{\sqrt3}{2}», «y\in[0,\pi]».',
+        '4.7': r'«\cos^{-1}u» வரையறுக்கப்பட «-1\le u\le1» தேவை. «u=\dfrac{2+\sin x}{3}» எனப் பிரதியிட்டால் «-1\le\dfrac{2+\sin x}{3}\le1».',
+        '4.8': r'«\tan^{-1}(\sqrt3)=y» என்க. எனவே «\tan y=\sqrt3», «-\frac{\pi}{2}<y<\frac{\pi}{2}».',
+        '4.21': (r'(i) «uv<1» எனில் ' + addition +
+                 r'. இங்கு «u=\frac12», «v=\frac13». எனவே «uv=\frac12\cdot\frac13=\frac16<1».'),
+        '4.27': (r'«uv<1» எனில் ' + addition +
+                 r'. இங்கு «u=2x», «v=3x». கொடுத்தபடி «uv=(2x)(3x)=6x^2<1».'),
+    }
+    if q['key'] in headings:
+        q['detailedSteps'] = {1: {'ta': headings[q['key']]}}
+    elif q['key'] == '4.20':
+        q['detailedSteps'] = {2: {
+            'en': 'Find the sine of the sum.',
+            'ta': 'கூட்டுக் கோணத்தின் சைன் மதிப்பைக் காண்க.',
+        }}

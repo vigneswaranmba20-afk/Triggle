@@ -48,8 +48,9 @@ def contribute(add):
         r'Let «B=\cot^{-1}x». Since «0<B<\pi», its complement belongs to the principal tangent interval.',
         r'«B=\cot^{-1}x» என்க. «0<B<\pi» என்பதால் அதன் நிரப்புக் கோணம் டேன்ஜென்டின் முதன்மை இடைவெளியில் உள்ளது.',
         r'\tan\left(\dfrac\pi2-B\right)=\cot B=x',
-        r'\tan^{-1}x=\dfrac\pi2-B', r'=\dfrac{5\pi}{10}-\dfrac{4\pi}{10}',
-        check='The sum π/10+2π/5 is π/2, with both angles acute.')
+        r'\tan^{-1}x=\dfrac\pi2-B=\dfrac\pi2-\dfrac{2\pi}5',
+        r'=\dfrac{5\pi}{10}-\dfrac{4\pi}{10}=\dfrac\pi{10}',
+        replace=2, check='The sum π/10+2π/5 is π/2, with both angles acute.')
     add('4.6/8', 1, '5 18 23 36',
         r'The radicand must be nonnegative. The square root is then nonnegative, so it automatically meets the lower bound for inverse sine.',
         r'வர்க்கமூலத்தினுள் உள்ள எண் குறையற்றதாக இருக்க வேண்டும். வர்க்கமூலமும் குறையற்றது என்பதால் நேர்மாறு சைனுக்கான கீழ் எல்லை தானாகவே நிறைவேறும்.',
