@@ -766,6 +766,11 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   & .complex-part + .complex-part {border-color:var(--platinum-line)}
   & .options {margin-block:.75rem 1rem}
   & > .quick {margin-block:1rem}
+  /* Fit long polar answers and unscored derivations without splitting terms. */
+  & .answer .polar-pair .katex {font-size:clamp(.83rem,4.7cqi,1.03em)}
+  @media (max-width:389px) {
+    & > .quick .formula {font-size:.92rem}
+  }
   & > .quick h2, & > #deep summary {color:var(--platinum-green);font-weight:650}
   & > #deep summary {min-height:44px;padding-block:.65rem}
 }
