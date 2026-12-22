@@ -30175,9 +30175,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.1-q1": {
     "diagram": null,
     "planEn": "Use the original side length as the unknown. Calculate the volume difference between the new cuboid and the original cube.",
-    "checkEn": "The original volume is eight cubic units. The new volume is sixty cubic units, so the increase is fifty-two cubic units.",
+    "checkEn": "The original cube has volume «2^3=8». The increase is «60-8=52» cubic units, as required.",
     "planTa": "கனச் சதுரத்தின் பழைய பக்க நீளத்தை அறிய வேண்டிய மாறியாகக் கொள்க. புதிய கனச் செவ்வகத்தின் கொள்ளளவிலிருந்து பழைய கனச் சதுரத்தின் கொள்ளளவைக் கழிக்கவும்.",
-    "checkTa": "பழைய கொள்ளளவு எட்டு கன அலகுகள். புதிய கொள்ளளவு அறுபது கன அலகுகள். எனவே அதிகரிப்பு ஐம்பத்திரண்டு கன அலகுகள்.",
+    "checkTa": "முதலில் கனசதுரத்தின் கனஅளவு «2^3=8». கனஅளவின் அதிகரிப்பு «60-8=52» கன அலகுகள். இது கொடுக்கப்பட்ட மதிப்பு.",
     "steps": [
       {
         "m": 1,
@@ -30466,9 +30466,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.1-q6": {
     "diagram": null,
     "planEn": "Express the ratio roots as multiples of the same number. Use the sum of all roots to express the third root in terms of that number.",
-    "checkEn": "The three proposed roots have the required ratio and reproduce the original polynomial when their factors are multiplied.",
+    "checkEn": "The ratio is «6:4=3:2». The product is «6\\cdot 4\\cdot (-1)=-24», as required.",
     "planTa": "விகிதத்தில் உள்ள இரு மூலங்களையும் ஒரே எண்ணின் மடங்குகளாக எழுதுக. எல்லா மூலங்களின் கூடுதலைக் கொண்டு மூன்றாவது மூலத்தை அந்த எண்ணின் வழியாக எழுதுக.",
-    "checkTa": "கிடைத்த மூன்று மூலங்கள் கொடுத்த விகிதத்தை நிறைவு செய்கின்றன. அவற்றின் காரணிகளைப் பெருக்கினால் பழைய பல்லுறுப்புக்கோவை கிடைக்கும்.",
+    "checkTa": "விகிதம் «6:4=3:2». மூலங்களின் பெருக்கற்பலன் «6\\cdot4\\cdot(-1)=-24».",
     "steps": [
       {
         "m": 1,
@@ -30743,9 +30743,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.2-q4": {
     "diagram": null,
     "planEn": "Squaring removes one layer of radicals. The second square gives a candidate polynomial. Use the independent conjugates to prove its minimum degree.",
-    "checkEn": "The two sign changes are independent because the square root of 3 is outside the field obtained by adjoining the square root of 5, as verified above.",
+    "checkEn": "For «x=\\sqrt5-\\sqrt3», «x^2-8=-2\\sqrt{15}». Hence «(x^2-8)^2-60=4(15)-60=0».",
     "planTa": "வர்க்கப்படுத்துவதால் முதல் அடுக்கு வர்க்கமூலங்கள் நீங்கும். இரண்டாம் வர்க்கம் ஒரு பல்லுறுப்புக்கோவையைத் தரும். தனித்தனியாகக் கிடைக்கும் இணை மூலங்களால் குறைந்தபட்சப் படியை நிரூபிக்கவும்.",
-    "checkTa": "மேலே சரிபார்த்தபடி, விகிதமுறு எண்களுடன் 5-ன் வர்க்கமூலத்தைச் சேர்த்துப் பெறும் களத்தில் 3-ன் வர்க்கமூலம் இல்லை. எனவே இரு குறி மாற்றங்களும் தனித்தனியாக நிகழலாம்.",
+    "checkTa": "«x=\\sqrt5-\\sqrt3» எனில் «x^2-8=-2\\sqrt{15}». எனவே «(x^2-8)^2-60=4(15)-60=0».",
     "steps": [
       {
         "m": 1,
@@ -31064,9 +31064,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.3-q6-ii": {
     "diagram": null,
     "planEn": "Test negative one as a possible rational root and reduce to a quadratic.",
-    "checkEn": "The quadratic factors supply the two additional roots. The three factors reconstruct the original cubic.",
+    "checkEn": "Expanding «(x+1)(8x^2-10x+3)» gives «8x^3+(-10+8)x^2+(3-10)x+3», which is «8x^3-2x^2-7x+3».",
     "planTa": "எதிர் ஒன்றை ஒரு விகிதமுறு மூலமாகச் சோதித்து, இருபடிச் சமன்பாட்டைப் பெறுக.",
-    "checkTa": "இருபடிக் கோவையின் காரணிகளிலிருந்து மற்ற இரு மூலங்கள் கிடைக்கின்றன. மூன்று காரணிகளையும் பெருக்கினால் கொடுத்த முப்படிக் கோவை கிடைக்கும்.",
+    "checkTa": "«(x+1)(8x^2-10x+3)» ஐ விரித்தால் «8x^3+(-10+8)x^2+(3-10)x+3» கிடைக்கும். சுருக்கினால் «8x^3-2x^2-7x+3» கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -33733,9 +33733,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.5-q2-ii": {
     "diagram": null,
     "planEn": "The constant and leading coefficient are both one. The rational root theorem leaves just two candidates.",
-    "checkEn": "Each candidate gives a nonzero polynomial value. Thus there are no rational roots.",
+    "checkEn": "Check the signs in «P(-1)». The leading even power gives «1», and «-3(-1)=3», so «1+3+1=5».",
     "planTa": "மாறிலி உறுப்பும் முதன்மைக் கெழுவும் ஒன்று. விகிதமுறு மூலத் தேற்றப்படி இரண்டு மதிப்புகள் மட்டுமே சாத்தியமானவை.",
-    "checkTa": "இரு மதிப்புகளையும் பிரதியிடும்போது பூச்சியமற்ற கோவை மதிப்புகள் கிடைக்கின்றன. எனவே விகிதமுறு மூலங்கள் இல்லை.",
+    "checkTa": "«P(-1)» இல் குறிகளைச் சரிபார்க்க. முதல் உறுப்பின் அடுக்கு இரட்டைப்படை என்பதால் அதன் மதிப்பு «1». மேலும் «-3(-1)=3». ஆகவே «1+3+1=5».",
     "steps": [
       {
         "m": 1,
@@ -34114,9 +34114,9 @@ window.SocratesGrade12 = {
       "detailedStep": 5
     },
     "planEn": "Use Descartes’ rule to bound the counts for both parabolas. Then locate their actual horizontal-axis crossings and vertices before sketching.",
-    "checkEn": "Both parabolas open upward and have the same axis of symmetry. The second is the first shifted upward by ten units. Its minimum is above the horizontal axis.",
+    "checkEn": "At the vertex, «Q(\\dfrac52)=\\dfrac{25}4-\\dfrac{25}2+16=\\dfrac{25-50+64}4=\\dfrac{39}4>0».",
     "planTa": "இரு பரவளையங்களின் பூச்சியமாக்கிகளின் எண்ணிக்கை வரம்புகளுக்கு டெஸ்கார்ட்டே விதியைப் பயன்படுத்துக. பிறகு வரைபடம் வரைவதற்கு முன் கிடைமட்ட அச்சு வெட்டுப்புள்ளிகளையும் முகடுகளையும் காண்க.",
-    "checkTa": "இரு பரவளையங்களும் மேல்நோக்கித் திறக்கின்றன. அவற்றின் சமச்சீர் அச்சு ஒன்றே. முதல் பரவளையத்தைப் பத்து அலகுகள் மேலே நகர்த்தினால் இரண்டாவது கிடைக்கும். இரண்டாவதன் குறைந்தபட்ச மதிப்பு கிடைமட்ட அச்சுக்கு மேலே உள்ளது.",
+    "checkTa": "உச்சியில் «Q(\\dfrac52)=\\dfrac{25}4-\\dfrac{25}2+16=\\dfrac{25-50+64}4=\\dfrac{39}4>0».",
     "steps": [
       {
         "m": 1,
@@ -34203,9 +34203,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.6-q4": {
     "diagram": null,
     "planEn": "Remove the common seventh power of x before factoring the quadratic.",
-    "checkEn": "Zero occurs with multiplicity seven and contributes to neither sign count. The other two roots have opposite signs.",
+    "checkEn": "Counting repetitions gives «7+1+1=9», the degree of the polynomial. Only «7» and «-2» enter the sign counts.",
     "planTa": "இருபடிக் கோவையைக் காரணிப்படுத்துவதற்கு முன் x-இன் ஏழாம் அடுக்கைப் பொதுக் காரணியாகப் பிரிக்கவும்.",
-    "checkTa": "பூச்சியம் ஏழு மடங்குடன் வருகிறது. அது மிகையெண் அல்லது குறையெண் எண்ணிக்கையில் சேராது. மற்ற இரண்டு மூலங்களும் எதிரெதிர் குறிகளைக் கொண்டுள்ளன.",
+    "checkTa": "மடங்குகளுடன் எண்ணினால் «7+1+1=9». இது கோவையின் படிக்குச் சமம். குறி அடிப்படையில் «7», «-2» மட்டும் கணக்கில் வரும்.",
     "steps": [
       {
         "m": 1,
@@ -38066,9 +38066,9 @@ window.SocratesGrade12 = {
       "marks": 1
     },
     "planEn": "A zero gives a polynomial value of zero when substituted.",
-    "checkEn": "The cube of negative four cancels the constant sixty-four.",
+    "checkEn": "The other choices give «0^3=0», «4^3=64» and «(4i)^3=64i^3=-64i». None is «-64».",
     "planTa": "பூச்சியமாக்கியைப் பிரதியிடும்போது பல்லுறுப்புக்கோவையின் மதிப்பு பூச்சியமாகும்.",
-    "checkTa": "எதிர் நான்கின் கனம் அறுபத்து நான்கு என்ற மாறிலி உறுப்பை நீக்குகிறது.",
+    "checkTa": "மற்ற விடைகளுக்கு «0^3=0», «4^3=64», «(4i)^3=64i^3=-64i». இவற்றில் எதுவும் «-64» அல்ல.",
     "steps": [
       {
         "m": 1,
@@ -38169,9 +38169,9 @@ window.SocratesGrade12 = {
   "g12-ch3-ex3.7-q5": {
     "diagram": null,
     "planEn": "The reduced denominator of a rational root must divide the leading coefficient, which is four in both printed editions.",
-    "checkEn": "The printed constant differs between editions. Each other choice passes the numerator and denominator tests in both media, so it remains a candidate under the theorem.",
+    "checkEn": "The remaining numerators «-1,5,5» divide both «-5» and «-1005». Their denominators «1,4,1» divide «4». They remain candidates only.",
     "planTa": "சுருக்கிய விகிதமுறு மூலத்தின் பகுதி தலைமைக் கெழுவை வகுக்க வேண்டும். இரு அச்சுப் பதிப்புகளிலும் தலைமைக் கெழு நான்கு.",
-    "checkTa": "இரு அச்சுப் பதிப்புகளிலும் மாறிலி உறுப்பு வேறுபடுகிறது. மற்ற விடைகள் அனைத்தும் இரு மொழிகளிலும் தொகுதி, பகுதிக்கான வகுத்திச் சோதனைகளை நிறைவு செய்வதால் தேற்றத்தின்படி சாத்தியமானவை.",
+    "checkTa": "மற்ற விடைகளின் தொகுதிகள் «-1,5,5» என்பவை «-5», «-1005» இரண்டையும் வகுக்கும். அவற்றின் பகுதிகள் «1,4,1» என்பவை «4» ஐ வகுக்கும். எனவே அவை மூலங்களாக இருக்க வாய்ப்பு மட்டுமே உள்ளது.",
     "steps": [
       {
         "m": 1,
@@ -43561,8 +43561,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "A ratio fixes relative sizes. Introduce one common scale and compare all three coefficients.",
     "planTa": "விகிதம் மட்டுமே தரப்பட்டுள்ளது. ஒரு பொதுப் பெருக்கியை அறிமுகப்படுத்தி மூன்று கெழுக்களையும் ஒப்பிடுக.",
-    "checkEn": "The last relation alone omits «b». Check that the same scale satisfies the pair-product equation too.",
-    "checkTa": "இறுதித் தொடர்பில் «b» இல்லை. அதே பெருக்கி சோடிப் பெருக்கல்களின் சமன்பாட்டையும் நிறைவு செய்ய வேண்டும்.",
+    "checkEn": "For «s=p+q+r\\ne0», use «k=-a/s» in both «b=k^2(pq+qr+rp)» and «c=-k^3pqr». If «s=0», check «a=0» and use the same nonzero «k» for «b» and «c».",
+    "checkTa": "«s=p+q+r\\ne0» எனில் «k=-a/s» ஐ «b=k^2(pq+qr+rp)», «c=-k^3pqr» இரண்டிலும் பதிலிடுக. «s=0» எனில் «a=0» எனச் சரிபார்த்து, «b», «c» இரண்டிற்கும் ஒரே «k\\ne0» ஐப் பயன்படுத்துக.",
     "steps": [
       {
         "en": "Write the roots as «kp,kq,kr». Multiplying the three linear factors and comparing coefficients gives all three conditions.",
@@ -43727,8 +43727,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "A real quadratic root requires a nonnegative discriminant. Test that condition first.",
     "planTa": "மெய் மூலம் இருக்கப் பிரிபாகம் குறையெண்ணாக இருக்கக் கூடாது. முதலில் இந்நிபந்தனையைச் சோதிக்க.",
-    "checkEn": "Completing the square gives «2(x-\\dfrac32)^2+\\dfrac52», strictly positive for every real input.",
-    "checkTa": "முழு வர்க்கமாக்கினால் «2(x-\\dfrac32)^2+\\dfrac52» கிடைக்கும். எல்லா மெய் மதிப்புகளுக்கும் இது நேர்மம்.",
+    "checkEn": "At «x=\\dfrac32» the square vanishes. The minimum value is still «\\dfrac52>0».",
+    "checkTa": "«x=\\dfrac32» எனில் வர்க்க உறுப்பு பூச்சியமாகும். அப்போதும் மீச்சிறு மதிப்பு «\\dfrac52>0».",
     "steps": [
       {
         "en": "Evaluate the discriminant «\\Delta = b^2 - 4ac».",
@@ -43755,8 +43755,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Equal roots coincide when the square root in the quadratic formula vanishes. Solve this condition for «k».",
     "planTa": "இருபடிச் சூத்திரத்தில் வர்க்கமூலம் பூச்சியமாகும்போது இரு மூலங்களும் ஒன்றாகும். இந்த நிபந்தனையிலிருந்து «k»-ஐக் காண்க.",
-    "checkEn": "The two values give «(x+3)^2» and «(x+6)^2» respectively.",
-    "checkTa": "இரு மதிப்புகளையும் இடும்போது முறையே «(x+3)^2», «(x+6)^2» கிடைக்கின்றன.",
+    "checkEn": "The repeated roots are «-3» for «k=1» and «-6» for «k=4». Each root occurs twice.",
+    "checkTa": "«k=1» எனில் «-3» இரட்டை மூலம். «k=4» எனில் «-6» இரட்டை மூலம்.",
     "steps": [
       {
         "en": "Set the discriminant «\\Delta = b^2 - 4ac = 0».",
@@ -43806,8 +43806,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Choose the circle centre as origin. Eliminate one coordinate using the line equation.",
     "planTa": "வட்ட மையத்தை ஆதியாகக் கொள்க. நேர்க்கோட்டுச் சமன்பாட்டைக் கொண்டு ஓர் ஆயத்தை நீக்குக.",
-    "checkEn": "On a vertical line «x=k» the equation «y^2=r^2-k^2» also gives at most two points.",
-    "checkTa": "செங்குத்துக் கோடு «x=k» எனில் «y^2=r^2-k^2» மூலமும் அதிகபட்சம் இரு புள்ளிகளே கிடைக்கும்.",
+    "checkEn": "For «h=0» the line passes through the centre. Then «y=\\pm r» gives two points, so the upper bound is attained.",
+    "checkTa": "«h=0» எனில் நேர்க்கோடு மையம் வழியாகச் செல்கிறது. «y=\\pm r» என இரு வெட்டுப்புள்ளிகள் கிடைப்பதால் இந்த உச்ச வரம்பை அடையலாம்.",
     "steps": [
       {
         "en": "Take the circle as «x^2 + y^2 = r^2» and the line as «y = mx + c».",
@@ -44252,8 +44252,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Bound the positive and negative root counts separately by sign changes. Test zero separately.",
     "planTa": "குறி மாற்றங்களால் மிகை, குறை மூலங்களின் உச்ச எண்ணிக்கைகளைத் தனித்தனியே காண்க. பூச்சியத்தையும் சோதிக்க.",
-    "checkEn": "At most three of nine roots are real. The remaining non-real roots come in conjugate pairs.",
-    "checkTa": "ஒன்பது மூலங்களில் அதிகபட்சம் மூன்று மெய் மூலங்கள். எஞ்சிய மெய்யற்ற மூலங்கள் இணைகளாக அமையும்.",
+    "checkEn": "If «N_+=2», then «9-2-1=6» roots are non-real. If «N_+=0», the count is «9-0-1=8».",
+    "checkTa": "«N_+=2» எனில் மெய்யல்லாத மூலங்கள் «9-2-1=6». «N_+=0» எனில் அவற்றின் எண்ணிக்கை «9-0-1=8».",
     "steps": [
       {
         "en": "Count sign changes in «P(x) = 9x^9 + 2x^5 - x^4 - 7x^2 + 2» (signs: «+, +, -, -, +»): 2 sign changes, so at most 2 positive real roots.",
@@ -44279,8 +44279,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "For the first polynomial check positivity directly. For the second combine sign changes with a known root.",
     "planTa": "முதல் கோவை நேர்மமா என நேரடியாகச் சோதிக்க. இரண்டாவதில் குறி மாற்றங்களுடன் தெரிந்த ஒரு மூலத்தையும் பயன்படுத்துக.",
-    "checkEn": "In the second equation «P(1)=0» rules out zero positive roots. Two positive and one negative leave a conjugate pair.",
-    "checkTa": "இரண்டாவதில் «P(1)=0» என்பதால் மிகை மூலமே இல்லை எனக் கூற இயலாது. இரண்டு மிகை, ஒரு குறை மூலம் போக ஓர் இணைக் கலப்பெண் சோடி எஞ்சும்.",
+    "checkEn": "In (ii) the counts give the degree «2+1+2=5». The two non-real roots form a conjugate pair.",
+    "checkTa": "(ii)-இல் மூலங்களின் மொத்த எண்ணிக்கை «2+1+2=5». இது கோவையின் படிக்குச் சமம். மெய்யல்லாத இரு மூலங்களும் இணைக் கலப்பெண்கள்.",
     "steps": [
       {
         "en": "(i) All powers are even and all coefficients are positive, so «P(x)» and «P(-x)» both have 0 sign changes and «P(0) = 2019 \\neq 0». Hence there are no real roots; all 2018 roots are imaginary.",
@@ -48404,8 +48404,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Factor out the zero root. Count the two roots of the quadratic with multiplicity.",
     "planTa": "பூச்சிய மூலத்தைப் பிரிக்கவும். இருபடிச் சமன்பாட்டின் இரு மூலங்களையும் மடங்குடன் எண்ணுக.",
-    "checkEn": "At either equality case the quadratic root is repeated and nonzero, so the condition includes the boundary.",
-    "checkTa": "சமநிலை இரண்டிலும் இருபடி மூலம் பூச்சியமல்லாத இரட்டை மூலம். எனவே எல்லை மதிப்புகளும் அடங்கும்.",
+    "checkEn": "For «k=6», «x(x^2-6x+9)=x(x-3)^2». For «k=-6», «x(x^2+6x+9)=x(x+3)^2».",
+    "checkTa": "«k=6» எனில் «x(x^2-6x+9)=x(x-3)^2». «k=-6» எனில் «x(x^2+6x+9)=x(x+3)^2».",
     "steps": [
       {
         "en": "Apply the discriminant test to the quadratic and choose option 4.",

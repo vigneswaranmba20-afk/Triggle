@@ -3,7 +3,7 @@
 
 def contribute(add):
     add('3.7/1', 1, '6 11 13 30',
-        'Move the constant to the other side. A negative cube needs a negative real base. Test the listed negative number.',
+        'Move the constant to the other side. Among real numbers, only a negative number has a negative cube. Test the negative choice.',
         'மாறிலியை மறுபக்கம் மாற்றுக. கனம் குறையெண் எனில் அதன் மெய்யெண் அடிமானமும் குறையெண். கொடுத்துள்ள குறையெண்ணைச் சோதிக்க.',
         r'x^3=-64', r'(-4)(-4)(-4)=16(-4)=-64',
         check='The other cubes are 0, 64 and −64i, none equal to −64.')
@@ -32,7 +32,7 @@ def contribute(add):
     add('3.7/5', 1, '2 5 6 19 43',
         r'Both polynomials have integer coefficients. For a root «\dfrac{p}{q}» in lowest terms with «q>0», the rational root theorem requires «p» to divide the constant and «q» to divide the leading coefficient. Compare the denominators in option order.',
         r'இரு கோவைகளிலும் கெழுக்கள் முழு எண்கள். «q>0» எனக் கொண்டு சுருக்கிய வடிவில் மூலம் «\dfrac{p}{q}» என்க. விகிதமுறு மூலத் தேற்றப்படி «p» மாறிலி உறுப்பையும் «q» தலைமைக் கெழுவையும் வகுக்க வேண்டும். விடைகளின் வரிசையில் பகுதிகளை ஒப்பிடுக.',
-        r'-10^3-5=-1000-5=-1005', r'q=1,\ 4,\ 5,\ 1', r'4=1\cdot4=4\cdot1',
+        r'q=1,\ 4,\ 5,\ 1', r'4=1\cdot4=4\cdot1',
         check='For constants −5 and −1005 the numerators −1, 5 and 5 all divide both. Only the reduced denominator 5 fails.')
     add('3.7/6', 1, '2 5 6 13 20 21 31 36',
         r'One root is zero. If all three are real, their sum «k» is real. For real «k» the quadratic formula gives two real roots counting multiplicity exactly when the radicand is nonnegative.',

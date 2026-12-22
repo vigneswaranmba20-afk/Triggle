@@ -1,6 +1,9 @@
 """Theory of Equations. Insertions refer to original one-based solution steps."""
 
 
+from content import block
+
+
 def contribute(add):
     _coefficients(add)
     _conjugates(add)
@@ -90,26 +93,25 @@ def _coefficients(add):
         r'x^3-S_1x^2+S_2x-S_3',
         r'(S_1,S_2,S_3)=(9,14,-24)',
         r'3t\cdot2t\cdot r\ne0',
-        check='6+4−1=9, 24−6−4=14 and 6·4·(−1)=−24. Second root 7/19 fails the cubic.')
+        check='6+4−1=9, 24−6−4=14 and 6·4·(−1)=−24. At t=7/19 all three roots would be positive.')
     add('3.1/6', 2, '6 11 12 13',
         'Collect the two products containing the third root before substituting it.',
         'மூன்றாம் மூலம் இடம்பெறும் இரு பெருக்கல்களையும் முதலில் சேர்த்துப் பின் பிரதியிடுக.',
         r'(3t)(2t)+(3t+2t)r=14',
         r'6t^2+45t-25t^2=14', replace=1)
     add('3.1/6', 3, '11 12 13',
-        'Expand and divide both sides by negative six.',
-        'விரித்து இருபுறத்தையும் எதிர்ம ஆறால் வகுக்க.',
-        r'54t^2-30t^3=-24', at=1)
+        'Split the middle term and take out the common factor.',
+        'நடு உறுப்பைப் பிரித்துப் பொதுக் காரணியை வெளியே எடுக்க.',
+        r'19t^2-38t-7t+14=0',
+        r'19t(t-2)-7(t-2)=0')
     add('3.1/6', 4, '12 15 23',
-        'Split the middle term of the quadratic. In the cubic first take out the same binomial from the highest powers, then from the remainder.',
-        'இருபடிக் கோவையின் நடு உறுப்பைப் பிரிக்க. முப்படிக் கோவையில் முதலில் உயரடுக்குகளிலும் பிறகு மீதியிலும் அதே ஈருறுப்புக் காரணியைப் பிரித்தெடுக்க.',
-        r'19t(t-2)-7(t-2)=0',
-        r'5t^2(t-2)+t^2-4=0',
-        r't^2-4=(t-2)(t+2)')
+        r'For «t=\dfrac7{19}», all three roots would be positive. Their product would then be positive, contradicting the required product.',
+        r'«t=\dfrac7{19}» எனில் மூன்று மூலங்களும் மிகையெண்கள். அவற்றின் பெருக்கற்பலனும் மிகையெண்ணாகும். இது கொடுக்கப்பட்ட பெருக்கற்பலனுக்கு முரண்.',
+        r'3t=\dfrac{21}{19},\quad 2t=\dfrac{14}{19}',
+        r'r=9-\dfrac{35}{19}=\dfrac{171-35}{19}=\dfrac{136}{19}>0')
     add('3.1/6', 5, '6 11 23',
-        'The other candidate is positive, so all three terms in the second quadratic factor are positive.',
-        'மற்ற மதிப்பு நேர்மமாக இருப்பதால் இரண்டாவது இருபடிக் காரணியின் மூன்று உறுப்புகளும் நேர்மம்.',
-        r't=\dfrac7{19}\implies5t^2+t+2>0',
+        r'This leaves «t=2». Evaluate each root.',
+        r'எனவே «t=2» மட்டுமே எஞ்சுகிறது. ஒவ்வொரு மூலத்தையும் காண்க.',
         r'3(2)=6,\quad 2(2)=4,\quad 9-5(2)=-1')
 
     add('3.1/7', 1, '2 5 14 19 20',
@@ -212,10 +214,12 @@ def _conjugates(add):
         'குறிகள் தனித்தனியாக மாறுவதன் காரணத்தைக் காண்போம். இரண்டாம் வர்க்கமூலத்தைக் கீழுள்ளவாறு எழுத முடிந்தால் வர்க்கப்படுத்திய பின் விகிதமுறாப் பகுதி பூச்சியமாக வேண்டும். விகிதமுறு எண்ணின் வர்க்கத்தில் பகாக் காரணிகளின் அடுக்குகள் இரட்டைப்படை என்பதால் இரு நேர்வுகளும் இயலாது.',
         r'\sqrt3=a+b\sqrt5,\quad a,b\in\mathbb Q',
         r'3=a^2+5b^2+2ab\sqrt5',
-        r'2ab=0\implies a^2=3\ \text{or}\ b^2=\dfrac35')
+        r'2ab\sqrt5=3-a^2-5b^2\in\mathbb Q\Rightarrow 2ab=0',
+        r'b=0\Rightarrow a^2=3',
+        r'a=0\Rightarrow 5b^2=3\Rightarrow b^2=\dfrac35')
     add('3.2/4', 3, '21 22 24 31',
-        'Consequently this expression with rational coefficients is unique. Each sign choice keeps the two square relations, so sums and products, including the polynomial evaluation, obey the same substitution. All four values are distinct since the two positive radicals differ.',
-        'ஆகவே விகிதமுறு கெழுக்களைக் கொண்ட இவ்வடிவம் தனித்தது. குறிகளை மாற்றினாலும் இரு வர்க்கத் தொடர்புகளும் மாறா. எனவே கூட்டல், பெருக்கல், அவற்றால் பெறும் பல்லுறுப்புக்கோவை மதிப்பு ஆகியவற்றிலும் அதே குறி மாற்றம் பொருந்தும். நேர்ம வர்க்கமூலங்கள் வேறுபடுவதால் நான்கு மதிப்புகளும் வெவ்வேறு.',
+        r'Let «u=\sqrt5», «v=\sqrt3». Write a value as «(A+Bu)+(C+Du)v». Two different representations would express «v» using only rational numbers and «u», which we just ruled out. Thus the representation is unique. Each sign choice keeps the two square relations, so sums and products, including the polynomial evaluation, obey the same substitution. All four values are distinct since the two positive radicals differ.',
+        r'«u=\sqrt5», «v=\sqrt3» என்க. «(A+Bu)+(C+Du)v» என்ற வடிவில் எழுதுக. ஒரே மதிப்புக்கு வெவ்வேறு வடிவங்கள் இருந்தால் அவற்றைக் கழித்து «v» ஐ «u» மற்றும் விகிதமுறு எண்களால் எழுதலாம். இது இயலாது எனக் கண்டோம். ஆகவே இந்த வடிவம் தனித்தது. குறிகளை மாற்றினாலும் இரு வர்க்கத் தொடர்புகளும் மாறுவதில்லை. எனவே கூட்டல், பெருக்கல் மற்றும் கோவையின் மதிப்பிலும் அதே குறி மாற்றங்களைச் செய்யலாம். இரு மிகை வர்க்கமூலங்களும் வெவ்வேறானவை என்பதால் நான்கு மதிப்புகளும் வெவ்வேறானவை.',
         r'u=\sqrt5,\quad v=\sqrt3,\quad u^2=5,\ v^2=3',
         r'A+Bu+Cv+Duv,\quad A,B,C,D\in\mathbb Q',
         r'P(u-v)=0\implies P(\pm u\pm v)=0')
@@ -319,7 +323,7 @@ def _root_tests(add):
         add('3.3/6-'+part, 2, '11 13 15',
             'Split the middle term and group so the two binomials agree.',
             'இரு ஈருறுப்புக் காரணிகளும் ஒத்திருக்குமாறு நடு உறுப்பைப் பிரித்துத் தொகுக்க.',
-            split, grouped+'=0', at=1)
+            split, grouped+('=0' if part == 'i' else '=(2x-1)(4x-3)'), at=1, replace=0 if part == 'i' else 1)
 
     add('3.3/7', 2, '12 15 21 38',
         'Find two numbers whose product is the constant and whose sum is the linear coefficient. Both resulting squares are positive.',
@@ -880,11 +884,13 @@ def _examples(add):
     add('E3.30', 2, '13 20 38',
         'Only the ninth and fifth powers change sign. One change cannot be reduced by two while keeping the count nonnegative.',
         'ஒன்பது, ஐந்து அடுக்குகளின் குறிகள் மட்டுமே மாறும். ஒரே ஒரு குறி மாற்றத்திலிருந்து இரண்டைக் கழித்தால் எண்ணிக்கை எதிர்மமாகிவிடும்.',
+        r'P(-x)=-9x^9-2x^5-x^4-7x^2+2',
         r'(-,-,-,-,+)\Rightarrow N_-=1')
     add('E3.30', 3, '20 32 38',
         'With multiplicities the degree gives nine roots. The remaining roots are non-real and occur in conjugate pairs because the coefficients are real.',
         'படி ஒன்பது என்பதால் மடங்குகளுடன் எண்ணினால் ஒன்பது மூலங்கள் உள்ளன. எஞ்சியவை மெய்யற்ற மூலங்கள். மெய்க் கெழுக்களால் அவை இணைச் சோடிகளாக அமையும்.',
-        r'9-(N_++N_-)\in\{6,8\}')
+        r'P(0)=2\ne0,\quad N_++N_-\le2+1=3',
+        r'9-(N_++N_-)\ge9-3=6')
 
     add('E3.31', 1, '5 20 30 38',
         'Every even power of a real number is nonnegative. The strictly positive constant rules out zero even when all powers vanish. Real coefficients pair the non-real roots, counting multiplicities.',
@@ -895,8 +901,125 @@ def _examples(add):
     add('E3.31', 2, '2 4 13 20 38',
         r'Omit zero coefficients in Descartes’ rule. The counts of positive and negative roots «N_+,N_-» may fall below their respective sign changes only by even numbers. The nonzero constant excludes a zero root.',
         r'டெஸ்கார்ட்டின் விதியில் பூச்சியக் கெழுக்களை விடுக. நேர்ம, எதிர்ம மூலங்களின் எண்ணிக்கைகள் «N_+,N_-» தத்தம் குறி மாற்றங்களின் எண்ணிக்கையைவிட இரட்டைப்படை எண் அளவு மட்டுமே குறையலாம். மாறிலி பூச்சியமற்றதால் பூச்சியம் மூலமல்ல.',
+        r'P(x):\quad (+,-,+,+,+)\quad (2)',
+        r'P(-x)=-x^5-19x^4-2x^3+5x^2+11',
+        r'P(-x):\quad (-,-,-,+,+)\quad (1)',
         r'P(0)=11,\quad N_+\in\{2,0\},\quad N_-=1')
+    add('E3.31', 3, '11 13 30',
+        'Substitute one into each term of the polynomial.',
+        'கோவையின் ஒவ்வோர் உறுப்பிலும் ஒன்றைப் பதிலிடுக.',
+        r'P(1)=1-19+2+5+11=0')
     add('E3.31', 3, '30 32 38',
         'The positive root eliminates the zero-count possibility. Subtract the real roots from the degree, counting repetitions. The two remaining roots form one non-real conjugate pair.',
         'நேர்ம மூலம் இருப்பதால் அதன் எண்ணிக்கை பூச்சியமாகாது. மடங்குகளுடன் மெய் மூலங்களின் எண்ணிக்கையைப் படியிலிருந்து கழிக்க. எஞ்சும் இரு மூலங்கள் ஒரு மெய்யற்ற இணைக் கலப்பெண் சோடியாகும்.',
-        r'P(1)=0\Rightarrow N_+=2,\qquad 5-2-1=2')
+        r'N_+\ne0\Rightarrow N_+=2,\qquad 5-2-1=2')
+
+
+def refine(q):
+    """Keep the original exam inputs. Only override Detailed Mode text and working."""
+    route = q['id'].removeprefix('g12-ch3-')
+    if route == 'example-3.5':
+        q['detailWhy'] = block(
+            'Eliminating the scale from the sum and product gives a necessary relation. The pair products determine the remaining coefficient.',
+            'கூடுதல், பெருக்கற்பலன் ஆகியவற்றிலிருந்து பொதுக் காரணியை நீக்கினால் தேவையான தொடர்பு கிடைக்கும். இரண்டிரண்டு மூலங்களின் பெருக்கற்பலன்களின் கூடுதல் எஞ்சிய கெழுவைத் தருகிறது.')
+    elif route == 'example-3.11':
+        q['detailWhy'] = block(
+            'Complete the square. A real square is nonnegative, so the left side cannot equal zero.',
+            'வர்க்க நிரப்பி முறையைப் பயன்படுத்துக. மெய்யெண்ணின் வர்க்கம் குறையெண்ணாகாது. ஆகவே இடப்பக்கம் பூச்சியமாகாது.',
+            r'\begin{aligned}2x^2-6x+7&=2(x^2-3x+\tfrac94)+7-\tfrac92\\&=2(x-\tfrac32)^2+\tfrac52\\&\ge\tfrac52>0\end{aligned}')
+    elif route == 'example-3.12':
+        q['detailWhy'] = block(
+            'A squared linear factor gives the same root twice. This is why each accepted value of «k» gives equal roots.',
+            'ஒரே நேரியல் காரணி இருமுறை வருவதால் ஒரே மூலம் இருமுறை கிடைக்கிறது. எனவே கண்டறிந்த ஒவ்வொரு «k» மதிப்பிற்கும் மூலங்கள் சமம்.')
+    elif route == 'example-3.14':
+        q['detailedSteps'] = {1: block(
+            'Use «x^2+y^2=r^2». Treat vertical lines separately before using «y=mx+c» for the other lines.',
+            '«x^2+y^2=r^2» என்க. செங்குத்து நேர்க்கோடுகளைத் தனியே ஆராய்ந்த பின் மற்ற நேர்க்கோடுகளுக்கு «y=mx+c» என்க.')}
+        q['detailWhy'] = block(
+            'Each solution determines one point. The two cases cover every straight line.',
+            'ஒவ்வொரு தீர்வும் ஒரு புள்ளியைத் தீர்மானிக்கிறது. இந்த இரு நேர்வுகளிலும் எல்லா நேர்க்கோடுகளும் அடங்கும்.')
+    elif route == 'example-3.25':
+        q['detailedSteps'] = {
+            1: block('List the candidates, then test «2» in the given polynomial.',
+                     'சாத்தியமான மூலங்களைப் பட்டியலிட்டுப் பின் கொடுத்த கோவையில் «2» ஐப் பதிலிடுக.',
+                     r'\begin{aligned}P(2)&=2^3-5(2^2)-4(2)+20\\&=8-20-8+20=0\end{aligned}'),
+            2: dict(en='Since «P(2)=0», divide by «x-2» and factor the quotient.',
+                    ta='«P(2)=0» என்பதால் «x-2» ஆல் வகுத்து ஈவைக் காரணிப்படுத்துக.')}
+    elif route == 'example-3.26':
+        q['detailWhy'] = block(
+            r'The linear factor gives the real root. The factor «x^2+1» has no real zero because «x^2+1\ge1» for real «x».',
+            r'நேரியல் காரணி மெய் மூலத்தைத் தருகிறது. மெய்யெண் «x» க்கு «x^2+1\ge1» என்பதால் «x^2+1» என்ற காரணிக்கு மெய் மூலம் இல்லை.')
+    elif route == 'example-3.30':
+        q['detailedSteps'] = {
+            1: block('Read the signs of the nonzero coefficients of «P(x)» in descending order.',
+                     '«P(x)» இன் பூச்சியமற்ற கெழுக்களின் குறிகளை அடுக்கின் இறங்குவரிசையில் எழுதுக.'),
+            2: block('Replace «x» by «-x» to count negative roots.',
+                     'குறை மூலங்களை எண்ண «x» க்குப் பதிலாக «-x» ஐப் பதிலிடுக.'),
+            3: block('Test zero before subtracting the real roots from the degree.',
+                     'படியிலிருந்து மெய் மூலங்களின் எண்ணிக்கையைக் கழிக்குமுன் பூச்சியம் ஒரு மூலமா எனச் சோதிக்க.')}
+        q['detailWhy'] = block(
+            'The largest possible real count gives the smallest guaranteed non-real count.',
+            'மெய் மூலங்களின் எண்ணிக்கை அதிகபட்சமாக இருக்கும்போது மெய்யல்லாத மூலங்களின் எண்ணிக்கை குறைந்தபட்சமாக இருக்கும்.')
+    elif route == 'example-3.31':
+        q['detailedSteps'] = {
+            2: block('(ii) Count each change between consecutive signs. The number in parentheses after each row counts the changes.',
+                     '(ii) அடுத்தடுத்த குறிகளுக்கிடையே ஏற்படும் மாற்றங்களை எண்ணுக. ஒவ்வொரு வரியின் இறுதியிலும் அடைப்புக்குறிக்குள் குறி மாற்றங்களின் எண்ணிக்கை தரப்பட்டுள்ளது.'),
+            3: block('Test «1» to decide between the two possible positive root counts.',
+                     'மிகை மூலங்களின் இரு சாத்தியமான எண்ணிக்கைகளில் சரியானதைத் தீர்மானிக்க «1» ஐப் பதிலிடுக.')}
+        q['detailWhy'] = block(
+            'In (i) every real input gives a positive value. In (ii) a single substitution settles the choice left by the sign test.',
+            '(i)-இல் ஒவ்வொரு மெய்யெண்ணுக்கும் கோவையின் மதிப்பு மிகையெண். (ii)-இல் குறிச் சோதனைக்குப் பிறகு எஞ்சிய இரு வாய்ப்புகளில் ஒன்றை ஒரே பதிலீட்டால் தேர்ந்தெடுக்கலாம்.')
+    elif route == 'ex3.1-q1':
+        q['detailWhy'] = block(
+            'The three increases change different dimensions. Multiply the new lengths to get the new volume. Subtract the original volume to find the increase.',
+            'மூன்று அதிகரிப்புகளும் வெவ்வேறு பரிமாணங்களுக்கு உரியவை. புதிய அளவுகளைப் பெருக்கினால் புதிய கனஅளவு கிடைக்கும். அதிலிருந்து பழைய கனஅளவைக் கழித்தால் அதிகரிப்பு கிடைக்கும்.')
+    elif route == 'ex3.1-q6':
+        q['detailedSteps'] = {
+            3: block('Factor the quadratic to find both possible values of «t».',
+                     'இருபடிச் சமன்பாட்டைக் காரணிப்படுத்தி «t» இன் இரு மதிப்புகளையும் காண்க.',
+                     r'(t-2)(19t-7)=0', r't=2\quad\text{or}\quad t=\dfrac7{19}'),
+            4: block(r'Test «t=\dfrac7{19}» against the product «-24».',
+                     r'«t=\dfrac7{19}» என்பது பெருக்கற்பலன் «-24» என்ற நிபந்தனையை நிறைவு செய்கிறதா எனச் சோதிக்க.',
+                     r'(3t)(2t)r>0>-24'),
+            5: dict(en='Use the remaining value.', ta='எஞ்சிய மதிப்பைப் பயன்படுத்துக.')}
+        q['detailWhy'] = block(
+            'The pair sum gives candidates. The product determines which candidate works. Multiplying the factors recovers the given cubic.',
+            'இரண்டிரண்டு மூலங்களின் பெருக்கற்பலன்களின் கூடுதல் சாத்தியமான மதிப்புகளைத் தருகிறது. மூன்று மூலங்களின் பெருக்கற்பலன் சரியான மதிப்பைத் தீர்மானிக்கிறது. காரணிகளைப் பெருக்கினால் கொடுத்த கோவை கிடைக்கும்.',
+            r'(x-6)(x-4)=x^2-10x+24',
+            r'\begin{aligned}&(x^2-10x+24)(x+1)\\&=x^3-9x^2+14x+24\end{aligned}')
+    elif route == 'ex3.2-q4':
+        q['detailedSteps'] = {
+            2: dict(en='Square again to obtain a candidate equation. Its degree still needs justification.',
+                    ta='மீண்டும் வர்க்கமாக்கி ஒரு சமன்பாட்டைப் பெறுக. அதன் படி மீச்சிறியது என்பதை இன்னும் நிறுவ வேண்டும்.'),
+            3: dict(en='Can the two radical signs be changed independently?',
+                    ta='இரு வர்க்கமூலங்களின் குறிகளையும் தனித்தனியாக மாற்ற முடியுமா?')}
+        q['detailWhy'] = block(
+            'A nonzero polynomial with four distinct roots must have degree at least four. The equation we found has degree four and rational coefficients, so it attains that minimum.',
+            'நான்கு வெவ்வேறு மூலங்களைக் கொண்ட பூச்சியமற்ற பல்லுறுப்புக்கோவையின் படி குறைந்தது நான்கு. நாம் பெற்ற சமன்பாட்டின் படி நான்கு, அதன் கெழுக்கள் விகிதமுறு எண்கள். எனவே இதுவே மீச்சிறு படி.')
+    elif route == 'ex3.3-q6-ii':
+        q['detailWhy'] = block(
+            'The zero product rule applies to all three factors. Solve each linear equation.',
+            'பெருக்கற்பலன் பூச்சியம் என்பதால் மூன்று காரணிகளில் ஏதேனும் ஒன்று பூச்சியம். ஒவ்வொரு நேரியல் சமன்பாட்டையும் தீர்க்க.',
+            r'x+1=0\Rightarrow x=-1', r'2x-1=0\Rightarrow x=\dfrac12',
+            r'4x-3=0\Rightarrow x=\dfrac34')
+    elif route == 'ex3.5-q2-ii':
+        q['detailWhy'] = block(
+            'The two tests exhaust the rational candidates. This conclusion still allows irrational or non-real roots.',
+            'சாத்தியமான இரு விகிதமுறு மூலங்களையும் சோதித்துவிட்டோம். விகிதமுறா மூலங்களோ மெய்யல்லாத மூலங்களோ இருப்பதை இம்முடிவு விலக்கவில்லை.')
+    elif route == 'ex3.6-q2':
+        q['detailWhy'] = block(
+            'Both graphs have the same axis. The first vertex is below the horizontal axis and the second is above it. Both parabolas open upwards, so the first crosses twice and the second never crosses.',
+            'இரு வரைபடங்களுக்கும் ஒரே சமச்சீர் அச்சு. முதல் உச்சி கிடைமட்ட அச்சுக்குக் கீழும் இரண்டாவது உச்சி அதற்கு மேலும் உள்ளன. இரு பரவளையங்களும் மேல்நோக்கித் திறப்பதால் முதலாவது கிடைமட்ட அச்சை இருமுறை வெட்டும். இரண்டாவது வெட்டாது.')
+    elif route == 'ex3.7-q1':
+        q['detailedSteps'] = {1: dict(en='Substitute the negative choice into the polynomial.',
+                                       ta='விடைகளில் உள்ள குறையெண்ணைக் கோவையில் பதிலிடுக.')}
+        q['detailWhy'] = block(
+            r'The real cube root of «-64» is «-4». The substitution gives zero, so choice 4 is correct.',
+            r'«-64» இன் மெய்க் கனமூலம் «-4». பதிலிட்டால் பூச்சியம் கிடைப்பதால் விடை (4) சரி.')
+    elif route == 'ex3.7-q5':
+        q['detailedSteps'] = {1: dict(en='Check the reduced denominator of each choice.',
+                                       ta='ஒவ்வொரு விடையையும் சுருக்கிய பின் அதன் பகுதியைச் சோதிக்க.')}
+        q['detailWhy'] = block(
+            'The denominator «5» of choice 3 fails in both editions. The English edition has «-10x^3» and constant «-5». The Tamil edition has «-10^3», so its constant is',
+            'விடை (3) இன் பகுதி «5» இரு பதிப்புகளிலும் தலைமைக் கெழுவை வகுக்காது. ஆங்கிலப் பதிப்பில் «-10x^3» உள்ளது. மாறிலி உறுப்பு «-5». தமிழ்ப் பதிப்பில் «-10^3» உள்ளதால் மாறிலி உறுப்பு',
+            r'-10^3-5=-1000-5=-1005')
