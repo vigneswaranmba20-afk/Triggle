@@ -301,7 +301,13 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     wrap.querySelector('.guru-tabs')?.remove();
     if(scoped){
       if(cases.length)presentCases(exam);
-      for(const nav of root.querySelectorAll('nav.nav'))nav.replaceWith(questionNav(q,nav.classList.contains('nav-top'),!exam));
+      // Grouped questions change their navigation and count with the mode.
+      for(const nav of root.querySelectorAll('nav.nav')){
+        const next=questionNav(q,nav.classList.contains('nav-top'),!exam);
+        const position=nav.querySelector('.question-position');
+        if(position)next.insertBefore(position,next.querySelector('.next'));
+        nav.replaceWith(next);
+      }
     }
     if(scoped||complex||hasRasipuramDetail(q)){
       if(exam)wrap.after(answer);else answer.remove();

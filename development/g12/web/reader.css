@@ -657,8 +657,9 @@ main[data-route] .math-unit.gold-short,
 main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowrap}
 
 /* Platinum keeps the shared reader, figure assets and formula fitting intact.
-   Limit the layout to worked examples and exercises in Chapters 2–6. */
-#main:is([data-route^="g12-ch2-example-2."],[data-route^="g12-ch2-ex2."],
+   Limit the layout to worked examples and exercises in Chapters 1–6. */
+#main:is([data-route^="g12-ch1-example-1."],[data-route^="g12-ch1-ex1."],
+         [data-route^="g12-ch2-example-2."],[data-route^="g12-ch2-ex2."],
          [data-route^="g12-ch3-example-3."],[data-route^="g12-ch3-ex3."],
          [data-route^="g12-ch4-example-4."],[data-route^="g12-ch4-ex4."],
          [data-route^="g12-ch5-example-5."],[data-route^="g12-ch5-ex5."],
@@ -714,6 +715,8 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   & .platinum-part {display:inline-block;max-width:100%;vertical-align:baseline}
   & .prompt .prose {font-size:1rem;font-weight:450;line-height:1.58;margin:0}
   &:lang(ta) .prompt .prose {font-size:.95rem;line-height:1.75}
+  & .guru-tabs {background:#e9efea;padding:3px}
+  & .guru-tabs [aria-selected=true] {background:var(--platinum-green);color:white}
   & .vp-toggle {border:0}
   & .vp-toggle button {min-height:44px;border:0;border-radius:10px;font-weight:650}
   & .vp-exam-heading {margin:1.1rem 0 .65rem;gap:.25rem;padding:0;align-items:center}
@@ -759,7 +762,7 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   & .breadcrumb {margin-top:1rem}
 }
 
-#main[data-route^="g12-ch2-ex2."] {
+#main:is([data-route^="g12-ch1-ex1."],[data-route^="g12-ch2-ex2."]) {
   & .complex-parts button, & .case-links a {
     background:#eef6f1;
     border:1px solid var(--platinum-line);
@@ -771,7 +774,7 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   & .answer .polar-pair .katex {font-size:clamp(.83rem,4.7cqi,1.03em)}
 }
 
-#main:is([data-route^="g12-ch2-ex2."],[data-route^="g12-ch3-ex3."],
+#main:is([data-route^="g12-ch1-ex1."],[data-route^="g12-ch2-ex2."],[data-route^="g12-ch3-ex3."],
          [data-route^="g12-ch4-ex4."],[data-route^="g12-ch5-ex5."],
          [data-route^="g12-ch6-ex6."]) {
   & .options {margin-block:.75rem 1rem}
