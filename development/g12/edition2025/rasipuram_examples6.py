@@ -72,6 +72,12 @@ def contribute(add):
         'ஒத்த கூறுகளின் பெருக்கற்பலன்களைக் கூட்டினால் வேலை கிடைக்கும்.',
         r'W=\mathbf F\cdot\mathbf d', r'=(5,-1,1)\cdot(3,-4,\lambda+1)',
         r'=5(3)+(-1)(-4)+1(\lambda+1)')
+    add('E6.10', 3, '6 11 12 19',
+        r'Use the given work «W=16». Combine the constants, then subtract 20 from both sides.',
+        r'கொடுக்கப்பட்ட வேலை «W=16». மாறிலிகளைக் கூட்டி இருபுறமும் 20-ஐக் கழிக்க.',
+        r'15+4+1+\lambda=16',
+        r'\lambda+20=16',
+        r'\lambda+20-20=16-20', at=1, replace=1)
     add('E6.11', 1, '11 13 33', 'Subtract the pivot coordinates from the origin on the force line.',
         'விசைக் கோட்டின் மீது உள்ள ஆதியின் ஆயங்களிலிருந்து சுழற்சி மைய ஆயங்களைக் கழிக்க.',
         r'\mathbf r=(0,0,0)-(2,0,-1)',
@@ -80,6 +86,12 @@ def contribute(add):
         'நெம்புகோல், விசை என்ற வரிசையில் விரிக்க. நடுச் சிற்றணிக்கோவையின் குறியை மாற்றுக. முதல் கூறு பூச்சியமற்றதால் திருப்புத்திறனை அலகு வெக்டராக மாற்றலாம்.',
         r'\boldsymbol\tau=\begin{vmatrix}\hat i&\hat j&\hat k\\-2&0&1\\2&1&-1\end{vmatrix}',
         r'\tau_x=0(-1)-1(1)=-1', r'\tau_y=-[(-2)(-1)-1(2)]=0', r'\tau_z=(-2)(1)-0(2)=-2', at=1)
+    add('E6.11', 3, '2 5 6 19',
+        r'Divide each torque component by the nonzero magnitude. The resulting unit vector gives the direction cosines «(l,m,n)».',
+        r'திருப்புவிசை வெக்டரின் ஒவ்வொரு கூறையும் அதன் பூச்சியமற்ற எண்ணளவால் வகுக்க. கிடைக்கும் அலகு வெக்டரின் கூறுகளே திசைக்கொசைன்கள் «(l,m,n)».',
+        r'(l,m,n)=\dfrac{\boldsymbol\tau}{|\boldsymbol\tau|}',
+        r'=\dfrac{(-1,0,-2)}{\sqrt5}',
+        r'=\left(-\dfrac1{\sqrt5},0,-\dfrac2{\sqrt5}\right)', at=1, replace=1)
     add('E6.12', 2, '11 13 16 40', 'Expand across the first row with alternating signs. The middle coefficient is itself negative.',
         'முதல் நிரையில் மாறும் குறிகளுடன் விரிக்க. நடுக் கெழுவும் எதிர்மம்.',
         r'\begin{aligned}D&=-3[(-2)(-5)-1(4)]\\&\quad-(-1)[1(-5)-1(0)]\\&\quad+5[1(4)-(-2)(0)]\end{aligned}',
@@ -267,18 +279,30 @@ def contribute(add):
         r'\mathbf n=(2,3,4)\times(1,2,3)', r'n_x=3(3)-4(2)=1',
         r'n_y=-[2(3)-4(1)]=-2', r'n_z=2(2)-3(1)=1', r'|\mathbf n|=\sqrt{1+4+1}=\sqrt6>0', at=2,
         check='(0,2,−3)+2(1,2,3)=(2,6,3) attains zero separation.')
-    add('E6.35', 2, '6 11 13 33', 'Subtract the two base points and multiply matching components of the connector and the normal.',
-        'அடிப்புள்ளிகளின் வேறுபாட்டைக் கண்டு இணைப்பு வெக்டர், செங்குத்து வெக்டர் ஆகியவற்றின் ஒத்த கூறுகளைப் பெருக்குக.',
-        r'\mathbf w=(0,2,-3)-(2,6,3)', r'\mathbf w\cdot\mathbf n=(-2)(1)+(-4)(-2)+(-6)(1)')
+    add('E6.35', 2, '6 11 13 33',
+        'Subtract the first base point from the second to obtain the connector.',
+        'இரண்டாம் அடிப்புள்ளியின் ஆயங்களிலிருந்து முதல் அடிப்புள்ளியின் ஆயங்களைக் கழித்து இணைப்பு வெக்டரைக் காண்க.',
+        r'\mathbf w=(0,2,-3)-(2,6,3)')
+    add('E6.35', 2, '6 11 13 16',
+        'Multiply corresponding components of the connector and the common normal, then add.',
+        'இணைப்பு வெக்டரின் கூறுகளையும் பொதுச் செங்குத்து வெக்டரின் தொடர்புடைய கூறுகளையும் பெருக்கிக் கூட்டுக.',
+        r'\mathbf w\cdot\mathbf n=(-2)(1)+(-4)(-2)+(-6)(1)',
+        r'=-2+8-6=0', at=1, replace=1)
     add('E6.36', 1, '6 11 13 33', 'The second direction reverses the first. Subtract the first base point from the second.',
         'இரண்டாம் திசை முதலாவதற்கு எதிரானது. இரண்டாம் அடிப்புள்ளியிலிருந்து முதலாவதைக் கழிக்க.',
         r'\mathbf v=(2,-1,2)=-(-2,1,-2)', r'\mathbf w=(3,0,-2)-(2,3,4)',
         check='The squared perpendicular separation is |w|²−(w·u)²/|u|²=46−49/9=365/9.')
-    add('E6.36', 2, '2 5 11 13 16 19', 'Compute the parallelogram area using the connector first. The base has nonzero length, so dividing area by base gives height.',
-        'இணைப்பு வெக்டரை முதலில் கொண்டு இணைகரப் பரப்பைக் காண்க. அடிநீளம் பூச்சியமல்ல. பரப்பை அடிநீளத்தால் வகுத்தால் உயரம் கிடைக்கும்.',
-        r'\mathbf n=(1,-3,-6)\times(-2,1,-2)', r'n_x=(-3)(-2)-(-6)(1)=12',
+    add('E6.36', 2, '2 5 11 13 16 19', 'Cross the connector with the common direction.',
+        'இணைப்பு வெக்டரையும் பொதுத் திசை வெக்டரையும் இவ்வரிசையில் வெக்டர் பெருக்கல் செய்க.',
+        r'\mathbf n=\mathbf w\times\mathbf u', r'=(1,-3,-6)\times(-2,1,-2)', r'n_x=(-3)(-2)-(-6)(1)=12',
         r'n_y=-[1(-2)-(-6)(-2)]=14', r'n_z=1(1)-(-3)(-2)=-5',
-        r'|\mathbf u|=\sqrt{4+1+4}=3>0', r'd=\dfrac{|\mathbf n|}{|\mathbf u|}')
+        r'\mathbf n=(12,14,-5)', replace=1)
+    add('E6.36', 3, '2 5 6 19',
+        'Use the magnitude of the cross product as the area and the direction length as the base.',
+        'வெக்டர் பெருக்கலின் எண்ணளவைப் பரப்பாகவும் திசை வெக்டரின் நீளத்தை அடிப்பக்க நீளமாகவும் எடுத்துக்கொள்க.',
+        r'd=\dfrac{|\mathbf n|}{|\mathbf u|}',
+        r'|\mathbf n|=\sqrt{144+196+25}=\sqrt{365}',
+        r'|\mathbf u|=\sqrt{4+1+4}=3', replace=1)
     add('E6.37', 2, '6 11 13 16', 'Subtract the given point from the variable foot. Only the parameter remains in the final component.',
         'மாறும் அடிப்புள்ளியிலிருந்து கொடுத்த புள்ளியைக் கழிக்க. இறுதிக் கூறில் துணையலகு மட்டும் எஞ்சும்.',
         r'\overrightarrow{DF}=(1+2t,-4+3t,3+t)-(-1,2,3)',
@@ -380,6 +404,12 @@ def contribute(add):
         'முனைப்புள்ளிகளின் வேறுபாட்டால் திசையைக் காண்க. தளச் செங்குத்துடன் அதன் திசையிலிப் பெருக்கல் பூச்சியமல்ல. எனவே ஒரே வெட்டுப்புள்ளி உண்டு.',
         r'\mathbf u=(7-4,5-1,4-2)', r'(3,4,2)\cdot(1,-1,1)=3-4+2=1',
         check='The plane expression along the line is 5+t, giving t=0 uniquely. Squared distance to (5,−5,−10) equals 181.')
+    add('E6.50', 2, '6 11 13 16',
+        r'The minus sign applies to both terms in «1+4t». Group constants and coefficients of «t» separately.',
+        r'«1+4t» இல் அடைப்புக்குறிக்கு முன் கழித்தல் குறி உள்ளதால் இரு உறுப்புகளின் குறிகளையும் மாற்றுக. மாறிலிகளையும் «t»-இன் கெழுக்களையும் தனித்தனியே கூட்டுக.',
+        r'4+3t-1-4t+2+2t=5',
+        r'(4-1+2)+(3-4+2)t=5',
+        r'5+t=5\Rightarrow t=5-5', at=1)
     add('E6.50', 3, '2 6 11 13 16', 'Subtract the given point from the intersection. The square root of the sum of squared differences gives their distance.',
         'வெட்டுப்புள்ளியிலிருந்து கொடுத்த புள்ளியைக் கழிக்க. ஆய வேறுபாடுகளின் வர்க்கக் கூடுதலின் வர்க்கமூலமே தொலைவு.',
         r'\mathbf w=(4-5,1-(-5),2-(-10))', r'd=\sqrt{(-1)^2+6^2+12^2}', replace=1)

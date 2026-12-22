@@ -221,10 +221,12 @@ def _volumes(add):
         r'[\mathbf b,\mathbf c,\mathbf a]+[\mathbf c,\mathbf c,\mathbf a]=D+0',
         r'[\mathbf c,\mathbf a,\mathbf b]+[\mathbf a,\mathbf a,\mathbf b]=D+0')
     add('6.2/5', 3, '2 12 19 33',
-        'Since the base has positive area, divide the volume by that area. Multiply numerator and denominator by the same nonzero radical.',
-        'அடிப்பரப்பு நேர்மம் என்பதால் கன அளவை அடிப்பரப்பால் வகுக்க. தொகுதியையும் பகுதியையும் ஒரே பூச்சியமற்ற கரணியால் பெருக்குக.',
-        r'V=Ah,\quad A=10\sqrt3>0',
-        r'h=\dfrac{12}{10\sqrt3}\dfrac{\sqrt3}{\sqrt3}=\dfrac{12\sqrt3}{30}=\dfrac{2\sqrt3}{5}', at=1, replace=1)
+        'Volume is the absolute value of the scalar triple product just found. Divide by the positive base area and rationalise the denominator.',
+        'மேலே கண்ட திசையிலி முப்பெருக்கலின் தனிமதிப்பே கன அளவு. அதை நேர்ம அடிப்பரப்பால் வகுத்துப் பகுதியைக் கரணியற்றதாக்குக.',
+        r'V=|12|=12,\quad V=Ah',
+        r'h=\dfrac VA=\dfrac{12}{10\sqrt3}',
+        r'=\dfrac{12}{10\sqrt3}\cdot\dfrac{\sqrt3}{\sqrt3}',
+        r'=\dfrac{12\sqrt3}{30}=\dfrac{2\sqrt3}{5}', replace=2)
     add('6.2/6', 1, '6 11 12 16 33',
         'Place the two vectors tail to tail. Their sum is the diagonal of the parallelogram they span.',
         'இரு வெக்டர்களின் தொடக்கப் புள்ளிகளையும் ஒன்றாக வைக்க. அவற்றின் கூடுதல் அவை அமைக்கும் இணைகரத்தின் மூலைவிட்ட வெக்டர்.',
@@ -526,19 +528,12 @@ def _skew(add):
             'If the lines intersect, their connector is a linear combination of the two directions and hence orthogonal to the normal. Calculate its signed scalar product.',
             'கோடுகள் சந்தித்தால் இணைப்பு வெக்டர் இரு திசை வெக்டர்களின் நேரியல் சேர்ப்பாக அமையும். எனவே அது பொதுச் செங்குத்து வெக்டருக்குச் செங்குத்தாகும். குறியுடன் கூடிய திசையிலிப் பெருக்கலைக் கணக்கிடுக.',
             *_scalar(w, n), at=1, replace=1)
-    add('6.5/2', 3, '2 5 6 19 33 37',
-        'Every connector has the same projection along the normal. Any extra perpendicular component increases its length. To attain the minimum, choose the connector equal to this projection vector.',
-        'ஒவ்வோர் இணைப்பு வெக்டருக்கும் பொதுச் செங்குத்துத் திசையில் ஒரே வீழல் கிடைக்கும். அதற்குச் செங்குத்தாகக் கூடுதல் கூறு இருந்தால் நீளம் அதிகரிக்கும். மீச்சிறு நீளத்தை அடைய இணைப்பு வெக்டரே வீழல் வெக்டராக அமைய வேண்டும்.',
-        r'|\mathbf n|^2=2^2+(-1)^2+0=5>0',
-        r'\mathbf h=\dfrac{\mathbf w\cdot\mathbf n}{|\mathbf n|^2}\mathbf n=-\dfrac75(2,-1,0)')
-    add('6.5/2', 3, '6 11 12 30 37',
-        'Match the first and last components to find the two parameters. The middle component agrees too.',
-        'முதல், கடைசிக் கூறுகளைச் சமப்படுத்தி இரு துணையலகுகளையும் காண்க. நடுக்கூறும் பொருந்துகிறது.',
-        r'\mathbf w+t\mathbf v-s\mathbf u=\mathbf h',
-        r'-3+2t-s=-\dfrac{14}5,\quad -4-5t+3s=0',
-        r's=2t-\dfrac15,\quad -4+t-\dfrac35=0',
-        r't=\dfrac{23}5,\quad s=9',
-        r'1+4(\tfrac{23}5)-2(9)=\tfrac75')
+    add('6.5/2', 3, '2 5 6 19 33',
+        'The nonzero scalar product proves the lines are skew. The shortest distance is the absolute projection of the connector onto the common normal.',
+        'திசையிலிப் பெருக்கல் பூச்சியமல்ல. எனவே கோடுகள் ஒரே தளத்தில் அமையாது. பொதுச் செங்குத்தின் மீது இணைப்பு வெக்டரின் வீழலின் தனிமதிப்பே மீச்சிறு தொலைவு.',
+        r'D=\dfrac{|\mathbf w\cdot\mathbf n|}{|\mathbf n|}',
+        r'|\mathbf n|=\sqrt{2^2+(-1)^2+0^2}=\sqrt5',
+        r'D=\dfrac{|-7|}{\sqrt5}=\dfrac7{\sqrt5}', replace=2)
     add('6.5/3', 2, '6 11 12 13 19',
         'Collect terms and substitute the first parameter into the last-coordinate equation.',
         'ஒத்த உறுப்புகளைச் சேர்த்து, முதல் துணையலகை இறுதி ஆயச் சமன்பாட்டில் பிரதியிடுக.',
@@ -561,20 +556,12 @@ def _skew(add):
         'துணையலகுக் கெழுக்களை எடுக்க. ஒவ்வொரு திசையின் எல்லாக் கூறுகளையும் ஒரே எண்ணால் பெருக்குக. கோடுகளின் புள்ளிகளுக்கு முதலில் எடுத்த துணையலகுகளையே பயன்படுத்துக.',
         r'\mathbf u=12(1,\tfrac12,-\tfrac1{12})',
         r'\mathbf v=6(1,1,\tfrac16)', at=3)
-    add('6.5/5', 4, '2 5 6 19 33 37',
-        'Moving along either line does not change the projection along the common normal. Any other component increases the length. Find this projection vector.',
-        'எந்தக் கோட்டில் நகர்ந்தாலும் பொதுச் செங்குத்துத் திசையில் வீழல் மாறாது. வேறு கூறு இருந்தால் நீளம் அதிகரிக்கும். வீழல் வெக்டரைக் காண்க.',
-        r'|\mathbf n|^2=49>0',
-        r'\mathbf h=\dfrac{\mathbf w\cdot\mathbf n}{|\mathbf n|^2}\mathbf n=\dfrac{14}{49}(2,-3,6)',
-        r'=\left(\dfrac47,-\dfrac67,\dfrac{12}7\right)', at=1)
-    add('6.5/5', 4, '6 11 12 30 37',
-        'Make the connector equal to the projection. Match the first two coordinates and subtract the equations. Check the third coordinate to confirm the minimum is attained.',
-        'இணைப்பு வெக்டரை வீழலுக்குச் சமமாக்குக. முதல் இரு ஆயங்களைச் சமப்படுத்திச் சமன்பாடுகளைக் கழிக்க. மூன்றாம் ஆயத்தைச் சோதித்தால் மீச்சிறு நீளம் கிடைப்பது உறுதியாகும்.',
-        r'1+t-s=\tfrac47,\quad -2+t-\tfrac s2=-\tfrac67',
-        r't-s=-\tfrac37,\quad t-\tfrac s2=\tfrac87',
-        r'\tfrac s2=\tfrac87+\tfrac37=\tfrac{11}7',
-        r's=\tfrac{22}7,\quad t=\tfrac{19}7',
-        r'1+\tfrac{19}{42}+\tfrac{22}{84}=\tfrac{12}7', at=1)
+    add('6.5/5', 4, '2 5 6 19 33',
+        'The nonzero scalar product proves the lines are skew. Use the same simplified normal in both parts of the projection formula.',
+        'திசையிலிப் பெருக்கல் பூச்சியமல்ல. எனவே கோடுகள் ஒரே தளத்தில் அமையாது. வீழல் சூத்திரத்தின் தொகுதியிலும் பகுதியிலும் அதே எளிமைப்படுத்திய செங்குத்து வெக்டரைப் பயன்படுத்துக.',
+        r'D=\dfrac{|\mathbf w\cdot\mathbf n|}{|\mathbf n|}',
+        r'|\mathbf n|=\sqrt{4+9+36}=7',
+        r'D=\dfrac{|14|}{7}=2', replace=2)
     add('6.5/6', 3, '6 11 12 13 16',
         'Use the connector first and the common direction second. The middle cofactor negates a difference.',
         'முதலில் இணைப்பு வெக்டரையும் அடுத்துப் பொதுத் திசை வெக்டரையும் எடுக்க. நடு இணைக்காரணியில் வித்தியாசத்தின் குறி மாறும்.',
@@ -816,13 +803,15 @@ def _coplanar(add):
         'எதிர்ம மூலத்தைப் பிரதியிடுக. பதினான்கால் வகுத்து முதல் புள்ளியைக் கொண்டு மாறிலியைக் காண்க.',
         r'\mathbf N=(0,10-2(-2),4-5(-2))',
         r'=(0,14,14)\ne\mathbf0', r'\mathbf n=\dfrac{\mathbf N}{14}=(0,1,1)',
-        *_scalar((1,-1,0), (0,1,1)), r'y+z=-1', replace=2)
+        r'\mathbf n\cdot\mathbf r=\mathbf n\cdot\overrightarrow{OP}',
+        r'\mathbf n\cdot\overrightarrow{OP}=0(1)+1(-1)+1(0)=-1',
+        r'y+z=-1', replace=2)
     add('6.8/4', 5, '6 11 12 13 16 19 33',
         'Substitute the positive root. Divide by six. The last component changes sign but the base point still has zero last coordinate.',
         'நேர்ம மூலத்தைப் பிரதியிட்டு ஆறால் வகுக்க. இறுதிக் கூறின் குறி மாறினாலும் அடிப்புள்ளியின் இறுதி ஆயம் பூச்சியமே.',
         r'\mathbf N=(0,10-2(2),4-5(2))',
         r'=(0,6,-6)\ne\mathbf0', r'\mathbf n=\dfrac{\mathbf N}{6}=(0,1,-1)',
-        *_scalar((1,-1,0), (0,1,-1)), r'y-z=-1', replace=2)
+        r'\mathbf n\cdot\overrightarrow{OP}=-1,\quad y-z=-1', replace=2)
 
 
 
@@ -937,11 +926,11 @@ def _distances(add):
         r'F(1,-2,3)=1(1)+(-1)(-2)+1(3)-5', at=1,
         check='Subtracting (1,−1,1)/3 gives the foot (2/3,−5/3,8/3), whose plane product is 15/3=5. The displacement length is √3/3.')
     add('6.9/6', 2, '2 4 5 6 19 33',
-        r'Let «H» be the foot from «P». Its plane expression is zero. Project the displacement onto the unit normal and take the absolute value.',
-        r'«P»-லிருந்து வரையும் செங்குத்தின் அடி «H» என்க. அடியில் தளக் கோவை பூச்சியம். இடப்பெயர்ச்சியை அலகுச் செங்குத்தின் மீது வீழ்த்தித் தனிமதிப்பை எடுக்க.',
-        r'|\mathbf n|=\sqrt3>0,\quad F(H)=0',
-        r'\overrightarrow{HP}\cdot\mathbf n=F(P)-F(H)=1',
-        r'd=\dfrac{|\overrightarrow{HP}\cdot\mathbf n|}{|\mathbf n|}', at=1)
+        r'For the plane «F=0», divide the absolute value of «F» at «P=(1,-2,3)» by the length of the normal.',
+        r'«F=0» என்ற தளத்திற்கு, «P=(1,-2,3)» இல் «F»-இன் தனிமதிப்பைச் செங்குத்து வெக்டரின் நீளத்தால் வகுக்க.',
+        r'd=\dfrac{|F(P)|}{|\mathbf n|}',
+        r'|\mathbf n|=\sqrt{1^2+(-1)^2+1^2}=\sqrt3',
+        r'd=\dfrac{|1|}{\sqrt3}=\dfrac1{\sqrt3}', replace=2)
     add('6.9/7', 2, '5 6 11 12 14 24',
         'The constants cancel. The coefficient of the parameter is nonzero, so the intersection is unique.',
         'மாறிலிகளின் கூடுதல் பூச்சியம். துணையலகின் கெழு பூச்சியமற்றது என்பதால் சந்திப்புப் புள்ளி ஒன்றே.',
