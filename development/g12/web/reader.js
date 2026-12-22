@@ -1026,11 +1026,19 @@ function questionNav(q,top=false,grouped=false){
   const idx=sameCh.indexOf(grouped?complexParts(q)[0]||linkedParts(q)[0]||caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0){
     const previous=link(T('Previous',isEx?'முந்தைய எடுத்துக்காட்டு':'முந்தைய வினா'),sameCh[idx-1].id);
+    if(ch===2 && isEx && lang==='ta'){
+      previous.setAttribute('aria-label',previous.textContent);
+      previous.textContent='முந்தைய';
+    }
     previous.prepend(Jade.glyph('previous'));
     nav.append(previous);
   }
   if(idx+1<sameCh.length){
     const next=link(T('Next',isEx?'அடுத்த எடுத்துக்காட்டு':'அடுத்த வினா'),sameCh[idx+1].id,'link next');
+    if(ch===2 && isEx && lang==='ta'){
+      next.setAttribute('aria-label',next.textContent);
+      next.textContent='அடுத்த';
+    }
     next.append(Jade.glyph('next'));
     nav.append(next);
   }
@@ -1315,21 +1323,40 @@ function question(q,keepOpen=false){
   const heading = el('div', '', 'question-heading');
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(display.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, display.difficulty, lang, 'div');
-  heading.append(metadata, el('p', (items.indexOf(first) + 1) + ' / ' + items.length, 'question-position'));
-  root.append(
-    breadcrumb([
+  const position=el('p', (items.indexOf(first) + 1) + ' / ' + items.length, 'question-position');
+  const platinum=ch===2 && isEx;
+  const topNav=questionNav(q,true);
+  const crumbs=breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
       {label:T('Chapter '+ch,'அத்தியாயம் '+ch),hash:'chapter-'+ch},
       isEx
         ? {label:T('Worked Examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'),hash:'examples-'+ch}
         : {label:T('Exercise ','பயிற்சி ')+q.exercise,hash:'ex-'+q.exercise}
-    ]),
-    heading,
-    questionNav(q,true)
-  );
+    ]);
+  if(platinum){
+    heading.append(metadata);
+    topNav.insertBefore(position,topNav.querySelector('.next'));
+    root.append(topNav,heading);
+  }else{
+    heading.append(metadata,position);
+    root.append(crumbs,heading,topNav);
+  }
   const prompt=el('article','','card prompt');
   if(parts.length)complexPrompt(prompt,parts);
   else prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
+  if(platinum){
+    // Move the existing label and formula together without changing their text.
+    for(const formula of prompt.querySelectorAll('.prose > :is(.formula-inline,.math-unit)')){
+      const prior=formula.previousSibling;
+      if(prior?.nodeType!==Node.TEXT_NODE)continue;
+      const label=prior.data.match(/\([ivx]+\)\s*$/i);
+      if(!label)continue;
+      const group=el('span','','platinum-part');
+      const suffix=prior.splitText(label.index);
+      suffix.before(group);
+      group.append(suffix,formula);
+    }
+  }
   if(linked.length && !q.key.startsWith('5-')){
     // Keep the second part's source hold and unscored disclosure independent.
     const links=el('div','','case-links');
@@ -1357,6 +1384,7 @@ function question(q,keepOpen=false){
     const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
     const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
     root.append(questionNav(q,false,chapterOne(q)&&vectorProofMode==='detailed'),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
+    if(platinum)root.append(crumbs);
     return;
   }
   const quickBlocks=parts.length

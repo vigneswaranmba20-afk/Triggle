@@ -79,6 +79,12 @@ def run(build: Path):
                     assert page.locator('.katex-error').count() == 0, f'KaTeX error on {q["id"]} ({lang})'
                     assert page.locator('.answer').inner_text().strip(), f'Empty answer on {q["id"]} ({lang})'
                     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), f'Overflow on {q["id"]} ({lang})'
+                    if q['id'].startswith('g12-ch2-example-2.'):
+                        assert page.locator('.nav-top .question-position').count() == 1
+                        assert page.locator('.nav-top').evaluate('n => n.offsetHeight <= 48'), q['id']
+                        headings = page.locator('.vp-panel .vp-stage-heading').count()
+                        assert headings or page.locator('.vp-panel .guru-stage[data-solution-step]').count(), q['id']
+                        assert page.locator('.vp-panel .platinum-number').count() == headings, q['id']
                     if 'figure' in q:
                         if page.locator('.solution-figure').count():
                             page.locator('.solution-figure').evaluate('d => d.open = true')
