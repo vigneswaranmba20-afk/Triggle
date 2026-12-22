@@ -1026,7 +1026,7 @@ function questionNav(q,top=false,grouped=false){
   const idx=sameCh.indexOf(grouped?complexParts(q)[0]||linkedParts(q)[0]||caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0){
     const previous=link(T('Previous',isEx?'முந்தைய எடுத்துக்காட்டு':'முந்தைய வினா'),sameCh[idx-1].id);
-    if(ch===2 && isEx && lang==='ta'){
+    if(ch===2 && lang==='ta'){
       previous.setAttribute('aria-label',previous.textContent);
       previous.textContent='முந்தைய';
     }
@@ -1035,7 +1035,7 @@ function questionNav(q,top=false,grouped=false){
   }
   if(idx+1<sameCh.length){
     const next=link(T('Next',isEx?'அடுத்த எடுத்துக்காட்டு':'அடுத்த வினா'),sameCh[idx+1].id,'link next');
-    if(ch===2 && isEx && lang==='ta'){
+    if(ch===2 && lang==='ta'){
       next.setAttribute('aria-label',next.textContent);
       next.textContent='அடுத்த';
     }
@@ -1324,7 +1324,7 @@ function question(q,keepOpen=false){
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(display.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, display.difficulty, lang, 'div');
   const position=el('p', (items.indexOf(first) + 1) + ' / ' + items.length, 'question-position');
-  const platinum=ch===2 && isEx;
+  const platinum=ch===2;
   const topNav=questionNav(q,true);
   const crumbs=breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
@@ -1368,7 +1368,10 @@ function question(q,keepOpen=false){
     prompt.append(links);
   }
   root.append(prompt);
-  if(showPracticeAttempt(q))return;
+  if(showPracticeAttempt(q)){
+    if(platinum)root.append(crumbs);
+    return;
+  }
   if(q.assessmentNote?.[lang])root.append(el('p',q.assessmentNote[lang],'assessment-note'));
   if(q.options)root.append(...answerOptions(q));
   else if(q.assessmentHold?.includes(lang))root.append(el('p',T(
@@ -1488,6 +1491,7 @@ function question(q,keepOpen=false){
   const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
   const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
   root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
+  if(platinum)root.append(crumbs);
 }
 
 function conceptIndexCard(route,index,title,detail=''){
