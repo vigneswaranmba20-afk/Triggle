@@ -24,9 +24,14 @@ The graph reflects across the diagonal because the coordinates swap. Superscript
 
 D3F sine 134-135 147-149 1 4.1 asin
 Inverse sine|நேர்மாறு சைன்
-For input x in the indicated domain, inverse sine gives the unique angle y in the closed range with sine x. It is increasing and odd.|காட்டிய சார்பகத்தில் x க்கு, சைன் மதிப்பு x ஆக அமையும் மூடிய வீச்சகத்தின் ஒரே கோணம் y நேர்மாறு சைன். இது ஏறும் ஒற்றைச் சார்பு.
+Which angle has sine x? Many angles can work. Inverse sine selects just one, the principal value y in radians.|எந்தக் கோணத்தின் சைன் மதிப்பு x? பல கோணங்கள் இருக்கலாம். நேர்மாறு சைன் அவற்றில் முதன்மை மதிப்பான y ஐ மட்டும் ரேடியனில் தரும்.
 =y=\sin^{-1}x\iff \sin y=x;;-1\le x\le1,\quad -\dfrac\pi2\le y\le\dfrac\pi2
-+Both endpoints occur. Two lies outside the real domain.|இரு முனைகளும் அடங்கும். இரண்டு மெய்ச் சார்பகத்துக்கு வெளியே உள்ளது.
+Read the first interval as the allowed inputs and the second as the possible answers. Both endpoints belong. The superscript −1 asks for an angle. The reciprocal of sine is cosecant.|முதல் இடைவெளி அனுமதிக்கப்பட்ட உள்ளீடுகளையும் இரண்டாவது கிடைக்கும் கோணங்களையும் குறிக்கும். இரு முனைகளும் அடங்கும். மேல்குறி −1 இங்கு கோணத்தைக் கேட்கிறது. சைனின் தலைகீழ் கோசீகன்ட் ஆகும்.
+On this interval sine increases from −1 to 1 without repeating. Its inverse also increases. Changing the input sign reverses the angle, so inverse sine is odd.|இந்த இடைவெளியில் சைன் மதிப்பு −1 முதல் 1 வரை மீண்டும் வராமல் ஏறுகிறது. அதன் நேர்மாறும் ஏறும். உள்ளீட்டின் குறியை மாற்றினால் கோணத்தின் குறியும் மாறும். எனவே நேர்மாறு சைன் ஓர் ஒற்றைச் சார்பு.
+=\sin^{-1}(-x)=-\sin^{-1}x
++Two angles give the same sine. Only the first lies in the principal interval.|இரு கோணங்களுக்கும் ஒரே சைன் மதிப்பு. முதலாவது மட்டுமே முதன்மை இடைவெளியில் உள்ளது.
+=\sin\dfrac\pi6=\sin\dfrac{5\pi}6=\dfrac12;;\sin^{-1}\left(\dfrac12\right)=\dfrac\pi6
++At the lower endpoint we get the angle below. An input of 2 has no real answer because sine never exceeds 1.|கீழ் எல்லையில் கீழுள்ள கோணம் கிடைக்கும். சைன் மதிப்பு 1 ஐத் தாண்டாது. எனவே 2 என்ற உள்ளீட்டுக்கு மெய்யெண் தீர்வு இல்லை.
 =\sin^{-1}(-1)=-\dfrac\pi2
 
 D4F cosine 140-141 154-155 6 4.2 acos
@@ -129,21 +134,30 @@ Each sum is a right angle. Use inputs of magnitude at most one for the first, al
 
 FT6 sums 158 174 21 4.5
 Sums and differences|கூடுதல்களும் வித்தியாசங்களும்
-For sine and cosine take x and y in the closed unit interval from −1 to 1. Write S, C, T for inverse sine, cosine and tangent and u, v for the nonnegative radicals below.|சைன், கொசைனுக்கு x, y இரண்டும் −1 முதல் 1 வரையுள்ள மூடிய இடைவெளியில் அமைக. நேர்மாறு சைன், கொசைன், டான் முறையே S, C, T. எதிரற்ற வர்க்கமூலங்கள் u, v.
+First choose the two angles. Combine them, then check whether the result lies in the principal interval of the inverse you want to use. All angles are in radians.|முதலில் இரு கோணங்களைக் காண்க. கூட்டியோ கழித்தோ கிடைக்கும் கோணம் பயன்படுத்தும் நேர்மாறின் முதன்மை இடைவெளியில் உள்ளதா எனச் சோதிக்கவும். கோணங்கள் ரேடியனில் உள்ளன.
+=S(x)=\sin^{-1}x,\quad C(x)=\cos^{-1}x;;T(x)=\tan^{-1}x
+For sine and cosine, x and y must each lie between −1 and 1 inclusive. Take the nonnegative square roots.|சைனுக்கும் கொசைனுக்கும் x, y இரண்டும் −1 முதல் 1 வரையுள்ள மூடிய இடைவெளியில் இருக்க வேண்டும். எதிரற்ற வர்க்கமூலங்களை எடுக்கவும்.
 =u=\sqrt{1-x^2},\quad v=\sqrt{1-y^2}
+For sine, use the upper signs for a sum and the lower signs for a difference.|சைனுக்குக் கூடுதலுக்கு மேல் குறிகளையும் வித்தியாசத்துக்குக் கீழ் குறிகளையும் பயன்படுத்துக.
 =S(x)\pm S(y)=S(xv\pm yu)
-For the sum require opposite signs or sum of squares at most one. For the difference require like signs or the same square bound.|கூடுதலுக்கு எதிர்க்குறி அல்லது வர்க்கக் கூடுதல் அதிகபட்சம் ஒன்று வேண்டும். வித்தியாசத்துக்கு ஒரே குறி அல்லது அதே வர்க்க வரம்பு வேண்டும்.
+Both work if the sum of squares is at most 1. Otherwise the sum works for opposite signs and the difference for like signs.|வர்க்கங்களின் கூடுதல் 1 ஐ மிகாவிட்டால் இரண்டும் பொருந்தும். இல்லையெனில் எதிர்க்குறிகளுக்குக் கூடுதலும் ஒரே குறிகளுக்கு வித்தியாசமும் பொருந்தும்.
+=x^2+y^2\le1
+For cosine, keep the answer between zero and π inclusive. Check the condition beside each formula.|கொசைனுக்கு விடை 0 முதல் π வரையுள்ள மூடிய இடைவெளியில் இருக்க வேண்டும். ஒவ்வொரு சூத்திரத்துக்கும் அருகிலுள்ள நிபந்தனையைச் சரிபார்க்கவும்.
 =C(x)+C(y)=C(xy-uv),\quad x+y\ge0;;C(x)-C(y)=C(xy+uv),\quad x\le y
-For real x and y combine tangents only if the matching denominator is positive.|மெய் x, y க்கு உரிய பகுதி நேர்மமானால் மட்டும் டான் மதிப்புகளை இவ்வாறு சேர்க்க.
+For tangent, x and y may be any real numbers. Addition uses 1 − xy below the fraction bar. Subtraction uses 1 + xy. Use the direct formula only for a positive denominator.|டானுக்கு x, y எவையும் மெய்யெண்களாக இருக்கலாம். கூட்டலுக்குப் பகுதி 1 − xy. கழித்தலுக்குப் பகுதி 1 + xy. பகுதி மிகையெனில் மட்டும் நேரடிச் சூத்திரத்தைப் பயன்படுத்துக.
 =T(x)\pm T(y)=T\left(\dfrac{x\pm y}{1\mp xy}\right);;1\mp xy>0
-When the denominator is negative, add π to the inverse tangent result for a positive numerator and subtract π for a negative one. With zero denominator the answer is a signed right angle.|பகுதி எதிர்மமெனில் தொகுதி நேர்மமாக இருக்கும்போது நேர்மாறு டேன்ஜன்ட் மதிப்புடன் π கூட்டுக. தொகுதி எதிர்மமெனில் π கழிக்க. பகுதி பூச்சியமெனில் தொகுதியின் குறியுடன் செங்கோணம் கிடைக்கும்.
+A negative denominator puts the angle outside the principal interval. Add π for a positive numerator or subtract π for a negative numerator. At zero denominator do not divide. The answer is π/2 or −π/2 with the sign of the numerator.|பகுதி குறையெனில் கோணம் முதன்மை இடைவெளிக்கு வெளியே உள்ளது. தொகுதி மிகையெனில் π கூட்டுக. குறையெனில் π கழிக்கவும். பகுதி பூச்சியமெனில் வகுக்க வேண்டாம். தொகுதியின் குறிக்கு ஏற்ப விடை π/2 அல்லது −π/2.
 =T(2)+T(2)=\pi+T(-4/3)
-!Apply the angle addition laws. The conditions place each combined angle inside the required inverse range.|கோணக் கூட்டல் விதிகளைப் பயன்படுத்துக. நிபந்தனைகள் கூட்டிய கோணத்தை உரிய நேர்மாறு வீச்சகத்தில் வைக்கின்றன.
->For sine the other leg is the nonnegative cosine. A sum or difference between −π and π lies on the sine branch exactly when its cosine is nonnegative. When the product term opposes the radicals, square the two nonnegative sides.|சைனுக்கு மற்ற பக்கம் எதிரற்ற கொசைன். −π முதல் π வரையிலான கோணம் சைன் கிளையில் இருக்க அதன் கொசைன் எதிரற்றதாக வேண்டும். பெருக்கல் உறுப்பு கரணிகளை எதிர்க்கும்போது இரு எதிரற்ற பக்கங்களையும் வர்க்கமாக்குக.
+!Apply the angle addition laws. Invert only when the combined angle is in the required principal interval.|கோணக் கூட்டல் விதிகளைப் பயன்படுத்துக. கிடைத்த கோணம் உரிய முதன்மை இடைவெளியில் இருக்கும்போது மட்டும் நேர்மாறு எடுக்கவும்.
+>For inverse sine let A and B be the two angles. Their cosines are u and v. Between −π and π the combined angle belongs to the sine branch exactly when its cosine is nonnegative.|நேர்மாறு சைனில் இரு கோணங்கள் A, B என்க. அவற்றின் கொசைன் மதிப்புகள் u, v. −π முதல் π வரை கிடைக்கும் கோணத்தின் கொசைன் எதிரற்றதாக இருந்தால் மட்டுமே அது சைனின் முதன்மைக் கிளையில் இருக்கும்.
+=\sin(A\pm B)=xv\pm yu;;\cos(A\pm B)=uv\mp xy
+>When the product is subtracted in magnitude, compare the two nonnegative quantities by squaring.|பெருக்கற்பலனின் தனிமதிப்பைக் கழிக்கும்போது இரு எதிரற்ற மதிப்புகளையும் வர்க்கப்படுத்தி ஒப்பிடுக.
 =uv\ge|xy|\iff x^2+y^2\le1
->Cosine decreases on its principal interval. The sum must not exceed π, so compare C of x with C of negative y. The difference must be nonnegative. For tangent both individual cosines are positive. The combined cosine has the denominator's sign.|முதன்மை இடைவெளியில் கொசைன் இறங்கும். கூடுதல் π ஐ மிகாமல் இருக்க x மற்றும் எதிர் y இன் C மதிப்புகளை ஒப்பிடுக. வித்தியாசம் எதிரற்றதாக வேண்டும். டானுக்கு தனித்தனிக் கொசைன்கள் நேர்மம். இணைந்த கொசைனின் குறியே பகுதியின் குறி.
-=A=T(x),\quad B=T(y);;\cos(A\pm B)=\cos A\cos B(1\mp xy)
-+At a zero denominator evaluate the angles directly.|பகுதி பூச்சியமானால் கோணங்களை நேரடியாகக் காண்க.
+>Inverse cosine decreases. Its sum must not exceed π and its difference must not be negative. Use the supplementary angle to test the sum.|நேர்மாறு கொசைன் இறங்கும் சார்பு. கூடுதல் π ஐ மிகக்கூடாது. வித்தியாசம் எதிர்மமாகக் கூடாது. கூடுதலைச் சோதிக்க மிகைநிரப்புக் கோணத்தைப் பயன்படுத்துக.
+=C(x)\le\pi-C(y)=C(-y);;\iff x\ge-y;;C(x)\ge C(y)\iff x\le y
+>For inverse tangent both individual cosines are positive. The combined cosine has the sign of the denominator. The combined sine has the sign of the numerator. These signs determine the quadrant.|நேர்மாறு டானில் இரு கோணங்களின் கொசைன் மதிப்புகளும் மிகை. கிடைக்கும் கோணத்தின் கொசைன் குறி பகுதியின் குறி. சைன் குறி தொகுதியின் குறி. இவை கால்பகுதியைத் தீர்மானிக்கும்.
+=A=T(x),\quad B=T(y);;\cos(A\pm B)=\cos A\cos B(1\mp xy);;\sin(A\pm B)=\cos A\cos B(x\pm y)
++Try x = y = 1. The denominator is zero. Each angle is π/4, so adding the angles directly gives a right angle.|x = y = 1 என்க. பகுதி பூச்சியம். ஒவ்வொரு கோணமும் π/4. நேரடியாகக் கூட்டினால் செங்கோணம் கிடைக்கும்.
 =T(1)+T(1)=\dfrac\pi2
 
 FT7 twice-tangent 158 175 27 4.5

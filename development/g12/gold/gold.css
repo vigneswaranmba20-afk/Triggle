@@ -154,3 +154,15 @@ main .gold-tiles .hub-tile-meta {
 
 .equation-lab .positive-bar {fill:#166353;stroke:none}
 .equation-lab .negative-bar {fill:#793974;stroke:none}
+
+/* Four Chapter 4 prototypes. Keep controls and the live result together. */
+.angle-lab .study-actions:empty {display:none}
+.angle-lab .study-plot {min-height:0;margin-block:.25rem}
+.angle-lab .study-plot svg {max-width:16rem}
+.angle-lab .study-actions button[aria-pressed] {min-width:44px;padding-inline:.25rem}
+.angle-lab .study-result {
+  background:#edf6f0;color:#153c31;border-radius:.7rem;min-height:6rem;
+  margin:.4rem 0;padding:.35rem;line-height:1.45;grid-template-columns:minmax(0,1fr);
+}
+.angle-lab .zen-integer output {min-width:4ch}
+.angle-lab .study-plot .ring {fill:none}

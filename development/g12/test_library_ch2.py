@@ -658,6 +658,87 @@ def check_coordinate_lab(page, name, height):
     assert result.all_text_contents() == initial
 
 
+def check_angle_prototypes(page):
+    routes = ['library-4/'+key for key in ('definitions/sine', 'formulas/sine',
+                                          'formulas/sums', 'theorems/sums')]
+    all_routes = page.evaluate("""() => GoldBooks[4].flatMap(item =>
+        Object.keys(item.groups).map(group => 'library-4/'+group+'/'+item.id))""")
+    assert len(all_routes) == 36 and set(routes) <= set(all_routes)
+    for route in all_routes:
+        if route not in routes:
+            page.evaluate('r => location.hash=r', route)
+            expect(page.locator('main')).to_have_attribute('data-route', route)
+            expect(page.locator('.angle-lab,.angle-check,.calm-top-nav')).to_have_count(0)
+    for width, height in ((360, 802), (390, 844), (412, 915)):
+        page.set_viewport_size({'width': width, 'height': height})
+        for route in routes:
+            page.evaluate('r => location.hash=r', route)
+            main = page.locator('main')
+            expect(main).to_have_attribute('data-route', route)
+            assert main.locator('.calm-top-nav a').evaluate_all("links=>links.map(a=>a.hash)") == \
+                main.locator('.book-pages:not(.calm-top-nav) a').evaluate_all("links=>links.map(a=>a.hash)")
+            main.locator('.angle-lab > summary').press('Enter')
+            box = main.locator('.angle-lab .reference-study')
+            result = box.locator('.study-result')
+            expect(box).to_be_visible()
+            initial = result.inner_text()
+            for language in ('en', 'ta'):
+                if language == 'ta':
+                    page.locator('#language').tap()
+                expect(page.locator('html')).to_have_attribute('lang', language)
+                expect(box).to_be_visible()
+                assert any('அ' <= c <= '௿' for c in result.inner_text()) == (language == 'ta')
+                assert box.evaluate("""async e=>{
+                  await document.fonts.ready;
+                  await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+                  return e.offsetHeight+document.querySelector('body>header').offsetHeight<=innerHeight &&
+                    document.documentElement.scrollWidth<=innerWidth+1 &&
+                    [...e.querySelectorAll('input,button,.formula')].every(f=>
+                      f.matches('.formula')?f.scrollWidth<=f.clientWidth+1:f.offsetHeight>=44);
+                }"""), (route, width, language)
+                x = box.locator('input[name=x]')
+                x.press('End')
+                if route.endswith('/sine'):
+                    assert result.locator('annotation').text_content() == '|x|>1'
+                    x.press('ArrowLeft')
+                    x.press('ArrowLeft')
+                    assert result.locator('annotation').text_content().endswith('=\\pi/2')
+                    expect(box.locator('.study-plot .point')).to_have_count(1)
+                else:
+                    buttons = box.locator('[aria-pressed]')
+                    buttons.nth(1).click()
+                    expect(box.locator('.study-plot svg')).to_have_count(0)
+                    buttons.nth(2).click()
+                    box.locator('input[name=y]').press('End')
+                    assert 'D=-3' in result.locator('annotation').last.text_content()
+                    buttons.nth(4).click()
+                    assert result.locator('annotation').first.text_content().endswith('=0')
+                toggle = box.locator('[aria-expanded]')
+                toggle.tap()
+                expect(box.locator('.study-plot svg,.study-result annotation')).to_have_count(0)
+                toggle.tap()
+                box.locator('button').last.tap()
+                expect(box.locator('.study-plot svg')).to_have_count(1)
+                check = main.locator('.angle-check')
+                check.locator('summary').press('Enter')
+                expect(check.locator('p')).to_be_visible()
+                assert check.locator('a').get_attribute('href')[1:] in all_routes
+                check.locator('summary').press('Enter')
+                if route.endswith('theorems/sums'):
+                    main.locator('.glee-proof-section > summary').press('Enter')
+                    for mode in ('detailed', 'exam'):
+                        main.locator(f'[data-proof-mode="{mode}"]').click()
+                        expect(main.locator(f'[data-proof-panel="{mode}"]')).to_be_visible()
+                    main.locator('.glee-proof-section > summary').press('Enter')
+                expect(main.locator('.katex-error')).to_have_count(0)
+            page.locator('#language').tap()
+            expect(page.locator('html')).to_have_attribute('lang', 'en')
+            assert result.inner_text() == initial
+            main.locator('.angle-lab > summary').press('Enter')
+            expect(box).not_to_be_visible()
+        print('PASS Chapter 4 four bilingual prototypes and 32 unaffected pages', width, height, flush=True)
+
+
 def check_chapter_three_readings(page):
     page.set_viewport_size({'width': 360, 'height': 802})
     groups = page.evaluate("""() => Object.fromEntries(['definitions','formulas','theorems']
@@ -1120,6 +1201,8 @@ def run(url, shots):
                     check_equation_labs(page, width)
                 page.goto(url + '?lang=en#chapter-3')
                 check_chapter_three_readings(page)
+                page.goto(url + '?lang=en#chapter-4')
+                check_angle_prototypes(page)
             page.close()
         browser.close()
 
