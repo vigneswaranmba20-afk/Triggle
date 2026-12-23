@@ -821,35 +821,168 @@ window.ReferenceStudy = (() => {
   }
 
   function rootCheck(route) {
-    const [question,example,answer] = {
+    const [question,example,answer,related] = {
+      'definitions/polynomial': [
+        T('What happens when the leading terms cancel?', 'தலைமை உறுப்புகள் நீங்கினால் படி என்ன?'),
+        tex`x^3+2x-x^3=2x`,
+        T('Combine like powers first. The cubic coefficient becomes zero, so the highest remaining power is 1.',
+          'ஒத்த உறுப்புகளை முதலில் சேர்க்கவும். முப்படி உறுப்பின் கெழு பூச்சியம். எஞ்சிய மிகப்பெரிய அடுக்கு 1.'), 'definitions/coefficients'],
+      'definitions/multiplicity': [
+        T('Does a triple root give three different points?', 'மும்மடங்கு மூலம் மூன்று வெவ்வேறு புள்ளிகளைத் தருமா?'),
+        tex`P(x)=(x-2)^3`,
+        T('All three factors vanish at 2. The graph crosses the axis at just one point because the exponent is odd.',
+          'மூன்று காரணிகளும் 2 இல் பூச்சியமாகின்றன. அடுக்கு ஒற்றை எண் என்பதால் வரைபடம் ஒரே புள்ளியில் அச்சைக் கடக்கிறது.'), 'formulas/complete'],
+      'definitions/coefficients': [
+        T('Can an integer polynomial have a fractional root?', 'முழு எண் கெழுக்களுள்ள கோவைக்குப் பின்னம் மூலமாகுமா?'),
+        tex`3x+2=0\implies x=-\tfrac23`,
+        T('Yes. Dividing through by 3 gives a monic equation with the same root. Its constant term is now 2/3.',
+          'ஆம். 3 ஆல் வகுத்தால் தலைமைக் கெழு 1 ஆகிறது. மூலம் மாறாது. புதிய மாறிலி உறுப்பு 2/3.'), 'theorems/rational'],
+      'definitions/surds': [
+        T('Is every expression with a square root irrational?', 'வர்க்கமூலம் உள்ள எல்லாக் கோவைகளும் விகிதமுறாதவையா?'),
+        tex`\sqrt{8}-2\sqrt{2}=0`,
+        T('Factor 8 as 4 times 2. The two equal surds cancel, leaving a rational number.',
+          '8 ஐ 4 மற்றும் 2 இன் பெருக்கலாக எழுதுக. சமமான இரு கரணிகள் நீங்கி விகிதமுறு எண்ணான பூச்சியம் கிடைக்கும்.'), 'formulas/surd'],
+      'definitions/reciprocal': [
+        T('Can a missing term break the symmetry?', 'விடுபட்ட உறுப்பு சமச்சீரைக் கெடுக்குமா?'),
+        tex`x^3+2x+1\;\to\;(1,0,2,1)`,
+        T('Include the zero for the square term. The outside pair matches but the inside pair differs, so neither type applies.',
+          'இருபடி உறுப்புக்குப் பூச்சியம் இடுக. வெளி இணை சமம். உள் இணை சமமல்ல. எனவே இரு வகைகளிலும் இது அடங்காது.'), 'formulas/reciprocal'],
+      'formulas/multiplicity': [
+        T('How do you know when to stop dividing?', 'எப்போது வகுப்பதை நிறுத்துவது?'),
+        tex`P(x)=(x+1)^2(x+3)`,
+        T('After two divisions by x + 1 the quotient is x + 3. At −1 it equals 2, so a third division would leave a remainder.',
+          'x + 1 ஆல் இருமுறை வகுத்தால் ஈவு x + 3. அதன் மதிப்பு −1 இல் 2. மூன்றாம் முறை வகுத்தால் மீதி உண்டு.'), 'theorems/multiplicity'],
+      'formulas/vieta': [
+        T('Can you form the equation without finding the roots?', 'மூலங்களைக் காணாமல் சமன்பாட்டை அமைக்க முடியுமா?'),
+        tex`x^2-5x+6=0`,
+        T('For sum 5 and product 6, negate the sum to get the linear coefficient. The product gives the constant in the monic quadratic.',
+          'கூடுதல் 5, பெருக்கற்பலன் 6 என்க. தலைமைக் கெழு 1 எனில் நேரிய உறுப்பின் கெழு −5. மாறிலி உறுப்பு 6.'), 'formulas/transform'],
+      'formulas/discriminant': [
+        T('Can the constant alone change the root type?', 'மாறிலி உறுப்பு மட்டும் மாறினால் மூலங்களின் தன்மை மாறுமா?'),
+        tex`x^2-4x+c=0,\quad D=16-4c`,
+        T('For c equal to 3, 4 and 5, the discriminants are 4, 0 and −4. The two real roots meet at 2 and then become nonreal.',
+          'c இன் மதிப்புகள் 3, 4, 5 எனில் பண்புகாட்டிகள் 4, 0, −4. இரு மெய் மூலங்கள் 2 இல் ஒன்றாகிப் பின் மெய்யற்றவையாகின்றன.'), 'formulas/conjugate'],
+      'formulas/complete': [
+        T('Where are the three roots if only one is real?', 'ஒரே மெய் மூலம் எனில் மீதி இரு மூலங்கள் எவை?'),
+        tex`x^3+x=x(x-i)(x+i)`,
+        T('The factor x gives 0. The other two factors give i and −i. Only 0 lies on the real axis.',
+          'x என்ற காரணி 0 ஐத் தரும். மற்ற இரு காரணிகள் i, −i ஐத் தரும். 0 மட்டுமே மெய் அச்சில் உள்ளது.'), 'theorems/conjugate'],
+      'formulas/transform': [
+        T('Why subtract 3 to move roots to the right?', 'மூலங்களை வலப்புறம் நகர்த்த ஏன் 3 ஐக் கழிக்கிறோம்?'),
+        tex`y=x+3\implies x=y-3`,
+        T('Recover the old input before evaluating P. If P vanishes at 2, then P(y − 3) vanishes at 5 because 5 − 3 = 2.',
+          'P இல் பழைய மதிப்பைப் பிரதியிட வேண்டும். P இன் மூலம் 2 எனில் P(y − 3) இன் மூலம் 5. ஏனெனில் 5 − 3 = 2.'), 'formulas/vieta'],
+      'formulas/surd': [
+        T('Which equation has roots 3 ± √5?', '3 ± √5 ஐ மூலங்களாகக் கொண்ட சமன்பாடு எது?'),
+        tex`(x-3)^2=5\iff x^2-6x+4=0`,
+        T('Subtract 3 before squaring. Expanding gives constant term 9 − 5 = 4. Substituting either sign gives the same square.',
+          'வர்க்கப்படுத்தும் முன் 3 ஐக் கழிக்கவும். விரித்தால் மாறிலி உறுப்பு 9 − 5 = 4. இரு குறிகளுக்கும் ஒரே வர்க்கம் கிடைக்கும்.'), 'theorems/surd'],
+      'formulas/radicals': [
+        T('Why does squaring once leave a radical?', 'ஒருமுறை வர்க்கப்படுத்தியும் கரணி எஞ்சுவது ஏன்?'),
+        tex`(\sqrt2+\sqrt3)^2=5+2\sqrt6`,
+        T('The cross term is twice the product. Subtract 5 and square again to get 24. Check the signs in the original expression.',
+          'குறுக்கு உறுப்பு பெருக்கற்பலனின் இருமடங்கு. 5 ஐக் கழித்து மீண்டும் வர்க்கப்படுத்தினால் 24 கிடைக்கும். தொடக்கக் கோவையில் குறிகளைச் சரிபார்க்கவும்.'), 'theorems/radicals'],
+      'formulas/structure': [
+        T('How can you spot a useful pairing?', 'எந்தக் காரணிகளை இணைப்பது?'),
+        tex`(x-1)(x-4)=x^2-5x+4`,
+        T('Pair 1 with 4 and 2 with 3. Both sums are 5, so both products contain the same quadratic part. Only the constants differ.',
+          '1, 4 மற்றும் 2, 3 என இணைக்கவும். இரு கூடுதல்களும் 5. இரு பெருக்கல்களிலும் இருபடி, நேரிய உறுப்புகள் ஒரே மாதிரி. மாறிலிகள் மட்டும் வேறு.'), 'formulas/vieta'],
+      'formulas/geometry': [
+        T('Does a double root mean two intersections?', 'இரட்டை மூலம் என்றால் இரண்டு வெட்டுப்புள்ளிகளா?'),
+        tex`x^2+5^2=25\implies x^2=0`,
+        T('The line y = 5 touches the circle at (0, 5). Both copies of the root give the same point.',
+          'y = 5 என்ற கோடு வட்டத்தை (0, 5) இல் தொடுகிறது. மூலத்தின் இரு பிரதிகளும் ஒரே புள்ளியைத் தருகின்றன.'), 'formulas/discriminant'],
+      'formulas/progressions': [
+        T('How do you check a harmonic progression?', 'இசைத் தொடரை எப்படிச் சரிபார்ப்பது?'),
+        tex`\tfrac12,\ \tfrac13,\ \tfrac16`,
+        T('These are the reciprocals of 2, 3 and 6. Each step subtracts 1/6, so the reciprocals form an arithmetic progression.',
+          'இவை 2, 3, 6 இன் தலைகீழ்கள். ஒவ்வொரு படியிலும் 1/6 குறைகிறது. எனவே தலைகீழ்கள் கூட்டுத் தொடரில் உள்ளன.'), 'formulas/vieta'],
+      'formulas/rational': [
+        T('Why test both signs of a fraction?', 'பின்னத்தின் இரு குறிகளையும் ஏன் சோதிக்க வேண்டும்?'),
+        tex`P(x)=2x+3,\quad P(-\tfrac32)=0`,
+        T('Both 3 and −3 divide the constant, and 2 divides the leading coefficient. The positive candidate gives 6, so only the negative one works.',
+          '3, −3 இரண்டும் மாறிலி உறுப்பை வகுக்கும். 2 தலைமைக் கெழுவை வகுக்கும். மிகை மதிப்பைப் பிரதியிட்டால் 6 கிடைக்கும். குறை மதிப்பே மூலம்.'), 'theorems/rational'],
+      'formulas/reciprocal': [
+        T('How do you express the sum of squares in terms of y?', 'வர்க்கங்களின் கூட்டலை y ஆல் எப்படி எழுதுவது?'),
+        tex`x^2+x^{-2}=y^2-2`,
+        T('Square y = x + 1/x. The cross term is 2 because x times its reciprocal is 1. Subtract that 2.',
+          'y = x + 1/x ஐ வர்க்கப்படுத்துக. x மற்றும் அதன் தலைகீழின் பெருக்கற்பலன் 1 என்பதால் குறுக்கு உறுப்பு 2. அதை நீக்குக.'), 'theorems/reciprocal'],
+      'formulas/constraints': [
+        T('Why keep only one angle at the endpoint?', 'எல்லை மதிப்பில் ஒரே கோணத்தை ஏன் எடுக்க வேண்டும்?'),
+        tex`\cos x=1,\quad 0\le x<2\pi`,
+        T('The angles 0 and 2π give the same cosine. The interval includes 0 and excludes 2π, so only 0 remains.',
+          '0, 2π இரண்டிற்கும் ஒரே கோசைன் மதிப்பு. இடைவெளியில் 0 உண்டு. 2π இல்லை. எனவே 0 மட்டுமே தீர்வு.'), 'formulas/structure'],
+      'theorems/multiplicity': [
+        T('Why does the remainder equal P(r)?', 'மீதி ஏன் P(r) ஆகும்?'),
+        tex`P(r)=(r-r)S(r)+R=R`,
+        T('The divisor is linear, so the remainder is constant. Setting x equal to r removes the entire quotient term.',
+          'வகுப்பான் நேரிய கோவை. எனவே மீதி ஒரு மாறிலி. x க்கு r இடும்போது ஈவைக் கொண்ட உறுப்பு முழுவதும் நீங்கும்.'), 'definitions/multiplicity'],
+      'theorems/vieta': [
+        T('Why does the pair sum carry a plus sign?', 'விரிவில் இரட்டைப் பெருக்கல்களின் கூடுதலுக்கு மிகைக் குறி ஏன்?'),
+        tex`(-\alpha)(-\beta)x=\alpha\beta x`,
+        T('In a monic cubic, choose a root term from two brackets and x from the third. Two minus signs cancel. The products themselves can still be negative.',
+          'தலைமைக் கெழு 1 உள்ள முப்படியில் இரு அடைப்புகளிலிருந்து மூல உறுப்புகளையும் மூன்றாவதிலிருந்து x ஐயும் எடுக்கவும். இரு குறைக் குறிகள் நீங்கும். பெருக்கற்பலன் குறையாகவும் இருக்கலாம்.'), 'formulas/vieta'],
+      'theorems/discriminant': [
+        T('Why is completing the square reversible?', 'முழு வர்க்கமாக்குவதை ஏன் பின்னோக்கிச் செய்யலாம்?'),
+        tex`4aP(x)=(2ax+b)^2-D`,
+        T('Multiplying by 4a leaves the zeros unchanged because a is nonzero. Expanding the right side recovers the original quadratic multiplied by 4a.',
+          'a பூச்சியமல்ல. எனவே 4a ஆல் பெருக்கினாலும் மூலங்கள் மாறாது. வலப்பக்கத்தை விரித்தால் தொடக்க இருபடிக் கோவையின் 4a மடங்கு கிடைக்கும்.'), 'formulas/discriminant'],
+      'theorems/complete': [
+        T('How does one zero lead to the full count?', 'ஒரு மூலத்திலிருந்து எல்லா மூலங்களையும் எப்படி எண்ணுவது?'),
+        tex`P(x)=(x-r)Q(x)`,
+        T('Division removes exactly one degree. Apply existence again to each nonconstant quotient, even when the same root returns. After n divisions a nonzero constant remains.',
+          'ஒவ்வொரு வகுத்தலிலும் படி ஒன்று குறையும். ஒரே மூலம் மீண்டும் கிடைத்தாலும் மாறிலியல்லாத ஒவ்வோர் ஈவிற்கும் தேற்றத்தைப் பயன்படுத்துக. n வகுத்தல்களுக்குப் பின் பூச்சியமற்ற மாறிலி எஞ்சும்.'), 'definitions/multiplicity'],
+      'theorems/surd': [
+        T('What goes wrong when q is a square?', 'q முழு வர்க்கமெனில் எந்தப் படி தவறும்?'),
+        tex`2-\sqrt4=0,\quad 2+\sqrt4=4`,
+        T('When the radical is rational, the two terms can cancel without either being zero. Reversing the sign need no longer preserve zero.',
+          'கரணி விகிதமுறு எண்ணாகும்போது பூச்சியமற்ற இரு உறுப்புகளின் கூடுதல் பூச்சியமாகலாம். குறியை மாற்றினால் பூச்சியம் கிடைக்க வேண்டியதில்லை.'), 'definitions/surds'],
+      'theorems/radicals': [
+        T('Why must the ratio be irrational?', 'விகிதமும் ஏன் விகிதமுறாததாக இருக்க வேண்டும்?'),
+        tex`\sqrt2+\sqrt8=3\sqrt2`,
+        T('The sum solves x² − 18 = 0. Reversing just the second sign gives −√2, whose square is 2. The two radicals are rational multiples here.',
+          'கூடுதல் x² − 18 = 0 இன் மூலம். இரண்டாம் குறியை மட்டும் மாற்றினால் −√2 கிடைக்கும். அதன் வர்க்கம் 2. இங்கு இரண்டாம் கரணி முதலாவதன் இருமடங்கு.'), 'formulas/surd'],
+      'theorems/rational': [
+        T('Why reduce the fraction before testing?', 'சோதனைக்கு முன் பின்னத்தை ஏன் சுருக்க வேண்டும்?'),
+        tex`\tfrac46=\tfrac23,\quad 3x-2=0`,
+        T('The root 4/6 looks impossible because 6 does not divide 3. After cancelling 2 the denominator is 3 and the numerator divides 2.',
+          '6 ஆனது 3 ஐ வகுக்காது என்பதால் 4/6 தவறெனத் தோன்றும். 2 ஆல் சுருக்கினால் பகுதி 3. தொகுதி 2 ஆனது மாறிலி உறுப்பை வகுக்கும்.'), 'definitions/coefficients'],
+      'theorems/reciprocal': [
+        T('Why is 1 always a Type II root?', 'வகை II இல் 1 எப்போதும் மூலமாவது ஏன்?'),
+        tex`P(1)=-P(1)\implies 2P(1)=0`,
+        T('At 1 the reciprocal is also 1. Reversal must negate the value, so the value has to be zero. Thus x − 1 is a factor.',
+          '1 இன் தலைகீழும் 1. தலைகீழாக்கும்போது மதிப்பின் குறி மாற வேண்டும். எனவே மதிப்பு பூச்சியம். ஆகவே x − 1 ஒரு காரணி.'), 'theorems/multiplicity'],
       'formulas/conjugate': [
         T('Why is the constant term positive here?', 'இங்கு மாறிலி உறுப்பு ஏன் மிகை?'),
         tex`(2+i)(2-i)=4-i^2=5`,
         T('The constant is the product of the roots. It equals the squared distance from zero.',
-          'மாறிலி உறுப்பு மூலங்களின் பெருக்கற்பலன். இது ஆதியிலிருந்து உள்ள தொலைவின் வர்க்கம்.')],
+          'மாறிலி உறுப்பு மூலங்களின் பெருக்கற்பலன். இது ஆதியிலிருந்து உள்ள தொலைவின் வர்க்கம்.'), 'formulas/vieta'],
       'theorems/conjugate': [
         T('What if a coefficient is nonreal?', 'ஒரு கெழு மெய்யெண் இல்லையெனில் என்ன ஆகும்?'),
         tex`P(x)=x-i,\quad P(-i)=-2i`,
         T('Here i is a root but −i is not. Real coefficients ensure conjugation leaves every coefficient unchanged.',
-          'இங்கு i ஒரு மூலம். ஆனால் −i மூலமல்ல. மெய்க் கெழுக்களின் இணை அவற்றையே தரும்.')],
+          'இங்கு i ஒரு மூலம். ஆனால் −i மூலமல்ல. மெய்க் கெழுக்களின் இணை அவற்றையே தரும்.'), 'theorems/complete'],
       'definitions/signs': [
         T('How do we handle a missing term?', 'விடுபட்ட உறுப்பை எவ்வாறு கையாள்வது?'),
         tex`x^2-4\quad (+,0,-)\to (+,-)`,
         T('Skip the zero coefficient of x. The change from positive to negative counts once.',
-          'x இன் பூச்சியக் கெழுவை நீக்குக. மிகையிலிருந்து குறைக்கு ஒரு குறி மாற்றம்.')],
+          'x இன் பூச்சியக் கெழுவை நீக்குக. மிகையிலிருந்து குறைக்கு ஒரு குறி மாற்றம்.'), 'definitions/polynomial'],
       'formulas/signs': [
         T('How do we count negative roots?', 'குறை மூலங்களை எவ்வாறு எண்ணுவது?'),
         tex`P(x)=x^2+3x+2`,
         T('Replace x by −x. Only odd powers change sign. Two changes allow two or zero negative roots. Factoring gives −1 and −2.',
-          'x க்கு −x இடுக. ஒற்றை அடுக்குகளின் குறி மட்டும் மாறும். இரு மாற்றங்களுக்கு 2 அல்லது 0 குறை மூலங்கள் அமையலாம். காரணிப்படுத்தினால் −1, −2 கிடைக்கும்.')],
+          'x க்கு −x இடுக. ஒற்றை அடுக்குகளின் குறி மட்டும் மாறும். இரு மாற்றங்களுக்கு 2 அல்லது 0 குறை மூலங்கள் அமையலாம். காரணிப்படுத்தினால் −1, −2 கிடைக்கும்.'), 'formulas/discriminant'],
       'theorems/signs': [
         T('Can the same signs give different counts?', 'ஒரே குறி வரிசையில் மூல எண்ணிக்கை மாறுமா?'),
         tex`P(x)=x^2-3x+c`,
         T('Try c = 2, then 3. The signs stay + − +. The roots 1 and 2 disappear from the real axis as the discriminant turns negative.',
-          'c = 2, பின்னர் 3 என முயல்க. குறிகள் + − + எனவே உள்ளன. பண்புகாட்டி குறையாகும்போது 1, 2 என்ற இரு மெய் மூலங்களுக்குப் பதில் மெய்யற்ற மூலங்கள் கிடைக்கும்.')]
+          'c = 2, பின்னர் 3 என முயல்க. குறிகள் + − + எனவே உள்ளன. பண்புகாட்டி குறையாகும்போது 1, 2 என்ற இரு மெய் மூலங்களுக்குப் பதில் மெய்யற்ற மூலங்கள் கிடைக்கும்.'), 'theorems/multiplicity']
     }[route.slice('library-3/'.length)];
-    const card = disclosure(route+'/root-check',question,'root-check');
-    card.append(math(example),el('p',answer));
+    const card = disclosure(route+'/root-check',question,'root-check ch2-prediction');
+    const [group,id] = related.split('/');
+    const target = GoldBooks[3].find(item=>item.id===id && Object.hasOwn(item.groups,group));
+    const label = T('Read next · ','அடுத்து வாசிக்க · ') + T(target.title.en,target.title.ta);
+    card.append(math(example),el('p',answer),link(label,'library-3/'+related,'glee-link-pill'));
     return card;
   }
 
@@ -858,7 +991,7 @@ window.ReferenceStudy = (() => {
     const kind = routes[route];
     const panels = [];
     if (kind) panels.push(instrument(route,kind));
-    if (kind==='conjugate' || kind==='signs') panels.push(rootCheck(route));
+    if (kind && route.startsWith('library-3/')) panels.push(rootCheck(route));
     const unity = ['roots-of-unity','roots-and-unity','nth-roots-and-unity'].includes(id);
     if (unity || id==='complete' || id==='polynomial') {
       const bridge = disclosure(route+'/bridge',T('One equation, two viewpoints','ஒரு சமன்பாடு, இரு பார்வைகள்'));
