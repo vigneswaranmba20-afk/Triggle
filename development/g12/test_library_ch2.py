@@ -578,6 +578,54 @@ def audit_diagram(page, name, lang, width, shots):
             assert {'3 + 4i','−3 + 4i','−3 − 4i','3 − 4i'} <= set(data['labels'])
 
 
+THEOREM_LABS = {
+    'multiplicative-inverse': 'inverse',
+    'conjugate-sum-product': 'laws',
+    'conjugate-real-imaginary': 'axes',
+    'modulus-product-quotient': 'scale',
+    'de-moivre-corollaries': 'angles',
+}
+
+
+def check_theorem_lab(page, name, height):
+    kind = THEOREM_LABS[name]
+    box = page.locator(f'.theorem-lab [data-study-kind="{kind}"]')
+    expect(box).to_be_visible()
+    result = box.locator('.study-result annotation')
+    initial = result.all_text_contents()
+    assert len(initial) == 2
+    options = box.locator('button[aria-pressed]')
+    assert options.count() == {'angles': 4, 'scale': 2, 'laws': 2}.get(kind, 0)
+    for option in options.all():
+        option.tap()
+        expect(option).to_have_attribute('aria-pressed', 'true')
+        expect(result).to_have_count(2)
+    assert box.evaluate("""async el => {
+      await document.fonts.ready;
+      return el.offsetHeight + (document.querySelector('body > header')?.offsetHeight || 0);
+    }""") <= height, (name, height)
+    for slider in box.locator('input').all():
+        slider.press('Home')
+        for _ in range(-int(slider.get_attribute('min'))):
+            slider.press('ArrowRight')
+    if kind in ('inverse', 'scale'):
+        expect(result).to_have_count(1)
+        expect(box.locator('.ring')).to_have_count(0)
+    elif kind == 'axes':
+        assert result.nth(1).text_content().count('=') == 2
+    elif kind == 'angles':
+        assert 'cis}(0' in result.nth(1).text_content()
+    else:
+        assert result.nth(1).text_content().endswith('=0')
+    toggle = box.locator('button[aria-expanded]')
+    toggle.tap()
+    expect(box.locator('svg,.study-result annotation')).to_have_count(0)
+    toggle.tap()
+    expect(box.locator('svg')).to_have_count(1)
+    box.locator('button').last.tap()
+    assert result.all_text_contents() == initial
+
+
 def check_coordinate_lab(page, name, height):
     box = page.locator('.coordinate-lab .reference-study')
     expect(box).to_be_visible()
@@ -850,6 +898,11 @@ def run(url, shots):
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
                     name = route.split('/')[-1]
+                    if route.startswith('library-2/theorems/') and name in THEOREM_LABS:
+                        if (w, h) in ((360, 802), (390, 844), (412, 915)):
+                            check_theorem_lab(page, name, h)
+                    else:
+                        expect(page.locator('.theorem-lab')).to_have_count(0)
                     if route in ('library-2/definitions/equality', 'library-2/definitions/circle-locus'):
                         if (w, h) in ((360, 802), (390, 844), (412, 915)):
                             check_coordinate_lab(page, name, h)

@@ -14,6 +14,11 @@ window.ReferenceStudy = (() => {
     'library-2/definitions/modulus': 'length',
     'library-2/formulas/modulus': 'length',
     'library-2/formulas/complex-arithmetic': 'arithmetic',
+    'library-2/theorems/multiplicative-inverse': 'inverse',
+    'library-2/theorems/conjugate-sum-product': 'laws',
+    'library-2/theorems/conjugate-real-imaginary': 'axes',
+    'library-2/theorems/modulus-product-quotient': 'scale',
+    'library-2/theorems/de-moivre-corollaries': 'angles',
     'library-2/theorems/triangle-inequality': 'triangle',
     'library-3/definitions/multiplicity': 'factors',
     'library-3/formulas/multiplicity': 'factors',
@@ -38,7 +43,7 @@ window.ReferenceStudy = (() => {
   function plane(kind, values, operation) {
     const [a,b] = values;
     const polynomial = ['factors','coefficients','discriminant','shift'].includes(kind);
-    const unit = kind==='turn' ? 64 : 17;
+    const unit = kind==='turn' || kind==='angles' ? 64 : 17;
     const xy = ([x,y]) => [150+x*unit,96-y*unit];
     const line = (p,q,style='') => `<path class="${style}" d="M${xy(p)}L${xy(q)}"/>`;
     const label = (x,y,t) => `<text x="${x}" y="${y}">${t}</text>`;
@@ -67,6 +72,69 @@ window.ReferenceStudy = (() => {
       reason = a<0 ? T(`Quarter turns clockwise · ${-a}`,`கடிகாரத் திசையில் ${-a} கால் சுற்றுகள்.`)
         : a ? T(`Quarter turns anticlockwise · ${a}`,`கடிகார எதிர்த்திசையில் ${a} கால் சுற்றுகள்.`)
           : T('Zero turns. Start at 1.','சுற்றுகள் இல்லை. தொடக்கம் 1.');
+    } else if (kind==='inverse') {
+      const d = a*a+b*b;
+      drawing = line(origin,values) + mark(values);
+      result = [tex`z=${complex(a,b)},\quad |z|^2=${d}`];
+      if (d) {
+        const q = [a/d,-b/d];
+        drawing += line(origin,q,'accent') + mark(q,true);
+        result.push(tex`z^{-1}=\frac{${complex(a,-b)}}{${d}},\quad zz^{-1}=1`);
+        reason = T('The ring reverses the angle and has reciprocal length.',
+          'வளையத்தின் கோணம் எதிர்க்குறி பெறும். நீளம் தலைகீழ் மதிப்பாகும்.');
+      } else {
+        reason = T('Zero has no inverse. No product with zero is 1.',
+          'பூச்சியத்திற்கு நேர்மாறு இல்லை. பூச்சியத்தால் பெருக்கினால் 1 கிடைக்காது.');
+      }
+    } else if (kind==='laws') {
+      const [x,y] = operation ? [a-b,a+b] : [a+1,b+1];
+      const expr = operation ? 'zw' : 'z+w';
+      drawing = line([x,y],[x,-y],'guide') + mark([x,y]) + mark([x,-y],true);
+      result = [tex`z=${complex(a,b)},\quad ${expr}=${complex(x,y)}`,
+        tex`\overline{${expr}}=\bar z${operation?'':'+'}\bar w=${complex(x,-y)}`];
+      reason = y ? T('Reflect the dot or combine the reflections. Both reach the ring.',
+        'புள்ளியைப் பிரதிபலித்தாலும் முதலில் பிரதிபலித்துச் செயல்பட்டாலும் ஒரே விடை.')
+        : T('The result is real. Reflection leaves it fixed.',
+          'விடை மெய்யெண். பிரதிபலித்தாலும் அது மாறாது.');
+    } else if (kind==='axes') {
+      drawing = line(values,[a,-b],'guide') + mark(values) + mark([a,-b],true);
+      result = [tex`z=${complex(a,b)},\quad \bar z=${complex(a,-b)}`,
+        tex`\bar z${b?'\\ne ':'='}z,\quad \bar z${a?'\\ne ':'='}-z`];
+      reason = !a && !b ? T('Zero lies on both axes. Both tests hold.','பூச்சியம் இரு அச்சுகளிலும் உள்ளது. இரு சமன்பாடுகளும் பொருந்தும்.')
+        : !b ? T('Real axis. The ring stays on the dot.','மெய் அச்சு. வளையமும் புள்ளியும் ஒன்றிணைகின்றன.')
+        : !a ? T('Imaginary axis. The ring is opposite the dot.','கற்பனை அச்சு. வளையம் எதிர்ப்புறம் உள்ளது.')
+        : T('Off both axes. Try a = 0 or b = 0.','எந்த அச்சிலும் இல்லை. a = 0 அல்லது b = 0 என மாற்றுக.');
+    } else if (kind==='scale') {
+      const d = a*a+b*b;
+      drawing = line(origin,[1,1]) + mark([1,1]);
+      result = [tex`w=${complex(a,b)},\quad |w|=${radical(d)}`];
+      if (operation && !d) {
+        reason = T('Division by zero is undefined. Change a or b.',
+          'பூச்சியத்தால் வகுக்க இயலாது. a அல்லது b ஐ மாற்றுக.');
+      } else {
+        const q = operation ? [(a+b)/d,(a-b)/d] : [a-b,a+b];
+        drawing += line(origin,q,'accent') + mark(q,true);
+        result.push(operation ? tex`|z/w|=\frac{|z|}{|w|}=\frac{\sqrt{2}}{${radical(d)}}`
+          : tex`|zw|=|z||w|=${radical(2*d)}`);
+        reason = operation ? T('Divide the dot’s distance by |w| to reach the ring’s distance.',
+          'புள்ளியின் தொலைவை |w| ஆல் வகுத்தால் வளையத்தின் தொலைவு கிடைக்கும்.')
+          : T('Multiply the dot’s distance by |w| to get the ring’s distance.',
+            'புள்ளியின் தொலைவை |w| ஆல் பெருக்கினால் வளையத்தின் தொலைவு கிடைக்கும்.');
+      }
+    } else if (kind==='angles') {
+      const theta = 30*a;
+      const angle = b*[-theta,-theta,theta,90-theta][operation];
+      const polar = degrees => [Math.cos(degrees*Math.PI/180),Math.sin(degrees*Math.PI/180)];
+      const q = polar(angle);
+      drawing = '<circle class="guide" cx="150" cy="96" r="64"/>' +
+        line(origin,polar(theta)) + mark(polar(theta)) + line(origin,q,'accent') + mark(q,true);
+      const expr = [tex`\bar u^n`,tex`u^{-n}`,tex`\bar u^{-n}`,tex`(i\bar u)^n`][operation];
+      result = [tex`\theta=${theta}^\circ,\quad n=${b}`,
+        tex`${expr}=\operatorname{cis}(${angle}^\circ)`];
+      reason = operation===3 ? T('Swapping sine and cosine gives 90° − θ. Multiply that angle by n.',
+        'சைன், கோசைனை மாற்றினால் கோணம் 90° − θ. அதை n ஆல் பெருக்குக.')
+        : operation===2 ? T('Two reversals cancel. The angle is nθ.', 'இருமுறை திசை மாறுவதால் கோணம் nθ.')
+        : T('One reversal gives −nθ. Compare (1) and (2).','ஒருமுறை திசை மாறுவதால் கோணம் −nθ. (1), (2) ஐ ஒப்பிடுக.');
     } else if (kind==='equal' || kind==='circle') {
       const target = anchors[operation], [c,d] = target;
       const point = [a,b], dx = a-c, dy = b-d;
@@ -156,7 +224,7 @@ window.ReferenceStudy = (() => {
       line([k,-5],[k,5])+(Math.abs(k)<=5 ? line([-7,k],[7,k]) : '')).join('');
     const axes = '<path class="axes" d="M12 96H288M150 6V186"/>' +
       label(282,114,polynomial?'x':'Re') + label(polynomial ? 17 : 135,13,polynomial?'P(x)':'Im');
-    const ticks = kind==='turn' ? '' : [-4,-2,0,2,4].map(x=>label(150+x*unit,187,String(x))).join('') +
+    const ticks = kind==='turn' || kind==='angles' ? '' : [-4,-2,0,2,4].map(x=>label(150+x*unit,187,String(x))).join('') +
       [-4,-2,2,4].map(y=>label(16,101-y*unit,String(y))).join('');
     return {drawing:`<svg viewBox="0 0 300 192" role="img"><g class="grid">${grid}</g>${axes}${drawing}${ticks}</svg>`,result,reason};
   }
@@ -165,6 +233,11 @@ window.ReferenceStudy = (() => {
   // (including the graph and MathML) while keeping inputs and the question.
   function instrument(route, kind) {
     const prompts = {
+      inverse: T('Where is the inverse of the dot?', 'புள்ளியின் பெருக்கல் நேர்மாறு எங்கே?'),
+      laws: T('Does reflecting first change the answer?', 'முதலில் பிரதிபலித்தால் விடை மாறுமா?'),
+      axes: T('When does the reflection equal z or −z?', 'பிரதிபலிப்பு எப்போது z அல்லது −z ஆகும்?'),
+      scale: T('How does the distance from zero change?', 'ஆதியிலிருந்து தொலைவு எப்படி மாறும்?'),
+      angles: T('The dot starts at θ. Where will the ring land?', 'புள்ளியின் கோணம் θ. வளையம் எங்கே அமையும்?'),
       equal: T('Match the dot to the ring. Which parts must agree?', 'புள்ளியை வளையத்தில் பொருத்துக. எந்தப் பகுதிகள் சமமாக வேண்டும்?'),
       circle: T('Move the dot. Is it inside, on or outside the circle?', 'புள்ளியை நகர்த்துக. வட்டத்தின் உள்ளே, மீது அல்லது வெளியே உள்ளதா?'),
       turn: T('Where does the power of i land?','i இன் அடுக்கு எந்தப் புள்ளியைத் தரும்?'),
@@ -179,6 +252,9 @@ window.ReferenceStudy = (() => {
       shift: T('Where do the roots move?','மூலங்கள் எங்கே நகரும்?')
     };
     const fields = {
+      angles: [['k',-6,6,1],['n',-3,3,2]],
+      laws: [['a',-2,2,1],['b',-2,2,1]],
+      scale: [['a',-2,2,2],['b',-2,2,0]],
       circle: [['a',-3,3,2],['b',-3,3,-2],['r',1,3,3]],
       equal: [['a',-3,3,2],['b',-3,3,-1]],
       turn: [['n',-16,16,route.includes('powers')?-1:1]],
@@ -193,6 +269,11 @@ window.ReferenceStudy = (() => {
     box.dataset.studyKind = kind;
     const question = el('div',prompts[kind],'study-prompt');
     const rule = {
+      inverse: tex`z=a+bi,\quad z^{-1}=\frac{\bar z}{|z|^2}\ (z\ne0)`,
+      laws: 'z=a+bi,\\quad w=1+i',
+      axes: tex`z=a+bi,\quad \bar z=a-bi`,
+      scale: 'z=1+i,\\quad w=a+bi',
+      angles: tex`\theta=30^\circ k,\quad u=\operatorname{cis}\theta`,
       equal: 'z=a+bi,\\quad w=c+di',
       circle: 'z=a+bi,\\quad |z-z_0|=r',
       turn: tex`i^4=1,\quad n=4q+r,\quad 0\le r<4`,
@@ -233,8 +314,15 @@ window.ReferenceStudy = (() => {
         operations.append(button);
       });
     }
-    if (kind==='arithmetic') {
-      for (const [i,sign] of ['+ i','− i','× i','÷ i'].entries()) {
+    const theorem = ['inverse','laws','axes','scale','angles'].includes(kind);
+    const options = {
+      arithmetic: ['+ i','− i','× i','÷ i'],
+      laws: ['z + w','zw'],
+      scale: ['zw','z / w'],
+      angles: ['(1) ūⁿ','(2) u⁻ⁿ','(3) ū⁻ⁿ','(4) (iū)ⁿ']
+    }[kind];
+    if (options) {
+      for (const [i,sign] of options.entries()) {
         const button = el('button',sign);
         button.type = 'button';
         button.onclick = () => { state.operation=i; update(); };
@@ -271,8 +359,19 @@ window.ReferenceStudy = (() => {
     };
     box.append(question,math(rule),...controls.map(c=>c.row),operations,plot,live,buttons);
     if (kind==='equal' || kind==='circle') panel.classList.add('coordinate-lab');
+    if (theorem) panel.classList.add('theorem-lab');
     panel.append(box);
     const support = {
+      inverse: [T('Reflect in the real axis, then divide both coordinates by the squared length. Try a = b = 0.',
+        'மெய் அச்சில் பிரதிபலித்து இரு ஆயங்களையும் நீளத்தின் வர்க்கத்தால் வகுக்கவும். a = b = 0 என முயல்க.'),tex`(1+i)^{-1}=\frac{1-i}{2}`],
+      laws: [T('The dot is the sum or product. Its reflection is the ring. Check by conjugating each number first.',
+        'புள்ளி கூடுதல் அல்லது பெருக்கற்பலன். வளையம் அதன் பிரதிபலிப்பு. முதலில் தனித்தனியே இணைக் கலப்பெண்களைக் கண்டு சரிபார்க்கவும்.'),tex`\overline{1+i}=1-i`],
+      axes: [T('The ring changes only the sign of b. Negating z changes both signs. Try zero.',
+        'வளையத்தில் b இன் குறி மட்டும் மாறும். −z இல் இரு குறிகளும் மாறும். பூச்சியத்தை முயல்க.'),tex`-z=-a-bi`],
+      scale: [T('The dot is z. The ring is the product or quotient. Try w = i and then w = 0.',
+        'புள்ளி z. வளையம் பெருக்கற்பலன் அல்லது ஈவு. w = i, பின்னர் w = 0 என முயல்க.'),tex`|1+i|=\sqrt{2}`],
+      angles: [T('cis means cosine plus i times sine. In (4) interchange sine and cosine before taking the power.',
+        'cis என்பது கோசைனுடன் சைனின் i மடங்கைக் கூட்டுவது. (4) இல் அடுக்கேற்றுமுன் சைன், கோசைனை இடமாற்றுக.'),tex`\sin\theta+i\cos\theta=i\bar u`],
       equal: [T('The ring marks w = c + di. Match a to c horizontally, then b to d vertically.',
         'வளையம் w = c + di ஐக் குறிக்கும். கிடைமட்டத்தில் a ஐ c உடனும் செங்குத்தாக b ஐ d உடனும் பொருத்துக.'),tex`2-i\ne 2+i`],
       circle: [T('The ring marks the centre. Count horizontal and vertical steps from it. Use Pythagoras to find the distance.',
@@ -298,6 +397,18 @@ window.ReferenceStudy = (() => {
   // Optional original paper tasks. Hints stay independent of the answer.
   function practice(id) {
     const tasks = {
+      inverse: [T('Find the inverse and check the product.','பெருக்கல் நேர்மாறைக் கண்டு சரிபார்க்கவும்.'),'z=2-i',
+        T('Use the conjugate and the squared length.','இணைக் கலப்பெண்ணையும் நீளத்தின் வர்க்கத்தையும் பயன்படுத்துக.'),
+        tex`z^{-1}=\frac{2+i}{5},\quad zz^{-1}=1`],
+      laws: [T('Find the conjugate of the product.','பெருக்கற்பலனின் இணைக் கலப்பெண்ணைக் காண்க.'),'z=1+2i,\\quad w=i',
+        T('Conjugate both factors first.','முதலில் இரு காரணிகளின் இணைக் கலப்பெண்களைக் காண்க.'),
+        tex`(1-2i)(-i)=-2-i`],
+      axes: [T('Which real x makes this true?', 'எந்த மெய்யெண் x இதை நிறைவு செய்யும்?'),tex`z=x+3i,\quad \bar z=-z`,
+        T('Compare the real parts.','மெய்ப் பகுதிகளை ஒப்பிடுக.'),tex`x=-x\iff x=0`],
+      scale: [T('Find the modulus of the quotient.','ஈவின் மட்டு மதிப்பைக் காண்க.'),tex`z=3+4i,\quad w=2i`,
+        T('Divide the lengths, not the coordinates.','நீளங்களை வகுக்கவும்.'),tex`|z/w|=5/2`],
+      angles: [T('Find the direction after cubing.','மூன்றாம் அடுக்கின் திசையைக் காண்க.'),tex`(\sin 30^\circ+i\cos 30^\circ)^3`,
+        T('The starting angle is 90° − 30°.','தொடக்கக் கோணம் 90° − 30°.'),tex`\operatorname{cis}(3\cdot60^\circ)=-1`],
       equal: [
         T('Find the real numbers x and y.','மெய் எண்கள் x, y ஐக் காண்க.'),tex`(x+1)+(2y)i=3-4i`,
         T('Match the coefficients of i, including the minus sign.','குறை குறியையும் சேர்த்து i இன் கெழுக்களைச் சமப்படுத்துக.'),
