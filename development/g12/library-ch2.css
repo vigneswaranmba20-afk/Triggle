@@ -735,8 +735,8 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   :root:has(.glee-lab[open] .zen-instrument) { scroll-padding-block-start:3.75rem; }
 }
 
-/* Chapter 2 DTF. Keep the full content width for diagrams and open labs. */
-main[data-route^="library-2/"] .glee-shell:is(.glee-group-definitions,.glee-group-formulas,.glee-group-theorems) {
+/* Chapters 2 and 3 DTF. Keep the full content width for diagrams and open labs. */
+main:is([data-route^="library-2/"],[data-route^="library-3/"]) .glee-shell:is(.glee-group-definitions,.glee-group-formulas,.glee-group-theorems) {
   --book-green:#095d4b;
   --book-ink:#122f28;
   --book-line:#d8e5de;

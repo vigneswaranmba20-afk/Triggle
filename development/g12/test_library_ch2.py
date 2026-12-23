@@ -658,6 +658,54 @@ def check_coordinate_lab(page, name, height):
     assert result.all_text_contents() == initial
 
 
+def check_chapter_three_readings(page):
+    page.set_viewport_size({'width': 360, 'height': 802})
+    groups = page.evaluate("""() => Object.fromEntries(['definitions','formulas','theorems']
+        .map(group=>[group,GoldBooks[3].filter(item=>Object.hasOwn(item.groups,group))
+          .map(item=>'library-3/'+group+'/'+item.id)]))""")
+    routes = {route for entries in groups.values() for route in entries}
+    assert len(routes) == 31
+    assert routes == set(page.evaluate("""() => Object.keys(ReferenceStudy.routes)
+        .filter(route=>route.startsWith('library-3/'))"""))
+    for lang in ('en', 'ta'):
+        if lang == 'ta':
+            page.locator('#language').tap()
+        expect(page.locator('html')).to_have_attribute('lang', lang)
+        prompts = set()
+        for group, entries in groups.items():
+            for i, route in enumerate(entries):
+                page.evaluate('r => location.hash=r', route)
+                main = page.locator('main')
+                expect(main).to_have_attribute('data-route', route)
+                expected = ['#'+entries[j] for j in (i-1, i+1) if 0 <= j < len(entries)]
+                for nav in ('.calm-top-nav', '.book-pages:not(.calm-top-nav)'):
+                    assert main.locator(nav+' a').evaluate_all(
+                        "links=>links.map(a=>a.getAttribute('href'))") == expected, route
+                explore = main.locator('.reference-panel > summary')
+                expect(explore).to_have_count(1)
+                expect(explore).to_have_css('background-color', 'rgb(9, 93, 75)')
+                assert explore.evaluate('s=>s.offsetHeight') >= 48
+                check = main.locator('.root-check')
+                summary = check.locator('summary')
+                prompts.add(summary.inner_text())
+                expect(check.locator('p')).not_to_be_visible()
+                summary.press('Enter')
+                expect(check.locator('p')).to_be_visible()
+                for part in ('summary', 'p', 'a'):
+                    assert any('அ' <= c <= '௿' for c in check.locator(part).inner_text()) == (lang == 'ta')
+                target = check.locator('a').get_attribute('href')
+                assert target.startswith('#') and target[1:] in routes and target != '#'+route
+                expect(check.locator('annotation')).to_have_count(1)
+                expect(main.locator('.katex-error')).to_have_count(0)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (route, lang)
+                summary.press('Enter')
+                expect(check.locator('p')).not_to_be_visible()
+        assert len(prompts) == len(routes)
+    page.locator('#language').tap()
+    expect(page.locator('html')).to_have_attribute('lang', 'en')
+    print('PASS Chapter 3 bilingual questions, links, navigation and Explore styling', flush=True)
+
+
 def check_equation_labs(page, width):
     height = {360: 802, 390: 844, 412: 915}[width]
     page.set_viewport_size({'width': width, 'height': height})
@@ -1070,6 +1118,8 @@ def run(url, shots):
                     expect(page.locator('main[data-route="chapter-3"] .study-paths a')).to_have_count(6)
                     check_root_labs(page, width)
                     check_equation_labs(page, width)
+                page.goto(url + '?lang=en#chapter-3')
+                check_chapter_three_readings(page)
             page.close()
         browser.close()
 
