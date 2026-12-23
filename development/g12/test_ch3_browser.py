@@ -36,6 +36,70 @@ def expected_scripts():
 GOLD_SCRIPTS = expected_scripts()
 
 
+def check_root_labs(page, width):
+    height = {360: 802, 390: 844, 412: 915}[width]
+    page.set_viewport_size({'width': width, 'height': height})
+    paths = ['formulas/conjugate', 'theorems/conjugate', 'definitions/signs',
+             'formulas/signs', 'theorems/signs']
+    registered = page.evaluate("""() => Object.entries(ReferenceStudy.routes)
+        .filter(([,kind])=>['conjugate','signs'].includes(kind)).map(([route])=>route)""")
+    assert sorted(registered) == sorted('library-3/'+path for path in paths)
+    for path in paths:
+        route = 'library-3/' + path
+        page.evaluate('r => location.hash=r', route)
+        expect(page.locator('main')).to_have_attribute('data-route', route)
+        page.locator('.root-lab > summary').press('Enter')
+        box = page.locator('.root-lab .reference-study')
+        expect(box).to_be_visible()
+        first = box.locator('input').first
+        result = box.locator('.study-result')
+        initial = result.inner_text()
+        for lang in ('en', 'ta'):
+            if lang == 'ta':
+                page.locator('#language').tap()
+            expect(page.locator('html')).to_have_attribute('lang', lang)
+            expect(box).to_be_visible()
+            assert any('அ' <= c <= '௿' for c in result.inner_text()) == (lang == 'ta')
+            if path.endswith('signs'):
+                expect(box.locator('.ring')).to_have_count(2)
+                box.locator('input[name=c]').press('End')
+                expect(box.locator('.ring')).to_have_count(0)
+                expect(box.locator('.change')).to_have_count(2)
+                first.press('ArrowRight')
+                box.locator('input[name=c]').press('ArrowLeft')
+                box.locator('input[name=c]').press('ArrowLeft')
+                expect(box.locator('.ring')).to_have_count(1)
+                assert result.locator('annotation').text_content().endswith('D=0')
+            else:
+                box.locator('input[name=b]').press('ArrowLeft')
+                assert result.locator('annotation').last.text_content() == 'P(x)=x^2-4x+4'
+                expect(box.locator('.ring')).to_have_attribute('cy','96')
+            assert box.evaluate("""async e => {
+              await document.fonts.ready;
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+              const header = document.querySelector('body > header');
+              return e.offsetHeight+(header?.offsetHeight||0)<=innerHeight &&
+                document.documentElement.scrollWidth<=innerWidth+1 &&
+                [...e.querySelectorAll('.formula,.variation-row,button,input')].every(f=>
+                  (f.matches('button,input') ? f.offsetHeight>=44 : f.scrollWidth<=f.clientWidth+1));
+            }"""), (route, lang, width)
+            toggle = box.locator('[aria-expanded]')
+            toggle.tap()
+            expect(box.locator('svg,.study-result annotation,.variation-row')).to_have_count(0)
+            toggle.tap()
+            box.locator('button').last.tap()
+            expect(box.locator('svg')).to_have_count(1)
+            page.locator('.root-check > summary').tap()
+            expect(page.locator('.root-check p')).to_be_visible()
+            page.locator('.root-check > summary').tap()
+            expect(page.locator('.katex-error')).to_have_count(0)
+        page.locator('#language').tap()
+        expect(page.locator('html')).to_have_attribute('lang','en')
+        assert result.inner_text() == initial
+    page.set_viewport_size({'width': width, 'height': 844})
+    print('PASS Chapter 3 five bilingual root labs', width, height, flush=True)
+
+
 def run(build):
     server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Silent, directory=build))
     threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -102,6 +166,7 @@ def run(build):
                     page.locator('#language').tap()
                     check_source(page, source, 'ta', width, overflows)
                     page.locator('#language').tap()
+                check_root_labs(page, width)
                 page.evaluate('(id) => location.hash = id', 'g12-ch3-ex3.2-q5')
                 expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.2-q5')
                 page.evaluate('navigator.serviceWorker.ready')

@@ -120,3 +120,34 @@ main .gold-tiles .hub-tile-meta {
 :is(.coordinate-lab,.theorem-lab) .study-result > div:last-child {color:var(--glee-accent);font-weight:600}
 
 .theorem-lab .study-actions button[aria-pressed] {padding-inline:.35rem}
+
+/* Chapter 3 root explorations only. */
+.calm-reference .root-lab > summary,
+.calm-reference .root-check > summary {
+  padding:.5rem .75rem;margin-block:.55rem;border-radius:.7rem;
+  min-height:48px;line-height:1.55;
+}
+.calm-reference .root-lab > summary {background:#095d4b;color:white}
+.calm-reference .root-lab[open] > summary {background:#144b40}
+.calm-reference .root-check > summary {background:#fbf5e7;color:#604719}
+.calm-reference :is(.root-lab,.root-check) > summary:focus-visible {outline-offset:2px}
+.root-lab .study-plot {min-height:146px}
+.root-lab .study-plot svg {max-width:244px}
+.root-lab .study-result {
+  background:#edf6f0;color:#153c31;border-radius:.7rem;min-height:6rem;
+  margin:.4rem 0;padding:.35rem;line-height:1.45;grid-template-columns:minmax(0,1fr);
+}
+.root-lab .variation-key {font-weight:650;font-size:.94rem}
+.root-lab .variation-table {margin:.2rem auto .4rem;width:100%;max-width:22rem}
+.root-lab .variation-row {
+  display:grid;grid-template-columns:3.3em repeat(3,1.5em) minmax(0,1fr);
+  align-items:center;gap:.2em;margin-top:.15em;font-variant-numeric:tabular-nums;
+}
+.root-lab .variation-row > span:not(.possible) {
+  background:white;border-radius:.35em;line-height:1.5;font-weight:700;
+}
+.root-lab .variation-row > span.change {color:white;background:#73376f;text-decoration:underline}
+.root-lab .variation-row > span.omitted {color:#536761;text-decoration:line-through}
+@media (forced-colors:active) {
+  .root-lab .change {outline:1px solid CanvasText}
+}

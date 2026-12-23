@@ -20,6 +20,11 @@ window.ReferenceStudy = (() => {
     'library-2/theorems/modulus-product-quotient': 'scale',
     'library-2/theorems/de-moivre-corollaries': 'angles',
     'library-2/theorems/triangle-inequality': 'triangle',
+    'library-3/formulas/conjugate': 'conjugate',
+    'library-3/theorems/conjugate': 'conjugate',
+    'library-3/definitions/signs': 'signs',
+    'library-3/formulas/signs': 'signs',
+    'library-3/theorems/signs': 'signs',
     'library-3/definitions/multiplicity': 'factors',
     'library-3/formulas/multiplicity': 'factors',
     'library-3/theorems/multiplicity': 'factors',
@@ -39,10 +44,41 @@ window.ReferenceStudy = (() => {
   const origin = [0,0];
   const anchors = [[2,1],origin,[-2,-1]];
 
+  // Keep zero placeholders visible, but compare each sign to the last nonzero one.
+  function variations(coefficients) {
+    let previous = 0, count = 0;
+    const cells = coefficients.map(value => {
+      const sign = Math.sign(value);
+      const changed = sign * previous < 0;
+      if (changed) count++;
+      if (sign) previous = sign;
+      return {sign, changed};
+    });
+    return {cells, count};
+  }
+
+  function signTable(b,c) {
+    const table = el('div','','variation-table');
+    for (const [label, middle] of [['P(x)',b],['P(−x)',-b]]) {
+      const {cells,count} = variations([1,middle,c]);
+      const row = el('div','','variation-row');
+      row.append(el('strong',label));
+      for (const {sign,changed} of cells) {
+        const cell = el('span', sign ? (sign>0 ? '+' : '−') : '0',
+          changed ? 'change' : sign ? 'same' : 'omitted');
+        row.append(cell);
+      }
+      const possible = count===2 ? T('2 or 0','2 அல்லது 0') : String(count);
+      row.append(el('span',count+' → '+possible,'possible'));
+      table.append(row);
+    }
+    return table;
+  }
+
   // The scale never follows the data. Invert y only at the SVG boundary.
   function plane(kind, values, operation) {
     const [a,b] = values;
-    const polynomial = ['factors','coefficients','discriminant','shift'].includes(kind);
+    const polynomial = ['factors','coefficients','discriminant','shift','signs'].includes(kind);
     const unit = kind==='turn' || kind==='angles' ? 64 : 17;
     const xy = ([x,y]) => [150+x*unit,96-y*unit];
     const line = (p,q,style='') => `<path class="${style}" d="M${xy(p)}L${xy(q)}"/>`;
@@ -168,7 +204,22 @@ window.ReferenceStudy = (() => {
         const y = x => x*x+b*x+c;
         return `<path class="${style}" d="M${xy([-5,y(-5)])}Q${xy([0,c-25])} ${xy([5,y(5)])}"/>`;
       }
-      if (disc) {
+      if (kind==='signs') {
+        const [linear,constant] = values;
+        const D = linear*linear - 4*constant;
+        const roots = D<0 ? [] : [-1,1].map(sign => (-linear+sign*Math.sqrt(D))/2);
+        const positive = roots.filter(x=>x>0).length, negative = roots.filter(x=>x<0).length;
+        const zero = roots.length-positive-negative;
+        drawing = curve(linear,constant);
+        for (const x of new Set(roots)) drawing += mark([x,0],true);
+        result = [tex`P(x)=x^2${term(linear,'x')}${term(constant)},\quad D=${D}`];
+        const counts = T(`Positive ${positive} · Negative ${negative} · Zero ${zero}`,
+          `மிகை ${positive} · குறை ${negative} · பூச்சியம் ${zero}`);
+        reason = counts + '. ' + (D===0
+          ? T('Count the double root twice.', 'இரட்டை மூலத்தை இருமுறை எண்ணுக.')
+          : D<0 ? T('No real roots.', 'மெய் மூலங்கள் இல்லை.')
+          : T('Each crossing gives one root.', 'ஒவ்வொரு வெட்டிலும் ஒரு மூலம்.'));
+      } else if (disc) {
         drawing = curve(0,a) + mark([0,a]);
         if (a<=0) drawing += mark([-Math.sqrt(-a),0],true) + (a ? mark([Math.sqrt(-a),0],true) : '');
         const root = a ? tex`\pm ${a===1?'':radical(Math.abs(a))}${a>0?'i':''}` : '0';
@@ -208,8 +259,8 @@ window.ReferenceStudy = (() => {
         result.push(tex`|z|=\sqrt{${a*a}+${b*b}}=${radical(n)}`);
         reason = T('Distance from zero is nonnegative.','ஆதியிலிருந்து தொலைவு எதிரற்றது.');
       }
-      if (kind==='reflect' || kind==='arithmetic') {
-        const reflect = kind==='reflect';
+      if (kind==='reflect' || kind==='conjugate' || kind==='arithmetic') {
+        const reflect = kind!=='arithmetic';
         const [expr,x,y] = reflect ? [tex`\bar z`,a,-b] : [
           ['z+i',a,b+1],['z-i',a,b-1],['iz',-b,a],[tex`\dfrac{z}{i}`,b,-a]
         ][operation];
@@ -218,6 +269,15 @@ window.ReferenceStudy = (() => {
         reason = reflect ? T('The ring shows the reflection in the real axis.','வளையம் மெய் அச்சில் எதிரொளித்த புள்ளி.')
           : [T('Move up one unit.','ஓரலகு மேலே நகர்க.'),T('Move down one unit.','ஓரலகு கீழே நகர்க.'),
             T('Turn 90° anticlockwise.','கடிகார எதிர்த்திசையில் 90° திருப்புக.'),T('Turn 90° clockwise.','கடிகாரத் திசையில் 90° திருப்புக.')][operation];
+      }
+      if (kind==='conjugate') {
+        // The dot and ring come from the same reflection as the Chapter 2 lab.
+        result = [tex`z=${z},\quad \bar z=${complex(a,-b)}`,
+          tex`P(x)=x^2${term(-2*a,'x')}${term(a*a+b*b)}`];
+        reason = b ? T('The ring is the conjugate. The imaginary terms cancel in the product.',
+          'வளையம் இணை மூலத்தைக் காட்டுகிறது. பெருக்கும்போது கற்பனை உறுப்புகள் நீங்குகின்றன.')
+          : T('The points coincide. This product has a double root.',
+            'புள்ளிகள் ஒன்றிணைகின்றன. இப்பெருக்கலில் இரட்டை மூலம் கிடைக்கிறது.');
       }
     }
     const grid = Array.from({length:15},(_,k)=>k-7).map(k=>
@@ -246,6 +306,14 @@ window.ReferenceStudy = (() => {
       length: T('How far is a + bi from zero?','ஆதியிலிருந்து a + bi இன் தொலைவு என்ன?'),
       arithmetic: T('How does i move the point?','i ஆல் புள்ளி எவ்வாறு நகரும்?'),
       triangle: T('When is the direct path just as long?','நேர்ப் பாதையின் நீளம் எப்போது சமம்?'),
+      conjugate: route.includes('/formulas/')
+        ? T('Which monic real quadratic has these roots?', 'இம்மூலங்களைக் கொண்ட தலைஒற்றை மெய்க்கெழு இருபடி எது?')
+        : T('Where is the conjugate for real coefficients?', 'மற்ற இணை மூலம் எங்கே அமையும்?'),
+      signs: route.includes('/definitions/')
+        ? T('Which signs change when you skip zeros?', 'பூச்சியங்களை நீக்கினால் எங்கு குறி மாறும்?')
+        : route.includes('/formulas/')
+          ? T('Predict positive and negative root counts.', 'மிகை, குறை மூலங்களின் எண்ணிக்கையைக் கணிக்கவும்.')
+          : T('Do two changes guarantee two positive roots?', 'இரு குறி மாற்றங்கள் இரு மிகை மூலங்களை உறுதி செய்யுமா?'),
       factors: T('When do the roots coincide?','மூலங்கள் எப்போது ஒன்றாகும்?'),
       coefficients: T('How does s change the coefficients?','s மாறினால் கெழுக்கள் எப்படி மாறும்?'),
       discriminant: T('How many real zeros?','எத்தனை மெய்ப் பூச்சியங்கள்?'),
@@ -259,6 +327,8 @@ window.ReferenceStudy = (() => {
       equal: [['a',-3,3,2],['b',-3,3,-1]],
       turn: [['n',-16,16,route.includes('powers')?-1:1]],
       triangle: [['a',-3,3,1],['b',-3,3,2]],
+      conjugate: [['a',-3,3,2],['b',-3,3,1]],
+      signs: [['b',-3,3,-3],['c',-3,3,2]],
       factors: [['s',-3,3,2]], coefficients: [['s',-3,3,2]],
       discriminant: [['c',-4,4,-1]], shift: [['h',-2,2,1]]
     }[kind] || [['a',-3,3,2],['b',-3,3,-1]];
@@ -282,6 +352,8 @@ window.ReferenceStudy = (() => {
       reflect: tex`z=a+bi,\quad \bar z=a-bi`,
       arithmetic: 'z=a+bi',
       triangle: tex`z=2,\quad w=a+bi`,
+      conjugate: tex`z=a+bi,\quad \bar z=a-bi`,
+      signs: 'P(x)=x^2+bx+c',
       factors: 'P(x)=(x+1)(x-s)',
       coefficients: 'x^2-(r+s)x+rs,\\quad r=-1',
       discriminant: 'P(x)=x^2+c,\\quad D=-4c',
@@ -345,6 +417,11 @@ window.ReferenceStudy = (() => {
         plot.innerHTML = drawing;
         plot.firstChild.setAttribute('aria-label',reason);
         live.replaceChildren(...result.map(x=>math(x)),el('div',reason));
+        if (kind==='signs') {
+          const key = el('div',T('Changes → possible counts','மாற்றங்கள் → சாத்திய எண்ணிக்கை'),'variation-key');
+          live.insertBefore(key,live.lastChild);
+          live.insertBefore(signTable(...state.values),live.lastChild);
+        }
       }
       queueFormulaLayout();
     }
@@ -359,6 +436,7 @@ window.ReferenceStudy = (() => {
     };
     box.append(question,math(rule),...controls.map(c=>c.row),operations,plot,live,buttons);
     if (kind==='equal' || kind==='circle') panel.classList.add('coordinate-lab');
+    if (kind==='conjugate' || kind==='signs') panel.classList.add('root-lab');
     if (theorem) panel.classList.add('theorem-lab');
     panel.append(box);
     const support = {
@@ -379,6 +457,12 @@ window.ReferenceStudy = (() => {
       turn: [T('One step back divides by i. Check by multiplying back.', 'ஓரடி பின்னே செல்ல i ஆல் வகுக்கவும். மீண்டும் பெருக்கிச் சரிபார்க்கவும்.'),tex`i(-i)=-i^2=1`],
       arithmetic: [T('Multiplication by i swaps the coordinates and reverses the sign of the new real part.', 'i ஆல் பெருக்கினால் ஆயங்கள் இடம் மாறும். புதிய மெய்ப் பகுதியின் குறி மாறும்.'),tex`i(a+bi)=-b+ai`],
       triangle: [T('Make b zero. Compare positive, negative and zero values of a. The ring marks the end of the second step.', 'b ஐப் பூச்சியமாக்கி a இன் மிகை, குறை, பூச்சிய மதிப்புகளை ஒப்பிடுக. வளையம் இரண்டாம் அடியின் முடிவு.'),tex`|2+a|\le 2+|a|`],
+      conjugate: [T('Move b towards zero. The two factors are x − z and x − z̄. Their product is a difference of squares.',
+        'b ஐப் பூச்சியத்தை நோக்கி நகர்த்துக. x − z, x − z̄ ஆகிய காரணிகளின் பெருக்கற்பலன் இரு வர்க்கங்களின் வேறுபாடு.'),
+        tex`(x-a)^2-(bi)^2=(x-a)^2+b^2`],
+      signs: [T('Read P(x) for positive roots and P(−x) for negative roots. Skip zero coefficients. Subtract pairs from each count of changes until the next result would be negative.',
+        'மிகை மூலங்களுக்கு P(x), குறை மூலங்களுக்கு P(−x) பயன்படுத்துக. பூச்சியக் கெழுக்களைத் தவிர்க்கவும். குறி மாற்றங்களின் எண்ணிக்கையிலிருந்து 2 வீதம் கழித்து எதிர்ம மதிப்புக்கு முன் நிறுத்துக.'),
+        tex`D=b^2-4c`],
       factors: [T('Set s to −1. Two copies of one factor give just one distinct root.', 's க்கு −1 இடுக. ஒரே காரணி இருமுறை வந்தாலும் ஒரே ஒரு வேறுபட்ட மூலம் கிடைக்கும்.'),tex`(x+1)(x+1)=(x+1)^2`],
       coefficients: [T('Multiply the brackets. Combine the two linear terms before reading the coefficient.', 'அடைப்புக்குறிகளைப் பெருக்கி நேரிய உறுப்புகளைச் சேர்த்த பின் கெழுவைக் காண்க.'),tex`-sx-rx=-(r+s)x`],
       discriminant: [T('Only c changes. The vertex moves through the axis when c reaches zero.', 'c மட்டுமே மாறும். c பூச்சியமாகும்போது உச்சிப்புள்ளி அச்சில் அமையும்.'),tex`D=0^2-4(1)c=-4c`],
@@ -481,11 +565,45 @@ window.ReferenceStudy = (() => {
     return tasks[id];
   }
 
+  function rootCheck(route) {
+    const [question,example,answer] = {
+      'formulas/conjugate': [
+        T('Why is the constant term positive here?', 'இங்கு மாறிலி உறுப்பு ஏன் மிகை?'),
+        tex`(2+i)(2-i)=4-i^2=5`,
+        T('The constant is the product of the roots. It equals the squared distance from zero.',
+          'மாறிலி உறுப்பு மூலங்களின் பெருக்கற்பலன். இது ஆதியிலிருந்து உள்ள தொலைவின் வர்க்கம்.')],
+      'theorems/conjugate': [
+        T('What if a coefficient is nonreal?', 'ஒரு கெழு மெய்யெண் இல்லையெனில் என்ன ஆகும்?'),
+        tex`P(x)=x-i,\quad P(-i)=-2i`,
+        T('Here i is a root but −i is not. Real coefficients ensure conjugation leaves every coefficient unchanged.',
+          'இங்கு i ஒரு மூலம். ஆனால் −i மூலமல்ல. மெய்க் கெழுக்களின் இணை அவற்றையே தரும்.')],
+      'definitions/signs': [
+        T('How do we handle a missing term?', 'விடுபட்ட உறுப்பை எவ்வாறு கையாள்வது?'),
+        tex`x^2-4\quad (+,0,-)\to (+,-)`,
+        T('Skip the zero coefficient of x. The change from positive to negative counts once.',
+          'x இன் பூச்சியக் கெழுவை நீக்குக. மிகையிலிருந்து குறைக்கு ஒரு குறி மாற்றம்.')],
+      'formulas/signs': [
+        T('How do we count negative roots?', 'குறை மூலங்களை எவ்வாறு எண்ணுவது?'),
+        tex`P(x)=x^2+3x+2`,
+        T('Replace x by −x. Only odd powers change sign. Two changes allow two or zero negative roots. Factoring gives −1 and −2.',
+          'x க்கு −x இடுக. ஒற்றை அடுக்குகளின் குறி மட்டும் மாறும். இரு மாற்றங்களுக்கு 2 அல்லது 0 குறை மூலங்கள் அமையலாம். காரணிப்படுத்தினால் −1, −2 கிடைக்கும்.')],
+      'theorems/signs': [
+        T('Can the same signs give different counts?', 'ஒரே குறி வரிசையில் மூல எண்ணிக்கை மாறுமா?'),
+        tex`P(x)=x^2-3x+c`,
+        T('Try c = 2, then 3. The signs stay + − +. The roots 1 and 2 disappear from the real axis as the discriminant turns negative.',
+          'c = 2, பின்னர் 3 என முயல்க. குறிகள் + − + எனவே உள்ளன. பண்புகாட்டி குறையாகும்போது 1, 2 என்ற இரு மெய் மூலங்களுக்குப் பதில் மெய்யற்ற மூலங்கள் கிடைக்கும்.')]
+    }[route.slice('library-3/'.length)];
+    const card = disclosure(route+'/root-check',question,'root-check');
+    card.append(math(example),el('p',answer));
+    return card;
+  }
+
   function panels(route) {
     const id = route.split('/').pop();
     const kind = routes[route];
     const panels = [];
     if (kind) panels.push(instrument(route,kind));
+    if (kind==='conjugate' || kind==='signs') panels.push(rootCheck(route));
     const unity = ['roots-of-unity','roots-and-unity','nth-roots-and-unity'].includes(id);
     if (unity || id==='complete' || id==='polynomial') {
       const bridge = disclosure(route+'/bridge',T('One equation, two viewpoints','ஒரு சமன்பாடு, இரு பார்வைகள்'));
