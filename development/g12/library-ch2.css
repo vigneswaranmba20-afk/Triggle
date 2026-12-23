@@ -734,3 +734,91 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
 @media (max-width:40rem) {
   :root:has(.glee-lab[open] .zen-instrument) { scroll-padding-block-start:3.75rem; }
 }
+
+/* Chapter 2 DTF. Keep the full content width for diagrams and open labs. */
+main[data-route^="library-2/"] .glee-shell:is(.glee-group-definitions,.glee-group-formulas,.glee-group-theorems) {
+  --book-green:#095d4b;
+  --book-ink:#122f28;
+  --book-line:#d8e5de;
+  --book-wash:#edf6f0;
+  color:var(--book-ink);
+  & .book-top {border:0;min-height:44px}
+  & .book-back {min-height:44px}
+  & .book-top .book-number {
+    display:flex;align-items:center;gap:.4rem;padding-inline-start:.45rem;
+    color:#476358;font-weight:650;position:relative;
+  }
+  & .book-top .book-number::before,
+  & .book-top .book-number::after {
+    content:"";width:.68rem;height:.42rem;
+    border-radius:100% 0 100% 0;background:#37765f;
+  }
+  & .book-top .book-number::before {transform:translateY(-.14rem) rotate(-16deg)}
+  & .book-top .book-number::after {
+    position:absolute;inset-inline-start:0;top:52%;
+    background:#82a88c;transform:scaleX(-1) rotate(-8deg);
+  }
+  & .calm-top-nav {margin-top:.1rem;padding:0;gap:.625rem;border:0}
+  & .calm-top-nav .book-page {font-weight:650;border-radius:.7rem;padding:.3rem .75rem;color:var(--book-green)}
+  & .calm-heading {margin:.8rem 0 .7rem}
+  & .calm-kicker {font-size:.8rem;margin-bottom:.25rem;color:var(--book-green)}
+  & h1 {
+    color:var(--book-ink);font-family:inherit;font-size:clamp(1.65rem,5.7vw,2.3rem);
+    font-weight:750;line-height:1.22;
+  }
+  &:lang(ta) h1 {font-size:clamp(1.32rem,5vw,1.9rem);line-height:1.5;letter-spacing:normal}
+  & .book-list, & .book-paper {
+    background:var(--surface-content);border-radius:.9rem;
+    box-shadow:0 2px 6px rgb(25 64 45 / 4%),0 0 0 1px var(--book-line);
+  }
+  & .book-row {min-height:max(48px,3rem);padding:.45rem .75rem;gap:.6rem}
+  & .book-row .book-number {
+    padding:.22rem 0;text-align:center;border-radius:.45rem;
+    background:var(--book-wash);color:var(--book-green);font-weight:700;
+  }
+  & .book-paper {--edge:clamp(.5rem,2.1vw,.9rem);padding-block:.85rem}
+  & .book-paper > :is(.calm-lead,.glee-ref,.ch2-prediction) {
+    margin-inline:var(--edge);
+  }
+  & .book-paper > section > :is(h2,p), & .book-paper > .calm-detail:not(.ch2-prediction) > summary {margin-inline:var(--edge)}
+  & .book-paper > :is(.calm-lead,section,.ch2-prediction),
+  & .glee-proof-panel, & .calm-detail-body {line-height:1.58}
+  &:lang(ta) .book-paper > :is(.calm-lead,section,.ch2-prediction),
+  &:lang(ta) .glee-proof-panel, &:lang(ta) .calm-detail-body {line-height:1.76}
+  & .book-paper > .calm-lead, & .book-paper > section > p, & .ch2-prediction > p {
+    color:#30433d;font-size:1rem;margin-block:.4rem;
+  }
+  & .book-paper h2 {
+    display:flex;align-items:center;gap:.5rem;line-height:1.45;
+    margin-block:0 .4rem;font-size:1rem;font-weight:700;color:var(--book-green);
+  }
+  & .book-paper h2::before {content:"";flex:none;width:.22rem;height:1em;border-radius:.2rem;background:#4a8a72}
+  &:lang(ta) .book-paper h2 {line-height:1.65}
+  & .calm-core {margin-bottom:.7rem}
+  & .book-paper > .calm-example {margin-block:.8rem .45rem;padding-block:.8rem .3rem}
+  & .calm-core .book-key {margin-block:.55rem;color:var(--book-ink);background:var(--book-wash);border-radius:.6rem}
+  & .book-paper > :is(.reference-panel,.glee-lab,.ch2-prediction) {border:0;margin-block:.65rem}
+  & :is(.reference-panel,.glee-lab) > summary {
+    margin:.45rem var(--edge);padding:.5rem .75rem;border-radius:.7rem;
+    color:white;background:var(--book-green);font-weight:650;min-height:48px;
+  }
+  & :is(.reference-panel,.glee-lab)[open] > summary {background:#144b40}
+  & :is(.reference-panel,.glee-lab) > summary::after {
+    display:grid;place-items:center;flex:none;width:1.45rem;height:1.45rem;
+    border-radius:50%;background:rgb(255 255 255 / 16%);line-height:1;padding:0;color:white;
+  }
+  & .ch2-prediction > summary {
+    color:#604719;background:#fbf5e7;line-height:1.6;padding:.6rem .75rem;
+    border-radius:.65rem;gap:.35rem;
+  }
+  & .ch2-prediction .glee-link-pill {display:flex;box-sizing:border-box;width:fit-content}
+  & .calm-detail > summary:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}
+  @media (hover:hover) {
+    & .calm-top-nav a:hover, & .book-row:hover {background:#e6f2eb}
+    & :is(.reference-panel,.glee-lab) > summary:hover {background:#074939}
+    & .ch2-prediction > summary:hover {background:#f6ecd3}
+  }
+  @media (forced-colors:active) {
+    & :is(.reference-panel,.glee-lab,.ch2-prediction) > summary {border:1px solid ButtonText}
+  }
+}

@@ -768,6 +768,21 @@ def run(url, shots):
                             'de-moivre-powers': ['q>0', '0^0'],
                         }.get(ids[i], []):
                             assert token in visible, (route, token)
+                    check = article.locator('.ch2-prediction')
+                    expect(check).to_have_count(1)
+                    expect(check.locator('p')).not_to_be_visible()
+                    check.locator('summary').press('Enter')
+                    expect(check.locator('p')).to_be_visible()
+                    assert '@' not in check.inner_text()
+                    assert any('அ' <= c <= '௿' for c in check.inner_text()) == (lang == 'ta')
+                    target = check.locator('a').get_attribute('href')
+                    assert target.startswith('#library-2/') and target != '#' + route
+                    check.locator('summary').press('Enter')
+                    expect(check.locator('p')).not_to_be_visible()
+                    explore = article.locator('.reference-panel > summary,.glee-lab > summary')
+                    expect(explore).to_have_count(1)
+                    assert explore.evaluate("""s => s.offsetHeight >= 48 &&
+                        getComputedStyle(s).backgroundColor === 'rgb(9, 93, 75)'"""), route
                     test_lab(page, route, lang, shots)
                     open_explanations(page)
                     if route == 'library-2/definitions/imaginary-unit':
