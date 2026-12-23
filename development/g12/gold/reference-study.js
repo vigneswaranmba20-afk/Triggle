@@ -1058,16 +1058,196 @@ window.ReferenceStudy = (() => {
     return {drawing:svg(body,102),result,reason};
   }
 
-  function anglePanels(route) {
+  // Each entry supplies an opening investigation, a second starting point for
+  // the companion page, and an independent transfer question.
+  function branchLesson(route) {
+    const [,group,id] = route.split('/');
+    const lessons = {
+      periodicity: [1,3,T('How many cycles fit from −π to π?', '−π முதல் π வரை எத்தனை சுற்றுகள் உள்ளன?'),
+        T('What if b doubles?', 'b இருமடங்கானால் என்ன ஆகும்?'),tex`p(2b)=\tfrac12 p(b)`,
+        T('The angle advances twice as fast. The height stays fixed.', 'கோணம் இருமடங்கு வேகத்தில் மாறும். உயரம் மாறாது.'),'definitions/parity'],
+      parity: [1,1,T('Compare cosine at opposite inputs.', 'எதிரெண் உள்ளீடுகளின் கொசைன் மதிப்புகளை ஒப்பிடுக.'),
+        T('Is sine also even?', 'சைனும் இரட்டைச் சார்பா?'),tex`\sin(-\pi/2)=-1\ne\sin(\pi/2)`,
+        T('Reflection across the horizontal axis reverses the height. Sine is odd.', 'கிடைமட்ட அச்சில் பிரதிபலிக்க உயரத்தின் குறி மாறும். சைன் ஒற்றைச் சார்பு.'),'formulas/reflection'],
+      inverse: [0.5,0.5,T('How does swapping the coordinates undo sine?', 'ஆயங்களை இடமாற்றினால் சைனின் நேர்மாறு எவ்வாறு கிடைக்கும்?'),
+        T('Does inverse mean reciprocal?', 'நேர்மாறு என்பது தலைகீழ் மதிப்பா?'),tex`\sin^{-1}1=\pi/2,\quad 1/\sin(\pi/2)=1`,
+        T('Inverse sine returns an angle. A reciprocal divides one by a value.', 'நேர்மாறு சைன் கோணத்தைத் தரும். தலைகீழ் மதிப்புக்கு ஒன்றை அந்த மதிப்பால் வகுக்கிறோம்.'),'definitions/sine'],
+      cosine: [0.5,-0.5,T('Where does a negative cosine put the angle?', 'கொசைன் குறையெனில் கோணம் எங்கு அமையும்?'),
+        T('Why exclude the negative angle?', 'எதிர்மக் கோணத்தை ஏன் தவிர்க்கிறோம்?'),tex`\cos(-\pi/3)=\cos(\pi/3)=1/2`,
+        T('Only the positive choice here belongs to [0, π].', 'இங்கு மிகைக் கோணம் மட்டுமே [0, π] இல் உள்ளது.'),'formulas/reflection'],
+      tangent: [1,-1,T('Can the angle reach a vertical direction?', 'கோணம் செங்குத்துத் திசையை அடையுமா?'),
+        T('Why exclude π/2?', 'π/2 ஐ ஏன் தவிர்க்கிறோம்?'),tex`\cos(\pi/2)=0`,
+        T('Tangent divides by cosine. Division by zero is undefined.', 'டான் காணக் கொசைனால் வகுக்கிறோம். பூச்சியத்தால் வகுக்க இயலாது.'),'formulas/twice-tangent'],
+      cosecant: [-2,1,T('When can 1/x be a sine value?', 'எந்த உள்ளீடுகளுக்கு 1/x சைன் மதிப்பாகும்?'),
+        T('Can x be 0.5?', 'x இன் மதிப்பு 0.5 ஆகலாமா?'),tex`1/0.5=2>1`,
+        T('No sine exceeds one. Exclude the gap between −1 and 1.', 'சைன் ஒன்றை மீறாது. −1, 1 இடையே உள்ள மதிப்புகளை நீக்குக.'),'formulas/reciprocals'],
+      secant: [2,-2,T('Which side of π/2 contains the angle?', 'கோணம் π/2 இன் எப்பக்கம் உள்ளது?'),
+        T('Why is π/2 missing?', 'π/2 ஏன் இல்லை?'),tex`\cos(\pi/2)=0`,
+        T('No finite nonzero input has reciprocal zero.', 'பூச்சியமற்ற எந்த மெய்யெண்ணின் தலைகீழ் மதிப்பும் பூச்சியம் ஆகாது.'),'formulas/complements'],
+      cotangent: [0,-1,T('Where is the angle when x crosses zero?', 'x பூச்சியத்தைக் கடக்கையில் கோணம் எங்கு உள்ளது?'),
+        T('Why is −π/4 rejected for −1?', '−1 க்கு −π/4 ஏன் பொருந்தாது?'),tex`\cot(3\pi/4)=-1`,
+        T('Add π to keep the cotangent and enter (0, π).', 'π கூட்டினால் கோடான் மாறாது. கோணம் (0, π) இல் அமையும்.'),'theorems/reciprocals'],
+      'recover-angle': [5,-2,T('Set θ in sixths of π. Do you get θ back?', 'θ ஐ π/6 இன் மடங்காக அமைக்க. அதே θ கிடைக்குமா?'),
+        T('Does cosine remember the sign?', 'கொசைன் குறியை நினைவில் கொள்ளுமா?'),tex`\cos^{-1}(\cos(-\pi/3))=\pi/3`,
+        T('Opposite angles have equal cosines. Choose the angle in [0, π].', 'எதிரெண் கோணங்களின் கொசைன் சமம். [0, π] இல் உள்ளதைத் தேர்க.'),'formulas/recover-input'],
+      'recover-input': [0.5,-1,T('Can cosine return every input?', 'எல்லா உள்ளீடுகளையும் கொசைன் திருப்பித் தருமா?'),
+        T('What fails at x = 2?', 'x = 2 இல் எது பொருந்தாது?'),tex`-1\le\cos y\le1`,
+        T('The inner inverse has no real value, so the composition cannot start.', 'உள்ளிருக்கும் நேர்மாறுக்கு மெய் மதிப்பில்லை. எனவே தொடர முடியாது.'),'theorems/recover-angle'],
+      reciprocals: [-1,1,T('When do the two angles differ by π?', 'எப்போது இரு கோணங்களின் வித்தியாசம் π?'),
+        T('What happens at zero?', 'பூச்சியத்தில் என்ன நடக்கும்?'),tex`\cot^{-1}0=\pi/2`,
+        T('The angle exists but 1/x is undefined. The reciprocal rule stops here.', 'கோணம் உண்டு. ஆனால் 1/x வரையறுக்கப்படாது. இங்கு தலைகீழ் விதி பொருந்தாது.'),'definitions/cotangent'],
+      reflection: [0.5,-1,T('At which x do the two angles agree?', 'இரு கோணங்களும் எங்கு சந்திக்கின்றன?'),
+        T('Does tangent follow the same rule?', 'டானுக்கும் இதே விதியா?'),tex`\tan^{-1}(-1)=-\pi/4`,
+        T('Inverse tangent reflects about zero. Inverse cosine reflects about π/2.', 'நேர்மாறு டானுக்கு மையம் பூச்சியம். நேர்மாறு கொசைனுக்கு மையம் π/2.'),'definitions/parity'],
+      complements: [-0.5,1,T('Change x. What stays fixed?', 'x ஐ மாற்றுக. எது மாறாமல் உள்ளது?'),
+        T('Can one angle be negative?', 'ஒரு கோணம் எதிர்மமாகலாமா?'),tex`-\pi/6+2\pi/3=\pi/2`,
+        T('At −0.5 the negative sine angle offsets the obtuse cosine angle.', '−0.5 இல் எதிர்ம சைன் கோணம் விரிகோணமான கொசைன் கோணத்தின் மிகுதியைக் குறைக்கிறது.'),'formulas/reflection'],
+      'twice-tangent': [0.5,1.5,T('Compare the doubled angle with its principal value.', 'இரட்டைக் கோணத்தையும் முதன்மை மதிப்பையும் ஒப்பிடுக.'),
+        T('Why stop at x = 1?', 'x = 1 இல் ஏன் நிறுத்த வேண்டும்?'),tex`2\tan^{-1}1=\pi/2`,
+        T('The doubled angle exists. Its tangent would require division by zero.', 'இரட்டைக் கோணம் உண்டு. அதன் டான் காணப் பூச்சியத்தால் வகுக்க வேண்டிவரும்.'),'formulas/sums'],
+      'twice-sine': [0.6,-0.8,T('When does doubling leave the sine branch?', 'இருமடங்காக்கினால் எப்போது சைன் கிளையை விட்டு விலகும்?'),
+        T('What happens at the join?', 'கிளைகள் சந்திக்கையில் என்ன நடக்கும்?'),tex`x=1/\sqrt2,\quad 2\sin^{-1}x=\pi/2`,
+        T('Both inverse angles equal π/4 here. Either double gives π/2.', 'இரு நேர்மாறு கோணங்களும் இங்கு π/4. இருமடங்கு π/2.'),'formulas/triples'],
+      conversions: [-0.5,0.8,T('Can cosine alone preserve the sign?', 'கொசைன் மட்டும் குறியைக் காக்குமா?'),
+        T('What fails at x = 1?', 'x = 1 இல் எது பொருந்தாது?'),tex`u=\sqrt{1-1^2}=0`,
+        T('The ratio x/u is undefined. The cosine form still gives π/2.', 'x/u வரையறுக்கப்படாது. கொசைன் வடிவம் π/2 தரும்.'),'formulas/complements'],
+      triples: [0.5,0.8,T('When does tripling change the branch?', 'மும்மடங்காக்கினால் எப்போது கிளை மாறும்?'),
+        T('What happens at x = 1?', 'x = 1 இல் என்ன நடக்கும்?'),tex`3\sin^{-1}1=3\pi/2\ne-\pi/2`,
+        T('The sine is −1. Its principal angle is −π/2, a full turn below.', 'சைன் மதிப்பு −1. முதன்மைக் கோணம் ஒரு முழுச்சுற்று குறைந்து −π/2 ஆகும்.'),'theorems/twice-sine']
+    };
+    const [first,second,question,...check] = lessons[id];
+    const companion = group==='theorems' || (group==='formulas' &&
+      GoldBooks[4].some(item=>item.id===id && 'definitions' in item.groups));
+    const start = companion ? second : first;
+    const [min,max,step,symbol] = id==='periodicity' ? [1,4,1,'b'] :
+      id==='recover-angle' ? [-12,12,1,'n'] : [-2,2,0.1,'x'];
+    return {id,question,check,start,min,max,step,symbol};
+  }
+
+  function branchResult(id,x) {
+    const {PI:p,asin,acos,atan,atan2,sin,cos,sqrt,abs,round} = Math;
+    const half=p/2, magnitude=abs(x);
+    const num = a=>Number(a.toFixed(3));
+    function value(a) {
+      const n=round(a*12/p);
+      if (abs(a-n*p/12)>1e-8) return tex`\approx ${num(a)}`;
+      if (!n) return '=0';
+      const d=[12,6,4,3,2,1].find(k=>n%k===0);
+      const top=(abs(n)===d?'':abs(n)/d)+'\\pi';
+      return '='+(n<0?'-':'')+(d===12?top:tex`\frac{${top}}{${12/d}}`);
+    }
+    const label=(u,v,t)=>`<text x="${u}" y="${v}">${t}</text>`;
+    const dot=(u,v,ring=false)=>`<circle cx="${u}" cy="${v}" r="${ring?7:4}" class="${ring?'ring':'point'}"/>`;
+    const view=(body,result,reason)=>({drawing:`<svg viewBox="0 0 300 134" role="img">${body}</svg>`,result,reason});
+    const axes='<path class="axes" d="M14 67H286M150 8V126"/>';
+    if (id==='periodicity' || id==='parity') {
+      const wave=id==='periodicity';
+      const pts=Array.from({length:201},(_,i)=>{
+        const t=p*(i/100-1);
+        return [150+130*t/p,67-40*(wave?sin(x*t):cos(t))];
+      });
+      let body=axes+`<polyline points="${pts.join(' ')}"/>`+label(20,125,'−π')+label(280,125,'π');
+      if (wave) {
+        body+=`<path class="accent" d="M20 21v-9h${260/x}v9"/>`+label(20+130/x,17,'p');
+        return view(body,[tex`y=2\sin(bx),\quad p${value(2*p/x)}`],
+          T('The bracket spans one cycle. The amplitude stays at 2.', 'அடைப்புக்குறி ஒரு சுற்றைக் காட்டும். வீச்சு 2 ஆகவே இருக்கும்.'));
+      }
+      const y=67-40*cos(x);
+      body+=`<path class="guide" d="M${150-130*x/p} 67V${y}H${150+130*x/p}V67"/>`+dot(150-130*x/p,y,true)+dot(150+130*x/p,y);
+      return view(body,[tex`\cos(-x)=\cos x\approx ${num(cos(x))}`],
+        T('The two points have the same height.', 'இரு புள்ளிகளும் ஒரே உயரத்தில் உள்ளன.'));
+    }
+    if (id==='inverse') return angleLabResult(true,[x]);
+    function gap(outer) {
+      const path=outer?'M30 67H90M210 67H270':'M90 67H210';
+      return view('<path class="axes" d="M20 67H280"/><path class="direct" d="'+path+'"/>'+
+        dot(150+60*x,67,true)+label(90,94,'−1')+label(210,94,'1')+label(150,94,'0'),
+        [outer?'|x|<1':'|x|>1'],outer?
+          T('No real angle. Move the ring to |x| ≥ 1.', 'மெய்க் கோணம் இல்லை. வளையத்தை |x| ≥ 1 பகுதிக்கு நகர்த்துக.'):
+          T('No real angle. Move the ring between −1 and 1, including the ends.', 'மெய்க் கோணம் இல்லை. வளையத்தை −1 முதல் 1 வரை நகர்த்துக.'));
+    }
+    const reciprocal=['secant','cosecant'].includes(id);
+    if (reciprocal && magnitude<1) return gap(true);
+    if (magnitude>1 && ['cosine','recover-input','reflection','complements','twice-sine','conversions','triples'].includes(id)) return gap(false);
+    const functions={
+      cosine:['\\cos',acos], tangent:['\\tan',atan], cotangent:['\\cot',a=>atan2(1,a)],
+      secant:['\\sec',a=>acos(1/a)], cosecant:['\\operatorname{cosec}',a=>asin(1/a)]
+    };
+    if (functions[id] || id==='recover-input') {
+      const [name,fn]=functions[id] || functions.cosine;
+      const a=fn(x), u=150+52*cos(a), v=67-52*sin(a);
+      const vertical=id==='cosecant';
+      const arc = a===0?'':`<path d="M171 67A21 21 0 0 ${a<0?1:0} ${150+21*cos(a)} ${67-21*sin(a)}"/>`;
+      const body=axes+'<circle class="grid" cx="150" cy="67" r="52"/>'+
+        `<path class="accent" d="M150 67L${u} ${v}"/><path class="guide" d="M${u} ${v}L${vertical?150:u} ${vertical?v:67}"/>`+
+        arc+dot(u,v)+label(242,55,'0 rad');
+      const lines=[tex`y=${name}^{-1}(${x})${value(a)}`];
+      if (id==='recover-input') lines.push(tex`\cos y=${x}`);
+      else if (reciprocal) lines.push(tex`${vertical?'\\sin':'\\cos'} y=\frac1x`);
+      return view(body,lines,id==='tangent'?T('The ray stays in the right half. Its slope is x.', 'கதிர் வலப்பாதியில் உள்ளது. அதன் சாய்வு x.'):
+        id==='cotangent'?T('On the upper semicircle, divide the horizontal coordinate by the vertical one.', 'மேல் அரைவட்டத்தில் கிடை ஆயத்தைச் செங்குத்து ஆயத்தால் வகுக்க.'):
+        vertical?T('The height is 1/x. Choose the right semicircle.', 'உயரம் 1/x. வலது அரைவட்டத்தைத் தேர்க.'):
+        T('Read the horizontal coordinate on the upper semicircle.', 'மேல் அரைவட்டத்தில் கிடை ஆயத்தைக் காண்க.'));
+    }
+    // Use a common linear scale, so angles one turn apart remain distinct.
+    function compare(a,b,left,right,reason) {
+      const span=Math.max(1,Math.ceil(Math.max(abs(a),abs(b))/p-1e-9));
+      const pos=t=>160+110*t/(span*p);
+      const body='<path class="axes" d="M50 40H270M50 90H270"/><path class="guide" d="M160 20V105"/>'+
+        label(22,45,'A')+label(22,95,'B')+label(160,125,'0')+
+        label(50,125,span===1?'−π':'−2π')+label(270,125,span===1?'π':'2π')+
+        `<path class="accent" d="M160 40H${pos(a)}"/><path d="M160 90H${pos(b)}"/>`+
+        dot(pos(a),40,true)+dot(pos(b),90);
+      return view(body,['A='+left+value(a),'B='+right+value(b)],reason);
+    }
+    if (id==='recover-angle') {
+      const a=x*p/6;
+      return compare(a,acos(cos(a)),tex`\theta`,tex`\cos^{-1}(\cos\theta)`,
+        x>=0 && x<=6?T('θ is in [0, π]. Both marks align.', 'θ ஆனது [0, π] இல் உள்ளது. குறிகள் நேர்கோட்டில் உள்ளன.'):
+        T('Keep the cosine and return to [0, π].', 'கொசைன் மாறாமல் [0, π] க்குத் திரும்புக.'));
+    }
+    if (id==='reciprocals') {
+      if (!x) return view(axes+dot(150,15),[tex`\cot^{-1}0=\pi/2`],
+        T('1/x is undefined at zero. Try either side.', 'பூச்சியத்தில் 1/x வரையறுக்கப்படாது. இருபுறமும் முயல்க.'));
+      return compare(atan2(1,x),atan(1/x),tex`\cot^{-1}x`,tex`\tan^{-1}(1/x)`,x<0?
+        T('Subtract π from A to enter the tangent branch.', 'டான் கிளைக்குச் செல்ல A இலிருந்து π கழிக்க.'):
+        T('Both angles are in the first quadrant.', 'இரு கோணங்களும் முதல் கால்பகுதியில் உள்ளன.'));
+    }
+    if (id==='reflection') return compare(acos(x),acos(-x),tex`\cos^{-1}x`,tex`\cos^{-1}(-x)`,
+      T('A and B lie equally far from π/2. Their sum is π.', 'A, B இரண்டும் π/2 இலிருந்து சம தொலைவில் உள்ளன. கூடுதல் π.'));
+    if (id==='complements') return compare(asin(x),acos(x),tex`\sin^{-1}x`,tex`\cos^{-1}x`,
+      T('A + B = π/2. Whatever A gains, B loses.', 'A + B = π/2. A அதிகரிக்கும் அளவுக்கு B குறையும்.'));
+    if (id==='conversions') return compare(asin(x),acos(sqrt(1-x*x)),tex`\sin^{-1}x`,tex`\cos^{-1}u`,
+      x<0?T('Cosine gives the magnitude. Negate B to get A.', 'கொசைன் அளவைத் தரும். B இன் குறியை மாற்றினால் A கிடைக்கும்.'):
+      T('Both angles lie in [0, π/2]. No sign change is needed.', 'இரு கோணங்களும் [0, π/2] இல் உள்ளன. குறி மாற்றம் தேவையில்லை.'));
+    if (id==='twice-tangent') {
+      const a=2*atan(x);
+      if (magnitude===1) return view(axes+`<path class="accent" d="M150 67v${-52*x}"/>`+dot(150,67-52*x),[tex`2\tan^{-1}x${value(a)}`,tex`1-x^2=0`],
+        T('The ray is vertical. Its tangent is undefined.', 'கதிர் செங்குத்தாக உள்ளது. அதன் டான் வரையறுக்கப்படாது.'));
+      return compare(a,atan(2*x/(1-x*x)),tex`2\tan^{-1}x`,tex`\tan^{-1}\frac{2x}{1-x^2}`,
+        magnitude<1?T('The doubled angle is inside the tangent branch.', 'இரட்டைக் கோணம் டான் கிளையில் உள்ளது.'):
+        x>0?T('Add π to B to recover A.', 'A பெற B உடன் π கூட்டுக.'):T('Subtract π from B to recover A.', 'A பெற B இலிருந்து π கழிக்க.'));
+    }
+    const triple=id==='triples', factor=triple?3:2;
+    const a=factor*asin(x), sine=triple?3*x-4*x**3:2*x*sqrt(1-x*x);
+    const b=asin(Math.min(1,Math.max(-1,sine)));
+    return compare(a,b,tex`${factor}\sin^{-1}x`,tex`\sin^{-1}(\sin A)`,
+      abs(a)<=half+1e-9?T('A lies in [−π/2, π/2]. Both marks align.', 'A ஆனது [−π/2, π/2] இல் உள்ளது. குறிகள் நேர்கோட்டில் உள்ளன.'):
+      triple?T('Same sine, different angles. Only B lies in the principal interval.', 'சைன் சமம். கோணங்கள் வேறு. B மட்டுமே முதன்மை இடைவெளியில் உள்ளது.'):
+      x>0?T('Fold back at π/2. B equals twice the inverse cosine.', 'π/2 இல் மடக்குக. B என்பது நேர்மாறு கொசைனின் இருமடங்கு.'):
+      T('Reflect through zero first. B is −2 times the inverse cosine of |x|.', 'முதலில் குறியை மாற்றுக. B என்பது |x| இன் நேர்மாறு கொசைனின் −2 மடங்கு.'));
+  }
+
+  function anglePanels(route,lesson=null) {
     const sine = route.endsWith('/sine');
-    const start = sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
+    const start = lesson ? {values:[lesson.start],mode:0} : sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
       : route.includes('/theorems/') ? {values:[2,2],mode:2} : {values:[0.6,0.8],mode:0};
     const initial = () => ({values:start.values.slice(),mode:start.mode,subtract:false,predict:false});
     const state = memory.get(route) || initial();
     memory.set(route,state);
     const panel = disclosure(route+'/study',T('Explore','ஆராய்க'),'reference-panel angle-lab');
     const box = el('div','','reference-study');
-    const question = el('div',sine ? T('Which angle gives this sine?','இந்த சைன் மதிப்பைத் தரும் கோணம் எது?')
+    const question = el('div',lesson ? lesson.question : sine ? T('Which angle gives this sine?','இந்த சைன் மதிப்பைத் தரும் கோணம் எது?')
       : T('Can we use the formula directly?','சூத்திரத்தை நேரடியாகப் பயன்படுத்தலாமா?'),'study-prompt');
     const plot = el('div','','study-plot');
     const live = el('div','','study-result');
@@ -1075,13 +1255,18 @@ window.ReferenceStudy = (() => {
     live.setAttribute('aria-atomic','true');
     const operations = el('div','','study-actions');
     const rule = el('div');
+    if (lesson) {
+      const hint = {'recover-angle':tex`\theta=n\pi/6`,conversions:tex`u=\sqrt{1-x^2}`,
+        triples:tex`\sin A=3x-4x^3`,'twice-sine':tex`\sin A=2x\sqrt{1-x^2}`}[lesson.id];
+      if (hint) rule.append(math(hint));
+    }
     const button = (title,action) => {
       const b = el('button',title);
       b.type='button';
       b.onclick=()=>{action(); update();};
       return b;
     };
-    if (!sine) {
+    if (!sine && !lesson) {
       ['sin⁻¹','cos⁻¹','tan⁻¹'].forEach((name,i)=>{
         operations.append(button(name,()=>{state.mode=i;}));
       });
@@ -1093,9 +1278,9 @@ window.ReferenceStudy = (() => {
     }
     const limit = sine ? 1.2 : 2;
     const controls = start.values.map((value,i)=>{
-      const symbol = i?'y':'x';
-      const control = integerControl(symbol,symbol,-limit,limit,value);
-      control.input.step='0.1';
+      const symbol = lesson ? lesson.symbol : i?'y':'x';
+      const control = integerControl(symbol,symbol,lesson?.min ?? -limit,lesson?.max ?? limit,value);
+      control.input.step=lesson?.step ?? '0.1';
       control.input.value=state.values[i];
       control.input.dispatchEvent(new Event('input'));
       control.input.oninput=()=>{
@@ -1115,7 +1300,7 @@ window.ReferenceStudy = (() => {
     }));
     function update() {
       [...operations.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===state.mode || i===3+Number(state.subtract))));
-      if (!sine) {
+      if (!sine && !lesson) {
         const op = state.subtract?'-':'+';
         rule.replaceChildren(math(state.mode===2 ? `N=x${op}y,\\quad D=1${state.subtract?'+':'-'}xy` :
           state.mode===0 ? 'S(x)'+op+'S(y)' : 'C(x)'+op+'C(y)'));
@@ -1124,9 +1309,9 @@ window.ReferenceStudy = (() => {
       predict.setAttribute('aria-expanded',String(!state.predict));
       if (state.predict) {
         plot.replaceChildren();
-        live.replaceChildren(T('Predict the angle in radians, then reveal.', 'கோணத்தை ரேடியனில் கணித்த பின் விடையைக் காண்க.'));
+        live.replaceChildren(lesson ? T('Predict the result, then reveal.', 'முடிவைக் கணித்த பின் விடையைக் காண்க.') : T('Predict the angle in radians, then reveal.', 'கோணத்தை ரேடியனில் கணித்த பின் விடையைக் காண்க.'));
       } else {
-        const {drawing,result,reason} = angleLabResult(sine,state.values,state.mode,state.subtract);
+        const {drawing,result,reason} = lesson ? branchResult(lesson.id,state.values[0]) : angleLabResult(sine,state.values,state.mode,state.subtract);
         plot.innerHTML=drawing;
         plot.firstChild?.setAttribute('aria-label',reason);
         live.replaceChildren(...result.map(t=>math(t)),el('div',reason));
@@ -1137,7 +1322,7 @@ window.ReferenceStudy = (() => {
     panel.append(box);
     update();
 
-    const [prompt,example,answer,target] = {
+    const [prompt,example,answer,target] = lesson?.check ?? {
       'definitions/sine':[T('Why exclude 5π/6?', '5π/6 ஐ ஏன் தவிர்க்கிறோம்?'),
         tex`\sin^{-1}(\sin(5\pi/6))=\pi/6`,
         T('Both angles have sine 1/2. Only π/6 lies between −π/2 and π/2.',
@@ -1164,6 +1349,7 @@ window.ReferenceStudy = (() => {
 
   function panels(route) {
     if (/^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route)) return anglePanels(route);
+    if (route.startsWith('library-4/')) return anglePanels(route,branchLesson(route));
     const id = route.split('/').pop();
     const kind = routes[route];
     const panels = [];

@@ -658,20 +658,16 @@ def check_coordinate_lab(page, name, height):
     assert result.all_text_contents() == initial
 
 
-def check_angle_prototypes(page):
+def check_angle_pages(page):
     routes = ['library-4/'+key for key in ('definitions/sine', 'formulas/sine',
                                           'formulas/sums', 'theorems/sums')]
     all_routes = page.evaluate("""() => GoldBooks[4].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-4/'+group+'/'+item.id))""")
     assert len(all_routes) == 36 and set(routes) <= set(all_routes)
-    for route in all_routes:
-        if route not in routes:
-            page.evaluate('r => location.hash=r', route)
-            expect(page.locator('main')).to_have_attribute('data-route', route)
-            expect(page.locator('.angle-lab,.angle-check,.calm-top-nav')).to_have_count(0)
+    assert len(set(all_routes) - set(routes)) == 32
     for width, height in ((360, 802), (390, 844), (412, 915)):
         page.set_viewport_size({'width': width, 'height': height})
-        for route in routes:
+        for route in all_routes:
             page.evaluate('r => location.hash=r', route)
             main = page.locator('main')
             expect(main).to_have_attribute('data-route', route)
@@ -696,9 +692,27 @@ def check_angle_prototypes(page):
                     [...e.querySelectorAll('input,button,.formula')].every(f=>
                       f.matches('.formula')?f.scrollWidth<=f.clientWidth+1:f.offsetHeight>=44);
                 }"""), (route, width, language)
-                x = box.locator('input[name=x]')
+                x = box.locator('input').first
                 x.press('End')
-                if route.endswith('/sine'):
+                if route not in routes:
+                    last = result.inner_text()
+                    x.press('Home')
+                    if route.endswith(('/secant', '/cosecant')):
+                        assert '1' in result.inner_text()
+                    x.evaluate('''e => {
+                        e.value = e.name === 'b' ? '2' : '0.5';
+                        e.dispatchEvent(new Event('input', {bubbles:true}));
+                    }''')
+                    assert result.inner_text() != last
+                    assert 'NaN' not in result.inner_text()
+                    if route.endswith(('/secant', '/cosecant')):
+                        assert result.locator('annotation').text_content() == '|x|<1'
+                    if route.endswith('/triples'):
+                        assert r'\frac{\pi}{2}' in result.locator('annotation').first.text_content()
+                    expect(box.locator('.study-plot svg')).to_have_count(1)
+                    x.press('End')
+                    assert result.inner_text() == last
+                elif route.endswith('/sine'):
                     assert result.locator('annotation').text_content() == '|x|>1'
                     x.press('ArrowLeft')
                     x.press('ArrowLeft')
@@ -724,7 +738,7 @@ def check_angle_prototypes(page):
                 expect(check.locator('p')).to_be_visible()
                 assert check.locator('a').get_attribute('href')[1:] in all_routes
                 check.locator('summary').press('Enter')
-                if route.endswith('theorems/sums'):
+                if '/theorems/' in route:
                     main.locator('.glee-proof-section > summary').press('Enter')
                     for mode in ('detailed', 'exam'):
                         main.locator(f'[data-proof-mode="{mode}"]').click()
@@ -736,7 +750,7 @@ def check_angle_prototypes(page):
             assert result.inner_text() == initial
             main.locator('.angle-lab > summary').press('Enter')
             expect(box).not_to_be_visible()
-        print('PASS Chapter 4 four bilingual prototypes and 32 unaffected pages', width, height, flush=True)
+        print('PASS Chapter 4 four bilingual prototypes and 32 branch explorations', width, height, flush=True)
 
 
 def check_chapter_three_readings(page):
@@ -1202,7 +1216,7 @@ def run(url, shots):
                 page.goto(url + '?lang=en#chapter-3')
                 check_chapter_three_readings(page)
                 page.goto(url + '?lang=en#chapter-4')
-                check_angle_prototypes(page)
+                check_angle_pages(page)
             page.close()
         browser.close()
 

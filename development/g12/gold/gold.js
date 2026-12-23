@@ -50,7 +50,7 @@ window.GoldLibrary = (() => {
     }
   }
   function anglePage(route) {
-    return /^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route);
+    return route.startsWith('library-4/');
   }
   function proof(route,item) {
     const calm = route.startsWith('library-3/') || anglePage(route);
