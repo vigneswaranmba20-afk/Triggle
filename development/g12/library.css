@@ -100,3 +100,103 @@ main .book-tile .hub-tile-title {overflow-wrap:anywhere; text-wrap:balance; line
 }
 .ch1-top-nav .book-page:last-child {justify-content:flex-end;text-align:right}
 .ch1-top-nav [aria-disabled=true] {background:transparent;color:var(--text-secondary);border-color:transparent}
+
+/* Chapter 1 DTF only. The other libraries share the base book classes. */
+main[data-route^="library-1/"] .book-shell {
+  --book-green:#095d4b;
+  --book-line:#d8e5de;
+  --book-ink:#122f28;
+  --book-wash:#edf6f0;
+  color:var(--book-ink);
+
+  /* Keep the topic counter, controls and heading close together. */
+  & .book-top {border:0;min-height:44px}
+  & .book-back {min-height:44px}
+  & .book-top .book-number {
+    display:flex;align-items:center;gap:.4rem;padding-inline-start:.45rem;
+    color:#476358;font-weight:650;position:relative;
+  }
+  /* Paired leaves, drawn without a font or an image request. */
+  & .book-top .book-number::before,
+  & .book-top .book-number::after {
+    content:"";width:.68rem;height:.42rem;
+    border-radius:100% 0 100% 0;background:#37765f;
+  }
+  & .book-top .book-number::before {transform:translateY(-.14rem) rotate(-16deg)}
+  & .book-top .book-number::after {
+    position:absolute;inset-inline-start:0;top:52%;
+    background:#82a88c;transform:scaleX(-1) rotate(-8deg);
+  }
+  & .ch1-top-nav {margin-top:.1rem;gap:.625rem}
+  & .ch1-top-nav .book-page {
+    font-weight:650;border-radius:.7rem;padding:.3rem .75rem;
+  }
+  & .ch1-top-nav [aria-disabled=true] {color:#66736d}
+  & h1 {margin:.8rem 0 .7rem;color:var(--book-ink);line-height:1.22}
+  &:lang(ta) h1 {line-height:1.5;letter-spacing:normal}
+
+  /* Keep full-size mathematics and give the text more usable width. */
+  & .book-list, & .book-paper {
+    border-radius:.9rem;box-shadow:0 2px 6px rgb(25 64 45 / 4%);
+  }
+  & .book-row {min-height:max(48px,3rem);padding:.45rem .75rem;gap:.6rem}
+  & .book-row .book-number {
+    padding:.22rem 0;text-align:center;border-radius:.45rem;
+    background:var(--book-wash);color:var(--book-green);font-weight:700;
+  }
+  & .book-paper {
+    padding:clamp(.75rem,3.2vw,1.35rem);line-height:1.58;
+  }
+  &:lang(ta) .book-paper {line-height:1.76}
+  & .book-paper > section + section {margin-top:.85rem;padding-top:.85rem}
+  & .book-paper h2 {
+    display:flex;align-items:center;gap:.5rem;
+    line-height:1.45;margin:0 0 .4rem;font-weight:700;
+  }
+  & .book-paper h2::before {
+    content:"";flex:none;width:.22rem;height:1em;
+    border-radius:.2rem;background:#4a8a72;
+  }
+  &:lang(ta) .book-paper h2 {line-height:1.65}
+  & .book-paper > section > p {color:#30433d;margin:.4rem 0}
+  & .book-paper > section > .formula:where(:not(.formula-scroll)) {margin:.28rem 0;padding-block:.24rem}
+  & .book-paper > section > .formula.book-key {
+    margin:.55rem 0;padding-block:.58rem;color:var(--book-ink);
+    background:var(--book-wash);border-radius:.6rem;
+  }
+  & .book-paper > section > :last-child {margin-bottom:0}
+
+  /* Style the disclosure, leaving the open workspace and math controls intact. */
+  & .mx-panel, & .mx-recall {
+    padding:0;margin:.65rem 0 0;border:0;background:transparent;
+  }
+  & .mx-panel > summary {
+    display:flex;align-items:center;gap:.6rem;
+    min-height:48px;padding:.5rem .75rem;border-radius:.7rem;
+    color:white;background:var(--book-green);font-weight:650;
+  }
+  & .mx-panel > summary::-webkit-details-marker {display:none}
+  & .mx-panel > summary::before {
+    display:grid;place-items:center;flex:none;width:1.45rem;height:1.45rem;
+    border-radius:50%;background:rgb(255 255 255 / 16%);line-height:1;
+  }
+  & .mx-panel[open] > summary {background:#144b40}
+  & .mx-recall > summary {
+    min-height:44px;padding:.6rem .75rem;border-radius:.65rem;
+    color:#604719;background:#fbf5e7;line-height:1.6;font-weight:650;
+  }
+  &:lang(ta) :is(.mx-panel,.mx-recall) > summary {line-height:1.72}
+  & .mx-recall > p {margin:.55rem .25rem;color:#30433d}
+  & :is(a,summary,button):focus-visible {
+    outline:3px solid var(--text-navigation);outline-offset:2px;
+  }
+  & .book-list .book-row:focus-visible {outline-offset:-3px}
+  @media (hover:hover) {
+    & .ch1-top-nav a:hover, & .book-row:hover {background:#e6f2eb}
+    & .mx-panel > summary:hover {background:#074939}
+    & .mx-recall > summary:hover {background:#f6ecd3}
+  }
+  @media (forced-colors:active) {
+    & :is(.mx-panel,.mx-recall) > summary {border:1px solid ButtonText}
+  }
+}
