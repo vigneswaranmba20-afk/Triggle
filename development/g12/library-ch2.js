@@ -854,6 +854,16 @@ window.ChapterTwoLibrary = (() => {
     return article;
   }
 
+  function prediction(route, item) {
+    const check = item.check;
+    const details = disclosure(route + '/prediction', translate(check), 'ch2-prediction');
+    const [group, id] = check.related.split('/');
+    const related = ChapterTwoBook[group].find(entry => entry.id === id);
+    const next = link(label(group) + ' · ' + translate(related), url(group, related), 'glee-link-pill');
+    details.append(block(check.explanation), next);
+    return details;
+  }
+
   function render(route) {
     const [, group, id] = route.split('/');
     if (group === 'exercises') {
@@ -882,6 +892,7 @@ window.ChapterTwoLibrary = (() => {
         el('h1', heading));
       const paper = renderEntryPaper(group, item);
       paper.querySelector('.calm-example').after(...ReferenceStudy.panels(route));
+      paper.querySelector('.glee-ref').before(prediction(route, item));
       shell.append(title, paper, reviewNotice(), adjacent(group, entries, i));
     } else {
       shell.append(el('h1', heading), index(group, entries), reviewNotice());

@@ -86,6 +86,12 @@ for (const [group, entries] of Object.entries(book)) {
     destinations.add(route);
     assert(item.en && /[\u0b80-\u0bff]/.test(item.ta), 'Entry title bilingual check failed: ' + route);
     assert(item.ref && item.ref.en && /[\u0b80-\u0bff]/.test(item.ref.ta), 'Missing ref in ' + route);
+    const check = item.check;
+    assert(check && check.en && /[\u0b80-\u0bff]/.test(check.ta), 'Missing prediction: ' + route);
+    checkTextNode(check.explanation, route + ' prediction');
+    const [relatedGroup, relatedId] = check.related.split('/');
+    assert(book[relatedGroup].some(other => other.id === relatedId && other !== item),
+      'Invalid related reading: ' + route);
     const exprs = [];
     if (group === 'theorems') {
       assert(item.kind && item.kind.en && /[\u0b80-\u0bff]/.test(item.kind.ta), 'Missing classification in ' + route);

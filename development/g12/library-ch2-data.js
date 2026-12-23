@@ -394,8 +394,8 @@ window.ChapterTwoBook = (() => {
           eq(m`\begin{aligned}kz&=kx+iky\\iz&=-y+ix\end{aligned}`),
           eq(m`z^{-1}=\dfrac{x}{x^2+y^2}+i\dfrac{-y}{x^2+y^2}=\dfrac{\overline{z}}{|z|^2}\quad (z\ne 0)`),
           eq(m`\dfrac{z_1}{z_2}=\dfrac{z_1\overline{z_2}}{|z_2|^2},\qquad z_2\ne 0`)),
-        use('A quarter-turn anticlockwise takes @0 to @1 since @2.',
-          'கடிகாரச் சுழற்சிக்கு எதிராகக் கால் சுற்று திரும்பினால் @0 ஆனது @1 ஆகும். ஏனெனில் @2.', '(2,3)','(-3,2)','i(2+3i)=-3+2i'),
+        use('Multiplication by i swaps the coordinates and negates the new horizontal one. So @0 turns a quarter-turn anticlockwise to @1 since @2.',
+          'i ஆல் பெருக்கும்போது ஆயங்கள் இடம் மாறி, புதிய கிடைமட்ட ஆயத்தின் குறி மாறும். எனவே @0 கடிகார எதிர்த்திசையில் கால் சுற்று திரும்பி @1 ஆகிறது. ஏனெனில் @2.', '(2,3)','(-3,2)','i(2+3i)=-3+2i'),
         section('Laws of indices', 'அடுக்குக் குறியீட்டின் விதிகள்',
           eq(m`m,n\in\mathbb Z,\quad z,z_1,z_2\ne0`),
           eq(m`z^m z^n=z^{m+n},\qquad \dfrac{z^m}{z^n}=z^{m-n}\ (z\ne 0)`),
@@ -534,8 +534,8 @@ window.ChapterTwoBook = (() => {
           eq(m`\arg(z)=\operatorname{Arg}(z)+2n\pi,\qquad n\in\mathbb{Z}`),
           eq(m`z_1,z_2,z\ne0,\quad n\in\mathbb Z`),
           eq(m`\begin{aligned}\operatorname{Arg}(z_1z_2)&\equiv\operatorname{Arg} z_1+\operatorname{Arg} z_2\\\operatorname{Arg}\!\left(\dfrac{z_1}{z_2}\right)&\equiv\operatorname{Arg} z_1-\operatorname{Arg} z_2\\\operatorname{Arg}(z^n)&\equiv n\operatorname{Arg} z\end{aligned}\pmod{2\pi}`)),
-        use('For @0 the angle @1 reduces to @2 after subtracting @3.',
-          '@0-க்கு @1 என்ற கோணத்திலிருந்து @3-ஐக் கழித்தால் முதன்மை வீச்சு @2 கிடைக்கும்.',
+        use('For @0 start with @1. Subtract three full turns (@3) to reach @2 in the principal interval.',
+          '@0-க்கு @1 என்ற கோணத்திலிருந்து மூன்று முழுச் சுற்றுகளை (@3) கழித்தால் முதன்மை வீச்சு @2 கிடைக்கும்.',
           'i^{11}',m`\dfrac{11\pi}{2}`,m`-\dfrac{\pi}{2}`,m`6\pi`),
         section('Principal value', 'முதன்மை வீச்சு',
           p('Writing @0 means that @5 and @6 differ by whole turns. Add or subtract multiples of @1 to reach @2. Replace @3 by @4.',
@@ -569,8 +569,8 @@ window.ChapterTwoBook = (() => {
           eq(m`\begin{aligned}r&=|z|=\sqrt{x^2+y^2}\\x&=r\cos\theta,\quad y=r\sin\theta\end{aligned}`),
           eq(m`\begin{aligned}e^{i\theta}&=\cos\theta+i\sin\theta\\\overline{z}&=r(\cos\theta-i\sin\theta)=re^{-i\theta}\end{aligned}`),
           eq(m`z=r\bigl(\cos(2k\pi+\theta)+i\sin(2k\pi+\theta)\bigr),\quad k\in\mathbb{Z}`)),
-        use('The point @0 is @1 units up the imaginary axis, so @2.',
-          '@0 என்ற புள்ளி கற்பனை அச்சில் ஆதிக்கு மேல் @1 அலகுத் தொலைவில் உள்ளது. எனவே @2.', '2i','2',m`2i=2e^{i\pi/2}`),
+        use('The point @0 is @1 units up the imaginary axis. The radius is @1 and the direction is a quarter-turn anticlockwise, so @2.',
+          '@0 என்ற புள்ளி கற்பனை அச்சில் ஆதிக்கு மேல் @1 அலகுத் தொலைவில் உள்ளது. ஆரம் @1. திசை கடிகார எதிர்த்திசையில் கால் சுற்று. எனவே @2.', '2i','2',m`2i=2e^{i\pi/2}`),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
           p('Here @0 is the length and @1 is an argument in radians. Euler’s formula uses the base @6 of natural logarithms. The abbreviation @2 means @3. Adding @4 to the angle keeps @5 fixed. Zero has no argument.',
             'இங்கு @0 நீளம், @1 ரேடியனில் அளந்த ஒரு வீச்சு. ஆய்லர் சூத்திரத்தில் @6 என்பது இயற்கை மடக்கையின் அடி. @2 என்பது @3 என்பதன் சுருக்கம். கோணத்துடன் @4-ஐக் கூட்டினாலும் @5 மாறாது. பூஜ்ஜியத்திற்கு வீச்சு இல்லை.',
@@ -630,8 +630,8 @@ window.ChapterTwoBook = (() => {
           p('For a fraction @0 in lowest terms with integers @1, @2 gives one value of @3. For example, taking half the angle @4 gives @5, but @6 also solves @7.',
             '@1 முழு எண்களாகக் கொண்ட சுருக்கிய பின்னம் @0 எனில் @2 என்பது @3-இன் மதிப்புகளில் ஒன்று. எடுத்துக்காட்டாக @4 என்ற கோணத்தைப் பாதியாக்கினால் @5 கிடைக்கும். @6 என்பதும் @7-இன் தீர்வே.',
             m`x=\dfrac{p}{q}`,m`p,q\ (q>0)`,m`\cos x\theta+i\sin x\theta`,m`(\cos\theta+i\sin\theta)^x`,m`\pi`,'i','-i','w^2=-1')),
-        use('An integer power multiplies the angle. For @0 this gives @1.',
-          'அடுக்கால் கோணத்தைப் பெருக்குக. @0 எனில் @1 கிடைக்கும்.', m`1+i=\sqrt{2}e^{i\pi/4}`, m`(1+i)^4=4e^{i\pi}=-4`),
+        use('For @0, raise the length to the fourth power and multiply the angle by four. The new length is 4 and the direction is along the negative real axis, so @1.',
+          '@0 இன் நீளத்தை நான்காம் அடுக்கிற்கு உயர்த்திக் கோணத்தை நான்கால் பெருக்குக. புதிய நீளம் 4. திசை குறை மெய் அச்சின் வழியே அமையும். எனவே @1.', m`1+i=\sqrt{2}e^{i\pi/4}`, m`(1+i)^4=4e^{i\pi}=-4`),
         section('Four official corollaries (§2.8.1)', 'நான்கு இணைத்தேற்றங்கள் (§2.8.1)',
           eq(m`\theta\in\mathbb R,\quad n\in\mathbb Z`),
           eq(m`(1)\ (\cos\theta-i\sin\theta)^n=\cos n\theta-i\sin n\theta`),
@@ -1341,5 +1341,209 @@ window.ChapterTwoBook = (() => {
     )
   ];
 
-  return {definitions, formulas, theorems};
+  // A prediction, its explanation and a related reading. Shared slots keep both languages in sync.
+  const check = (en, ta, related, answer, answerTa, ...slots) => ({
+    ...pair(en, ta), related, explanation: p(answer, answerTa, ...slots)
+  });
+  const checks = {
+    "definitions/imaginary-unit": check(
+      "Why does the equation have two roots?", "சமன்பாட்டிற்கு ஏன் இரு மூலங்கள்?",
+      "formulas/powers-of-i",
+      "Both @0 and @1 square to @2. The symbol @3 names only the principal root, @0.",
+      "@0, @1 ஆகிய இரண்டின் வர்க்கமும் @2. @3 என்ற குறியீடு முதன்மை மூலம் @0 ஐ மட்டும் குறிக்கும்.",
+      "i", "-i", "-1", "\\sqrt{-1}"),
+    "definitions/rectangular-form": check(
+      "Is the imaginary part itself imaginary?", "கற்பனைப் பகுதியும் கற்பனை எண்ணா?",
+      "definitions/equality",
+      "In @0, the coefficient of @1 is @2. It is a real number. The entire term is @3.",
+      "@0 இல் @1 இன் கெழு @2. இது ஒரு மெய்யெண். முழு உறுப்பு @3.",
+      "4-3i", "i", "-3", "-3i"),
+    "definitions/equality": check(
+      "Is matching one coordinate enough?", "ஓர் ஆயம் மட்டும் சமமாக இருந்தால் போதுமா?",
+      "definitions/argand-plane",
+      "Compare @0 and @1. The real parts match, but @2. The points are on opposite sides of the real axis.",
+      "@0, @1 ஐ ஒப்பிடுக. மெய்ப் பகுதிகள் சமம். ஆனால் @2. புள்ளிகள் மெய் அச்சின் இருபுறமும் உள்ளன.",
+      "2+i", "2-i", "1\\ne-1"),
+    "definitions/argand-plane": check(
+      "What does moving straight up change?", "நேராக மேலே நகர்ந்தால் எது மாறும்?",
+      "formulas/complex-arithmetic",
+      "Start at @0 and add @1. The point moves from @2 to @3. Only the imaginary part increases.",
+      "@0 உடன் @1 ஐக் கூட்டுக. புள்ளி @2 இலிருந்து @3 க்கு நகரும். கற்பனைப் பகுதி மட்டும் அதிகரிக்கும்.",
+      "-2+i", "2i", "(-2,1)", "(-2,3)"),
+    "definitions/conjugate": check(
+      "When does reflection leave a point fixed?", "பிரதிபலித்தாலும் புள்ளி எப்போது மாறாது?",
+      "theorems/conjugate-real-imaginary",
+      "The vertical coordinate changes from @0 to @1. These are equal only when @2, on the real axis.",
+      "செங்குத்து ஆயம் @0 இலிருந்து @1 ஆக மாறும். மெய் அச்சில் @2 என இருக்கும்போது மட்டுமே இரண்டும் சமம்.",
+      "y", "-y", "y=0"),
+    "definitions/modulus": check(
+      "Can equal lengths mean different points?", "சம தொலைவில் வெவ்வேறு புள்ளிகள் இருக்குமா?",
+      "definitions/circle-locus",
+      "Yes. @0 and @1 are both @2 units from the origin. Length alone cannot tell us the direction.",
+      "ஆம். @0, @1 இரண்டும் ஆதியிலிருந்து @2 அலகுகள் தொலைவில் உள்ளன. தொலைவு மட்டும் திசையைக் காட்டாது.",
+      "3+4i", "4+3i", "5"),
+    "definitions/circle-locus": check(
+      "Which sign gives the centre?", "மையத்தை எப்படிக் கண்டறிவது?",
+      "formulas/modulus",
+      "Rewrite @0 as @1. The centre is @2. At the centre the distance is zero, so the centre itself is off the circle for a positive radius.",
+      "@0 என்பதை @1 என எழுதுக. மையம் @2. மையத்தில் தொலைவு பூச்சியம். எனவே ஆரம் மிகையெனில் மையம் வட்டத்தின் மீது இல்லை.",
+      "|z+2-i|", "|z-(-2+i)|", "(-2,1)"),
+    "definitions/polar-form": check(
+      "How do we recover the two coordinates?", "இரு ஆயங்களையும் மீண்டும் எப்படிப் பெறுவது?",
+      "formulas/polar-euler",
+      "Project the radius onto each axis. For @0 and @1, @2 and @3. The point is above the origin.",
+      "ஆரத்தை இரு அச்சுகளிலும் வீழ்த்துக. @0, @1 எனில் @2 மற்றும் @3. புள்ளி ஆதிக்கு மேலே உள்ளது.",
+      "r=2", "\\theta=\\pi/2", "x=2\\cos\\theta=0", "y=2\\sin\\theta=2"),
+    "definitions/argument": check(
+      "Why is the negative real axis special?", "குறை மெய் அச்சின் சிறப்பு என்ன?",
+      "formulas/principal-argument",
+      "Both @0 and @1 point left. The principal interval @2 includes only @1. At zero there is no direction.",
+      "@0, @1 இரண்டும் இடப்புறத்தைக் குறிக்கும். முதன்மை இடைவெளி @2 இல் @1 மட்டுமே அடங்கும். பூச்சியத்திற்குத் திசை இல்லை.",
+      "-\\pi", "\\pi", "(-\\pi,\\pi]"),
+    "definitions/roots-of-unity": check(
+      "Why do the roots close a polygon?", "மூலங்கள் ஏன் ஒரு பலகோணத்தை உருவாக்குகின்றன?",
+      "theorems/nth-roots-and-unity",
+      "For @0 each step turns through @1 at unit distance. After @2 steps the total turn is @3 and we return to @4.",
+      "@0 எனில் அலகுத் தொலைவில் ஒவ்வொரு முறையும் @1 கோணம் சுழல்கிறோம். @2 படிகளில் மொத்தச் சுழற்சி @3. மீண்டும் @4 ஐ அடைகிறோம்.",
+      "n\\ge3", "2\\pi/n", "n", "2\\pi", "1"),
+
+    "formulas/powers-of-i": check(
+      "How do negative powers fit the cycle?", "குறை அடுக்குகளுக்கும் சுழற்சி பொருந்துமா?",
+      "definitions/imaginary-unit",
+      "Use a remainder from zero to three. Since @0, the full turns contribute @1 and @2.",
+      "மீதியைப் பூச்சியம் முதல் மூன்று வரை எடுக்கவும். @0 என்பதால் முழுச் சுற்றுகளின் மதிப்பு @1. எனவே @2.",
+      "-5=4(-2)+3", "1", "i^{-5}=i^3=-i"),
+    "formulas/complex-arithmetic": check(
+      "How do the four operations compare?", "நான்கு செயல்களும் எவ்வாறு வேறுபடுகின்றன?",
+      "theorems/multiplicative-inverse",
+      "Take @0 and @1. Combine like terms to get @2 and @3. Use @4 for the product @5. For division, multiply both parts of the fraction by @6 to get @7.",
+      "@0, @1 என்க. ஒத்த உறுப்புகளைச் சேர்த்தால் @2, @3. @4 ஐப் பயன்படுத்தினால் @5. வகுக்க, தொகுதியையும் பகுதியையும் @6 ஆல் பெருக்கினால் @7.",
+      "z=2+i", "w=i", "z+w=2+2i", "z-w=2", "i^2=-1", "zw=-1+2i", "-i", "z/w=1-2i"),
+    "formulas/conjugation": check(
+      "Why does adding cancel the imaginary terms?", "கூட்டும்போது கற்பனை உறுப்புகள் ஏன் நீங்குகின்றன?",
+      "theorems/conjugate-sum-product",
+      "The two vertical components are opposites. Thus @0. Divide by two to recover @1.",
+      "செங்குத்துக் கூறுகள் ஒன்றுக்கொன்று எதிரானவை. எனவே @0. இரண்டால் வகுத்தால் @1 கிடைக்கும்.",
+      "(x+iy)+(x-iy)=2x", "\\operatorname{Re}(z)=x"),
+    "formulas/modulus": check(
+      "What does subtracting two points measure?", "இரு புள்ளிகளின் வேறுபாடு எதைக் காட்டும்?",
+      "theorems/triangle-inequality",
+      "Subtract first. @0 is a displacement. Its length @1 is the distance between the points.",
+      "முதலில் கழிக்கவும். @0 என்பது இடப்பெயர்ச்சி. அதன் நீளம் @1 என்பதே புள்ளிகளுக்கு இடையேயான தொலைவு.",
+      "(4+5i)-(1+i)=3+4i", "\\sqrt{3^2+4^2}=5"),
+    "formulas/square-root": check(
+      "Can we choose the two signs independently?", "இரு குறிகளையும் தனித்தனியே தேர்ந்தெடுக்கலாமா?",
+      "theorems/square-root-derivation",
+      "No. In @0 the imaginary part of the square is @1. For @2 the signs must be opposite. Negate the whole root to get the other one.",
+      "இல்லை. @0 இல் வர்க்கத்தின் கற்பனைப் பகுதி @1. @2 க்குக் குறிகள் எதிராக வேண்டும். முழு மூலத்தின் குறியை மாற்றினால் மற்றொரு மூலம் கிடைக்கும்.",
+      "(x+iy)^2", "2xy", "3-4i"),
+    "formulas/principal-argument": check(
+      "Why check the signs before using tangent?", "டேன்ஜென்டுக்கு முன் குறிகளை ஏன் கவனிக்க வேண்டும்?",
+      "definitions/argument",
+      "For @0 and @1 the ratio @2 is the same. The first point is in quadrant I, the second in III. Their principal angles are @3 and @4.",
+      "@0, @1 ஆகியவற்றுக்கு @2 என்ற விகிதம் ஒன்றே. முதல் புள்ளி முதல் கால்பகுதியிலும் அடுத்தது மூன்றாம் கால்பகுதியிலும் உள்ளன. முதன்மை வீச்சுகள் முறையே @3, @4.",
+      "1+i", "-1-i", "y/x=1", "\\pi/4", "-3\\pi/4"),
+    "formulas/polar-euler": check(
+      "What does the exponential tell us?", "அடுக்குக்குறி எதைக் காட்டுகிறது?",
+      "definitions/polar-form",
+      "Read @0 as a unit step at angle @1. Scaling it by @2 gives @3. For @4 we get @5, the point to the left of zero.",
+      "@0 என்பது @1 கோணத்தில் ஓரலகு நகர்வு. இதனை @2 ஆல் பெருக்கினால் @3. @4 எனில் @5 கிடைக்கும். இது ஆதிக்கு இடப்புறம் உள்ளது.",
+      "e^{i\\theta}", "\\theta", "r", "re^{i\\theta}", "\\theta=\\pi,\\ r=2", "-2"),
+    "formulas/polar-operations": check(
+      "What changes when we divide by i?", "i ஆல் வகுத்தால் எது மாறும்?",
+      "theorems/polar-property-3",
+      "Since @0, the length stays fixed. Subtract @1 from the angle. For instance @2 is a clockwise quarter-turn.",
+      "@0 என்பதால் நீளம் மாறாது. கோணத்திலிருந்து @1 ஐக் கழிக்கவும். எடுத்துக்காட்டாக @2 என்பது கடிகாரத் திசையில் கால் சுற்று.",
+      "|i|=1", "\\pi/2", "2/i=-2i"),
+    "formulas/de-moivre-powers": check(
+      "Why can halving an angle miss a root?", "கோணத்தைப் பாதியாக்கினால் ஒரு மூலம் ஏன் விடுபடலாம்?",
+      "theorems/de-moivre",
+      "The same point @0 has angles @1 and @2. Halving gives @3 and @4, so both @5 and @6 square to @0.",
+      "ஒரே புள்ளி @0 இன் கோணங்கள் @1, @2. பாதியாக்கினால் @3, @4 கிடைக்கும். ஆகவே @5, @6 இரண்டின் வர்க்கமும் @0.",
+      "1", "0", "2\\pi", "0", "\\pi", "1", "-1"),
+    "formulas/roots-and-unity": check(
+      "Why do the fourth roots sum to zero?", "ஒன்றின் நான்காம் படிமூலங்களின் கூடுதல் ஏன் பூச்சியம்?",
+      "theorems/nth-roots-and-unity",
+      "Opposite vertices cancel in pairs, @0 and @1. For any order above one, rotating by one step leaves the sum unchanged. Only the origin stays fixed.",
+      "எதிர் முனைகள் சோடியாக நீங்கும். @0 மற்றும் @1. ஒன்றை விடப் பெரிய எந்தப் படிக்கும் ஒரு படி சுழற்றினால் கூடுதல் மாறாது. ஆதிதான் இடம் மாறாத ஒரே புள்ளி.",
+      "1+(-1)=0", "i+(-i)=0"),
+
+    "theorems/multiplicative-inverse": check(
+      "Why exclude zero?", "பூச்சியத்தை ஏன் விலக்க வேண்டும்?",
+      "formulas/complex-arithmetic",
+      "An inverse must give product @0. Every product with zero is @1. For nonzero @2, dividing @3 by @4 gives the inverse.",
+      "நேர்மாறுடன் பெருக்கினால் @0 கிடைக்க வேண்டும். பூச்சியத்துடன் பெருக்கினால் எப்போதும் @1. @2 பூச்சியமல்ல எனில் @3 ஐ @4 ஆல் வகுக்க நேர்மாறு கிடைக்கும்.",
+      "1", "0", "z", "\\bar z", "|z|^2"),
+    "theorems/conjugate-sum-product": check(
+      "Can we reflect just one factor?", "ஒரு காரணியை மட்டும் பிரதிபலித்தால் போதுமா?",
+      "formulas/conjugation",
+      "Take @0. The product and its conjugate are both @1. Changing just one factor gives @2. Conjugate both factors.",
+      "@0 என்க. பெருக்கற்பலனும் அதன் இணையும் @1. ஒரு காரணியை மட்டும் மாற்றினால் @2. இரு காரணிகளின் இணைகளையும் எடுக்க வேண்டும்.",
+      "z=w=i", "-1", "(-i)i=1"),
+    "theorems/conjugate-real-imaginary": check(
+      "Can both axis tests hold?", "இரு அச்சுகளுக்கான சோதனைகளும் பொருந்துமா?",
+      "definitions/conjugate",
+      "Yes, only at the origin. If @0, then @1, so @2.",
+      "ஆம், ஆதியில் மட்டும். @0 எனில் @1. எனவே @2.",
+      "z=\\bar z=-z", "2z=0", "z=0"),
+    "theorems/triangle-inequality": check(
+      "When is the direct path shorter?", "நேர்வழி எப்போது குறுகியதாகும்?",
+      "formulas/modulus",
+      "Walk @0 units right and @1 up. The path has length @2, but the direct distance is @3. The turn makes the inequality strict.",
+      "வலப்புறம் @0 அலகும் மேலே @1 அலகும் செல்க. பாதையின் நீளம் @2. நேரடித் தொலைவு @3. திசை மாறுவதால் சமத்துவம் அமையாது.",
+      "3", "4", "3+4=7", "|3+4i|=5"),
+    "theorems/modulus-product-quotient": check(
+      "Can the numerator be zero?", "தொகுதி பூச்சியமாக இருக்கலாமா?",
+      "formulas/polar-operations",
+      "Yes. For @0 we have @1. Reversing the quotient would divide by zero, which is undefined.",
+      "ஆம். @0 எனில் @1. தலைகீழாக எழுதினால் பூச்சியத்தால் வகுக்க நேரிடும். அது வரையறுக்கப்படவில்லை.",
+      "w\\ne0", "|0/w|=0"),
+    "theorems/square-root-derivation": check(
+      "Why add the two equations?", "இரு சமன்பாடுகளையும் ஏன் கூட்டுகிறோம்?",
+      "formulas/square-root",
+      "If @0, then @1 and @2. Adding eliminates @3 and gives @4.",
+      "@0 எனில் @1 மற்றும் @2. கூட்டும்போது @3 நீங்கி @4 கிடைக்கும்.",
+      "(x+iy)^2=a+ib=z", "x^2-y^2=a", "x^2+y^2=|z|", "y^2", "2x^2=|z|+a"),
+    "theorems/polar-property-1": check(
+      "Why reverse the angle?", "கோணத்தின் குறியை ஏன் மாற்றுகிறோம்?",
+      "theorems/multiplicative-inverse",
+      "The product must land at @0. The lengths multiply to @1 and the angles add to @2, a direction along the positive real axis.",
+      "பெருக்கற்பலன் @0 இல் அமைய வேண்டும். நீளங்களின் பெருக்கற்பலன் @1. கோணங்களின் கூடுதல் @2. இது மிகை மெய் அச்சின் திசை.",
+      "1", "r(1/r)=1", "\\theta+(-\\theta)=0"),
+    "theorems/polar-property-2": check(
+      "What if the sum exceeds π?", "கூடுதல் π ஐத் தாண்டினால் என்ன செய்வது?",
+      "formulas/principal-argument",
+      "Two angles of @0 give @1. Subtract a full turn @2 to obtain the principal angle @3.",
+      "இரு @0 கோணங்களின் கூடுதல் @1. ஒரு முழுச் சுற்று @2 ஐக் கழித்தால் முதன்மை வீச்சு @3.",
+      "3\\pi/4", "3\\pi/2", "2\\pi", "-\\pi/2"),
+    "theorems/polar-property-3": check(
+      "Why subtract the second angle?", "இரண்டாம் கோணத்தை ஏன் கழிக்கிறோம்?",
+      "theorems/polar-property-1",
+      "Dividing by @0 means multiplying by @1. Its angle is @2, so the result has angle @3 up to whole turns.",
+      "@0 ஆல் வகுப்பது @1 ஆல் பெருக்குவதற்குச் சமம். அதன் கோணம் @2. எனவே முழுச் சுற்றுகள் நீங்கலாக விடையின் கோணம் @3.",
+      "z_2", "z_2^{-1}", "-\\theta_2", "\\theta_1-\\theta_2"),
+    "theorems/de-moivre": check(
+      "What happens at a negative exponent?", "அடுக்கு குறை எண்ணானால் என்ன நிகழும்?",
+      "formulas/de-moivre-powers",
+      "Take @0. Squaring doubles the angle. Taking the reciprocal reverses it, giving @1.",
+      "@0 என்க. வர்க்கமாக்கினால் கோணம் இரட்டிக்கும். நேர்மாறு எடுத்தால் கோணத்தின் குறி மாறி @1 கிடைக்கும்.",
+      "u=e^{i\\pi/4}", "u^{-2}=e^{-i\\pi/2}=-i"),
+    "theorems/de-moivre-corollaries": check(
+      "What if sine comes first?", "சைன் முதலில் வந்தால் என்ன செய்வது?",
+      "theorems/de-moivre",
+      "Use the complementary angle. At @0 the real part is @1 and the imaginary part is @2, giving direction @3. Multiply that angle by the exponent.",
+      "நிரப்புக் கோணத்தைப் பயன்படுத்துக. @0 எனில் மெய்ப் பகுதி @1, கற்பனைப் பகுதி @2. திசை @3. இந்தக் கோணத்தை அடுக்கால் பெருக்குக.",
+      "\\theta=\\pi/6", "1/2", "\\sqrt{3}/2", "\\pi/3"),
+    "theorems/nth-roots-and-unity": check(
+      "Why stop after n roots?", "ஏன் n மூலங்களுடன் நிறுத்துகிறோம்?",
+      "definitions/roots-of-unity",
+      "For a nonzero number, increasing @0 by @1 adds @2 to the root angle. That returns to the same point, so @3.",
+      "பூச்சியமற்ற எண்ணுக்கு @0 ஐ @1 அளவு அதிகரித்தால் மூலத்தின் கோணம் @2 அளவு கூடும். அதே புள்ளிக்குத் திரும்புவதால் @3.",
+      "k", "n", "2\\pi", "w_{k+n}=w_k")
+  };
+  const book = {definitions, formulas, theorems};
+  for (const [group, entries] of Object.entries(book)) {
+    for (const entry of entries) entry.check = checks[group + "/" + entry.id];
+  }
+  return book;
 })();
