@@ -49,8 +49,11 @@ window.GoldLibrary = (() => {
       } else parent.append(el('p',row[lang]));
     }
   }
+  function anglePage(route) {
+    return /^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route);
+  }
   function proof(route,item) {
-    const calm = route.startsWith('library-3/');
+    const calm = route.startsWith('library-3/') || anglePage(route);
     const advanced = calm && item.id === 'complete';
     const section = calm ? ChapterTwoLibrary.disclosure(route+'/proof', advanced
       ? T('Optional advanced proof · beyond the syllabus','விருப்ப உயர் நிலை நிரூபணம் · பாடத்திட்டத்திற்கு அப்பால்')
@@ -99,7 +102,7 @@ window.GoldLibrary = (() => {
     const article = el('article','','book-paper glee-paper glee-paper-'+group);
     const tag = classification(n,group,item);
     const theorem = group === 'theorems';
-    const calm = n === 3;
+    const calm = n === 3 || anglePage(route);
     if (!calm && tag) {
       const meta = el('div','','glee-meta');
       meta.append(el('span',tag,'glee-badge glee-badge-'+(theorem?'theorem':group)));
@@ -141,7 +144,7 @@ window.GoldLibrary = (() => {
     }
     if (calm) {
       use.className = 'calm-example';
-      const apply = ChapterTwoLibrary.disclosure(route+'/apply',T('Apply in Chapter 3','அத்தியாயம் 3-இல் பயன்படுத்துக'),'glee-helps');
+      const apply = ChapterTwoLibrary.disclosure(route+'/apply',T('Apply in Chapter '+n,'அத்தியாயம் '+n+'-இல் பயன்படுத்துக'),'glee-helps');
       apply.append(links);
       article.append(use, ...ReferenceStudy.panels(route));
       if (theorem) article.append(proof(route,item));
@@ -173,7 +176,7 @@ window.GoldLibrary = (() => {
     const top = el('div','','book-top');
     top.append(link('← '+(item ? T(...groups[group].slice(2)) : chapter),item ? index : 'chapter-'+n,'book-back'));
     if (item) top.append(el('span',(position+1)+' / '+list.length,'book-number'));
-    if (n === 3 && item) {
+    if ((n === 3 || anglePage(route)) && item) {
       shell.classList.add('calm-reference');
       const head = el('header','','calm-heading');
       head.append(el('p',classification(n,group,item) || title(group),'calm-kicker'),el('h1',heading));

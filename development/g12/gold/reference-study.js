@@ -986,7 +986,184 @@ window.ReferenceStudy = (() => {
     return card;
   }
 
+  // Angles stay in radians. Use integer tenths for exact product/sign tests.
+  function angleLabResult(sine, values, mode, subtract) {
+    const [x,y] = values, pi = Math.PI, half = pi/2;
+    const label = (x,y,t) => `<text x="${x}" y="${y}">${t}</text>`;
+    const dot = (x,y,ring=false) => `<circle class="${ring?'ring':'point'}" cx="${x}" cy="${y}" r="${ring?7:4}"/>`;
+    const svg = (body,height) => `<svg viewBox="0 0 300 ${height}" role="img">${body}</svg>`;
+    function angle(a) {
+      const n = Math.round(12*a/pi);
+      if (Math.abs(a-n*pi/12)>1e-9) return tex`\approx ${Number(a.toFixed(3))}`;
+      if (!n) return '=0';
+      const d = [12,6,4,3,2,1].find(v=>n%v===0);
+      return tex`=${n<0?'-':''}${Math.abs(n)===d?'':Math.abs(n)/d}\pi${d===12?'':'/'+12/d}`;
+    }
+    if (sine) {
+      // Adapt the INFINITY inverse model's paired curves without its teacher runtime.
+      const xy = (a,b) => [150+52*a,100-52*b];
+      const points = Array.from({length:101},(_,i)=>{
+        const t = (i-50)*pi/100;
+        return [t,Math.sin(t)];
+      });
+      const curve = flip => `<polyline class="${flip?'':'accent'}" points="${points.map(([a,b])=>flip?xy(b,a):xy(a,b)).join(' ')}"/>`;
+      let body = '<path class="axes" d="M22 100H278M150 5V195"/><path class="guide" d="M57 193L243 7"/>'+
+        curve(false)+curve(true)+label(272,120,'x')+label(136,15,'y')+
+        label(98,120,'−1')+label(202,120,'1')+label(119,24,'π/2')+label(182,187,'−π/2');
+      if (Math.abs(x)>1) return {drawing:svg(body+`<path class="guide" d="M${xy(x,0)[0]} 9v182"/>`,200),
+        result:['|x|>1'], reason:T('No real angle. The vertical line misses the inverse curve.',
+          'மெய்க் கோணம் இல்லை. செங்குத்துக் கோடு நேர்மாறு வளைவை வெட்டாது.')};
+      const a = Math.asin(x);
+      body += `<path class="guide" d="M${xy(x,0)}L${xy(x,a)}L${xy(a,x)}"/>`+
+        dot(...xy(a,x),true)+dot(...xy(x,a));
+      return {drawing:svg(body,200),result:[tex`\sin^{-1}(${x})${angle(a)}`],
+        reason: x===0 ? T('Both points meet at the origin.', 'இரு புள்ளிகளும் ஆதியில் ஒன்றாகின்றன.')
+          : Math.abs(x)===1 ? T('This endpoint belongs to the principal interval.', 'இந்த எல்லை முதன்மை இடைவெளியில் அடங்கும்.')
+          : T('Swap the coordinates of the ring to get the dot on the inverse curve.',
+            'வளையத்தின் ஆயங்களை இடமாற்றினால் நேர்மாறு வளைவில் உள்ள புள்ளி கிடைக்கும்.')};
+    }
+
+    const sign = subtract ? -1 : 1, op = subtract ? '-' : '+';
+    const [name,fn,lo,hi] = [['S',Math.asin,-half,half],['C',Math.acos,0,pi],['T',Math.atan,-half,half]][mode];
+    const a = Math.round(x*10), b = Math.round(y*10);
+    if (mode!==2 && Math.max(Math.abs(a),Math.abs(b))>10) {
+      return {drawing:'',result:['-1\\le x,y\\le 1'],reason:T('Move both inputs into the interval to get real angles.',
+        'மெய்க் கோணங்கள் கிடைக்க இரு உள்ளீடுகளையும் இடைவெளிக்குள் நகர்த்துக.')};
+    }
+    const total = fn(x)+sign*fn(y);
+    const denominator = 100-sign*a*b, numerator = a+sign*b;
+    const direct = mode===0 ? sign*a*b<=0 || a*a+b*b<=100 :
+      mode===1 ? (subtract?a<=b:a+b>=0) : denominator>0;
+    const xPos = t => 150+63*t/pi;
+    const ticks = [[-2*pi,'−2π'],[-pi,'−π'],[-half,'−π/2'],[0,'0'],[half,'π/2'],[pi,'π'],[2*pi,'2π']];
+    const ends = [lo,hi].map(t=>`<circle cx="${xPos(t)}" cy="51" r="4" fill="${mode===2?'white':'#166353'}"/>`).join('');
+    const body = '<path class="axes" d="M14 51H286"/>'+
+      `<path stroke-width="7" d="M${xPos(lo)} 51H${xPos(hi)}"/>`+ends+
+      ticks.map(([t,s])=>label(xPos(t),t===half||t===-half?92:73,s)).join('')+
+      `<path class="accent" d="M${xPos(total)} 18v24l-5 -7m5 7l5 -7"/>`;
+    let reason = direct ? T('Inside the green interval. Use the formula directly.',
+      'பச்சை இடைவெளிக்குள் உள்ளது. சூத்திரத்தை நேரடியாகப் பயன்படுத்துக.')
+      : T('Outside the green interval. The inverse would return a different angle.',
+        'பச்சை இடைவெளிக்கு வெளியே உள்ளது. நேர்மாறு வேறு கோணத்தைத் தரும்.');
+    const result = [`${name}(${x})${op}${name}(${y})${angle(total)}`];
+    if (mode===2) {
+      result.push(`N=${numerator/10},\\quad D=${denominator/100}`);
+      if (!denominator) reason = T('D is zero. Use the sign of N to choose ±π/2.',
+        'D பூச்சியம். N இன் குறிக்கு ஏற்ப ±π/2 ஐத் தேர்க.');
+      else if (denominator<0) reason = numerator>0
+        ? T('D < 0 and N > 0. Add π to T(N/D).','D < 0, N > 0. T(N/D) உடன் π கூட்டுக.')
+        : T('D < 0 and N < 0. Subtract π from T(N/D).','D < 0, N < 0. T(N/D) இலிருந்து π கழிக்கவும்.');
+    } else if (mode===0) result.push(`x^2+y^2=${(a*a+b*b)/100}`);
+    else result.push(subtract ? `x${direct?'\\le': '>'} y` : `x+y=${(a+b)/10}`);
+    return {drawing:svg(body,102),result,reason};
+  }
+
+  function anglePanels(route) {
+    const sine = route.endsWith('/sine');
+    const start = sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
+      : route.includes('/theorems/') ? {values:[2,2],mode:2} : {values:[0.6,0.8],mode:0};
+    const initial = () => ({values:start.values.slice(),mode:start.mode,subtract:false,predict:false});
+    const state = memory.get(route) || initial();
+    memory.set(route,state);
+    const panel = disclosure(route+'/study',T('Explore','ஆராய்க'),'reference-panel angle-lab');
+    const box = el('div','','reference-study');
+    const question = el('div',sine ? T('Which angle gives this sine?','இந்த சைன் மதிப்பைத் தரும் கோணம் எது?')
+      : T('Can we use the formula directly?','சூத்திரத்தை நேரடியாகப் பயன்படுத்தலாமா?'),'study-prompt');
+    const plot = el('div','','study-plot');
+    const live = el('div','','study-result');
+    live.setAttribute('aria-live','polite');
+    live.setAttribute('aria-atomic','true');
+    const operations = el('div','','study-actions');
+    const rule = el('div');
+    const button = (title,action) => {
+      const b = el('button',title);
+      b.type='button';
+      b.onclick=()=>{action(); update();};
+      return b;
+    };
+    if (!sine) {
+      ['sin⁻¹','cos⁻¹','tan⁻¹'].forEach((name,i)=>{
+        operations.append(button(name,()=>{state.mode=i;}));
+      });
+      for (const [i,name] of ['+','−'].entries()) {
+        const choice = button(name,()=>{state.subtract=Boolean(i);});
+        choice.setAttribute('aria-label',i ? T('Difference','வித்தியாசம்') : T('Sum','கூடுதல்'));
+        operations.append(choice);
+      }
+    }
+    const limit = sine ? 1.2 : 2;
+    const controls = start.values.map((value,i)=>{
+      const symbol = i?'y':'x';
+      const control = integerControl(symbol,symbol,-limit,limit,value);
+      control.input.step='0.1';
+      control.input.value=state.values[i];
+      control.input.dispatchEvent(new Event('input'));
+      control.input.oninput=()=>{
+        state.values[i]=control.input.valueAsNumber;
+        update();
+      };
+      return control;
+    });
+    const actions = el('div','','study-actions');
+    const predict = button('',()=>{state.predict=!state.predict;});
+    actions.append(predict,button(T('Reset','மீட்டமை'),()=>{
+      Object.assign(state,initial());
+      controls.forEach(({input},i)=>{
+        input.value=state.values[i];
+        input.dispatchEvent(new Event('input'));
+      });
+    }));
+    function update() {
+      [...operations.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===state.mode || i===3+Number(state.subtract))));
+      if (!sine) {
+        const op = state.subtract?'-':'+';
+        rule.replaceChildren(math(state.mode===2 ? `N=x${op}y,\\quad D=1${state.subtract?'+':'-'}xy` :
+          state.mode===0 ? 'S(x)'+op+'S(y)' : 'C(x)'+op+'C(y)'));
+      }
+      predict.textContent = state.predict ? T('Reveal','காண்க') : T('Predict','கணிக்க');
+      predict.setAttribute('aria-expanded',String(!state.predict));
+      if (state.predict) {
+        plot.replaceChildren();
+        live.replaceChildren(T('Predict the angle in radians, then reveal.', 'கோணத்தை ரேடியனில் கணித்த பின் விடையைக் காண்க.'));
+      } else {
+        const {drawing,result,reason} = angleLabResult(sine,state.values,state.mode,state.subtract);
+        plot.innerHTML=drawing;
+        plot.firstChild?.setAttribute('aria-label',reason);
+        live.replaceChildren(...result.map(t=>math(t)),el('div',reason));
+      }
+      queueFormulaLayout();
+    }
+    box.append(question,operations,rule,...controls.map(c=>c.row),plot,live,actions);
+    panel.append(box);
+    update();
+
+    const [prompt,example,answer,target] = {
+      'definitions/sine':[T('Why exclude 5π/6?', '5π/6 ஐ ஏன் தவிர்க்கிறோம்?'),
+        tex`\sin^{-1}(\sin(5\pi/6))=\pi/6`,
+        T('Both angles have sine 1/2. Only π/6 lies between −π/2 and π/2.',
+          'இரு கோணங்களின் சைன் மதிப்பும் 1/2. π/6 மட்டுமே −π/2 முதல் π/2 வரை உள்ளது.'),'formulas/recover-angle'],
+      'formulas/sine':[T('What changes if the sign flips?', 'குறி மாறினால் என்ன மாறும்?'),
+        tex`\sin^{-1}(-1/2)=-\pi/6`,
+        T('Reflect π/6 through zero. The new angle stays in range and its sine changes sign.',
+          'π/6 ஐ பூச்சியத்தைப் பொறுத்துப் பிரதிபலிக்கவும். புதிய கோணம் வீச்சகத்திலேயே இருக்கும். சைன் மதிப்பின் குறி மாறும்.'),'formulas/reflection'],
+      'formulas/sums':[T('Can two valid inputs fall outside the sum rule?', 'இரு சரியான உள்ளீடுகளுக்குக் கூட்டல் விதி பொருந்தாமல் போகுமா?'),
+        tex`S(1)+S(1)=\pi\ne S(0)`,
+        T('Each angle is π/2. Their sum is outside the sine branch. Its sine is zero, but inverse sine returns zero.',
+          'ஒவ்வொரு கோணமும் π/2. கூடுதல் சைனின் முதன்மை இடைவெளிக்கு வெளியே உள்ளது. அதன் சைன் பூச்சியம். நேர்மாறு சைனும் பூச்சியத்தையே தரும்.'),'theorems/sums'],
+      'theorems/sums':[T('Why add π when x = y = 2?', 'x = y = 2 எனில் ஏன் π கூட்ட வேண்டும்?'),
+        tex`N=4,\quad D=-3`,
+        T('Positive sine and negative cosine place the sum in quadrant II. T(−4/3) is negative. Adding π restores the required angle.',
+          'சைன் மிகை, கொசைன் குறை. எனவே கூடுதல் இரண்டாம் கால்பகுதியில் உள்ளது. T(−4/3) குறை. π கூட்டினால் உரிய கோணம் கிடைக்கும்.'),'formulas/twice-tangent']
+    }[route.slice('library-4/'.length)];
+    const check = disclosure(route+'/check',prompt,'ch2-prediction angle-check');
+    const related = GoldBooks[4].find(item=>item.id===target.split('/')[1]);
+    check.append(math(example),el('p',answer),link(T('Read next · ','அடுத்து வாசிக்க · ')+
+      T(related.title.en,related.title.ta),'library-4/'+target,'glee-link-pill'));
+    return [panel,check];
+  }
+
   function panels(route) {
+    if (/^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route)) return anglePanels(route);
     const id = route.split('/').pop();
     const kind = routes[route];
     const panels = [];
