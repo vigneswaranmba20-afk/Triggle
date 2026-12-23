@@ -39,6 +39,18 @@ def audit(page, label, shots, capture=False):
       }
       for(const e of root.querySelectorAll('.book-shell p,.book-row,.book-page,.book-shell h1,.book-shell h2'))
         if(e.scrollWidth>e.clientWidth+1)bad.push(e.innerText.slice(0,48));
+      for(const summary of root.querySelectorAll('.mx-panel > summary,.mx-recall > summary')){
+        const r=summary.getBoundingClientRect();
+        if(r.height<44 || r.left<0 || r.right>innerWidth+1 || summary.scrollWidth>summary.clientWidth+1)
+          bad.push('disclosure '+summary.innerText);
+      }
+      const paper=root.querySelector('.book-paper');
+      if(paper){
+        const text=paper.querySelector('section > p');
+        if(text && parseFloat(getComputedStyle(text).fontSize)<16) bad.push('small body text');
+        const explore=paper.querySelector('.mx-panel');
+        if(explore && parseFloat(getComputedStyle(explore).paddingTop)!==0) bad.push('nested card padding');
+      }
       return {bad,wide};
     }""")
     if capture or result['bad']:
