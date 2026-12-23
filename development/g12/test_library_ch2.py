@@ -578,6 +578,38 @@ def audit_diagram(page, name, lang, width, shots):
             assert {'3 + 4i','−3 + 4i','−3 − 4i','3 − 4i'} <= set(data['labels'])
 
 
+def check_coordinate_lab(page, name, height):
+    box = page.locator('.coordinate-lab .reference-study')
+    expect(box).to_be_visible()
+    result = box.locator('.study-result annotation')
+    initial = result.all_text_contents()
+    assert len(initial) == 2
+    assert box.evaluate("""async el => {
+      await document.fonts.ready;
+      const header = document.querySelector('body > header');
+      return el.offsetHeight + (header?.offsetHeight || 0);
+    }""") <= height, (name, height)
+    slider = box.locator('input[name=b]')
+    if name == 'equality':
+        assert initial[1].endswith(r'z\ne w')
+        slider.press('ArrowRight')
+        slider.press('ArrowRight')
+        assert result.nth(1).text_content().endswith('z=w')
+    else:
+        assert initial[1] == '|z-z_0|=3=3'
+        slider.press('ArrowRight')
+        assert result.nth(1).text_content() == '|z-z_0|=2<3'
+        box.locator('input[name=r]').press('Home')
+        assert result.nth(1).text_content() == '|z-z_0|=2>1'
+    toggle = box.locator('button[aria-expanded]')
+    toggle.tap()
+    expect(box.locator('svg,.study-result annotation')).to_have_count(0)
+    toggle.tap()
+    expect(box.locator('svg')).to_have_count(1)
+    box.locator('button').last.tap()
+    assert result.all_text_contents() == initial
+
+
 def run(url, shots):
     shots.mkdir(exist_ok=True, parents=True)
     errors, media_requests, evidence, math_tokens = [], [], {}, {}
@@ -818,6 +850,11 @@ def run(url, shots):
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
                     name = route.split('/')[-1]
+                    if route in ('library-2/definitions/equality', 'library-2/definitions/circle-locus'):
+                        if (w, h) in ((360, 802), (390, 844), (412, 915)):
+                            check_coordinate_lab(page, name, h)
+                    else:
+                        expect(page.locator('.coordinate-lab')).to_have_count(0)
                     if w in (360, 390, 430) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
                         audit_diagram(page, name, lang, w, shots)
                         if name == 'modulus':
