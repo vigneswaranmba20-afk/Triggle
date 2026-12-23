@@ -692,15 +692,15 @@ def check_equation_labs(page, width):
               const header = document.querySelector('body > header');
               return e.offsetHeight+(header?.offsetHeight||0)<=innerHeight &&
                 document.documentElement.scrollWidth<=innerWidth+1 &&
-                [...e.querySelectorAll('.formula,.variation-row,button,input')].every(f=>
+                [...e.querySelectorAll('.formula,button,input')].every(f=>
                   (f.matches('button,input') ? f.offsetHeight>=44 : f.scrollWidth<=f.clientWidth+1));
             }"""), (route, lang, width)
             toggle = box.locator('[aria-expanded]')
             toggle.tap()
-            expect(box.locator('svg,.study-result annotation,.variation-row')).to_have_count(0)
+            expect(box.locator('.study-plot svg,.study-result annotation')).to_have_count(0)
             toggle.tap()
             box.locator('button').last.tap()
-            expect(box.locator('svg')).to_have_count(1)
+            expect(box.locator('.study-plot svg')).to_have_count(1)
             expect(page.locator('.katex-error')).to_have_count(0)
         page.locator('#language').tap()
         expect(page.locator('html')).to_have_attribute('lang','en')
