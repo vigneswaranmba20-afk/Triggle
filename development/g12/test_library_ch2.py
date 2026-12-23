@@ -707,7 +707,9 @@ def check_angle_pages(page):
                     assert 'NaN' not in result.inner_text()
                     if route.endswith(('/secant', '/cosecant')):
                         assert result.locator('annotation').text_content() == '|x|<1'
-                    if route.endswith('/triples'):
+                    if route.endswith('theorems/triples'):
+                        assert result.locator('annotation').first.text_content().endswith(r'=\pi')
+                    if route.endswith('formulas/triples'):
                         assert r'\frac{\pi}{2}' in result.locator('annotation').first.text_content()
                     expect(box.locator('.study-plot svg')).to_have_count(1)
                     x.press('End')

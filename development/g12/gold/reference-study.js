@@ -1111,7 +1111,7 @@ window.ReferenceStudy = (() => {
       conversions: [-0.5,0.8,T('Can cosine alone preserve the sign?', 'கொசைன் மட்டும் குறியைக் காக்குமா?'),
         T('What fails at x = 1?', 'x = 1 இல் எது பொருந்தாது?'),tex`u=\sqrt{1-1^2}=0`,
         T('The ratio x/u is undefined. The cosine form still gives π/2.', 'x/u வரையறுக்கப்படாது. கொசைன் வடிவம் π/2 தரும்.'),'formulas/complements'],
-      triples: [0.5,0.8,T('When does tripling change the branch?', 'மும்மடங்காக்கினால் எப்போது கிளை மாறும்?'),
+      triples: [0.5,0.4,T('When does tripling change the branch?', 'மும்மடங்காக்கினால் எப்போது கிளை மாறும்?'),
         T('What happens at x = 1?', 'x = 1 இல் என்ன நடக்கும்?'),tex`3\sin^{-1}1=3\pi/2\ne-\pi/2`,
         T('The sine is −1. Its principal angle is −π/2, a full turn below.', 'சைன் மதிப்பு −1. முதன்மைக் கோணம் ஒரு முழுச்சுற்று குறைந்து −π/2 ஆகும்.'),'theorems/twice-sine']
     };
@@ -1121,10 +1121,17 @@ window.ReferenceStudy = (() => {
     const start = companion ? second : first;
     const [min,max,step,symbol] = id==='periodicity' ? [1,4,1,'b'] :
       id==='recover-angle' ? [-12,12,1,'n'] : [-2,2,0.1,'x'];
-    return {id,question,check,start,min,max,step,symbol};
+    const cosineTriple = id==='triples' && group==='theorems';
+    if (cosineTriple) {
+      check.splice(0,3,T('Why is 0.5 the boundary?', '0.5 ஏன் எல்லை மதிப்பு?'),
+        tex`3\cos^{-1}(0.5)=3\cdot\frac{\pi}{3}=\pi`,
+        T('A smaller input gives a larger angle. Tripling then takes it beyond π.',
+          'உள்ளீடு குறைந்தால் கோணம் அதிகரிக்கும். மும்மடங்கு π ஐத் தாண்டும்.'));
+    }
+    return {id,question,check,start,min,max,step,symbol,cosineTriple};
   }
 
-  function branchResult(id,x) {
+  function branchResult(id,x,cosineTriple=false) {
     const {PI:p,asin,acos,atan,atan2,sin,cos,sqrt,abs,round} = Math;
     const half=p/2, magnitude=abs(x);
     const num = a=>Number(a.toFixed(3));
@@ -1194,11 +1201,11 @@ window.ReferenceStudy = (() => {
       const span=Math.max(1,Math.ceil(Math.max(abs(a),abs(b))/p-1e-9));
       const pos=t=>160+110*t/(span*p);
       const body='<path class="axes" d="M50 40H270M50 90H270"/><path class="guide" d="M160 20V105"/>'+
-        label(22,45,'A')+label(22,95,'B')+label(160,125,'0')+
-        label(50,125,span===1?'−π':'−2π')+label(270,125,span===1?'π':'2π')+
+        label(22,45,'P')+label(22,95,'Q')+label(160,125,'0')+
+        label(50,125,span===1?'−π':'−'+span+'π')+label(270,125,span===1?'π':span+'π')+
         `<path class="accent" d="M160 40H${pos(a)}"/><path d="M160 90H${pos(b)}"/>`+
         dot(pos(a),40,true)+dot(pos(b),90);
-      return view(body,['A='+left+value(a),'B='+right+value(b)],reason);
+      return view(body,['P='+left+value(a),'Q='+right+value(b)],reason);
     }
     if (id==='recover-angle') {
       const a=x*p/6;
@@ -1210,15 +1217,15 @@ window.ReferenceStudy = (() => {
       if (!x) return view(axes+dot(150,15),[tex`\cot^{-1}0=\pi/2`],
         T('1/x is undefined at zero. Try either side.', 'பூச்சியத்தில் 1/x வரையறுக்கப்படாது. இருபுறமும் முயல்க.'));
       return compare(atan2(1,x),atan(1/x),tex`\cot^{-1}x`,tex`\tan^{-1}(1/x)`,x<0?
-        T('Subtract π from A to enter the tangent branch.', 'டான் கிளைக்குச் செல்ல A இலிருந்து π கழிக்க.'):
+        T('Subtract π from P to enter the tangent branch.', 'டான் கிளைக்குச் செல்ல P இலிருந்து π கழிக்க.'):
         T('Both angles are in the first quadrant.', 'இரு கோணங்களும் முதல் கால்பகுதியில் உள்ளன.'));
     }
     if (id==='reflection') return compare(acos(x),acos(-x),tex`\cos^{-1}x`,tex`\cos^{-1}(-x)`,
-      T('A and B lie equally far from π/2. Their sum is π.', 'A, B இரண்டும் π/2 இலிருந்து சம தொலைவில் உள்ளன. கூடுதல் π.'));
+      T('P and Q lie equally far from π/2. Their sum is π.', 'P, Q இரண்டும் π/2 இலிருந்து சம தொலைவில் உள்ளன. கூடுதல் π.'));
     if (id==='complements') return compare(asin(x),acos(x),tex`\sin^{-1}x`,tex`\cos^{-1}x`,
-      T('A + B = π/2. Whatever A gains, B loses.', 'A + B = π/2. A அதிகரிக்கும் அளவுக்கு B குறையும்.'));
+      T('P + Q = π/2. Whatever P gains, Q loses.', 'P + Q = π/2. P அதிகரிக்கும் அளவுக்கு Q குறையும்.'));
     if (id==='conversions') return compare(asin(x),acos(sqrt(1-x*x)),tex`\sin^{-1}x`,tex`\cos^{-1}u`,
-      x<0?T('Cosine gives the magnitude. Negate B to get A.', 'கொசைன் அளவைத் தரும். B இன் குறியை மாற்றினால் A கிடைக்கும்.'):
+      x<0?T('Cosine gives the magnitude. Negate Q to get P.', 'கொசைன் அளவைத் தரும். Q இன் குறியை மாற்றினால் P கிடைக்கும்.'):
       T('Both angles lie in [0, π/2]. No sign change is needed.', 'இரு கோணங்களும் [0, π/2] இல் உள்ளன. குறி மாற்றம் தேவையில்லை.'));
     if (id==='twice-tangent') {
       const a=2*atan(x);
@@ -1226,16 +1233,22 @@ window.ReferenceStudy = (() => {
         T('The ray is vertical. Its tangent is undefined.', 'கதிர் செங்குத்தாக உள்ளது. அதன் டான் வரையறுக்கப்படாது.'));
       return compare(a,atan(2*x/(1-x*x)),tex`2\tan^{-1}x`,tex`\tan^{-1}\frac{2x}{1-x^2}`,
         magnitude<1?T('The doubled angle is inside the tangent branch.', 'இரட்டைக் கோணம் டான் கிளையில் உள்ளது.'):
-        x>0?T('Add π to B to recover A.', 'A பெற B உடன் π கூட்டுக.'):T('Subtract π from B to recover A.', 'A பெற B இலிருந்து π கழிக்க.'));
+        x>0?T('Add π to Q to recover P.', 'P பெற Q உடன் π கூட்டுக.'):T('Subtract π from Q to recover P.', 'P பெற Q இலிருந்து π கழிக்க.'));
+    }
+    if (id==='triples' && cosineTriple) {
+      const a=3*acos(x), b=acos(Math.min(1,Math.max(-1,4*x**3-3*x)));
+      return compare(a,b,tex`3\cos^{-1}x`,tex`\cos^{-1}(\cos P)`,x>=0.5?
+        T('P lies in [0, π]. The marks align.', 'P ஆனது [0, π] இல் உள்ளது. குறிகள் நேர்கோட்டில் உள்ளன.'):
+        T('P exceeds π. Only Q is in the cosine branch.', 'P ஆனது π ஐ விடப் பெரியது. Q மட்டுமே கொசைன் கிளையில் உள்ளது.'));
     }
     const triple=id==='triples', factor=triple?3:2;
     const a=factor*asin(x), sine=triple?3*x-4*x**3:2*x*sqrt(1-x*x);
     const b=asin(Math.min(1,Math.max(-1,sine)));
-    return compare(a,b,tex`${factor}\sin^{-1}x`,tex`\sin^{-1}(\sin A)`,
-      abs(a)<=half+1e-9?T('A lies in [−π/2, π/2]. Both marks align.', 'A ஆனது [−π/2, π/2] இல் உள்ளது. குறிகள் நேர்கோட்டில் உள்ளன.'):
-      triple?T('Same sine, different angles. Only B lies in the principal interval.', 'சைன் சமம். கோணங்கள் வேறு. B மட்டுமே முதன்மை இடைவெளியில் உள்ளது.'):
-      x>0?T('Fold back at π/2. B equals twice the inverse cosine.', 'π/2 இல் மடக்குக. B என்பது நேர்மாறு கொசைனின் இருமடங்கு.'):
-      T('Reflect through zero first. B is −2 times the inverse cosine of |x|.', 'முதலில் குறியை மாற்றுக. B என்பது |x| இன் நேர்மாறு கொசைனின் −2 மடங்கு.'));
+    return compare(a,b,tex`${factor}\sin^{-1}x`,tex`\sin^{-1}(\sin P)`,
+      abs(a)<=half+1e-9?T('P lies in [−π/2, π/2]. Both marks align.', 'P ஆனது [−π/2, π/2] இல் உள்ளது. குறிகள் நேர்கோட்டில் உள்ளன.'):
+      triple?T('Same sine, different angles. Only Q lies in the principal interval.', 'சைன் சமம். கோணங்கள் வேறு. Q மட்டுமே முதன்மை இடைவெளியில் உள்ளது.'):
+      x>0?T('Fold back at π/2. Q equals twice the inverse cosine.', 'π/2 இல் மடக்குக. Q என்பது நேர்மாறு கொசைனின் இருமடங்கு.'):
+      T('Reflect through zero first. Q is −2 times the inverse cosine of |x|.', 'முதலில் குறியை மாற்றுக. Q என்பது |x| இன் நேர்மாறு கொசைனின் −2 மடங்கு.'));
   }
 
   function anglePanels(route,lesson=null) {
@@ -1257,7 +1270,7 @@ window.ReferenceStudy = (() => {
     const rule = el('div');
     if (lesson) {
       const hint = {'recover-angle':tex`\theta=n\pi/6`,conversions:tex`u=\sqrt{1-x^2}`,
-        triples:tex`\sin A=3x-4x^3`,'twice-sine':tex`\sin A=2x\sqrt{1-x^2}`}[lesson.id];
+        triples:lesson.cosineTriple?tex`\cos P=4x^3-3x`:tex`\sin P=3x-4x^3`,'twice-sine':tex`\sin P=2x\sqrt{1-x^2}`}[lesson.id];
       if (hint) rule.append(math(hint));
     }
     const button = (title,action) => {
@@ -1311,7 +1324,7 @@ window.ReferenceStudy = (() => {
         plot.replaceChildren();
         live.replaceChildren(lesson ? T('Predict the result, then reveal.', 'முடிவைக் கணித்த பின் விடையைக் காண்க.') : T('Predict the angle in radians, then reveal.', 'கோணத்தை ரேடியனில் கணித்த பின் விடையைக் காண்க.'));
       } else {
-        const {drawing,result,reason} = lesson ? branchResult(lesson.id,state.values[0]) : angleLabResult(sine,state.values,state.mode,state.subtract);
+        const {drawing,result,reason} = lesson ? branchResult(lesson.id,state.values[0],lesson.cosineTriple) : angleLabResult(sine,state.values,state.mode,state.subtract);
         plot.innerHTML=drawing;
         plot.firstChild?.setAttribute('aria-label',reason);
         live.replaceChildren(...result.map(t=>math(t)),el('div',reason));
