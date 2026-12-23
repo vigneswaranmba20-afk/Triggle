@@ -58,6 +58,29 @@ async function verify(page, route) {
           const linear = {'+':1,'-':-1}[terms[1]] ?? Number(terms[1]||0);
           expect(linear===-r-s && Number(terms[2]||0)===r*s);
           if(kind!=='shift') expect(result()[0].endsWith('^2')===(a===-1));
+        } else if(kind==='equal' || kind==='circle') {
+          position('.point',a,b);
+          const choices = el.querySelectorAll('button[aria-pressed]');
+          expect(choices.length===3);
+          [[2,1],[0,0],[-2,-1]].forEach(([x,y],i)=>{
+            choices[i].click();
+            expect(choices[i].getAttribute('aria-pressed')==='true');
+            ring(x,y);
+            if(kind==='equal') {
+              expect(result()[1].endsWith(a===x && b===y ? 'z=w' : 'z\\ne w'));
+            } else {
+              for(let r=1;r<=3;r++) {
+                set(2,r);
+                const d=Math.hypot(a-x,b-y);
+                const exact=Number.isInteger(d)?String(d):'\\sqrt{'+Math.round(d*d)+'}';
+                expect(result()[1]==='|z-z_0|='+exact+(d===r?'=':d<r?'<':'>')+r);
+                const circle=el.querySelector('circle.accent');
+                expect(+circle.getAttribute('r')===17*r);
+                position('circle.accent',x,y);
+              }
+            }
+            expect(!el.querySelector('.katex-error'));
+          });
         } else if(kind==='triangle') {
           ring(2+a,b);
           expect(result()[1].includes('=')===(Math.hypot(a+2,b)===2+Math.hypot(a,b)));
@@ -111,7 +134,7 @@ async function verify(page, route) {
     await page.goto(app.base+'/site/g12-preview/?lang=en#chapter-2');
     await page.waitForSelector('.study-paths');
     const routes=await page.evaluate(()=>Object.keys(ReferenceStudy.routes));
-    assert.equal(routes.length,18);
+    assert.equal(routes.length,20);
     let checked=0;
     for(const route of routes) checked+=await verify(page,route);
     console.log(engine,checked,'input combinations, prediction, EN/TA continuity and reset');

@@ -6,6 +6,8 @@ window.ReferenceStudy = (() => {
     'library-2/definitions/imaginary-unit': 'turn',
     'library-2/formulas/powers-of-i': 'turn',
     'library-2/definitions/rectangular-form': 'point',
+    'library-2/definitions/equality': 'equal',
+    'library-2/definitions/circle-locus': 'circle',
     'library-2/definitions/argand-plane': 'point',
     'library-2/definitions/conjugate': 'reflect',
     'library-2/formulas/conjugation': 'reflect',
@@ -30,6 +32,7 @@ window.ReferenceStudy = (() => {
   const radical = n => Number.isInteger(Math.sqrt(n)) ? String(Math.sqrt(n)) : tex`\sqrt{${n}}`;
   const pair = (x,y) => `(${x},${y})`;
   const origin = [0,0];
+  const anchors = [[2,1],origin,[-2,-1]];
 
   // The scale never follows the data. Invert y only at the SVG boundary.
   function plane(kind, values, operation) {
@@ -64,6 +67,31 @@ window.ReferenceStudy = (() => {
       reason = a<0 ? T(`Quarter turns clockwise · ${-a}`,`கடிகாரத் திசையில் ${-a} கால் சுற்றுகள்.`)
         : a ? T(`Quarter turns anticlockwise · ${a}`,`கடிகார எதிர்த்திசையில் ${a} கால் சுற்றுகள்.`)
           : T('Zero turns. Start at 1.','சுற்றுகள் இல்லை. தொடக்கம் 1.');
+    } else if (kind==='equal' || kind==='circle') {
+      const target = anchors[operation], [c,d] = target;
+      const point = [a,b], dx = a-c, dy = b-d;
+      const [cx,cy] = xy(target);
+      if (kind==='equal') {
+        drawing = line(target,[a,d],'guide') + line([a,d],point,'guide') +
+          mark(target,true) + mark(point);
+        const compare = (x,y) => x + (x===y ? '=' : '\\ne ') + y;
+        result = [tex`z=${complex(a,b)},\quad w=${complex(c,d)}`,
+          tex`${compare(a,c)},\quad ${compare(b,d)}\implies z${dx||dy?'\\ne ':'='}w`];
+        reason = dx && dy ? T('Both parts differ.','இரு பகுதிகளும் வேறுபடுகின்றன.')
+          : dx ? T('Only the imaginary parts match. Change a.','கற்பனைப் பகுதிகள் மட்டுமே சமம். a ஐ மாற்றுக.')
+          : dy ? T('Only the real parts match. Change b.','மெய்ப் பகுதிகள் மட்டுமே சமம். b ஐ மாற்றுக.')
+          : T('Both parts match. The points coincide.','இரு பகுதிகளும் சமம். புள்ளிகள் ஒன்றிணைகின்றன.');
+      } else {
+        const r = values[2], squared = dx*dx + dy*dy;
+        const relation = squared===r*r ? '=' : squared<r*r ? '<' : '>';
+        drawing = `<circle class="accent" cx="${cx}" cy="${cy}" r="${r*unit}"/>` +
+          line(target,point,'guide') + mark(target,true) + mark(point);
+        result = [tex`z=${complex(a,b)},\quad z_0=${complex(c,d)}`,
+          tex`|z-z_0|=${radical(squared)}${relation}${r}`];
+        reason = relation==='=' ? T('On the circle. Distance equals radius.','வட்டத்தின் மீது. தொலைவு ஆரத்திற்குச் சமம்.')
+          : relation==='<' ? T('Inside. Distance is less than the radius.','உள்ளே. தொலைவு ஆரத்தை விடக் குறைவு.')
+          : T('Outside. Distance exceeds the radius.','வெளியே. தொலைவு ஆரத்தை விட அதிகம்.');
+      }
     } else if (polynomial) {
       const shift = kind==='shift', disc = kind==='discriminant';
       // Exact quadratic Bézier for x² + bx + c over [-5,5]. The middle control
@@ -137,6 +165,8 @@ window.ReferenceStudy = (() => {
   // (including the graph and MathML) while keeping inputs and the question.
   function instrument(route, kind) {
     const prompts = {
+      equal: T('Match the dot to the ring. Which parts must agree?', 'புள்ளியை வளையத்தில் பொருத்துக. எந்தப் பகுதிகள் சமமாக வேண்டும்?'),
+      circle: T('Move the dot. Is it inside, on or outside the circle?', 'புள்ளியை நகர்த்துக. வட்டத்தின் உள்ளே, மீது அல்லது வெளியே உள்ளதா?'),
       turn: T('Where does the power of i land?','i இன் அடுக்கு எந்தப் புள்ளியைத் தரும்?'),
       point: T('Where is the point a + bi?','a + bi என்ற புள்ளி எங்கே?'),
       reflect: T('Which coordinate changes sign?','எந்த ஆயத்தின் குறி மாறும்?'),
@@ -149,6 +179,8 @@ window.ReferenceStudy = (() => {
       shift: T('Where do the roots move?','மூலங்கள் எங்கே நகரும்?')
     };
     const fields = {
+      circle: [['a',-3,3,2],['b',-3,3,-2],['r',1,3,3]],
+      equal: [['a',-3,3,2],['b',-3,3,-1]],
       turn: [['n',-16,16,route.includes('powers')?-1:1]],
       triangle: [['a',-3,3,1],['b',-3,3,2]],
       factors: [['s',-3,3,2]], coefficients: [['s',-3,3,2]],
@@ -161,6 +193,8 @@ window.ReferenceStudy = (() => {
     box.dataset.studyKind = kind;
     const question = el('div',prompts[kind],'study-prompt');
     const rule = {
+      equal: 'z=a+bi,\\quad w=c+di',
+      circle: 'z=a+bi,\\quad |z-z_0|=r',
       turn: tex`i^4=1,\quad n=4q+r,\quad 0\le r<4`,
       point: tex`a+bi\longleftrightarrow(a,b)`,
       length: tex`|z|^2=a^2+b^2`,
@@ -187,6 +221,18 @@ window.ReferenceStudy = (() => {
       return control;
     });
     const operations = el('div','','study-actions');
+    if (kind==='equal' || kind==='circle') {
+      const title = kind==='equal' ? T('Target w','இலக்கு w') : T('Centre z₀','மையம் z₀');
+      operations.setAttribute('role','group');
+      operations.setAttribute('aria-label',title);
+      operations.append(el('span',title));
+      anchors.forEach(([x,y],i)=>{
+        const button = el('button',complex(x,y));
+        button.type = 'button';
+        button.onclick = () => { state.operation=i; update(); };
+        operations.append(button);
+      });
+    }
     if (kind==='arithmetic') {
       for (const [i,sign] of ['+ i','− i','× i','÷ i'].entries()) {
         const button = el('button',sign);
@@ -200,7 +246,7 @@ window.ReferenceStudy = (() => {
     live.setAttribute('aria-live','polite');
     live.setAttribute('aria-atomic','true');
     function update() {
-      [...operations.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i===state.operation)));
+      [...operations.querySelectorAll('button')].forEach((button,i)=>button.setAttribute('aria-pressed',String(i===state.operation)));
       predict.textContent = state.predict ? T('Reveal','காண்க') : T('Predict','கணிக்க');
       predict.setAttribute('aria-expanded',String(!state.predict));
       if (state.predict) {
@@ -224,8 +270,13 @@ window.ReferenceStudy = (() => {
       }
     };
     box.append(question,math(rule),...controls.map(c=>c.row),operations,plot,live,buttons);
+    if (kind==='equal' || kind==='circle') panel.classList.add('coordinate-lab');
     panel.append(box);
     const support = {
+      equal: [T('The ring marks w = c + di. Match a to c horizontally, then b to d vertically.',
+        'வளையம் w = c + di ஐக் குறிக்கும். கிடைமட்டத்தில் a ஐ c உடனும் செங்குத்தாக b ஐ d உடனும் பொருத்துக.'),tex`2-i\ne 2+i`],
+      circle: [T('The ring marks the centre. Count horizontal and vertical steps from it. Use Pythagoras to find the distance.',
+        'வளையம் மையத்தைக் குறிக்கும். அங்கிருந்து கிடைமட்ட, செங்குத்து நகர்வுகளைக் கொண்டு பிதாகரஸ் தேற்றத்தால் தொலைவைக் காண்க.'),tex`|z-(2+i)|=\sqrt{(a-2)^2+(b-1)^2}`],
       turn: [T('One step back divides by i. Check by multiplying back.', 'ஓரடி பின்னே செல்ல i ஆல் வகுக்கவும். மீண்டும் பெருக்கிச் சரிபார்க்கவும்.'),tex`i(-i)=-i^2=1`],
       arithmetic: [T('Multiplication by i swaps the coordinates and reverses the sign of the new real part.', 'i ஆல் பெருக்கினால் ஆயங்கள் இடம் மாறும். புதிய மெய்ப் பகுதியின் குறி மாறும்.'),tex`i(a+bi)=-b+ai`],
       triangle: [T('Make b zero. Compare positive, negative and zero values of a. The ring marks the end of the second step.', 'b ஐப் பூச்சியமாக்கி a இன் மிகை, குறை, பூச்சிய மதிப்புகளை ஒப்பிடுக. வளையம் இரண்டாம் அடியின் முடிவு.'),tex`|2+a|\le 2+|a|`],
@@ -247,6 +298,14 @@ window.ReferenceStudy = (() => {
   // Optional original paper tasks. Hints stay independent of the answer.
   function practice(id) {
     const tasks = {
+      equal: [
+        T('Find the real numbers x and y.','மெய் எண்கள் x, y ஐக் காண்க.'),tex`(x+1)+(2y)i=3-4i`,
+        T('Match the coefficients of i, including the minus sign.','குறை குறியையும் சேர்த்து i இன் கெழுக்களைச் சமப்படுத்துக.'),
+        tex`x=3-1=2,\quad y=-4/2=-2`],
+      circle: [
+        T('Does the point lie on this circle?','இப்புள்ளி வட்டத்தின் மீது உள்ளதா?'),tex`z=2+4i,\quad |z-(2+i)|=3`,
+        T('Subtract the centre before measuring.','தொலைவைக் காணும் முன் மையத்தின் கலப்பெண்ணைக் கழிக்கவும்.'),
+        tex`|(2+4i)-(2+i)|=|3i|=3`],
       turn: [
         T('Find the power without the circle.','வட்டமின்றி மதிப்பைக் காண்க.'),'i^{-11}',
         T('Use a nonnegative remainder. Dividing by i reverses the turn.','எதிரற்ற மீதியைப் பயன்படுத்துக. i ஆல் வகுத்தால் சுழற்சித் திசை மாறும்.'),
