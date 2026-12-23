@@ -49,11 +49,11 @@ window.GoldLibrary = (() => {
       } else parent.append(el('p',row[lang]));
     }
   }
-  function anglePage(route) {
-    return route.startsWith('library-4/');
+  function calmPage(route) {
+    return route.startsWith('library-4/') || ReferenceStudy.conicRoutes.has(route);
   }
   function proof(route,item) {
-    const calm = route.startsWith('library-3/') || anglePage(route);
+    const calm = route.startsWith('library-3/') || calmPage(route);
     const advanced = calm && item.id === 'complete';
     const section = calm ? ChapterTwoLibrary.disclosure(route+'/proof', advanced
       ? T('Optional advanced proof · beyond the syllabus','விருப்ப உயர் நிலை நிரூபணம் · பாடத்திட்டத்திற்கு அப்பால்')
@@ -102,7 +102,7 @@ window.GoldLibrary = (() => {
     const article = el('article','','book-paper glee-paper glee-paper-'+group);
     const tag = classification(n,group,item);
     const theorem = group === 'theorems';
-    const calm = n === 3 || anglePage(route);
+    const calm = n === 3 || calmPage(route);
     if (!calm && tag) {
       const meta = el('div','','glee-meta');
       meta.append(el('span',tag,'glee-badge glee-badge-'+(theorem?'theorem':group)));
@@ -176,7 +176,7 @@ window.GoldLibrary = (() => {
     const top = el('div','','book-top');
     top.append(link('← '+(item ? T(...groups[group].slice(2)) : chapter),item ? index : 'chapter-'+n,'book-back'));
     if (item) top.append(el('span',(position+1)+' / '+list.length,'book-number'));
-    if ((n === 3 || anglePage(route)) && item) {
+    if ((n === 3 || calmPage(route)) && item) {
       shell.classList.add('calm-reference');
       const head = el('header','','calm-heading');
       head.append(el('p',classification(n,group,item) || title(group),'calm-kicker'),el('h1',heading));

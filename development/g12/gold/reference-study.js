@@ -1251,6 +1251,125 @@ window.ReferenceStudy = (() => {
       T('Reflect through zero first. Q is −2 times the inverse cosine of |x|.', 'முதலில் குறியை மாற்றுக. Q என்பது |x| இன் நேர்மாறு கொசைனின் −2 மடங்கு.'));
   }
 
+  // Only these five student routes use the conic models. The teacher runtime
+  // and its access rules stay independent of the offline reference reader.
+  const conicRoutes = new Set([
+    'library-5/definitions/conic','library-5/formulas/conic',
+    'library-5/definitions/parabola','library-5/formulas/parabola','library-5/theorems/parabola'
+  ]);
+
+  function conicLesson(route) {
+    const definition=route.includes('/definitions/');
+    if (route.endsWith('/conic')) return {
+      symbol:'e',min:0.5,max:1.5,step:0.25,start:definition?0.75:1.25,
+      question:definition?T('Move e through 1. When does PF equal PM?',
+        'e ஐ 1 வழியே மாற்றுக. எந்த வளைவில் தொலைவுகள் சமம்?'):
+        T('M is the perpendicular foot. How does PF compare with PM?',
+          'M என்பது செங்குத்தின் அடி. PF ஐ PM உடன் ஒப்பிடுக.'),
+      hint:tex`F=(1,0),\quad L:x=-1`,draw:e=>conicView('ratio',e),
+      check:definition?[T('What if PF is half of PM?', 'PF என்பது PM இன் பாதி எனில்?'),
+        tex`e=\frac{PF}{PM}=\frac12<1`,
+        T('The point is closer to the focus than to the line. The curve is an ellipse.',
+          'கோட்டைவிடக் குவியத்திற்கு அருகில் புள்ளி உள்ளது. வளைவு நீள்வட்டம்.'),'formulas/conic']:
+        [T('If PF = PM, what changes?', 'PF = PM எனில் என்ன மாறும்?'),tex`e=1,\quad y^2=4x`,
+          T('With this focus and line, equal distances give a parabola with vertex at the origin.',
+            'இக்குவியத்திற்கும் கோட்டிற்கும் தொலைவுகள் சமமெனில் ஆதியை முனையாகக் கொண்ட பரவளையம் கிடைக்கும்.'),'definitions/parabola']
+    };
+    if (route.includes('/theorems/')) return {
+      symbol:'a',min:0.5,max:3,step:0.5,start:2,
+      question:T('Move the focus. How long is the chord AB through it?',
+        'குவியத்தை நகர்த்துக. அதன் வழி செல்லும் நாண் AB இன் நீளம் என்ன?'),
+      hint:tex`x=a\Rightarrow y=\pm2a`,draw:a=>conicView('chord',a),
+      check:[T('Can you recover a from AB = 12?', 'AB = 12 எனில் a என்ன?'),
+        tex`4a=12\Rightarrow a=3`,
+        T('The endpoints lie six units above and below the axis. The focus is three units from the vertex.',
+          'முனைப்புள்ளிகள் அச்சுக்கு மேலும் கீழும் ஆறு அலகுகளில் உள்ளன. குவியம் முனையிலிருந்து மூன்று அலகுகள் தொலைவில் உள்ளது.'),'formulas/parabola']
+    };
+    return {
+      symbol:'y',min:-3,max:3,step:0.5,start:definition?2:-2,
+      question:definition?T('M is the foot on L. Move P. Do PF and PM stay equal?', 'L இல் செங்குத்தின் அடி M. P ஐ நகர்த்துக. PF, PM சமமாகவே உள்ளனவா?'):
+        T('Reverse the sign of y. Does x change?', 'y இன் குறியை மாற்றுக. x மாறுகிறதா?'),
+      hint:tex`a=1,\quad x=\frac{y^2}{4}`,draw:y=>conicView('point',y),
+      check:definition?[T('Where is P when y = 0?', 'y = 0 எனில் P எங்கே?'),
+        tex`P=(0,0),\quad PF=PM=1`,
+        T('The vertex is halfway between the focus and its perpendicular foot on the directrix.',
+          'குவியத்திற்கும் இயக்குவரையில் அதன் செங்குத்தின் அடிக்கும் நடுவே முனை உள்ளது.'),'formulas/parabola']:
+        [T('Which points have x = 1?', 'x = 1 கொண்ட புள்ளிகள் எவை?'),tex`y^2=4\Rightarrow y=\pm2`,
+          T('Both points lie on the vertical line through F. Their separation is four units.',
+            'இரு புள்ளிகளும் F வழிச் செல்லும் செங்குத்துக் கோட்டில் உள்ளன. அவற்றின் இடைத்தொலைவு நான்கு அலகுகள்.'),'theorems/parabola']
+    };
+  }
+
+  // Adapt INFINITY's conicEccentricity and parabola models. Translate the
+  // polar focus one unit right so e=1 coincides with the a=1 parabola.
+  function conicView(kind,value) {
+    const ratio=kind==='ratio', chord=kind==='chord';
+    const e=ratio?value:1, a=chord?value:1;
+    const scale=chord?13:!ratio?26:e===0.5?48:e===0.75?31:e===1?26:16;
+    const ox=chord?116:e===0.75?76:e>1?172:112;
+    const xy=(x,y)=>[ox+x*scale,104-y*scale];
+    const line=(p,q,c)=>`<path class="${c}" d="M${xy(...p)}L${xy(...q)}"/>`;
+    const mark=(x,y,name,dx,dy)=>{
+      const [u,v]=xy(x,y);
+      return `<circle class="point" cx="${u}" cy="${v}" r="3"/><text x="${u+dx}" y="${v+dy}">${name}</text>`;
+    };
+    const curve=(from,to,fn)=> {
+      const points=Array.from({length:161},(_,i)=>xy(...fn(from+(to-from)*i/160)));
+      return `<polyline points="${points.join(' ')}"/>`;
+    };
+    let body='<path class="axes" d="M8 104H292"/>'+
+      line([-a,-95/scale],[-a,95/scale],'guide')+
+      `<text x="${ox-a*scale-13}" y="21">L</text>`;
+    if (e===1) body+=curve(-99/scale,99/scale,y=>[y*y/(4*a),y]);
+    else {
+      const polar=t=>{
+        const r=2*e/(1-e*Math.cos(t));
+        return [1+r*Math.cos(t),r*Math.sin(t)];
+      };
+      if (e<1) body+=curve(0,2*Math.PI,polar);
+      else {
+        // Separate paths across polar singularities. Negative radii trace
+        // the second branch, including its vertex at x = −9 for e = 1.25.
+        const cut=Math.acos(1/e);
+        body+=curve(cut+0.045,2*Math.PI-cut-0.045,polar)+curve(-cut+0.045,cut-0.045,polar);
+      }
+    }
+    let result,reason;
+    if (chord) {
+      body+=line([a,2*a],[a,-2*a],'accent')+mark(a,2*a,'A',16,-5)+mark(a,-2*a,'B',16,13);
+      result=[tex`AB=${2*a}-(-${2*a})=${4*a}`,tex`4a=4\times${a}=${4*a}`];
+      reason=T('F bisects AB. Each half measures 2a.', 'F என்பது AB இன் நடுப்புள்ளி. ஒவ்வொரு பாதியின் நீளமும் 2a.');
+    } else {
+      const y=ratio?2*e:value, x=ratio?1:y*y/4;
+      const p=[x,y], foot=[-1,y], sign=y<0?-1:1;
+      body+=line(foot,p,'direct')+line([1,0],p,'accent');
+      if (y) {
+        const d=7/scale;
+        body+=line([-1+d,y],[-1+d,y-sign*d],'axes')+line([-1+d,y-sign*d],[-1,y-sign*d],'axes');
+      }
+      body+=mark(-1,y,'M',-15,5)+mark(x,y,'P',14,-6*sign);
+      if (ratio) {
+        result=[tex`e=\frac{PF}{PM}=\frac{${2*e}}{2}=${e}`];
+        reason=e<1?T('Ellipse · PF is shorter than PM.', 'நீள்வட்டம் · PF ஆனது PM ஐ விடக் குறைவு.'):
+          e===1?T('Parabola · PF equals PM.', 'பரவளையம் · PF, PM சமம்.'):
+          T('Hyperbola · PF is longer than PM.', 'அதிபரவளையம் · PF ஆனது PM ஐ விட அதிகம்.');
+      } else {
+        result=[tex`P=(${x},${y})`,tex`PF=PM=${x+1}`];
+        reason=!y?T('At the vertex, P lies halfway from M to F.', 'முனையில் P என்பது MF இன் நடுப்புள்ளி.'):
+          Math.abs(y)===2?T('P lies directly above or below F.', 'P ஆனது F க்கு நேர் மேலே அல்லது கீழே உள்ளது.'):
+          T('Squaring y keeps x unchanged when the sign flips.', 'y ஐ வர்க்கமாக்குவதால் குறி மாறினாலும் x மாறாது.');
+      }
+    }
+    body+=mark(a,0,'F',15,!chord && value<0?-9:19);
+    if (ratio) {
+      // The view zooms to include both branches. A fixed one-unit key
+      // makes changes of scale explicit, while PM is always two units.
+      body+=`<path class="axes" d="M116 191v5h${scale}v-5"/><text x="${116+scale/2}" y="186">1</text>`;
+    }
+    return {drawing:`<svg viewBox="0 0 300 208" overflow="hidden" role="img">${body}</svg>`,result,reason};
+  }
+
+
   function anglePanels(route,lesson=null) {
     const sine = route.endsWith('/sine');
     const start = lesson ? {values:[lesson.start],mode:0} : sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
@@ -1269,7 +1388,7 @@ window.ReferenceStudy = (() => {
     const operations = el('div','','study-actions');
     const rule = el('div');
     if (lesson) {
-      const hint = {'recover-angle':tex`\theta=n\pi/6`,conversions:tex`u=\sqrt{1-x^2}`,
+      const hint = lesson.hint ?? {'recover-angle':tex`\theta=n\pi/6`,conversions:tex`u=\sqrt{1-x^2}`,
         triples:lesson.cosineTriple?tex`\cos P=4x^3-3x`:tex`\sin P=3x-4x^3`,'twice-sine':tex`\sin P=2x\sqrt{1-x^2}`}[lesson.id];
       if (hint) rule.append(math(hint));
     }
@@ -1324,7 +1443,8 @@ window.ReferenceStudy = (() => {
         plot.replaceChildren();
         live.replaceChildren(lesson ? T('Predict the result, then reveal.', 'முடிவைக் கணித்த பின் விடையைக் காண்க.') : T('Predict the angle in radians, then reveal.', 'கோணத்தை ரேடியனில் கணித்த பின் விடையைக் காண்க.'));
       } else {
-        const {drawing,result,reason} = lesson ? branchResult(lesson.id,state.values[0],lesson.cosineTriple) : angleLabResult(sine,state.values,state.mode,state.subtract);
+        const {drawing,result,reason} = lesson?.draw ? lesson.draw(state.values[0]) :
+          lesson ? branchResult(lesson.id,state.values[0],lesson.cosineTriple) : angleLabResult(sine,state.values,state.mode,state.subtract);
         plot.innerHTML=drawing;
         plot.firstChild?.setAttribute('aria-label',reason);
         live.replaceChildren(...result.map(t=>math(t)),el('div',reason));
@@ -1354,13 +1474,15 @@ window.ReferenceStudy = (() => {
           'சைன் மிகை, கொசைன் குறை. எனவே கூடுதல் இரண்டாம் கால்பகுதியில் உள்ளது. T(−4/3) குறை. π கூட்டினால் உரிய கோணம் கிடைக்கும்.'),'formulas/twice-tangent']
     }[route.slice('library-4/'.length)];
     const check = disclosure(route+'/check',prompt,'ch2-prediction angle-check');
-    const related = GoldBooks[4].find(item=>item.id===target.split('/')[1]);
+    const chapter = conicRoutes.has(route) ? 5 : 4;
+    const related = GoldBooks[chapter].find(item=>item.id===target.split('/')[1]);
     check.append(math(example),el('p',answer),link(T('Read next · ','அடுத்து வாசிக்க · ')+
-      T(related.title.en,related.title.ta),'library-4/'+target,'glee-link-pill'));
+      T(related.title.en,related.title.ta),'library-'+chapter+'/'+target,'glee-link-pill'));
     return [panel,check];
   }
 
   function panels(route) {
+    if (conicRoutes.has(route)) return anglePanels(route,conicLesson(route));
     if (/^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route)) return anglePanels(route);
     if (route.startsWith('library-4/')) return anglePanels(route,branchLesson(route));
     const id = route.split('/').pop();
@@ -1398,5 +1520,5 @@ window.ReferenceStudy = (() => {
     }
     return panels;
   }
-  return {routes, panels};
+  return {routes, panels, conicRoutes};
 })();
