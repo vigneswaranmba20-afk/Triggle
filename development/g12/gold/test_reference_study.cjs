@@ -43,6 +43,28 @@ async function verify(page, route) {
           ring(x,y,64);
           expect(result()[1].split('=').pop()===(x ? String(x) : y<0?'-i':'i'));
           expect(result()[0].endsWith('+'+(a-4*Math.floor(a/4))));
+        } else if(kind==='conjugate') {
+          position('.point',a,b);
+          ring(a,-b);
+          const t=(n,x='')=>n?(n>0?'+':'-')+(x && Math.abs(n)===1?'':Math.abs(n))+x:'';
+          expect(result()[1]==='P(x)=x^2'+t(-2*a,'x')+t(a*a+b*b));
+        } else if(kind==='signs') {
+          const D=a*a-4*b;
+          const rows=[...el.querySelectorAll('.variation-row')];
+          expect(rows.length===2);
+          rows.forEach((row,i)=>{
+            const values=[1,i?-a:a,b].filter(Boolean);
+            const count=values.slice(1).filter((v,j)=>v*values[j]<0).length;
+            expect(row.querySelectorAll('.change').length===count);
+            expect(row.querySelectorAll('.omitted').length===3-values.length);
+            expect(row.querySelector('.possible').textContent.startsWith(count+' → '));
+          });
+          const dots=[...el.querySelectorAll('.ring')];
+          expect(dots.length===(D<0?0:D===0?1:2));
+          for(const dot of dots) {
+            const x=(+dot.getAttribute('cx')-150)/17;
+            expect(Math.abs(x*x+a*x+b)<1e-8 && +dot.getAttribute('cy')===96);
+          }
         } else if(kind==='discriminant') {
           expect(result()[0].endsWith('D='+(-4*a)));
           expect(el.querySelectorAll('.ring').length===(a>0?0:a===0?1:2));
@@ -166,7 +188,7 @@ async function verify(page, route) {
     await page.goto(app.base+'/site/g12-preview/?lang=en#chapter-2');
     await page.waitForSelector('.study-paths');
     const routes=await page.evaluate(()=>Object.keys(ReferenceStudy.routes));
-    assert.equal(routes.length,25);
+    assert.equal(routes.length,30);
     let checked=0;
     for(const route of routes) checked+=await verify(page,route);
     console.log(engine,checked,'input combinations, prediction, EN/TA continuity and reset');
