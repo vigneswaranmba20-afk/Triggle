@@ -164,6 +164,8 @@ main[data-route^="library-1/"] .book-shell {
     margin:.55rem 0;padding-block:.58rem;color:var(--book-ink);
     background:var(--book-wash);border-radius:.6rem;
   }
+  /* Allow for the ink below tall KaTeX matrix delimiters inside the scroll area. */
+  & .book-paper > section > .formula:has(.mtable) .katex-display {padding-block:.4em}
   & .book-paper > section > :last-child {margin-bottom:0}
 
   /* Style the disclosure, leaving the open workspace and math controls intact. */

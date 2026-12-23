@@ -32,6 +32,8 @@ def audit(page, label, shots, capture=False):
       }
       for(const e of root.querySelectorAll('.book-paper .formula,.book-paper .formula-inline')){
         if(!e.querySelector('math annotation')||!e.querySelector('.katex-html')) bad.push('math');
+        if(e.clientHeight && e.matches('main[data-route="library-1/formulas/adjoint"] .book-paper > section > .formula')
+           && e.querySelector('.mtable') && e.scrollHeight>e.clientHeight) bad.push('vertical matrix overflow');
         if(e.clientWidth && e.scrollWidth>e.clientWidth+1){
           wide.push(e.querySelector('annotation').textContent);
           if(e.tabIndex!==0 || !e.ariaLabel || getComputedStyle(e).overflowX!=='auto')bad.push('focus');
