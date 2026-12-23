@@ -35,7 +35,7 @@ async function verify(page, route) {
     const ring = (...args) => position('.ring',...args);
     for(let a=+inputs[0].min;a<=+inputs[0].max;a++) {
       set(0,a);
-      for(let b=inputs[1]?-3:0;b<=(inputs[1]?3:0);b++) {
+      for(let b=inputs[1]?+inputs[1].min:0;b<=(inputs[1]?+inputs[1].max:0);b++) {
         if(inputs[1]) set(1,b);
         checked++;
         if(kind==='turn') {
@@ -81,6 +81,38 @@ async function verify(page, route) {
             }
             expect(!el.querySelector('.katex-error'));
           });
+        } else if (['inverse','axes','scale','laws','angles'].includes(kind)) {
+          const choices = [...el.querySelectorAll('button[aria-pressed]')];
+          const d = a*a+b*b;
+          if(kind==='inverse' || kind==='axes') position('.point',a,b);
+          if(kind==='inverse') {
+            if(d) ring(a/d,-b/d);
+            else expect(!el.querySelector('.ring') && result().length===1);
+          } else if(kind==='axes') {
+            ring(a,-b);
+            expect(result()[1].includes('=z')===(b===0));
+            expect(result()[1].includes('=-z')===(a===0));
+          } else {
+            expect(choices.length===(kind==='angles'?4:2));
+            choices.forEach((choice,i)=>{
+              choice.click();
+              expect(choice.getAttribute('aria-pressed')==='true');
+              if(kind==='laws') {
+                const [x,y] = i ? [a-b,a+b] : [a+1,b+1];
+                position('.point',x,y);
+                ring(x,-y);
+              } else if(kind==='scale') {
+                if(!i) ring(a-b,a+b);
+                else if(d) ring((a+b)/d,(a-b)/d);
+                else expect(!el.querySelector('.ring') && result().length===1);
+              } else {
+                const t=a*Math.PI/6;
+                const angle=b*[-t,-t,t,Math.PI/2-t][i];
+                ring(Math.cos(angle),Math.sin(angle),64);
+              }
+              expect(!el.querySelector('.katex-error'));
+            });
+          }
         } else if(kind==='triangle') {
           ring(2+a,b);
           expect(result()[1].includes('=')===(Math.hypot(a+2,b)===2+Math.hypot(a,b)));
@@ -134,7 +166,7 @@ async function verify(page, route) {
     await page.goto(app.base+'/site/g12-preview/?lang=en#chapter-2');
     await page.waitForSelector('.study-paths');
     const routes=await page.evaluate(()=>Object.keys(ReferenceStudy.routes));
-    assert.equal(routes.length,20);
+    assert.equal(routes.length,25);
     let checked=0;
     for(const route of routes) checked+=await verify(page,route);
     console.log(engine,checked,'input combinations, prediction, EN/TA continuity and reset');

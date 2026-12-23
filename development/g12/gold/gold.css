@@ -104,17 +104,19 @@ main .gold-tiles .hub-tile-meta {
   .study-plot svg { max-width: 225px; }
 }
 
-/* Chapter 2 equality and circle instruments only. */
-.calm-reference .coordinate-lab > summary {
+/* Chapter 2 coordinate and theorem instruments only. */
+.calm-reference :is(.coordinate-lab,.theorem-lab) > summary {
   background:#125747;color:white;border-radius:.7rem;
   padding:.5rem .75rem;margin-block:.55rem;
 }
-.coordinate-lab .study-actions[role=group] {align-items:center;gap:.3rem;margin-block:.25rem}
-.coordinate-lab .study-actions[role=group] button {padding-inline:.38rem}
-.coordinate-lab .study-plot {min-height:144px}
-.coordinate-lab .study-plot svg {max-width:235px}
-.coordinate-lab .study-result {
+:is(.coordinate-lab,.theorem-lab) .study-actions[role=group] {align-items:center;gap:.3rem;margin-block:.25rem}
+:is(.coordinate-lab,.theorem-lab) .study-actions[role=group] button {padding-inline:.38rem}
+:is(.coordinate-lab,.theorem-lab) .study-plot {min-height:144px}
+:is(.coordinate-lab,.theorem-lab) .study-plot svg {max-width:235px}
+:is(.coordinate-lab,.theorem-lab) .study-result {
   min-height:6rem;background:var(--glee-tint);border-radius:.65rem;
   padding:.15rem .25rem;margin:.3rem 0;line-height:1.4;
 }
-.coordinate-lab .study-result > div:last-child {color:var(--glee-accent);font-weight:600}
+:is(.coordinate-lab,.theorem-lab) .study-result > div:last-child {color:var(--glee-accent);font-weight:600}
+
+.theorem-lab .study-actions button[aria-pressed] {padding-inline:.35rem}
