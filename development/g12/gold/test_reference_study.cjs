@@ -38,7 +38,22 @@ async function verify(page, route) {
       for(let b=inputs[1]?+inputs[1].min:0;b<=(inputs[1]?+inputs[1].max:0);b++) {
         if(inputs[1]) set(1,b);
         checked++;
-        if(kind==='turn') {
+        if(kind.startsWith('eq-')) {
+          const buttons = [...el.querySelectorAll('[aria-pressed]')];
+          for(const choice of buttons.length ? buttons : [null]) {
+            choice?.click();
+            const svg=el.querySelector('.study-plot svg');
+            expect(svg && !/NaN|Infinity|undefined/.test(svg.innerHTML));
+            expect(result().length && !el.querySelector('.katex-error'));
+            if(kind==='eq-polynomial') expect(result()[1].endsWith('='+ (a?3:b?1:0)));
+            if(kind==='eq-geometry') expect(svg.querySelectorAll('.point').length===
+              (Math.abs(b)>a?0:Math.abs(b)===a?1:2));
+            if(kind==='eq-constraints') expect(svg.querySelectorAll('.point').length===
+              (Math.abs(a)>2?0:Math.abs(a)===2?1:2));
+            if(kind==='eq-complete') expect(svg.querySelectorAll('.accent').length===2*a);
+            if(kind==='eq-rational') expect(result()[0].endsWith('=0')===(a===-b || 2*a===3*b));
+          }
+        } else if(kind==='turn') {
           const x=Math.round(Math.cos(a*Math.PI/2)), y=Math.round(Math.sin(a*Math.PI/2));
           ring(x,y,64);
           expect(result()[1].split('=').pop()===(x ? String(x) : y<0?'-i':'i'));
@@ -188,7 +203,7 @@ async function verify(page, route) {
     await page.goto(app.base+'/site/g12-preview/?lang=en#chapter-2');
     await page.waitForSelector('.study-paths');
     const routes=await page.evaluate(()=>Object.keys(ReferenceStudy.routes));
-    assert.equal(routes.length,30);
+    assert.equal(routes.length,48);
     let checked=0;
     for(const route of routes) checked+=await verify(page,route);
     console.log(engine,checked,'input combinations, prediction, EN/TA continuity and reset');

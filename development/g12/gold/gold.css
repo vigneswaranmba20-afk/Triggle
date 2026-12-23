@@ -151,3 +151,6 @@ main .gold-tiles .hub-tile-meta {
 @media (forced-colors:active) {
   .root-lab .change {outline:1px solid CanvasText}
 }
+
+.equation-lab .positive-bar {fill:#166353;stroke:none}
+.equation-lab .negative-bar {fill:#793974;stroke:none}

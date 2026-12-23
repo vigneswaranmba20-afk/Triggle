@@ -658,6 +658,57 @@ def check_coordinate_lab(page, name, height):
     assert result.all_text_contents() == initial
 
 
+def check_equation_labs(page, width):
+    height = {360: 802, 390: 844, 412: 915}[width]
+    page.set_viewport_size({'width': width, 'height': height})
+    routes = page.evaluate("""() => Object.fromEntries(Object.entries(ReferenceStudy.routes)
+        .filter(([route])=>route.startsWith('library-3/')))""")
+    assert len(routes) == 31
+    additions = {r: k for r, k in routes.items() if k.startswith('eq-')}
+    assert len(additions) == 18 and len(set(additions.values())) == 12
+    for route, kind in additions.items():
+        page.evaluate('r => location.hash=r', route)
+        expect(page.locator('main')).to_have_attribute('data-route', route)
+        page.locator('.equation-lab > summary').press('Enter')
+        box = page.locator('.equation-lab .reference-study')
+        expect(box).to_be_visible()
+        result = box.locator('.study-result')
+        initial = result.inner_text()
+        for lang in ('en', 'ta'):
+            if lang == 'ta':
+                page.locator('#language').tap()
+            expect(page.locator('html')).to_have_attribute('lang', lang)
+            expect(box).to_be_visible()
+            assert any('அ' <= c <= '௿' for c in result.inner_text()) == (lang == 'ta')
+            first = box.locator('input').first
+            first.press('End')
+            if kind in ('eq-progressions', 'eq-reciprocal'):
+                box.locator('[aria-pressed]').last.tap()
+                expect(box.locator('[aria-pressed]').last).to_have_attribute('aria-pressed', 'true')
+            expect(box.locator('.study-plot svg')).to_have_count(1)
+            assert box.evaluate("""async e => {
+              await document.fonts.ready;
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+              const header = document.querySelector('body > header');
+              return e.offsetHeight+(header?.offsetHeight||0)<=innerHeight &&
+                document.documentElement.scrollWidth<=innerWidth+1 &&
+                [...e.querySelectorAll('.formula,button,input')].every(f=>
+                  (f.matches('button,input') ? f.offsetHeight>=44 : f.scrollWidth<=f.clientWidth+1));
+            }"""), (route, lang, width)
+            toggle = box.locator('[aria-expanded]')
+            toggle.tap()
+            expect(box.locator('.study-plot svg,.study-result annotation')).to_have_count(0)
+            toggle.tap()
+            box.locator('button').last.tap()
+            expect(box.locator('.study-plot svg')).to_have_count(1)
+            expect(page.locator('.katex-error')).to_have_count(0)
+        page.locator('#language').tap()
+        expect(page.locator('html')).to_have_attribute('lang','en')
+        assert result.inner_text() == initial
+    page.set_viewport_size({'width': width, 'height': 844})
+    print('PASS Chapter 3 remaining 18 bilingual labs', width, height, flush=True)
+
+
 def check_root_labs(page, width):
     height = {360: 802, 390: 844, 412: 915}[width]
     page.set_viewport_size({'width': width, 'height': height})
@@ -1018,6 +1069,7 @@ def run(url, shots):
                     page.goto(url + '?lang=en#chapter-3')
                     expect(page.locator('main[data-route="chapter-3"] .study-paths a')).to_have_count(6)
                     check_root_labs(page, width)
+                    check_equation_labs(page, width)
             page.close()
         browser.close()
 

@@ -25,6 +25,24 @@ window.ReferenceStudy = (() => {
     'library-3/definitions/signs': 'signs',
     'library-3/formulas/signs': 'signs',
     'library-3/theorems/signs': 'signs',
+    'library-3/definitions/polynomial': 'eq-polynomial',
+    'library-3/definitions/coefficients': 'eq-coefficients',
+    'library-3/formulas/complete': 'eq-complete',
+    'library-3/theorems/complete': 'eq-complete',
+    'library-3/definitions/surds': 'eq-surds',
+    'library-3/formulas/surd': 'eq-surd',
+    'library-3/theorems/surd': 'eq-surd',
+    'library-3/formulas/radicals': 'eq-radicals',
+    'library-3/theorems/radicals': 'eq-radicals',
+    'library-3/formulas/structure': 'eq-structure',
+    'library-3/formulas/geometry': 'eq-geometry',
+    'library-3/formulas/progressions': 'eq-progressions',
+    'library-3/formulas/rational': 'eq-rational',
+    'library-3/theorems/rational': 'eq-rational',
+    'library-3/definitions/reciprocal': 'eq-reciprocal',
+    'library-3/formulas/reciprocal': 'eq-reciprocal',
+    'library-3/theorems/reciprocal': 'eq-reciprocal',
+    'library-3/formulas/constraints': 'eq-constraints',
     'library-3/definitions/multiplicity': 'factors',
     'library-3/formulas/multiplicity': 'factors',
     'library-3/theorems/multiplicity': 'factors',
@@ -76,10 +94,64 @@ window.ReferenceStudy = (() => {
   }
 
   // The scale never follows the data. Invert y only at the SVG boundary.
+  // Chapter 3 uses the shared range controls, language state and prediction cycle.
+  // Each field is [symbol, minimum, maximum, initial value].
+  function equationLesson(route,kind) {
+    if (!kind.startsWith('eq-')) return null;
+    const proof = route.includes('/theorems/');
+    const definition = route.includes('/definitions/');
+    const lessons = {
+      polynomial: [
+        T('What is the highest power with a nonzero coefficient?', 'எந்த மிகப்பெரிய அடுக்கின் கெழு பூச்சியமல்ல?'),
+        'P(x)=ax^3+bx+1', [['a',-3,3,2],['b',-3,3,-1]]],
+      coefficients: [
+        T('Does making the equation monic move its root?', 'தலைமைக் கெழுவை 1 ஆக்கினால் மூலம் மாறுமா?'),
+        'ax-b=0', [['a',1,4,2],['b',-3,3,1]]],
+      complete: [
+        proof ? T('How can two points account for degree 2m?', '2m படிக்கு இரு புள்ளிகள் எப்படிப் போதும்?')
+          : T('Count the factors at each point.', 'ஒவ்வொரு புள்ளியிலும் காரணிகளை எண்ணுக.'),
+        'P(x)=(x^2+1)^m', [['m',1,4,proof?3:2]]],
+      surds: [
+        T('When is the square root rational?', 'வர்க்கமூலம் எப்போது விகிதமுறு எண்?'),
+        tex`x=\sqrt q`, [['q',1,12,2]]],
+      surd: [
+        proof ? T('Why must the other sign also work?', 'மற்ற குறியும் ஏன் பொருந்த வேண்டும்?')
+          : T('Where is the second root?', 'இரண்டாவது மூலம் எங்கே?'),
+        tex`x=p\pm\sqrt q`, [['p',-2,2,1],['q',2,5,2]]],
+      radicals: [
+        proof ? T('When can the four-sign rule fail?', 'நான்கு குறி விதி எப்போது பொருந்தாது?')
+          : T('Where do the four sign choices land?', 'நான்கு குறித் தேர்வுகள் தரும் புள்ளிகள் எவை?'),
+        tex`x=\pm\sqrt2\pm\sqrt q`, [['q',3,8,proof?8:3]]],
+      structure: [
+        T('Which values of y give real roots?', 'எந்த y மதிப்புகள் மெய் மூலங்களைத் தரும்?'),
+        tex`(x^2-a)(x^2-4)=0`, [['a',-3,5,1]]],
+      geometry: [
+        T('How often does the line meet the circle?', 'நேர்க்கோடு வட்டத்தை எத்தனை புள்ளிகளில் சந்திக்கும்?'),
+        tex`x^2+y^2=R^2,\quad y=c`, [['R',1,4,3],['c',-5,5,2]]],
+      progressions: [
+        T('Which test identifies the middle root m?', 'நடு மூலம் m ஐ எந்தச் சோதனை காட்டும்?'),
+        tex`r<m<s`, [['m',2,4,3]], ['AP','GP','HP']],
+      rational: [
+        proof ? T('Can a candidate p/q still fail?', 'சாத்தியமான p/q மதிப்பு மூலமாக இல்லாமல் இருக்குமா?')
+          : T('Which fractions p/q pass the root test?', 'எந்த p/q பின்னங்கள் மூலச் சோதனையில் தேறும்?'),
+        tex`P(x)=2x^2-x-3`, [['p',-3,3,proof?1:3],['q',1,2,2]]],
+      reciprocal: [
+        definition ? T('Which coefficients match after reversal?', 'தலைகீழாக்கிய பின் எந்தக் கெழுக்கள் பொருந்தும்?')
+          : proof ? T('Switch to Type II. Why is 1 a root?', 'வகை II ஐத் தேர்க. 1 ஏன் ஒரு மூலம்?')
+          : T('If k is a root, what is its partner?', 'k ஒரு மூலமெனில் அதன் இணை எது?'),
+        tex`Q(x)=(x-k)(kx-1)`, [['k',1,5,2]], [T('Type I','வகை I'),T('Type II','வகை II')]],
+      constraints: [
+        T('Can this value be a cosine?', 'இந்த மதிப்பு கோசைன் மதிப்பாகுமா?'),
+        tex`\cos x=k/2,\quad 0\le x<2\pi`, [['k',-3,3,1]]]
+    };
+    const [prompt,rule,fields,options] = lessons[kind.slice(3)];
+    return {prompt,rule,fields,options};
+  }
+
   function plane(kind, values, operation) {
     const [a,b] = values;
     const polynomial = ['factors','coefficients','discriminant','shift','signs'].includes(kind);
-    const unit = kind==='turn' || kind==='angles' ? 64 : 17;
+    const unit = kind==='eq-constraints' || kind==='turn' || kind==='angles' ? 64 : 17;
     const xy = ([x,y]) => [150+x*unit,96-y*unit];
     const line = (p,q,style='') => `<path class="${style}" d="M${xy(p)}L${xy(q)}"/>`;
     const label = (x,y,t) => `<text x="${x}" y="${y}">${t}</text>`;
@@ -94,6 +166,163 @@ window.ReferenceStudy = (() => {
       return line(p,q,style)+`<path class="${style}" transform="translate(${x} ${y}) rotate(${angle})" d="M-9 -5L0 0L-9 5"/>`;
     };
     let drawing = '', result, reason;
+    if (kind.startsWith('eq-')) {
+      const fraction = (p,q) => {
+        if (p%q===0) return String(p/q);
+        let x=Math.abs(p), y=q;
+        while (y) [x,y]=[y,x%y];
+        return tex`${p<0?'-':''}\frac{${Math.abs(p)/x}}{${q/x}}`;
+      };
+      // A one-dimensional plot keeps the scale fixed while the controls move.
+      function axis(points,low=-5,high=5) {
+        const x = n => 26+248*(n-low)/(high-low);
+        const ticks = Array.from({length:high-low+1},(_,i)=>low+i);
+        const step = 248/(high-low);
+        return '<path class="axes" d="M12 96H288"/>' +
+          ticks.map(i=>`<path class="axes" d="M${x(i)} 91v10"/>`+label(x(i),124,i)).join('')+
+          points.map((v,i)=>`<circle class="${i?'ring':'point'}" cx="${x(v)}" cy="96" r="${i?Math.min(6,step/4):4}"/>`).join('');
+      }
+      function bars(values) {
+        const size = 66/Math.max(1,...values.map(Math.abs));
+        return '<path class="axes" d="M12 90H288"/>'+values.map((v,i)=>{
+          const x=150+(i-(values.length-1)/2)*66, h=Math.abs(v)*size;
+          return `<rect class="${v<0?'negative-bar':'positive-bar'}" x="${x-18}" y="${v>0?90-h:90}" width="36" height="${h}" rx="3"/>`+
+            label(x,v>0?84-h:108+h,v)+label(x,186,['1','x','x²','x³'][values.length-i-1]);
+        }).join('');
+      }
+      const circle = (r,scale=unit) => `<circle class="guide" cx="150" cy="96" r="${scale*r}"/>`;
+      const grid = '<path class="axes" d="M12 96H288M150 6V186"/>';
+      switch (kind.slice(3)) {
+        case 'polynomial': {
+          const degree = a?3:b?1:0;
+          drawing = bars([a,0,b,1]);
+          const terms = [term(a,'x^3'),term(b,'x'),'+1'].join('').replace(/^\+/,'');
+          result = [`P(x)=${terms}`,tex`\deg P=${degree}`];
+          reason = a ? T('The missing square term has coefficient zero.', 'விடுபட்ட இருபடி உறுப்பின் கெழு பூச்சியம்.')
+            : b ? T('The cubic term vanished. The linear term remains.', 'முப்படி உறுப்பு நீங்கியது. நேரிய உறுப்பு உள்ளது.')
+            : T('A nonzero constant has degree zero.', 'பூச்சியமற்ற மாறிலியின் படி பூச்சியம்.');
+          break;
+        }
+        case 'coefficients': {
+          const r = b/a;
+          drawing = grid+line([-5,-5*a-b],[5,5*a-b])+line([-5,-5-r],[5,5-r],'guide')+
+            mark([r,0],true)+label(280,116,'x')+label(130,16,'y');
+          result = [tex`${a===1?'':a}x${term(-b)}=0\iff x=${fraction(b,a)}`,
+            tex`${b?'x'+(b<0?'+':'-')+fraction(Math.abs(b),a):'x'}=0`];
+          reason = b%a ? T('Same intercept. The monic form needs a noninteger rational coefficient.', 'வெட்டுப்புள்ளி மாறாது. புதிய மாறிலி உறுப்பு முழு எண் அல்லாத விகிதமுறு எண்.')
+            : T('Dividing by a keeps the root and gives integer coefficients here.', 'a ஆல் வகுத்தாலும் மூலம் மாறாது. இங்கு கெழுக்கள் முழு எண்கள்.');
+          break;
+        }
+        case 'complete': {
+          drawing = grid+label(279,115,'Re')+label(130,16,'Im');
+          for (const sign of [-1,1]) {
+            const y=96-42*sign;
+            drawing+=label(112,y+5,sign===1?'i':'−i')+label(202,y+5,'× '+a);
+            for(let m=1;m<=a;m++) drawing+=`<circle class="accent" cx="150" cy="${y}" r="${m*6}"/>`;
+          }
+          result = [tex`P(x)=(x-i)^{${a}}(x+i)^{${a}}`,tex`\deg P=${a}+${a}=${2*a}`];
+          reason = T('Two distinct roots. Each ring counts one copy of a factor.', 'இரு வெவ்வேறு மூலங்கள். ஒவ்வொரு வளையமும் ஒரு காரணியின் ஒரு பிரதியைக் குறிக்கும்.');
+          break;
+        }
+        case 'surds': {
+          const r=Math.sqrt(a), n=Math.floor(r);
+          drawing=axis([r],0,4);
+          result=[r===n?tex`\sqrt{${a}}=${n}`:tex`${n}<\sqrt{${a}}<${n+1}`];
+          reason = r===n ? T('A perfect square gives an integer.', 'முழு வர்க்கத்தின் வர்க்கமூலம் ஒரு முழு எண்.')
+            : T('This positive integer is not a square. Its square root is irrational.', 'இந்த மிகை முழு எண் முழு வர்க்கமல்ல. இதன் வர்க்கமூலம் விகிதமுறா எண்.');
+          break;
+        }
+        case 'surd': {
+          const d=Math.sqrt(b);
+          drawing=axis([a,a-d,a+d])+label(150+a*24.8,69,'p');
+          result=[tex`${factor(a)}^2=${b}`,tex`x^2${term(-2*a,'x')}${term(a*a-b)}=0`];
+          reason = b===4 ? T('Both roots here are rational. One alone would not force the other.', 'இங்கு இரண்டும் விகிதமுறு மூலங்கள். ஒன்றால் மற்றொன்று கட்டாயமாகாது.')
+            : T('The two rings are equally far from p. Their irrational parts cancel.', 'இரு வளையங்களும் p இலிருந்து சமத் தொலைவில் உள்ளன. விகிதமுறாப் பகுதிகள் நீங்குகின்றன.');
+          break;
+        }
+        case 'radicals': {
+          const u=Math.sqrt(2),v=Math.sqrt(a);
+          drawing=axis([-u-v,u-v,v-u,u+v]);
+          result=[tex`(x^2-${2+a})^2=${8*a}`,tex`x^4${term(-2*(2+a),'x^2')}${term((2-a)**2)}=0`];
+          reason = a===8 ? T('√8 = 2√2. All four solve this quartic, but the theorem cannot force all four.', '√8 = 2√2. இந்நான்குபடிக்கு நான்கும் மூலங்கள். தேற்றம் இங்கு பொருந்தாது.')
+            : a===4 ? T('√4 is rational. The four-sign theorem does not apply.', '√4 விகிதமுறு எண். நான்கு குறி விதி பொருந்தாது.')
+            : T('The radicals and their ratio are irrational. All four signs are forced.', 'இரு வர்க்கமூலங்களும் அவற்றின் விகிதமும் விகிதமுறாதவை. நான்கும் மூலங்கள்.');
+          break;
+        }
+        case 'structure': {
+          const xs=[-2,2];
+          if(a>=0 && a!==4) xs.push(...new Set([-Math.sqrt(a),Math.sqrt(a)]));
+          drawing=axis(xs,-3,3);
+          result=[tex`y=x^2,\quad y\in\{${a===4?'4':a+',4'}\}`,
+            'x=\\pm2'+(a>0 && a!==4?',\\ \\pm '+radical(a):a===0?',\\ 0':'')];
+          reason = a<0 ? T('Reject negative y for real x.', 'மெய் x க்கு எதிர்ம y ஐ நீக்குக.')
+            : a===0 ? T('Zero is a double root. It occupies one point.', 'பூச்சியம் இரட்டை மூலம். அது ஒரே புள்ளி.')
+            : a===4 ? T('Each root occurs twice.', 'ஒவ்வொரு மூலமும் இருமுறை வருகிறது.')
+            : T('Each positive y gives two real roots.', 'ஒவ்வொரு மிகை y க்கும் இரு மெய் மூலங்கள்.');
+          break;
+        }
+        case 'geometry': {
+          const d=a*a-b*b;
+          drawing=grid+circle(a)+line([-7,b],[7,b],'accent')+label(279,115,'x')+label(131,16,'y');
+          if(d>=0) for(const x of new Set([-Math.sqrt(d),Math.sqrt(d)])) drawing+=mark([x,b]);
+          result=[tex`x^2=${a*a}-${b*b}=${d}`];
+          if(d>=0) result.push(d?'x=\\pm '+radical(d):'x=0');
+          reason = d<0 ? T('No real intersection. The line misses the circle.', 'மெய் வெட்டுப்புள்ளி இல்லை. நேர்க்கோடு வட்டத்திற்கு வெளியே உள்ளது.')
+            : d===0 ? T('One point. The line is tangent.', 'ஒரே புள்ளி. இந்நேர்க்கோடு ஒரு தொடுகோடு.')
+            : T('Two points with opposite x coordinates.', 'இரு புள்ளிகளின் x ஆயங்கள் ஒன்றுக்கொன்று எதிரெண்கள்.');
+          break;
+        }
+        case 'progressions': {
+          const [r,s]=[[a-1,a+1],[a/2,2*a],[2*a/3,2*a]][operation];
+          drawing=axis([a,r,s],0,9)+label(26+a*248/9,66,'m');
+          result=[tex`(r,m,s)=\left(${[a-1,fraction(a,2),fraction(2*a,3)][operation]},${a},${s}\right)`,
+            [tex`r+s=2m=${2*a}`,tex`rs=m^2=${a*a}`,tex`\frac1r+\frac1s=\frac2m`][operation]];
+          reason = [T('Arithmetic progression. Equal gaps.', 'கூட்டுத் தொடர். சம வித்தியாசங்கள்.'),
+            T('Geometric progression. Each term doubles.', 'பெருக்குத் தொடர். ஒவ்வோர் உறுப்பும் இரட்டிக்கிறது.'),
+            T('Harmonic progression. Reciprocals have equal gaps.', 'இசைத் தொடர். தலைகீழ்களின் வித்தியாசங்கள் சமம்.')][operation];
+          break;
+        }
+        case 'rational': {
+          const d=2*a*a-a*b-3*b*b, reduced=b===1 || a%2!==0;
+          const candidate=reduced && a!==0 && 3%a===0;
+          drawing=axis([-1,1.5],-3,3)+markAtCandidate();
+          function markAtCandidate() {
+            return `<circle class="accent" cx="${150+248*a/(6*b)}" cy="96" r="10"/>`;
+          }
+          result=[tex`x=\frac{${a}}{${b}},\quad P(x)=${fraction(d,b*b)}`];
+          reason = !reduced ? T('Reduce the fraction before testing divisibility.', 'வகுபடு சோதனைக்கு முன் பின்னத்தைச் சுருக்குக.')
+            : !candidate ? T('The numerator must divide 3.', 'தொகுதி 3 ஐ வகுக்க வேண்டும்.')
+            : d ? T('A candidate only. Substitution gives a nonzero value.', 'சாத்தியமான மதிப்பு. பிரதியிட்டால் பூச்சியம் கிடைக்கவில்லை.')
+            : T('A root. The large ring meets a solution.', 'இது ஒரு மூலம். பெரிய வளையம் ஒரு தீர்வில் அமைந்துள்ளது.');
+          break;
+        }
+        case 'reciprocal': {
+          const middle=-(a*a+1);
+          const coeffs=operation?[a,middle-a,a-middle,-a]:[a,middle,a];
+          drawing=bars(coeffs);
+          result=[operation?tex`P(x)=(x-1)Q(x)`:tex`P(x)=Q(x)`,
+            tex`x\in\{${[...new Set([String(a),fraction(1,a),...(operation?['1']:[])])].join(',')}\}`];
+          reason = a===1 ? (operation ? T('One root at 1, counted three times.', '1 என்ற ஒரே மூலம் மும்முறை வருகிறது.') : T('The root 1 is its own reciprocal and occurs twice.', '1 இன் தலைகீழ் 1. இது இரட்டை மூலம்.'))
+            : operation ? T('Reversal negates every coefficient. The extra factor forces root 1.', 'தலைகீழாக்கினால் கெழுக்களின் குறிகள் மாறும். கூடுதல் காரணி 1 ஐ மூலமாக்கும்.')
+            : T('Reversal preserves the coefficients. The roots multiply to 1.', 'தலைகீழாக்கினாலும் கெழுக்கள் மாறாது. மூலங்களின் பெருக்கற்பலன் 1.');
+          break;
+        }
+        case 'constraints': {
+          const t=a/2, y=Math.sqrt(Math.max(0,1-t*t));
+          drawing=grid+circle(1,64)+line([t,-1.3],[t,1.3],'accent')+
+            label(86,119,'−1')+label(214,119,'1');
+          if(Math.abs(t)<=1) for(const h of new Set([y,-y])) drawing+=mark([t,h]);
+          result=[tex`\cos x=${fraction(a,2)}`];
+          const angles=['\\pi','2\\pi/3,4\\pi/3','\\pi/2,3\\pi/2','\\pi/3,5\\pi/3','0'];
+          if(Math.abs(t)<=1) result.push('x='+angles[a+2]);
+          reason = Math.abs(t)>1 ? T('Outside [−1, 1]. No angle works.', '[−1, 1] இடைவெளிக்கு வெளியே உள்ளது. தீர்வு இல்லை.')
+            : Math.abs(t)===1 ? T('One angle in this interval. Exclude 2π.', 'இந்த இடைவெளியில் ஒரே கோணம். 2π சேராது.')
+            : T('Both points have the same horizontal coordinate.', 'இரு புள்ளிகளின் கிடைமட்ட ஆயமும் ஒன்றே.');
+          break;
+        }
+      }
+      return {drawing:`<svg viewBox="0 0 300 192" role="img">${drawing}</svg>`,result,reason};
+    }
     if (kind==='turn') {
       const r = ((a%4)+4)%4, q = (a-r)/4;
       const points = [[1,0],[0,1],[-1,0],[0,-1]];
@@ -292,6 +521,7 @@ window.ReferenceStudy = (() => {
   // Each prompt varies one relationship. A prediction removes the whole answer
   // (including the graph and MathML) while keeping inputs and the question.
   function instrument(route, kind) {
+    const lesson = equationLesson(route,kind);
     const prompts = {
       inverse: T('Where is the inverse of the dot?', 'புள்ளியின் பெருக்கல் நேர்மாறு எங்கே?'),
       laws: T('Does reflecting first change the answer?', 'முதலில் பிரதிபலித்தால் விடை மாறுமா?'),
@@ -319,7 +549,7 @@ window.ReferenceStudy = (() => {
       discriminant: T('How many real zeros?','எத்தனை மெய்ப் பூச்சியங்கள்?'),
       shift: T('Where do the roots move?','மூலங்கள் எங்கே நகரும்?')
     };
-    const fields = {
+    const fields = lesson?.fields || {
       angles: [['k',-6,6,1],['n',-3,3,2]],
       laws: [['a',-2,2,1],['b',-2,2,1]],
       scale: [['a',-2,2,2],['b',-2,2,0]],
@@ -337,8 +567,8 @@ window.ReferenceStudy = (() => {
     const panel = disclosure(route+'/study',T('Explore','ஆராய்க'),'reference-panel');
     const box = el('div','','reference-study');
     box.dataset.studyKind = kind;
-    const question = el('div',prompts[kind],'study-prompt');
-    const rule = {
+    const question = el('div',lesson?.prompt || prompts[kind],'study-prompt');
+    const rule = lesson?.rule || {
       inverse: tex`z=a+bi,\quad z^{-1}=\frac{\bar z}{|z|^2}\ (z\ne0)`,
       laws: 'z=a+bi,\\quad w=1+i',
       axes: tex`z=a+bi,\quad \bar z=a-bi`,
@@ -387,7 +617,7 @@ window.ReferenceStudy = (() => {
       });
     }
     const theorem = ['inverse','laws','axes','scale','angles'].includes(kind);
-    const options = {
+    const options = lesson?.options || {
       arithmetic: ['+ i','− i','× i','÷ i'],
       laws: ['z + w','zw'],
       scale: ['zw','z / w'],
@@ -437,9 +667,34 @@ window.ReferenceStudy = (() => {
     box.append(question,math(rule),...controls.map(c=>c.row),operations,plot,live,buttons);
     if (kind==='equal' || kind==='circle') panel.classList.add('coordinate-lab');
     if (kind==='conjugate' || kind==='signs') panel.classList.add('root-lab');
+    if (lesson) panel.classList.add('root-lab','equation-lab');
     if (theorem) panel.classList.add('theorem-lab');
     panel.append(box);
     const support = {
+      'eq-polynomial': [T('Read the bars from the highest power. Set a to zero, then b too.',
+        'பெரிய அடுக்கிலிருந்து தொடங்குக. முதலில் a ஐயும் பிறகு b ஐயும் பூச்சியமாக்குக.'),'a=b=0\\implies P(x)=1'],
+      'eq-coefficients': [T('The dashed line is the original line divided by a. Look for their shared zero.',
+        'கோடிட்ட கோடு a ஆல் வகுத்த பின் கிடைக்கும். இரண்டும் x அச்சை எங்கு வெட்டுகின்றன?'),tex`2x-1=0\iff x-\tfrac12=0`],
+      'eq-complete': [T('Factor one copy first. Each extra copy repeats both roots.',
+        'முதலில் ஒரு காரணியைப் பிரிக்கவும். ஒவ்வொரு கூடுதல் காரணியும் இரு மூலங்களையும் மீண்டும் தரும்.'),'x^2+1=(x-i)(x+i)'],
+      'eq-surds': [T('Find the nearest perfect squares on either side of q. Compare 8 with 9.',
+        'q இன் இருபுறமும் உள்ள அருகிலுள்ள முழு வர்க்கங்களைக் காண்க. 8 ஐ 9 உடன் ஒப்பிடுக.'),'2^2<8<3^2'],
+      'eq-surd': [T('For rational coefficients the rational and irrational parts must vanish separately. Compare q = 2 and 4.',
+        'விகிதமுறு கெழுக்களுக்கு விகிதமுறு, விகிதமுறாப் பகுதிகள் தனித்தனியே பூச்சியமாக வேண்டும். q = 2, 4 ஐ ஒப்பிடுக.'),tex`(x-p)^2-q=0`],
+      'eq-radicals': [T('Square once to isolate the product. Test whether q and 2q are squares before applying the theorem.',
+        'பெருக்கலைத் தனிப்படுத்த ஒருமுறை வர்க்கப்படுத்துக. q, 2q முழு வர்க்கங்களா எனச் சோதிக்கவும்.'),tex`x^2-2-q=\pm2\sqrt{2q}`],
+      'eq-structure': [T('Replace each square by y. Try a negative value, zero and 4.',
+        'ஒவ்வொரு வர்க்கத்தையும் y என மாற்றுக. a க்கு எதிர்ம எண், பூச்சியம், 4 ஆகியவற்றை முயல்க.'),tex`y=x^2\ge0`],
+      'eq-geometry': [T('Compare the distance of the line from the centre with the radius.',
+        'மையத்திலிருந்து கோட்டின் தொலைவை ஆரத்துடன் ஒப்பிடுக.'),tex`|c|=R\implies x=0`],
+      'eq-progressions': [T('Read the roots from left to right. For HP take reciprocals before comparing gaps.',
+        'இடமிருந்து வலமாக மூலங்களைப் படிக்கவும். இசைத் தொடரில் தலைகீழ்களின் வித்தியாசங்களை ஒப்பிடுக.'),tex`\mathrm{AP}:\ m-r=s-m`],
+      'eq-rational': [T('Reduce first. Test each candidate by substitution. The large ring marks your fraction.',
+        'முதலில் சுருக்குக. பின் பிரதியிட்டுச் சோதிக்கவும். பெரிய வளையம் உங்கள் பின்னத்தைக் குறிக்கும்.'),tex`p\mid 3,\quad q\mid 2`],
+      'eq-reciprocal': [T('Compare the bars from the two ends. For Type II multiply Q by x − 1.',
+        'இரு முனைகளிலிருந்து பட்டைகளை ஒப்பிடுக. வகை II க்கு Q ஐ x − 1 ஆல் பெருக்குக.'),tex`Q(k)=Q(1/k)=0`],
+      'eq-constraints': [T('Cosine is the horizontal coordinate on the unit circle. Count the intersections.',
+        'அலகு வட்டத்தில் கிடைமட்ட ஆயமே கோசைன் மதிப்பு. வெட்டுப்புள்ளிகளை எண்ணுக.'),tex`-1\le\cos x\le1`],
       inverse: [T('Reflect in the real axis, then divide both coordinates by the squared length. Try a = b = 0.',
         'மெய் அச்சில் பிரதிபலித்து இரு ஆயங்களையும் நீளத்தின் வர்க்கத்தால் வகுக்கவும். a = b = 0 என முயல்க.'),tex`(1+i)^{-1}=\frac{1-i}{2}`],
       laws: [T('The dot is the sum or product. Its reflection is the ring. Check by conjugating each number first.',
@@ -619,7 +874,7 @@ window.ReferenceStudy = (() => {
           unity ? 'library-3/theorems/complete' : 'library-2/definitions/roots-of-unity','glee-link-pill'));
       panels.push(bridge);
     }
-    const task = practice(kind || (route.startsWith('library-3/') && id));
+    const task = practice(kind?.startsWith('eq-') ? id : kind || (route.startsWith('library-3/') && id));
     if (task) {
       const [prompt,given,help,answer] = task;
       const panel = disclosure(route+'/practice',T('Try on paper','தாளில் முயல்க'),'reference-practice');
