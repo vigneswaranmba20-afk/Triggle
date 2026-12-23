@@ -800,7 +800,7 @@ main[data-route^="library-2/"] .glee-shell:is(.glee-group-definitions,.glee-grou
   & .book-paper > :is(.reference-panel,.glee-lab,.ch2-prediction) {border:0;margin-block:.65rem}
   & :is(.reference-panel,.glee-lab) > summary {
     margin:.45rem var(--edge);padding:.5rem .75rem;border-radius:.7rem;
-    color:white;background:var(--book-green);font-weight:650;min-height:48px;
+    color:white;background:var(--book-green);font-weight:650;min-height:48px;box-sizing:border-box;
   }
   & :is(.reference-panel,.glee-lab)[open] > summary {background:#144b40}
   & :is(.reference-panel,.glee-lab) > summary::after {
@@ -813,7 +813,7 @@ main[data-route^="library-2/"] .glee-shell:is(.glee-group-definitions,.glee-grou
   }
   & .ch2-prediction .glee-link-pill {display:flex;box-sizing:border-box;width:fit-content}
   & .calm-detail > summary:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}
-  @media (hover:hover) {
+  @media (hover:hover) and (pointer:fine) {
     & .calm-top-nav a:hover, & .book-row:hover {background:#e6f2eb}
     & :is(.reference-panel,.glee-lab) > summary:hover {background:#074939}
     & .ch2-prediction > summary:hover {background:#f6ecd3}

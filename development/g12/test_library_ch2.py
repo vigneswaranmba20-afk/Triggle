@@ -768,6 +768,12 @@ def run(url, shots):
                             'de-moivre-powers': ['q>0', '0^0'],
                         }.get(ids[i], []):
                             assert token in visible, (route, token)
+                    explore = article.locator('.reference-panel > summary,.glee-lab > summary')
+                    expect(explore).to_have_count(1)
+                    expect(explore).to_be_visible()
+                    expect(explore).to_have_css('background-color', 'rgb(9, 93, 75)')
+                    size = explore.evaluate("s => [s.offsetHeight, getComputedStyle(s).minHeight]")
+                    assert size[0] >= 48, (route, lang, size)
                     check = article.locator('.ch2-prediction')
                     expect(check).to_have_count(1)
                     expect(check.locator('p')).not_to_be_visible()
@@ -779,10 +785,6 @@ def run(url, shots):
                     assert target.startswith('#library-2/') and target != '#' + route
                     check.locator('summary').press('Enter')
                     expect(check.locator('p')).not_to_be_visible()
-                    explore = article.locator('.reference-panel > summary,.glee-lab > summary')
-                    expect(explore).to_have_count(1)
-                    assert explore.evaluate("""s => s.offsetHeight >= 48 &&
-                        getComputedStyle(s).backgroundColor === 'rgb(9, 93, 75)'"""), route
                     test_lab(page, route, lang, shots)
                     open_explanations(page)
                     if route == 'library-2/definitions/imaginary-unit':
