@@ -860,7 +860,7 @@ def check_chapter_six_labs(page):
                     actual = result.locator('annotation').all_text_contents()
                     assert len(actual) == len(expected_values) + int('/theorems/' in route)
                     assert all(a.endswith(b) for a, b in zip(actual, expected_values))
-                    expect(box.locator('svg')).to_have_count(1)
+                    expect(box.locator('.study-plot > svg')).to_have_count(1)
                 assert box.evaluate("""async e=>{
                     await document.fonts.ready;
                     await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
@@ -870,7 +870,7 @@ def check_chapter_six_labs(page):
                         f.matches('.formula')?f.scrollWidth<=f.clientWidth+1:f.offsetHeight>=44);
                 }"""), (route, lang, width)
                 box.locator('[aria-expanded]').tap()
-                expect(box.locator('svg,.study-result annotation')).to_have_count(0)
+                expect(box.locator('.study-plot > svg,.study-result annotation')).to_have_count(0)
                 box.locator('[aria-expanded]').tap()
                 box.locator('button').last.tap()
                 assert initial == result.inner_text()
