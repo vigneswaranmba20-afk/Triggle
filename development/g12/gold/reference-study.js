@@ -1900,12 +1900,117 @@ window.ReferenceStudy = (() => {
         T('The slope and intercept are reciprocals here.', 'இங்கு சாய்வும் வெட்டுத்துண்டும் ஒன்றுக்கொன்று தலைகீழ் மதிப்புகள்.'));
   }
 
+  const foundationRoutes = new Set([
+    ...['vector','work','torque'].flatMap(id=>['definitions','formulas'].map(g=>'library-6/'+g+'/'+id)),
+    ...['laws','triangle'].flatMap(id=>['formulas','theorems'].map(g=>'library-6/'+g+'/'+id))
+  ]);
   const vectorRoutes = new Set([
+    ...foundationRoutes,
     'library-6/definitions/products','library-6/formulas/products','library-6/theorems/products',
     'library-6/definitions/projection','library-6/formulas/projection'
   ]);
 
+  function foundationLesson(route) {
+    const [,group,id]=route.split('/');
+    const theorem=group==='theorems';
+    const [symbol,min,max,hint]={
+      vector:['t',-3,3,tex`\vec v=t(3,4,0)`],
+      laws:['x',-3,3,tex`\vec a=2\hat i,\quad\vec b=\hat i+x\hat j`],
+      triangle:['A°',15,165,tex`b=3,\quad c=4`],
+      work:['θ°',0,180,tex`F=3\,\mathrm N,\quad d=2\,\mathrm m`],
+      torque:['y',-4,4,tex`\vec r=2\hat i\,\mathrm m,\quad\vec F=y\hat j\,\mathrm N`]
+    }[id];
+    const [start,question,...check]={
+      'definitions/vector':[1,T('Change the sign of t. What happens to the arrow?', 't இன் குறியை மாற்றுக. அம்பு என்ன ஆகும்?'),
+        T('Can opposite arrows have equal lengths?', 'எதிர்த்திசை அம்புகளின் நீளங்கள் சமமாகுமா?'),
+        tex`|-\vec v|=|\vec v|`,T('Yes. Squaring each component removes its sign.', 'ஆம். ஒவ்வொரு கூறையும் வர்க்கமாக்கும்போது குறி மறையும்.'),'formulas/vector'],
+      'formulas/vector':[-2,T('Can you make a unit vector at zero?', 'பூச்சியத்தில் அலகு வெக்டர் கிடைக்குமா?'),
+        T('Why divide by length?', 'நீளத்தால் ஏன் வகுக்கிறோம்?'),
+        tex`|\hat v|=\dfrac{|\vec v|}{|\vec v|}=1`,T('For a nonzero vector the length becomes one and direction stays fixed.', 'பூச்சியமற்ற வெக்டரின் நீளம் ஒன்றாகும். திசை மாறாது.'),'definitions/projection'],
+      'formulas/laws':[2,T('Change x. Which product stays fixed?', 'x ஐ மாற்றுக. எந்தப் பெருக்கல் மாறாது?'),
+        T('When are both cross products zero?', 'இரு குறுக்குப் பெருக்கல்களும் எப்போது பூச்சியமாகும்?'),
+        tex`x=0\Rightarrow\vec b=\hat i`,T('Both arrows then lie along the horizontal axis.', 'அப்போது இரு அம்புகளும் கிடை அச்சில் அமையும்.'),'theorems/laws'],
+      'theorems/laws':[-2,T('Why do the two cross products cancel?', 'இரு குறுக்குப் பெருக்கல்களும் ஏன் நீங்குகின்றன?'),
+        T('What if both factors are the same?', 'இரு காரணிகளும் ஒன்றெனில் என்ன ஆகும்?'),
+        tex`\vec u\times\vec u=\vec0`,T('The two copies enclose zero area.', 'ஒரே வெக்டரின் இரு பிரதிகள் தரும் பரப்பளவு பூச்சியம்.'),'definitions/products'],
+      'formulas/triangle':[30,T('Compare 30° and 150°. Is the area equal?', '30°, 150° இல் பரப்பளவு சமமா?'),
+        T('Why is the opposite side longer at 150°?', '150° இல் எதிர்ப்பக்கம் ஏன் நீளமாகிறது?'),
+        tex`\cos150^\circ=-\cos30^\circ`,T('Subtracting a negative term increases the squared length.', 'எதிர்ம உறுப்பைக் கழிக்கும்போது நீளத்தின் வர்க்கம் அதிகரிக்கும்.'),'theorems/triangle'],
+      'theorems/triangle':[90,T('Which angle gives the greatest height?', 'எக்கோணத்தில் உயரம் மிக அதிகம்?'),
+        T('Why halve the parallelogram area?', 'இணைகரப் பரப்பளவை ஏன் பாதியாக்குகிறோம்?'),
+        tex`2K=bc\sin A`,T('A diagonal makes two congruent triangles.', 'ஒரு மூலைவிட்டம் இரு சர்வசம முக்கோணங்களைத் தரும்.'),'formulas/triangle'],
+      'definitions/work':[60,T('When does the force do no work?', 'எப்போது விசை செய்யும் வேலை பூச்சியம்?'),
+        T('Can the object still move?', 'அப்போதும் பொருள் நகருமா?'),
+        tex`W=3(2)\cos90^\circ=0`,T('Yes. This force has no component along the motion.', 'ஆம். இயக்கத் திசையில் இவ்விசைக்குக் கூறு இல்லை.'),'formulas/work'],
+      'formulas/work':[120,T('When does work become negative?', 'வேலை எப்போது எதிர்மமாகும்?'),
+        T('What if the force points directly back?', 'விசை நேரெதிராக இருந்தால் என்ன ஆகும்?'),
+        tex`W=6\cos180^\circ=-6\,\mathrm J`,T('The entire force opposes the displacement.', 'முழு விசையும் இடப்பெயர்ச்சிக்கு எதிராக உள்ளது.'),'definitions/torque'],
+      'definitions/torque':[3,T('Reverse the force. Which way will the arm turn?', 'விசையை எதிராக்குக. தண்டு எத்திசையில் சுழலும்?'),
+        T('What if the force acts through the pivot?', 'விசையின் செயல்கோடு மையம் வழிச் சென்றால்?'),
+        tex`d_\perp=0\Rightarrow\vec\tau=\vec0`,T('The perpendicular distance is zero.', 'செங்குத்துத் தொலைவு பூச்சியம்.'),'formulas/torque'],
+      'formulas/torque':[-2,T('Double y. What happens to the torque?', 'y ஐ இரட்டிப்பாக்குக. திருப்புத்திறன் என்ன ஆகும்?'),
+        T('Why does order matter?', 'வரிசை ஏன் முக்கியம்?'),
+        tex`\vec F\times\vec r=-\vec\tau`,T('Use position first. Swapping reverses nonzero torque.', 'முதலில் நிலை வெக்டரை இடுக. வரிசை மாறினால் பூச்சியமற்ற திருப்புத்திறனின் திசை மாறும்.'),'formulas/laws']
+    }[group+'/'+id];
+    return {id,symbol,min,max,hint,start,question,check,step:1,
+      draw:v=>foundationDiagram(id,v,theorem)};
+  }
+
+  function foundationDiagram(id,v,theorem) {
+    const line=(x,y,u,w,cls='guide')=>`<path class="${cls}" d="M${x} ${y}L${u} ${w}"/>`;
+    const label=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
+    const arrow=(x,y,dx,dy,color='#166353')=>!dx&&!dy?'':`<g transform="translate(${x} ${y}) rotate(${Math.atan2(dy,dx)*180/Math.PI})" stroke="${color}">
+      <path d="M0 0H${Math.hypot(dx,dy)}m-8 -4l8 4-8 4"/></g>`;
+    const dot=(x,y)=>`<circle class="point" cx="${x}" cy="${y}" r="3"/>`;
+    const plum='#793974';
+    const show=n=>(Math.abs(n-Math.round(n))<1e-9?'=':tex`\approx `)+Number(n.toFixed(2));
+    const view=(body,result,reason)=>({drawing:`<svg role="img" viewBox="0 0 300 170">${body}</svg>`,result,reason});
+    if(id==='vector'){
+      const x=150+18*v,y=85-24*v;
+      return view(line(25,85,275,85,'axes')+line(150,7,150,163,'axes')+
+        line(x,85,x,y)+arrow(150,85,x-150,y-85)+dot(150,85)+label(x+23,y+5,v?'v':'0'),
+        [tex`\vec v=(${3*v},${4*v},0),\quad|\vec v|=${5*Math.abs(v)}`,
+          ...(v?[tex`\hat v=\dfrac{1}{5}(${3*Math.sign(v)},${4*Math.sign(v)},0)`]:[])],
+        !v?T('Zero length. Division by zero is undefined.', 'நீளம் பூச்சியம். பூச்சியத்தால் வகுக்க முடியாது.'):
+          v<0?T('Negative t reverses direction.', 'எதிர்ம t திசையை மாற்றும்.'):T('Positive t preserves direction.', 'நேர்ம t திசையை மாற்றாது.'));
+    }
+    if(id==='laws'){
+      const y=85-22*v;
+      return view(`<path fill="#e0eee5" stroke-width="1" d="M117 85L139 ${y}h44L161 85Z"/>`+
+        arrow(117,85,44,0)+arrow(117,85,22,y-85,plum)+label(175,90,'a')+label(127,v?y+5:67,'b'),
+        [tex`\vec a\times\vec b=${2*v}\hat k`,tex`\vec b\times\vec a=${-2*v}\hat k`,
+          theorem?tex`(${2*v})+(${-2*v})=0`:tex`\vec a\cdot\vec b=\vec b\cdot\vec a=2`],
+        theorem?T('The two signed coefficients add to zero.', 'இரு கெழுக்களின் கூடுதல் பூச்சியம்.'):
+          T('Only the vertical component changes.', 'செங்குத்துக் கூறு மட்டுமே மாறும்.'));
+    }
+    if(id==='torque'){
+      return view(line(46,85,200,85,'axes')+dot(46,85)+dot(200,85)+label(46,106,'O')+
+        label(122,76,'2 m')+arrow(200,85,0,-17*v,plum)+label(223,90-17*v,'F'),
+        [tex`\tau_z=2(${v})=${2*v}\,\mathrm{N\,m}`],
+        v>0?T('Anticlockwise, out of the page.', 'கடிகார எதிர்த்திசை. தாளிலிருந்து வெளியே.'):
+        v<0?T('Clockwise, into the page.', 'கடிகாரத் திசை. தாளின் உள்ளே.'):T('No force, no turning effect.', 'விசை இல்லை. சுழல் விளைவு இல்லை.'));
+    }
+    const a=v*Math.PI/180,c=Math.cos(a),s=Math.sin(a);
+    const x=130+102*c,y=136-102*s;
+    if(id==='work'){
+      return view(line(12,136,288,136,'axes')+line(x,y,x,136)+arrow(130,136,x-130,y-136,plum)+
+        arrow(130,136,68,0)+label(x,y-10,'F')+label(198,156,'d')+label(130,156,'0'),
+        [tex`W=6\cos ${v}^\circ${show(6*c)}\,\mathrm J`],
+        v===90?T('Perpendicular force does zero work.', 'செங்குத்து விசை செய்யும் வேலை பூச்சியம்.'):
+        v<90?T('The force helps the motion.', 'விசை இயக்கத்திற்கு உதவுகிறது.'):T('The force opposes the motion.', 'விசை இயக்கத்தை எதிர்க்கிறது.'));
+    }
+    return view(line(12,136,288,136,'axes')+`<path fill="#e0eee5" d="M130 136H266L${x} ${y}Z"/>`+
+      line(x,y,x,136)+label(130,157,'A')+label(266,157,'B')+label(x,y-9,'C'),
+      [tex`a=\sqrt{25-24\cos ${v}^\circ}${show(Math.sqrt(25-24*c))}`,
+       tex`K=6\sin ${v}^\circ${show(6*s)}`],
+      v===90?T('Maximum height and area.', 'உயரமும் பரப்பளவும் உச்சம்.'):
+      v>90?T('The altitude meets the extended base.', 'குத்துயரம் நீட்டிய அடிப்பக்கத்தைச் சந்திக்கும்.'):
+      T('The altitude meets the base inside AB.', 'குத்துயரம் AB இல் விழுகிறது.'));
+  }
+
+
   function vectorLesson(route) {
+    if (foundationRoutes.has(route)) return foundationLesson(route);
     const [,group,id] = route.split('/');
     const projection = id === 'projection', theorem = group === 'theorems';
     const [start,question,...check] = {
