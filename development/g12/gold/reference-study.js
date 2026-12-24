@@ -1904,7 +1904,119 @@ window.ReferenceStudy = (() => {
     ...['vector','work','torque'].flatMap(id=>['definitions','formulas'].map(g=>'library-6/'+g+'/'+id)),
     ...['laws','triangle'].flatMap(id=>['formulas','theorems'].map(g=>'library-6/'+g+'/'+id))
   ]);
+  const tripleRoutes = new Set(['library-6/definitions/determinant',
+    ...['determinant','cyclic','linear','flat','dependent','scale'].flatMap(id=>
+      ['formulas','theorems'].map(group=>'library-6/'+group+'/'+id))
+  ]);
+
+  function tripleLesson(route) {
+    const [,group,id]=route.split('/');
+    const [start,question,...check]={
+      'definitions/determinant':[-1,T('Move h through zero. Can volume be negative?', 'h ஐப் பூச்சியம் வழியே நகர்த்துக. கனஅளவு எதிர்மமாகுமா?'),
+        T('Why take the absolute value?', 'ஏன் தனிமதிப்பு எடுக்கிறோம்?'),tex`V=|-6|=6`,
+        T('The sign tells us which side of the base the edge reaches.', 'விளிம்பு அடித்தளத்தின் எப்பக்கம் செல்கிறது என்பதைக் குறி காட்டும்.'),'formulas/determinant'],
+      'formulas/determinant':[2,T('What does one extra unit of h add to the product?', 'h ஒன்று அதிகரித்தால் முப்பெருக்கல் எவ்வளவு கூடும்?'),
+        T('Where does six come from?', 'ஆறு எங்கிருந்து வந்தது?'),tex`|2\hat i\times3\hat j|=2(3)=6`,
+        T('The perpendicular base edges form a rectangle.', 'செங்குத்தான அடிவிளிம்புகள் செவ்வகத்தை உருவாக்கும்.'),'theorems/determinant'],
+      'theorems/determinant':[1,T('Which determinant row changes with h?', 'h உடன் அணிக்கோவையின் எந்த நிரை மாறும்?'),
+        T('Which cofactor multiplies h?', 'h ஐப் பெருக்கும் இணைக்காரணி எது?'),tex`C_{33}=2(3)-0(0)=6`,
+        T('Delete row three and column three to see the base determinant.', 'மூன்றாம் நிரையையும் மூன்றாம் நிரலையும் நீக்கினால் அடித்தள அணிக்கோவை கிடைக்கும்.'),'formulas/cyclic'],
+      'formulas/cyclic':[1,T('Try orders 1 to 3. Does the sign change?', '1 முதல் 3 வரை முயல்க. குறி மாறுமா?'),
+        T('Where does the first vector go in a cycle?', 'சுழற்சியில் முதல் வெக்டர் எங்கே செல்லும்?'),tex`[a,b,c]=[b,c,a]`,
+        T('Move it to the end and keep the other two in order.', 'மற்ற இரண்டின் வரிசையை மாற்றாமல் முதலாவதைக் கடைசிக்கு நகர்த்துக.'),'theorems/cyclic'],
+      'theorems/cyclic':[4,T('Compare orders 1 and 4. Which pair swapped?', '1, 4 வரிசைகளில் எந்த இரு வெக்டர்கள் இடம் மாறின?'),
+        T('Why do two swaps restore the sign?', 'இருமுறை மாற்றினால் பழைய குறி வருவது ஏன்?'),tex`(-1)(-1)=1`,
+        T('Each row exchange multiplies the determinant by minus one.', 'ஒவ்வொரு நிரை மாற்றத்திலும் அணிக்கோவை மதிப்பை எதிர் ஒன்றால் பெருக்குகிறோம்.'),'definitions/determinant'],
+      'formulas/linear':[1,T('Which t cancels the initial height?', 'எந்த t தொடக்க உயரத்தைப் பூச்சியமாக்கும்?'),
+        T('Why does the horizontal part add nothing?', 'கிடைக் கூறு ஏன் பங்களிப்பதில்லை?'),tex`[\hat i,\hat j,\hat i]=0`,
+        T('Two rows are identical.', 'இரு நிரைகளும் ஒரே மாதிரியானவை.'),'theorems/linear'],
+      'theorems/linear':[-1,T('Increase t by one. How much does the product grow?', 't ஒன்றால் கூடினால் முப்பெருக்கல் எவ்வளவு கூடும்?'),
+        T('Which two rows stay fixed?', 'எந்த இரு நிரைகள் மாறாது?'),tex`L(c)=[\hat i,\hat j,c]`,
+        T('The first two stay fixed, so the third row has constant cofactors.', 'முதல் இரு நிரைகள் மாறாததால் மூன்றாம் நிரையின் இணைக்காரணிகள் மாறா.'),'formulas/flat'],
+      'formulas/flat':[0,T('When does the solid collapse into a plane?', 'எப்போது திண்மம் ஒரே தளத்தில் அமையும்?'),
+        T('Must an edge be zero?', 'ஒரு விளிம்பு பூச்சியமாக வேண்டுமா?'),tex`[\hat i,\hat j,\hat i+\hat j]=0`,
+        T('No. A diagonal of the base is already in its plane.', 'இல்லை. அடித்தளத்தின் மூலைவிட்டம் அதே தளத்தில் உள்ளது.'),'theorems/flat'],
+      'theorems/flat':[-2,T('Below the base, are the edges coplanar?', 'விளிம்பு அடித்தளத்திற்குக் கீழே சென்றால் மூன்றும் ஒருதளத்தில் அமையுமா?'),
+        T('What if the base edges are parallel?', 'அடிவிளிம்புகள் இணையாக இருந்தால்?'),tex`a\times b=\vec0`,
+        T('The base area is then zero for every height.', 'எந்த உயரத்திற்கும் அடிப்பரப்பு பூச்சியம்.'),'formulas/dependent'],
+      'formulas/dependent':[0,T('When does c equal a plus b?', 'எப்போது c என்பது a, b இன் கூடுதலாகும்?'),
+        T('Which coefficients give zero then?', 'அப்போது எந்தக் கெழுக்கள் பூச்சியத்தைத் தரும்?'),tex`a+b-c=\vec0`,
+        T('At least one coefficient must be nonzero.', 'குறைந்தது ஒரு கெழுவாவது பூச்சியமற்றதாக வேண்டும்.'),'theorems/dependent'],
+      'theorems/dependent':[1,T('Can a and b alone produce a vertical step?', 'a, b மட்டும் செங்குத்து நகர்வைத் தருமா?'),
+        T('What forces the coefficient of c to vanish?', 'c இன் கெழு ஏன் பூச்சியமாக வேண்டும்?'),tex`th=0,\ h\ne0\Rightarrow t=0`,
+        T('Only c has a vertical part when h is nonzero.', 'h பூச்சியமற்றபோது c இல் மட்டுமே செங்குத்துக் கூறு உள்ளது.'),'formulas/scale'],
+      'formulas/scale':[2,T('Compare t = 2 and −2. What stays equal?', 't மதிப்புகள் 2, −2 எனில் எது மாறாது?'),
+        T('Which factor scales physical volume?', 'கனஅளவை மாற்றும் காரணி எது?'),tex`V'=|\det M|V`,
+        T('A negative factor also reverses orientation.', 'எதிர்மக் காரணி அமைவுத் திசையையும் மாற்றும்.'),'theorems/scale'],
+      'theorems/scale':[0,T('Set t to zero. Why does the volume vanish?', 't ஐப் பூச்சியமாக்குக. கனஅளவு ஏன் மறைகிறது?'),
+        T('Can a flat original become solid this way?', 'தட்டையான அமைப்பு இம்முறையில் திண்மமாகுமா?'),tex`\det(M)\cdot0=0`,
+        T('Combinations of coplanar edges stay in their plane.', 'ஒருதள விளிம்புகளின் நேரியல் சேர்க்கைகள் அதே தளத்தில் அமையும்.'),'definitions/determinant']
+    }[group+'/'+id];
+    const [symbol,min,max,hint]={
+      determinant:['h',-3,3,tex`a=2\hat i,\ b=3\hat j,\ c=h\hat k`],
+      cyclic:['n',1,6,tex`a=\hat i,\ b=\hat j,\ c=\hat k`],
+      linear:['t',-3,2,tex`c=\hat i+(1+t)\hat k`],
+      flat:['h',-3,3,tex`a=\hat i,\ b=\hat j,\ c=a+b+h\hat k`],
+      dependent:['h',-3,3,tex`a=\hat i,\ b=\hat j,\ c=a+b+h\hat k`],
+      scale:['t',-2,2,tex`a=\hat i,\ b=\hat j,\ c=2t\hat k`]
+    }[id];
+    return {id,start,question,check,symbol,min,max,hint,step:1,draw:v=>tripleView(id,v)};
+  }
+
+  function tripleView(id,v) {
+    const order=['abc','bca','cab','bac','acb','cba'];
+    const cyclic=id==='cyclic', scale=id==='scale', linear=id==='linear';
+    const diagonal=id==='flat'||id==='dependent';
+    const h=cyclic?1:scale?2*v:linear?1+v:v;
+    const base=id==='determinant'?6:1;
+    const signed=cyclic && v>3?-1:base*h;
+    const names=cyclic?order[v-1]:'abc';
+    // Oblique projection, with the same right-handed axes as the volume figure.
+    const a=base===6?[42,28]:[36,24], b=base===6?[132,0]:[78,0];
+    const add=([x,y],[u,w])=>[x+u,y+w];
+    const foot=diagonal?add(a,b):linear?a:[0,0];
+    const c=add(foot,[0,-h*(cyclic?64:scale?16:22)]);
+    const corners=[[0,0],a,add(a,b),b];
+    const face=shift=>corners.map(p=>add(p,shift).join(',')).join(' ');
+    const stroke=(p,q,cls)=>`<path class="${cls}" d="M${p}L${q}"/>`;
+    const label=([x,y],name,dx,dy)=>`<text x="${x+dx}" y="${y+dy}">${name}</text>`;
+    const mark=k=>cyclic?(names.indexOf(k)+1)+'.'+k:k;
+    const ox=150-(a[0]+b[0]+foot[0])/2, oy=100-(a[1]+foot[1]+c[1])/2;
+    const drawing=`<svg role="img" viewBox="0 0 300 200"><g transform="translate(${ox} ${oy})">
+      <polygon points="${face([0,0])}" fill="#d9eee6"/>
+      ${h?`<polygon points="${face(c)}" fill="#f2e3ef" fill-opacity=".55" class="accent"/>
+        ${corners.map(p=>stroke(p,add(p,c),'axes')).join('')}`:''}
+      ${h&&(linear||diagonal)?stroke(foot,c,'guide'):''}
+      ${stroke([0,0],c,'accent')}<circle cx="0" cy="0" r="3" class="point"/>
+      <circle cx="${c[0]}" cy="${c[1]}" r="4" fill="#793974" stroke="none"/>
+      ${label(a,mark('a'),-10,17)}${label(b,mark('b'),15,4)}
+      ${label(c,mark('c'),linear||diagonal?16:-18,4)}
+      </g></svg>`;
+    let result=[tex`S=6(${h})=${signed}`,tex`V=|S|=${Math.abs(signed)}`];
+    let reason=h===0?T('Zero height, zero volume.', 'உயரமும் கனஅளவும் பூச்சியம்.'):
+      h<0?T('Below the base. The product is negative.', 'அடித்தளத்திற்குக் கீழே. முப்பெருக்கல் எதிர்மம்.'):
+      T('Above the base. The product is positive.', 'அடித்தளத்திற்கு மேலே. முப்பெருக்கல் நேர்மம்.');
+    if(cyclic){
+      result=[tex`[${names.split('').join(',')}] =${signed}`,tex`V=1`];
+      reason=v<=3?T('Cyclic order preserves orientation.', 'சுழற்சி வரிசையில் அமைவுத் திசை மாறாது.'):
+        T('One swap from abc reverses the sign.', 'abc இல் ஒரு பரிமாற்றம் குறியை மாற்றும்.');
+    }else if(linear){
+      result=[tex`[\hat i,\hat j,c]=1+(${v})=${h}`,tex`V=${Math.abs(h)}`];
+      reason=T('With i and j fixed, only height contributes.', 'i, j மாறாதபோது உயரம் மட்டுமே பங்களிக்கும்.');
+    }else if(diagonal){
+      result=[id==='flat'?tex`[a,b,c]=${h}`:tex`c-a-b=${h}\hat k`,tex`V=${Math.abs(h)}`];
+      reason=h?T('The third edge leaves the plane. Independent.', 'மூன்றாம் விளிம்பு தளத்தில் இல்லை. நேரியல் சார்பற்றவை.'):
+        T('The third edge is the base diagonal. Dependent.', 'மூன்றாம் விளிம்பு அடித்தள மூலைவிட்டம். நேரியல் சார்புடையவை.');
+    }else if(scale){
+      result=[tex`S'=(${v})(2)=${h}`,tex`V'=${Math.abs(h)}`];
+      reason=T('Scale the original third edge 2k by t.', 'மூன்றாம் விளிம்பு 2k ஐ t ஆல் பெருக்குக.');
+    }
+    return {drawing,result,reason};
+  }
+
+
   const vectorRoutes = new Set([
+    ...tripleRoutes,
     ...foundationRoutes,
     'library-6/definitions/products','library-6/formulas/products','library-6/theorems/products',
     'library-6/definitions/projection','library-6/formulas/projection'
@@ -2010,6 +2122,7 @@ window.ReferenceStudy = (() => {
 
 
   function vectorLesson(route) {
+    if (tripleRoutes.has(route)) return tripleLesson(route);
     if (foundationRoutes.has(route)) return foundationLesson(route);
     const [,group,id] = route.split('/');
     const projection = id === 'projection', theorem = group === 'theorems';

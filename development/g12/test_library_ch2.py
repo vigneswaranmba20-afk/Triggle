@@ -828,9 +828,15 @@ def check_chapter_six_labs(page):
     expected |= {'library-6/'+group+'/'+topic
                  for topic in ('vector', 'laws', 'triangle', 'work', 'torque')
                  for group in ('formulas', 'theorems' if topic in ('laws', 'triangle') else 'definitions')}
+    triples = {'library-6/definitions/determinant'} | {
+        'library-6/'+group+'/'+topic
+        for topic in ('determinant', 'cyclic', 'linear', 'flat', 'dependent', 'scale')
+        for group in ('formulas', 'theorems')}
+    assert len(triples) == 13 and not expected & triples
+    expected |= triples
     routes = page.evaluate("""() => GoldBooks[6].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-6/'+group+'/'+item.id))""")
-    assert len(expected) == 15 and len(set(routes) - expected) == 62
+    assert len(expected) == 28 and len(set(routes) - expected) == 49
     assert set(page.evaluate('Array.from(ReferenceStudy.vectorRoutes)')) == expected
     main = page.locator('main')
     for width, height in ((360, 802), (390, 844), (412, 915)):
@@ -855,6 +861,12 @@ def check_chapter_six_labs(page):
                 slider.press('Home')
                 topic = route.split('/')[-1]
                 cases = {
+                    'determinant': [(h, ['='+str(6*h), '='+str(abs(6*h))]) for h in (-3, 0, 3)],
+                    'cyclic': [(n, ['=1' if n <= 3 else '=-1', '=1']) for n in range(1, 7)],
+                    'linear': [(t, ['='+str(1+t), '='+str(abs(1+t))]) for t in (-3, -1, 2)],
+                    'flat': [(h, ['='+str(h), '='+str(abs(h))]) for h in (-3, 0, 3)],
+                    'dependent': [(h, ['='+str(h)+r'\hat k', '='+str(abs(h))]) for h in (-3, 0, 3)],
+                    'scale': [(t, ['='+str(2*t), '='+str(abs(2*t))]) for t in (-2, 0, 2)],
                     'projection': [(-4, ['=(-4,0,0)']), (0, ['=(0,0,0)']), (4, ['=(4,0,0)'])],
                     'products': [(0, ['=6', '=0']), (90, ['=0', '=6']), (180, ['=-6', '=0'])],
                     'vector': [(-3, ['=15', '(-3,-4,0)']), (3, ['=15', '(3,4,0)']), (0, ['=0'])],

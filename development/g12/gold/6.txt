@@ -100,34 +100,49 @@ D4FT1 determinant 231-232 252-253 12 6.2 volume
 Scalar triple product and volume|திசையிலி முப்பெருக்கலும் கனஅளவும்
 The scalar triple product is the dot of the first two vectors’ cross product with the third. Its determinant uses the component rows in that order. Its absolute value is parallelepiped volume.|முதல் இரு வெக்டர்களின் குறுக்குப் பெருக்கலுடன் மூன்றாமதன் புள்ளிப் பெருக்கல் திசையிலி முப்பெருக்கல். அணிக்கோவை நிரைகள் அதே வரிசையில் கூறுகளைக் கொண்டவை. அதன் மட்டு இணைகரத் திண்மத்தின் கனஅளவு.
 =[\vec a,\vec b,\vec c]=(\vec a\times\vec b)\cdot\vec c;;=\begin{vmatrix}a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3\end{vmatrix}
+Write S for the signed result and V for the volume. The brackets specify the order of the three edges.|குறியுடன் கூடிய விடையை S எனவும் கனஅளவை V எனவும் குறிப்போம். அடைப்புக்குறிக்குள் மூன்று விளிம்புகளின் வரிசை தரப்பட்டுள்ளது.
+=S=[\vec a,\vec b,\vec c],\qquad V=|S|
+?For a nonzero base area B, the unit normal points along the cross product. The dot product with this normal gives signed height h.|அடிப்பரப்பு B பூச்சியமற்றபோது அலகுச் செங்குத்து வெக்டர் குறுக்குப் பெருக்கலின் திசையில் அமையும். அதனுடன் மூன்றாம் விளிம்பைப் புள்ளிப் பெருக்கினால் குறியுடன் கூடிய உயரம் h கிடைக்கும்.
+=B=|\vec a\times\vec b|,\quad\hat n=\dfrac{\vec a\times\vec b}{B}
+=h=\hat n\cdot\vec c,\quad S=Bh,\quad V=B|h|
 !Expand by the last row. Its cofactors are the components of the cross product.|கடைசி நிரையில் விரிக்க. அதன் இணைக்காரணிகள் குறுக்குப் பெருக்கலின் கூறுகள்.
 >The first cofactor gives the first term below. Cycle indices to obtain the other two.|முதல் இணைக்காரணி கீழுள்ள முதல் உறுப்பைத் தரும். குறியீடுகளைச் சுழற்றி மற்ற இரண்டையும் பெறுக.
 =c_1(a_2b_3-a_3b_2);;+c_2(a_3b_1-a_1b_3);;+c_3(a_1b_2-a_2b_1)
 >The cross magnitude is base area. The projection of the third edge onto its unit direction is signed height. A collapsed base gives zero directly.|குறுக்குப் பெருக்கலின் அளவு அடிப்பரப்பு. அதன் அலகுத் திசையில் மூன்றாம் விளிம்பின் வீழல் குறியுள்ள உயரம். அடிப்பரப்பு சிதைந்தால் நேரடியாகப் பூச்சியம்.
 +The negative orientation still gives volume six.|எதிர்மத் திசையமைப்பிலும் கனஅளவு ஆறு.
-=[2\hat i,3\hat j,-\hat k]=-6,\quad V=6
+=S=[2\hat i,3\hat j,-\hat k]
+=2\hat i\times3\hat j=6\hat k
+=S=6\hat k\cdot(-\hat k)=6(-1)=-6
+=V=|-6|=6
 
 FT2 cyclic 232-233 253-254 13 6.2
 Cyclic order|சுழற்சி வரிசை
 Cycling the three vectors preserves the scalar triple product. Swapping just two reverses its sign.|மூன்று வெக்டர்களைச் சுழற்சியாக மாற்றினால் திசையிலி முப்பெருக்கல் மாறாது. இரண்டை மட்டும் மாற்றினால் குறி மாறும்.
 =(\vec a\times\vec b)\cdot\vec c=\vec a\cdot(\vec b\times\vec c)
+=[\vec a,\vec b,\vec c]=[\vec b,\vec c,\vec a];;=[\vec c,\vec a,\vec b]
 !A cyclic permutation uses two row swaps in the determinant.|அணிக்கோவையில் சுழற்சி மாற்றத்துக்கு இருமுறை நிரை மாற்றம் தேவை.
 >Write the rows in their original order. Exchange the first pair and then the last pair.|நிரைகளைத் தொடக்க வரிசையில் எழுதுக. முதல் சோடியையும் பின் கடைசிச் சோடியையும் மாற்றுக.
 =[\vec a,\vec b,\vec c]=-[\vec b,\vec a,\vec c];;=[\vec b,\vec c,\vec a]
 >Use symmetry of the final dot product. Moving the cross without preserving cyclic order would insert a minus sign.|கடைசிப் புள்ளிப் பெருக்கலின் சமச்சீரைப் பயன்படுத்துக. சுழற்சி வரிசை தவறினால் எதிர்க்குறி வரும்.
 +The orientation is unchanged.|திசையமைப்பு மாறவில்லை.
+=\hat j\times\hat k=\hat i,\quad\hat i\cdot\hat i=1
 =[\hat j,\hat k,\hat i]=[\hat i,\hat j,\hat k]=1
 
 FT3 linear 234 254 17 6.2
 Linearity in each position|ஒவ்வோர் இடத்திலும் நேரியல் தன்மை
 Fix any two vectors. The scalar triple product L is linear in the remaining vector for real scalars.|எந்த இரு வெக்டர்களையும் நிலைப்படுத்துக. எஞ்சிய வெக்டரில் திசையிலி முப்பெருக்கல் L மெய் மாறிலிகளுக்கு நேரியல்.
 =L(s\vec u+t\vec v)=sL(\vec u)+tL(\vec v)
+?For example, fix the first two rows. The cross product of these rows is constant. Take its dot product with the changing third row.|எடுத்துக்காட்டாக முதல் இரு நிரைகளை நிலையாக வைக்கவும். அவற்றின் குறுக்குப் பெருக்கல் மாறாது. அதை மாறும் மூன்றாம் நிரையுடன் புள்ளிப் பெருக்குக.
+=L(\vec c)=[\hat i,\hat j,\vec c]=\hat k\cdot\vec c
+=L(\hat i+\hat k)=0+1=1;;L(\hat i+\hat k+t\hat k)=1+t
 !Expand the determinant along the variable row.|மாறும் நிரை வழியே அணிக்கோவையை விரிக்க.
 >Its three cofactors A, B, C depend only on the fixed rows. The expression is a weighted sum.|அதன் மூன்று இணைக்காரணிகள் A, B, C நிலையான நிரைகளை மட்டும் சாரும். கோவை எடையிட்ட கூடுதல்.
 =L(\vec u)=Au_1+Bu_2+Cu_3
 >Substituting the combination and grouping the two scalar multiples proves the formula in every row.|நேரியல் சேர்க்கையைப் பிரதியிட்டு இரு மடங்குகளைப் பிரிக்க ஒவ்வொரு நிரைக்கும் முடிவு கிடைக்கும்.
 +The repeated direction contributes zero.|மீளும் திசையின் பங்கு பூச்சியம்.
-=[2\hat i+\hat j,\hat j,\hat k]=2
+=[2\hat i+\hat j,\hat j,\hat k]
+==2[\hat i,\hat j,\hat k]+[\hat j,\hat j,\hat k]
+==2(1)+0=2
 
 FT4 flat 234 255 14 6.2
 Zero volume and coplanarity|பூச்சியக் கனஅளவும் ஒருதள அமைவும்
@@ -138,29 +153,40 @@ Three nonzero vectors placed at a common origin are coplanar exactly when their 
 =\vec n=\vec a\times\vec b,\quad\vec n\cdot\vec c=0
 >This equation puts the third direction in exactly the plane perpendicular to n, and every vector there satisfies it.|இச்சமன்பாடு மூன்றாம் திசையை n க்குச் செங்குத்தான அதே தளத்தில் வைக்கும். அத்தளத்தின் எல்லா வெக்டர்களும் இதை நிறைவு செய்யும்.
 +Adding two base edges stays in their plane.|இரு அடிவிளிம்புகளின் கூடுதல் அதே தளத்தில் உள்ளது.
-=[\hat i,\hat j,\hat i+\hat j]=0
+=[\hat i,\hat j,\hat i+\hat j]
+==(\hat i\times\hat j)\cdot(\hat i+\hat j)
+==\hat k\cdot(\hat i+\hat j)=0+0=0
 
 FT5 dependent 234-235 256 15 6.2
 Linear dependence|நேரியல் சார்பு
 Three vectors are coplanar exactly when some real r, s, t, not all zero, satisfy this relation.|மூன்று வெக்டர்கள் ஒருதளத்தில் அமைய ஒருசேரப் பூச்சியமாகாத மெய் r, s, t இத்தொடர்பை நிறைவு செய்வது அவசியமும் போதுமானதும்.
 =r\vec a+s\vec b+t\vec c=\vec0
+?If all three coefficients were zero, every triple would pass the test. When the third edge equals the base diagonal, subtract it from both sides.|மூன்று கெழுக்களும் பூச்சியமானால் எந்த மூன்று வெக்டர்களும் சமன்பாட்டை நிறைவு செய்யும். மூன்றாம் விளிம்பு அடித்தள மூலைவிட்டமாக இருக்கும்போது அதை இடப்பக்கம் மாற்றுக.
+=\vec c=\vec a+\vec b\Rightarrow\vec a+\vec b-\vec c=\vec0
+=(r,s,t)=(1,1,-1)
 !A nonzero coefficient lets us express one vector using the others. Conversely a plane has at most two independent directions.|பூச்சியமற்ற கெழுவைக் கொண்டு ஒரு வெக்டரை மற்றவற்றால் எழுதலாம். மறுதிசையில் தளத்தில் அதிகபட்சம் இரு சார்பற்ற திசைகளே உண்டு.
 >Relabel to put a nonzero coefficient last. Divide through to obtain a vector in the span of the first two.|பூச்சியமற்ற கெழுவைக் கடைசியில் வைக்கப் பெயர் மாற்றி வகுக்க. முதல் இரண்டின் விரிப்பில் ஒரு வெக்டர் கிடைக்கும்.
 =\vec c=-\dfrac rt\vec a-\dfrac st\vec b
 >Conversely choose two independent vectors in the plane if possible and resolve the third along them. If no such pair exists, a parallel pair or a zero vector already supplies a relation.|மறுதிசையில் இயன்றால் தளத்தில் இரு சார்பற்ற வெக்டர்களைத் தேர்ந்து மூன்றாமதை அவற்றால் எழுதுக. இல்லையேல் இணைச் சோடி அல்லது பூச்சிய வெக்டரே தொடர்பைத் தரும்.
 +The coefficients need not all be nonzero.|எல்லாக் கெழுக்களும் பூச்சியமற்றவையாக வேண்டியதில்லை.
+=(\vec a,\vec b,\vec c)=(\hat i,2\hat i,\hat k);;(r,s,t)=(2,-1,0)
 =2\hat i-1(2\hat i)+0\hat k=\vec0
 
 FT6 scale 235 256 17 6.2
 Changing three edges|மூன்று விளிம்புகளை மாற்றுதல்
 Let A have the three original vectors as rows. If the new rows p, q, r form the matrix MA for a real three-by-three coefficient matrix M, the oriented volume scales by its determinant.|முதல் மூன்று வெக்டர்கள் A இன் நிரைகள் என்க. மூன்றாம் வரிசை மெய்க் கெழு அணி M மூலம் புதிய நிரைகள் p, q, r கொண்ட அணி MA எனில் திசையுள்ள கனஅளவு M இன் அணிக்கோவை மடங்காகும்.
 =[\vec p,\vec q,\vec r]=\det(M)[\vec a,\vec b,\vec c]
+Write S for the original signed product and S′ for the new one. Take the absolute value to find the new volume.|முதலிலுள்ள குறியுடன் கூடிய முப்பெருக்கல் S, புதியது S′. புதிய கனஅளவைக் காணத் தனிமதிப்பு எடுக்கவும்.
+=S'=\det(M)S,\quad V'=|\det(M)|V
+?A diagonal matrix multiplies each edge by its corresponding diagonal entry. The determinant is the product of these entries.|மூலைவிட்ட அணி ஒவ்வொரு விளிம்பையும் அதற்குரிய மூலைவிட்ட உறுப்பால் பெருக்குகிறது. இவ்வுறுப்புகளின் பெருக்கலே அணிக்கோவை மதிப்பு.
+=M=\operatorname{diag}(1,1,t);;\det(M)=1(1)t=t
+=[\hat i,\hat j,2t\hat k]=t[\hat i,\hat j,2\hat k]=2t
 !Take determinants of the matrix product and use the row formula.|அணிப் பெருக்கலுக்கு அணிக்கோவை எடுத்து நிரைச் சூத்திரம் பயன்படுத்துக.
 >Row i gives the coefficients of the original edges in the ith new edge. Matrix multiplication places exactly that combination in the new row.|i ஆம் நிரை புதிய i ஆம் விளிம்புக்கான பழைய விளிம்புகளின் கெழுக்களைக் கொடுக்கும். அணிப் பெருக்கல் அதே சேர்க்கையைப் புதிய நிரையில் வைக்கும்.
 =\det(MA)=\det(M)\det(A)
 >No division is used, so dependent original edges are allowed. A singular change always flattens the result.|வகுத்தல் இல்லை என்பதால் சார்புள்ள முதல் விளிம்புகளும் பொருந்தும். வழு அணி மாற்றம் கனஅளவைப் பூச்சியமாக்கும்.
 +Stretching one edge doubles the signed volume.|ஒரு விளிம்பை இரட்டிப்பாக்கத் திசையுள்ள கனஅளவு இருமடங்காகும்.
-=\det\operatorname{diag}(2,1,1)=2
+=\det\operatorname{diag}(2,1,1)=2(1)(1)=2
 
 D5FT7 nested 238 259-260 18 6.3
 Vector triple product|வெக்டர் முப்பெருக்கல்
