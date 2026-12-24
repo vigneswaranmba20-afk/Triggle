@@ -64,7 +64,7 @@ async function trial(browser,variant,round,order){
  const b=await chromium.launch({channel:'chrome',headless:true});
  console.log('CHROME',b.version());
  try{
- for(let i=-1;i<1;i++)for(const v of ['live']){
+ for(let i=-1;i<1;i++)for(const v of ['candidate']){
  try{await trial(b,v,i,[2,3,4,5].map(k=>2+(k+i+2)%4))}catch(e){console.log("TRIAL ERROR",v,e.message.slice(0,350));process.exitCode=1}
  }
  }finally{await b.close()}
