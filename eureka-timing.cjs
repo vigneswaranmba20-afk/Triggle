@@ -59,8 +59,8 @@ async function trial(browser,variant,round,order){
  const b=await chromium.launch({channel:'chrome',headless:true});
  console.log('CHROME',b.version());
  try{
- for(let i=-2;i<4;i++)for(const v of (i%2?['press','live']:['live','press'])){
- try{await trial(b,v,i,[2,3,4,5].map(k=>2+(k+i+2)%4))}catch(e){console.log("TRIAL ERROR",v,e.message.slice(0,350));process.exitCode=1}
+ for(let i=-6;i<-2;i++)for(const v of (i%2?['press','live']:['live','press'])){
+ try{await trial(b,v,i,[2,3,4,5].map(k=>2+(k+i+6)%4))}catch(e){console.log("TRIAL ERROR",v,e.message.slice(0,350));process.exitCode=1}
  }
  }finally{await b.close()}
 })();
