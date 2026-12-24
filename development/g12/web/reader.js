@@ -920,7 +920,8 @@ function eurekaLessons(){
     ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
     ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
     ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44'],
-    ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '2:46']
+    ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '2:46'],
+    ['06',T('The Magic Mirror','மாயக் கண்ணாடி'), '1:45']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
@@ -1016,6 +1017,8 @@ function eurekaLessons(){
     if(!panel.open)return stop();
     if(panel.isConnected&&canPrime()&&!stage.querySelector('video')){
       // Give the largest opening sample (05) a head start on shared links.
+      const priority=lessons.find(([id])=>id==='05');
+      if(priority)prime(...priority);
       for(const [id,title] of [...lessons].reverse())prime(id,title);
     }
   };
