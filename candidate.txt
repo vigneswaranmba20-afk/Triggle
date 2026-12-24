@@ -34,6 +34,7 @@ function eurekaLessons(){
     if(!item)return;
     clearTimeout(item.timer);
     prepared.delete(id);
+    item.player.onprogress=null;
     release(item.player);
   }
   function prime(id,title){
@@ -42,6 +43,11 @@ function eurekaLessons(){
     // Metadata is a hint. Drop unselected requests if the browser keeps loading.
     const timer=setTimeout(()=>discard(id),5000);
     prepared.set(id,{player,timer});
+    player.onprogress=()=>{
+      // A browser may ignore preload=metadata. Stop a speculative download
+      // if it has already buffered several seconds of the lesson.
+      if(player.buffered.length&&player.buffered.end(0)>6)discard(id);
+    };
   }
   function stop(){
     for(const id of prepared.keys())discard(id);
@@ -66,14 +72,16 @@ function eurekaLessons(){
     };
     button.onpointercancel=()=>discard(id);
     button.onclick=()=>{
+      if(prepared.get(id)?.player.error)discard(id);
       const item=prepared.get(id);
       if(item){
         clearTimeout(item.timer);
         prepared.delete(id);
+        item.player.onprogress=null;
       }
       stop();
       button.setAttribute('aria-pressed','true');
-      const player=item?.player&&!item.player.error?item.player:prepare(id,title);
+      const player=item?.player??prepare(id,title);
       player.preload='auto';
       player.onerror=()=>{
         if(stage.contains(player))message.textContent=T('Check your connection and select the lesson again.','இணைய இணைப்பைச் சரிபார்த்து மீண்டும் தேர்வு செய்யவும்.');
@@ -91,7 +99,8 @@ function eurekaLessons(){
   panel.ontoggle=()=>{
     if(!panel.open)return stop();
     if(panel.isConnected&&canPrime()&&!stage.querySelector('video')){
-      for(const [id,title] of lessons)prime(id,title);
+      // Give the largest opening sample (05) a head start on shared links.
+      for(const [id,title] of [...lessons].reverse())prime(id,title);
     }
   };
   panel.disposeEureka=stop;
