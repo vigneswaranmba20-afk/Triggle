@@ -834,9 +834,15 @@ def check_chapter_six_labs(page):
         for group in ('formulas', 'theorems')}
     assert len(triples) == 13 and not expected & triples
     expected |= triples
+    identities = {'library-6/definitions/nested'} | {
+        'library-6/'+group+'/'+topic
+        for topic in ('nested', 'expansion', 'jacobi', 'lagrange')
+        for group in ('formulas', 'theorems')}
+    assert len(identities) == 9 and not expected & identities
+    expected |= identities
     routes = page.evaluate("""() => GoldBooks[6].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-6/'+group+'/'+item.id))""")
-    assert len(expected) == 28 and len(set(routes) - expected) == 49
+    assert len(expected) == 37 and len(set(routes) - expected) == 40
     assert set(page.evaluate('Array.from(ReferenceStudy.vectorRoutes)')) == expected
     main = page.locator('main')
     for width, height in ((360, 802), (390, 844), (412, 915)):
@@ -861,6 +867,11 @@ def check_chapter_six_labs(page):
                 slider.press('Home')
                 topic = route.split('/')[-1]
                 cases = {
+                    'nested': [(t, [f'=(1,{-t},0)', '=(1,0,0)']) for t in (-3, 0, 3)],
+                    'expansion': [(t, [f'={t}', f'=(1,{-t},0)']) for t in (-3, 0, 3)],
+                    'jacobi': [(t, [f'=(0,{t})', r'=\vec0']) for t in (-3, 0, 3)],
+                    'lagrange': [(t, [f'={1+area}', f'={area}']) for t in (-3, 0, 3)
+                                 for area in [t*t if '/theorems/' in route else 2*t]],
                     'determinant': [(h, ['='+str(6*h), '='+str(abs(6*h))]) for h in (-3, 0, 3)],
                     'cyclic': [(n, ['=1' if n <= 3 else '=-1', '=1']) for n in range(1, 7)],
                     'linear': [(t, ['='+str(1+t), '='+str(abs(1+t))]) for t in (-3, -1, 2)],

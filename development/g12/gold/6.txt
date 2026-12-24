@@ -192,46 +192,71 @@ D5FT7 nested 238 259-260 18 6.3
 Vector triple product|வெக்டர் முப்பெருக்கல்
 A vector triple product crosses one vector with a cross product. Keep the parentheses. It is linear in each position separately.|ஒரு வெக்டருக்கும் ஒரு குறுக்குப் பெருக்கலுக்கும் இடையிலான குறுக்குப் பெருக்கல் வெக்டர் முப்பெருக்கல். அடைப்புகளைப் பாதுகாக்க. ஒவ்வோர் இடத்திலும் தனித்தனியே நேரியல்.
 =V(a,b,c)=\vec a\times(\vec b\times\vec c)
+Here V denotes a vector. First evaluate the pair inside the parentheses, then use that vector in the remaining cross product. Changing the grouping can change the answer.|இங்கு V ஒரு வெக்டரைக் குறிக்கிறது. முதலில் அடைப்புக்குறிக்குள் உள்ள குறுக்குப் பெருக்கலைக் காண்க. கிடைத்த வெக்டரை அடுத்த குறுக்குப் பெருக்கலில் பயன்படுத்துக. அடைப்புக்குறியை மாற்றினால் விடை மாறலாம்.
 For any one variable slot L and real s, t the following holds.|ஏதேனும் ஒரு மாறும் இடம் L, மெய் s, t க்கு இவ்விதி பொருந்தும்.
 =L(su+tv)=sL(u)+tL(v)
+?Fix b and c. Then L takes an input vector u and returns its cross product with the fixed inner result.|b, c ஐ நிலையாக வைக்கவும். அப்போது L என்பது உள்ளீடு u ஐ நிலையான உள் விடையுடன் குறுக்குப் பெருக்கும் சார்பு.
+=L(u)=\vec u\times(\vec b\times\vec c)
 !Distribute the inner and outer cross products in that order.|உள், வெளிக் குறுக்குப் பெருக்கல்களில் வரிசையாகப் பங்கீடு செய்க.
 >For the outer slot keep the inner cross fixed. For either inner slot expand there first.|வெளி இடத்துக்கு உள் பெருக்கலை நிலைப்படுத்துக. உள் இடங்களுக்கு அங்கேயே முதலில் விரிக்க.
-=V(a,b+c,d)=\vec a\times(\vec b\times\vec d+\vec c\times\vec d);;=V(a,b,d)+V(a,c,d)
+=V(a,b+c,d);;=\vec a\times(\vec b\times\vec d+\vec c\times\vec d);;=V(a,b,d)+V(a,c,d)
 >A scalar passes out of both products unchanged. Moving the parentheses instead changes the operation.|திசையிலி இரு பெருக்கல்களிலிருந்தும் மாறாமல் வெளியே வரும். அடைப்புகளை மாற்றிச் செயல்பாட்டை மாற்றக்கூடாது.
 +The same three factors give different vectors.|அதே மூன்று காரணிகள் வெவ்வேறு வெக்டர்களைத் தருகின்றன.
-=\hat i\times(\hat i\times\hat j)=-\hat j;;(\hat i\times\hat i)\times\hat j=\vec0
+=\hat i\times\hat j=\hat k
+=\hat i\times(\hat i\times\hat j);;=\hat i\times\hat k=-\hat j
++Now start with the first two vectors. Their cross product is zero because they coincide.|இப்போது முதல் இரு வெக்டர்களில் தொடங்குக. அவை ஒன்றே என்பதால் அவற்றின் குறுக்குப் பெருக்கல் பூச்சியம்.
+=(\hat i\times\hat i)\times\hat j;;=\vec0\times\hat j=\vec0
 
 FT8 expansion 238-239 260-261 18 6.3
 Vector triple product expansion|வெக்டர் முப்பெருக்கல் விரிவு
 For any three vectors the nested product is a linear combination of the two inner vectors.|எந்த மூன்று வெக்டர்களுக்கும் அடுக்குப் பெருக்கல் இரு உள் வெக்டர்களின் நேரியல் சேர்க்கையாகும்.
 =\vec a\times(\vec b\times\vec c);;=(\vec a\cdot\vec c)\vec b-(\vec a\cdot\vec b)\vec c
+?Keep the middle vector first. Its coefficient is the dot product of the other two. Then subtract the last vector multiplied by the dot product of the first two.|முதலில் நடு வெக்டரை எழுதுக. மற்ற இரண்டின் புள்ளிப் பெருக்கலே அதன் கெழு. இதிலிருந்து முதல் இரண்டின் புள்ளிப் பெருக்கலால் கடைசி வெக்டரைப் பெருக்கிக் கழிக்கவும்.
 !Expand the first component, group the b and c terms and cycle indices.|முதல் கூறை விரித்து b, c உறுப்புகளைத் தொகுத்துக் குறியீடுகளைச் சுழற்றுக.
 >Expand the outer determinant first. The first coordinate is the following difference.|வெளி அணிக்கோவையை முதலில் விரிக்க. முதல் ஆயம் கீழுள்ள வித்தியாசம்.
 =a_2(b_1c_2-b_2c_1)-a_3(b_3c_1-b_1c_3);;=b_1(\vec a\cdot\vec c)-c_1(\vec a\cdot\vec b)
 >The missing first-index terms cancel each other. The same cancellation gives the next two coordinates.|விடுபட்ட முதல் குறியீட்டு உறுப்புகள் ஒன்றையொன்று நீக்கும். அடுத்த இரு ஆயங்களிலும் இதே நீக்கம் நிகழும்.
 +Equal outer and last unit vectors leave the middle perpendicular vector.|வெளி, கடைசி அலகு வெக்டர்கள் சமமெனில் இங்கு நடுச் செங்குத்து வெக்டர் எஞ்சும்.
-=\hat i\times(\hat j\times\hat i)=\hat j
+=\hat i\cdot\hat i=1,\qquad\hat i\cdot\hat j=0
+=\hat i\times(\hat j\times\hat i);;=1\hat j-0\hat i=\hat j
 
 FT9 jacobi 239 261 18 6.3
 Jacobi’s identity|ஜக்கோபியின் முற்றொருமை
 For any three vectors, sum the three cyclic arrangements of the indicated product.|எந்த மூன்று வெக்டர்களுக்கும் கீழுள்ள பெருக்கலின் மூன்று சுழற்சி அமைப்புகளைக் கூட்டுக.
-=V(a,b,c)=\vec a\times(\vec b\times\vec c);;V(a,b,c)+V(b,c,a)+V(c,a,b)=\vec0
+=V(a,b,c)=\vec a\times(\vec b\times\vec c)
+Move the first vector to the end each time. Call the three results P, Q and R. Place the tail of each arrow at the tip of the previous one.|ஒவ்வொரு முறையும் முதல் வெக்டரைக் கடைசிக்கு நகர்த்துக. மூன்று விடைகளையும் P, Q, R என்க. ஓர் அம்பின் முனையில் அடுத்த அம்பைத் தொடங்குக.
+=P=V(a,b,c),\quad Q=V(b,c,a);;R=V(c,a,b)
+=P+Q+R=\vec0
+=V(a,b,c)+V(b,c,a);;+V(c,a,b)=\vec0
 !Expand each triple product. Symmetry of the dot product cancels like vectors in pairs.|ஒவ்வொரு முப்பெருக்கலையும் விரிக்க. புள்ளிப் பெருக்கல் சமச்சீரால் ஒத்த வெக்டர்கள் சோடியாக நீங்கும்.
+>Expand in cyclic order. Each vector occurs once with a plus sign and once with a minus sign.|சுழற்சி வரிசையில் விரிக்கவும். ஒவ்வொரு வெக்டரும் ஒருமுறை கூட்டல் குறியுடனும் ஒருமுறை கழித்தல் குறியுடனும் வருகிறது.
+=P=(a\cdot c)b-(a\cdot b)c
+=Q=(b\cdot a)c-(b\cdot c)a
+=R=(c\cdot b)a-(c\cdot a)b
 >Track the coefficient of a. The first expansion contributes none, the other two contribute equal and opposite amounts.|a இன் கெழுவைக் கவனிக்க. முதல் விரிவில் அது இல்லை. மற்ற இரண்டில் சம எதிர் மதிப்புகள்.
 =-(\vec b\cdot\vec c)+(\vec c\cdot\vec b)=0
 >The same reasoning cycles to b and c. No independence assumption is needed.|b, c க்கும் சுழற்சி வழியே அதே முடிவு. சார்பின்மை தேவையில்லை.
 +For i, i, j the nonzero terms balance.|i, i, j எனில் பூச்சியமற்ற உறுப்புகள் சமன் செய்கின்றன.
+=\hat i\times\hat j=\hat k,\quad\hat j\times\hat i=-\hat k
+=P=\hat i\times\hat k=-\hat j
+=Q=\hat i\times(-\hat k)=\hat j
+=R=\hat j\times\vec0=\vec0
 =-\hat j+\hat j+\vec0=\vec0
 
 FT10 lagrange 240 261-262 21 6.3
 Lagrange’s identity|லாக்ராஞ்சியின் முற்றொருமை
 For four vectors the dot of their two cross products equals a determinant of ordinary dot products.|நான்கு வெக்டர்களின் இரு குறுக்குப் பெருக்கல்களின் புள்ளிப் பெருக்கல் சாதாரணப் புள்ளிப் பெருக்கல்கள் கொண்ட அணிக்கோவைக்குச் சமம்.
 =(\vec a\times\vec b)\cdot(\vec c\times\vec d);;=\begin{vmatrix}\vec a\cdot\vec c&\vec a\cdot\vec d\\\vec b\cdot\vec c&\vec b\cdot\vec d\end{vmatrix}
+Multiply the two diagonal entries from top left to bottom right, then subtract the product of the other two entries. The answer is a scalar.|மேல் இடதிலிருந்து கீழ் வலமாக உள்ள இரு மூலைவிட்ட உறுப்புகளைப் பெருக்குக. அதிலிருந்து மற்ற இரு உறுப்புகளின் பெருக்கலைக் கழிக்கவும். விடை ஒரு திசையிலி.
+=(\vec a\cdot\vec c)(\vec b\cdot\vec d);;-(\vec a\cdot\vec d)(\vec b\cdot\vec c)
+?Set c equal to a and d equal to b. A vector dotted with itself gives its squared length. Here the length of the cross product is the parallelogram area.|c ஐ a ஆகவும் d ஐ b ஆகவும் கொள்க. ஒரு வெக்டரை அதனுடனேயே புள்ளிப் பெருக்கினால் அதன் நீளத்தின் வர்க்கம் கிடைக்கும். இங்கு குறுக்குப் பெருக்கலின் நீளம் இணைகரப் பரப்பளவு.
+=|\vec a\times\vec b|^2;;=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2
 !Cycle the scalar triple product then expand the inner vector triple product.|திசையிலி முப்பெருக்கலைச் சுழற்றி உள் வெக்டர் முப்பெருக்கலை விரிக்க.
 >Treat the second cross product as a single vector. Move the outer dot to a without swapping b and c.|இரண்டாம் குறுக்குப் பெருக்கலை ஒரே வெக்டராகக் கருதுக. b, c வரிசையை மாற்றாமல் புள்ளிப் பெருக்கலை a க்கு நகர்த்துக.
 =\vec a\cdot[\vec b\times(\vec c\times\vec d)];;=\vec a\cdot[(\vec b\cdot\vec d)\vec c-(\vec b\cdot\vec c)\vec d]
 >Distribution gives the main diagonal product minus the other diagonal product.|பங்கீட்டால் முதன்மை மூலைவிட்டப் பெருக்கலிலிருந்து மற்ற மூலைவிட்டப் பெருக்கல் கழியும்.
 +Repeating the first pair gives squared area.|முதல் சோடியை மீண்டும் எடுக்கப் பரப்பளவின் வர்க்கம் கிடைக்கும்.
+=|\hat i|=|\hat j|=1,\quad\hat i\cdot\hat j=0
 =|\hat i\times\hat j|^2=1\cdot1-0^2=1
 
 DFT11 line 243-244 265-266 24 6.4
