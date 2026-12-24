@@ -735,12 +735,13 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   :root:has(.glee-lab[open] .zen-instrument) { scroll-padding-block-start:3.75rem; }
 }
 
-/* Chapters 2–4 DTF and the five Chapter 5 prototypes. Keep the full content width for diagrams and open labs. */
+/* Chapters 2–4 DTF and Chapter 5 Calm pages. Keep the full content width for diagrams and open labs. */
 main:is([data-route^="library-2/"],[data-route^="library-3/"],
   [data-route^="library-4/definitions/"],[data-route^="library-4/formulas/"],[data-route^="library-4/theorems/"],
   [data-route="library-5/definitions/conic"],[data-route="library-5/formulas/conic"],
   [data-route="library-5/definitions/parabola"],[data-route="library-5/formulas/parabola"],
-  [data-route="library-5/theorems/parabola"]) .glee-shell:is(.glee-group-definitions,.glee-group-formulas,.glee-group-theorems) {
+  [data-route="library-5/theorems/parabola"],
+  [data-route^="library-5/"]:has(> .calm-reference)) .glee-shell:is(.glee-group-definitions,.glee-group-formulas,.glee-group-theorems) {
   --book-green:#095d4b;
   --book-ink:#122f28;
   --book-line:#d8e5de;

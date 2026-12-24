@@ -658,14 +658,20 @@ def check_coordinate_lab(page, name, height):
     assert result.all_text_contents() == initial
 
 
-def check_conic_prototypes(page):
+def check_chapter_five_labs(page):
     expected = {'library-5/'+group+'/'+topic
                 for topic in ('conic', 'parabola')
                 for group in ('definitions', 'formulas', 'theorems')
                 if (group, topic) != ('theorems', 'conic')}
     routes = page.evaluate("""() => GoldBooks[5].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-5/'+group+'/'+item.id))""")
-    assert len(routes) == 45 and len(set(routes) - expected) == 40
+    circles = {'library-5/'+group+'/'+topic
+               for topic in ('circle', 'pencil', 'diameter', 'position', 'tangents', 'outside')
+               for group in ('definitions', 'formulas', 'theorems')
+               if group != 'definitions' or topic in ('circle', 'tangents')}
+    assert len(circles) == 14 and len(expected) == 5 and not circles & expected
+    expected |= circles
+    assert len(routes) == 45 and len(set(routes) - expected) == 26
     main = page.locator('main')
     for route in sorted(set(routes) - expected):
         page.evaluate('r => location.hash=r', route)
@@ -691,7 +697,23 @@ def check_conic_prototypes(page):
                 assert any('அ' <= c <= '௿' for c in initial) == (lang == 'ta')
                 slider = box.locator('input')
                 slider.press('Home')
-                if route.endswith('/conic'):
+                if route in circles:
+                    topic = route.split('/')[-1]
+                    if topic == 'outside':
+                        assert result.locator('annotation').first.text_content() == 'OP<3'
+                        for _ in range(6):
+                            slider.press('ArrowRight')
+                        assert result.locator('annotation').first.text_content() == 'OP=3'
+                    if topic == 'tangents':
+                        assert result.locator('annotation').last.text_content() == 'x=3'
+                    slider.press('End')
+                    tokens = ' '.join(result.locator('annotation').all_text_contents())
+                    marker = {'circle': '=16' if '/definitions/' in route else '(x-3)',
+                              'pencil': r'x=\pm2', 'diameter': r'90^\circ',
+                              'position': '=16', 'tangents': 'x=3', 'outside': r'\sqrt{40}'}[topic]
+                    assert marker in tokens, (route, tokens)
+                    expect(box.locator('svg[role=img]')).to_have_count(1)
+                elif route.endswith('/conic'):
                     slider.press('ArrowRight')
                     slider.press('ArrowRight')
                     assert slider.input_value() == '1'
@@ -1299,7 +1321,7 @@ def run(url, shots):
                 page.goto(url + '?lang=en#chapter-4')
                 check_angle_pages(page)
                 page.goto(url + '?lang=en#chapter-5')
-                check_conic_prototypes(page)
+                check_chapter_five_labs(page)
             page.close()
         browser.close()
 

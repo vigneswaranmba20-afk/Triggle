@@ -38,7 +38,7 @@ async function check(browser, origin, live) {
           await main.locator('.glee-row').first().click();
           await page.locator('.book-paper math').first().waitFor();
           if(i===2){
-            if(n===3 || n===4){
+            if(n===3 || n===4 || n===5){
               const proof=page.locator('details.glee-proof-section');
               assert.equal(await proof.evaluate(d=>d.open),false);
               await proof.locator('summary').click();

@@ -1370,6 +1370,179 @@ window.ReferenceStudy = (() => {
   }
 
 
+  // Same reader and controls as the five conic prototypes. The route map
+  // deliberately excludes the ellipse, hyperbola and general tangent pages.
+  const circleRoutes = new Set(['circle','pencil','diameter','position','tangents','outside']
+    .flatMap(id=>['formulas','theorems',...(['circle','tangents'].includes(id)?['definitions']:[])]
+      .map(group=>'library-5/'+group+'/'+id)));
+
+  function circleLesson(route) {
+    const [,group,id]=route.split('/');
+    const theorem=group==='theorems', definition=group==='definitions';
+    const activities={
+      circle: definition
+        ? ['r',1,4,0.5,3,tex`C=(0,0),\quad CP=r`,
+          T('Change the radius. Which distance stays equal to r?', 'ஆரத்தை மாற்றுக. எந்தத் தொலைவு r க்குச் சமமாக உள்ளது?')]
+        : ['h',-3,3,0.5,theorem?-2:1,tex`(x-h)^2+y^2=9`,
+          T('Move the centre. Which sign appears inside the bracket?', 'மையத்தை நகர்த்துக. அடைப்புக்குறிக்குள் எந்தக் குறி வரும்?')],
+      pencil:['λ',-4,4,0.5,theorem?-2:2,tex`x^2+y^2-4+\lambda y=0`,
+        T('Change λ. Which two points stay on every circle?', 'λ ஐ மாற்றுக. எந்த இரு புள்ளிகள் எல்லா வட்டங்களிலும் உள்ளன?')],
+      diameter:['θ',15,165,15,theorem?120:60,tex`A=(0,0),\quad B=(4,0)`,
+        T('Move P along the semicircle. Watch the angle at P.', 'அரைவட்டத்தில் P ஐ நகர்த்துக. P இல் உள்ள கோணத்தைக் கவனிக்க.')],
+      position:['x',-5,5,0.5,theorem?-3:2,tex`P=(x,0),\quad r=3`,
+        T('Where does the sign of S change?', 'S இன் குறி எங்கே மாறுகிறது?')],
+      tangents:['θ',0,360,15,definition?45:theorem?90:0,tex`x^2+y^2=9`,
+        T('Turn the radius. When is the tangent vertical?', 'ஆரத்தைச் சுழற்றுக. தொடுகோடு எப்போது செங்குத்தாகும்?')],
+      outside:['d',0,7,0.5,theorem?3:5,tex`OP=d,\quad OT=3`,
+        T('Move P towards O. How many tangents remain?', 'P ஐ O நோக்கி நகர்த்துக. எத்தனை தொடுகோடுகள் உள்ளன?')]
+    };
+    const checks={
+      circle:[T('Where is the centre?', 'மையம் எங்கே?'),tex`(x+2)^2+(y-1)^2=9`,
+        T('Set both brackets to zero. The centre is (−2, 1) and the radius is 3.',
+          'இரு அடைப்புக்குறிகளையும் பூச்சியமாக்குக. மையம் (−2, 1), ஆரம் 3.'),'formulas/position'],
+      pencil:[T('Why do the endpoints stay fixed?', 'முனைப்புள்ளிகள் ஏன் மாறுவதில்லை?'),tex`y=0\Rightarrow x^2=4`,
+        T('The term containing λ vanishes. Both (−2, 0) and (2, 0) remain.',
+          'λ கொண்ட உறுப்பு பூச்சியமாகும். (−2, 0), (2, 0) இரண்டும் மாறா.'),'theorems/diameter'],
+      diameter:[T('What if P reaches A?', 'P ஆனது A ஐ அடைந்தால்?'),tex`\overrightarrow{PA}\cdot\overrightarrow{PB}=0`,
+        T('The angle is undefined there. The zero vector still makes the dot product zero.',
+          'அங்கு கோணம் வரையறுக்கப்படாது. பூச்சியத் திசையனால் புள்ளிப் பெருக்கல் பூச்சியமாகும்.'),'formulas/circle'],
+      position:[T('Does multiplying by −1 change the circle?', '−1 ஆல் பெருக்கினால் வட்டம் மாறுமா?'),tex`9-x^2-y^2=0`,
+        T('The circle stays the same. Divide by −1 before using the sign test.',
+          'வட்டம் மாறாது. குறிச் சோதனைக்கு முன் −1 ஆல் வகுக்க.'),'theorems/outside'],
+      tangents:[T('At the top, which line is normal?', 'உச்சியில் எது செங்கோடு?'),tex`P=(0,3)\Rightarrow x=0`,
+        T('The vertical radius gives the normal. The tangent is horizontal at y = 3.',
+          'செங்குத்து ஆரம் செங்கோட்டைத் தரும். தொடுகோடு y = 3 என்ற கிடைமட்டக் கோடு.'),'formulas/outside'],
+      outside:[T('If OP = 5, why is PT not 2?', 'OP = 5 எனில் PT ஏன் 2 அல்ல?'),tex`PT=\sqrt{5^2-3^2}=4`,
+        T('OP is the hypotenuse. Subtract the squares before taking the square root.',
+          'OP என்பது கர்ணம். வர்க்கங்களைக் கழித்த பிறகு வர்க்கமூலம் காண்க.'),'definitions/tangents']
+    };
+    // Use a transfer question distinct from the companion formula page.
+    if (definition && id==='circle') checks.circle=[
+      T('What if the radius doubles?', 'ஆரம் இருமடங்கானால் என்ன ஆகும்?'),
+      tex`r=2\Rightarrow r^2=4,\quad 4^2=16`,
+      T('The radius doubles from 2 to 4. Its square becomes four times as large.',
+        'ஆரம் 2 இலிருந்து 4 ஆகிறது. அதன் வர்க்கம் நான்கு மடங்காகிறது.'),'formulas/circle'];
+    if (definition && id==='tangents') checks.tangents=[
+      T('Does the tangent pass through C?', 'தொடுகோடு C வழியாகச் செல்லுமா?'),tex`CP=r>0`,
+      T('No. The radius is the perpendicular distance from C to the tangent.',
+        'இல்லை. C இலிருந்து தொடுகோட்டிற்கான செங்குத்துத் தொலைவு ஆரம்.'),'formulas/tangents'];
+    if (theorem) Object.assign(checks,{
+      circle:[T('What if the squared radius vanishes?', 'ஆரத்தின் வர்க்கம் பூச்சியமானால்?'),
+        tex`(x-1)^2+(y+2)^2=0`,
+        T('Both squares must vanish. Only (1, −2) remains.', 'இரு வர்க்கங்களும் பூச்சியமாக வேண்டும். (1, −2) மட்டுமே எஞ்சும்.'),'formulas/position'],
+      pencil:[T('Which circle has AB as diameter?', 'எந்த வட்டத்திற்கு AB விட்டம்?'),
+        tex`\lambda=0\Rightarrow x^2+y^2=4`,
+        T('Only this centre is the midpoint of AB.', 'இந்த மையம் மட்டுமே AB இன் நடுப்புள்ளி.'),'theorems/diameter'],
+      diameter:[T('Why does the midpoint matter?', 'நடுப்புள்ளி ஏன் முக்கியம்?'),
+        tex`PM^2-MA^2=0\Rightarrow PM=MA`,
+        T('M is the midpoint. Equal distances put P on the circle centred at M.',
+          'M நடுப்புள்ளி. தொலைவுகள் சமம் என்பதால் P ஆனது M ஐ மையமாகக் கொண்ட வட்டத்தில் உள்ளது.'),'definitions/circle'],
+      position:[T('Which factor determines the sign?', 'எந்தக் காரணி குறியைத் தீர்மானிக்கிறது?'),
+        tex`S(P)=(CP-r)(CP+r)`,
+        T('The sum is positive, so only CP − r can change the sign.',
+          'கூடுதல் நேர்மம். எனவே CP − r மட்டுமே குறியை மாற்றும்.'),'theorems/outside'],
+      tangents:[T('What happens at the leftmost point?', 'இடக்கோடிப் புள்ளியில் என்ன ஆகும்?'),
+        tex`P=(-3,0)\Rightarrow -3x=9`,
+        T('The tangent is x = −3. The horizontal normal is y = 0.',
+          'தொடுகோடு x = −3. கிடைமட்டச் செங்கோடு y = 0.'),'formulas/tangents'],
+      outside:[T('Why are the two lengths equal?', 'இரு நீளங்களும் ஏன் சமம்?'),
+        tex`PT^2=OP^2-9=PU^2`,
+        T('The right triangles share a hypotenuse and have equal radii. Take positive roots.',
+          'இரு செங்கோண முக்கோணங்களுக்கும் கர்ணம் ஒன்று. ஆரங்கள் சமம். நேர்ம வர்க்கமூலங்களை எடுக்க.'),'theorems/position']
+    });
+    const [symbol,min,max,step,start,hint,question]=activities[id];
+    return {symbol,min,max,step,start,hint,question,check:checks[id],draw:v=>circleView(id,symbol,v)};
+  }
+
+  function circleView(id,symbol,v) {
+    const scale={circle:20,pencil:18,diameter:40,position:24,tangents:24,outside:22}[id];
+    const ox=id==='outside'?101:id==='diameter'?70:150;
+    const xy=([x,y])=>[ox+scale*x,104-scale*y];
+    let body='<path class="axes" d="M8 104H292"/>';
+    let result,reason;
+    const line=(p,q,c='')=>{body+=`<path class="${c}" d="M${xy(p)}L${xy(q)}"/>`;};
+    const dot=(p,name,dx=0,dy=19)=>{
+      const [x,y]=xy(p);
+      body+=`<circle class="point" cx="${x}" cy="${y}" r="3"/><text x="${x+dx}" y="${y+dy}">${name}</text>`;
+    };
+    const ring=(p,r)=>{
+      const [x,y]=xy(p);
+      body+=`<circle cx="${x}" cy="${y}" r="${r*scale}"/>`;
+    };
+    const shift=([x,y],[u,w],t)=>[x+t*u,y+t*w];
+    const right=(p,u,w)=>{
+      const d=9/scale, a=shift(p,u,d), b=shift(p,w,d), q=shift(a,w,d);
+      line(a,q,'accent'); line(q,b,'accent');
+    };
+    const O=[0,0];
+    // INFINITY circleTangent: rotate a unit radius through 90 degrees.
+    // This also works at the vertical tangents, with no division by slope.
+    const angle=v*Math.PI/180, n=[Math.cos(angle),Math.sin(angle)];
+    const tangent=[-n[1],n[0]];
+    if (id==='circle') {
+      const h=symbol==='h'?v:0, r=symbol==='r'?v:3;
+      const C=[h,0], P=[h+r*0.6,r*0.8];
+      ring(C,r); line(C,P,'accent'); dot(C,'C',-12,12); dot(P,'P',14,-4);
+      const x=h===0?'x':`(x${h>0?'-':'+'}${Math.abs(h)})`;
+      result=[tex`C=(${h},0),\quad r=${r}`,tex`${x}^2+y^2=${r*r}`];
+      reason=symbol==='r'?T('CP is the radius. Its square is on the right.', 'CP என்பது ஆரம். அதன் வர்க்கம் வலப்புறம் உள்ளது.'):
+        T('Subtract the centre coordinate h from x.', 'x இலிருந்து மையத்தின் ஆயம் h ஐக் கழிக்க.');
+    } else if (id==='pencil') {
+      const k=-v/2;
+      ring([0,k],Math.hypot(2,k)); line([-2,0],[2,0],'accent');
+      dot([-2,0],'A',-13,18); dot([2,0],'B',13,18); dot([0,k],'C',13,k>0?-7:17);
+      result=[tex`C=(0,${k}),\quad r^2=${4+k*k}`,tex`y=0\Rightarrow x=\pm2`];
+      reason=v===0?T('The chord now passes through C. It is a diameter.', 'நாண் இப்போது C வழியே செல்கிறது. இது விட்டம்.'):
+        T('The centre moves along the bisector. AB stays fixed.', 'மையம் இருசமவெட்டியில் நகரும். AB மாறாது.');
+    } else if (id==='diameter') {
+      const A=O,B=[4,0],P=shift([2,0],n,2);
+      const unit=q=>q.map((x,i)=>(x-P[i])/Math.hypot(q[0]-P[0],q[1]-P[1]));
+      ring([2,0],2); line(A,P); line(B,P); line(A,B,'accent'); right(P,unit(A),unit(B));
+      dot(A,'A'); dot(B,'B'); dot(P,'P',n[0]>0?13:-13,-6);
+      result=[tex`\theta=${v}^\circ,\quad\angle APB=90^\circ`,tex`\overrightarrow{PA}\cdot\overrightarrow{PB}=0`];
+      reason=T('θ is measured at the centre from the right. The angle at P stays fixed.',
+        'θ என்பது மையத்தில் வலப்புறத்திலிருந்து அளக்கப்படும் கோணம். P இல் கோணம் மாறாது.');
+    } else if (id==='position') {
+      ring(O,3); line(O,[v,0],'accent'); dot(O,'C'); dot([v,0],'P',0,-10);
+      const s=v*v-9;
+      result=[tex`S(P)=${Math.abs(v)}^2-3^2=${s}`];
+      reason=s<0?T('Inside · CP is shorter than the radius.', 'உள்ளே · CP ஆரத்தை விடக் குறைவு.'):
+        s===0?T('On the circle · CP equals the radius.', 'வட்டத்தின் மீது · CP ஆரத்திற்குச் சமம்.'):
+        T('Outside · CP exceeds the radius.', 'வெளியே · CP ஆரத்தை விட அதிகம்.');
+    } else if (id==='tangents') {
+      const P=shift(O,n,3);
+      ring(O,3); line(shift(O,n,-4),shift(O,n,4),'guide');
+      line(shift(P,tangent,-6),shift(P,tangent,6),'accent');
+      right(P,n.map(x=>-x),tangent); dot(O,'C',14*tangent[0],14*tangent[1]+4);
+      dot(P,'P',17*n[0],-16*n[1]+4);
+      result=[tex`\theta=${v}^\circ,\quad CP=3`,v%180===0?`x=${3*n[0]}`:
+        v%90===0?`y=${3*n[1]}`:tex`x\cos\theta+y\sin\theta=3`];
+      reason=T('The purple tangent is perpendicular to the dashed normal CP.',
+        'ஊதா நிறத் தொடுகோடு கோடிட்ட செங்கோடு CP க்குச் செங்குத்து.');
+    } else {
+      const P=[v,0];
+      ring(O,3); line(O,P,'guide'); dot(O,'O'); dot(P,'P',v===3?14:0,-10);
+      if (v>3) {
+        const x=9/v, y=Math.sqrt(9-x*x), length=Math.sqrt(v*v-9);
+        for (const sign of [-1,1]) {
+          const Q=[x,sign*y];
+          line(O,Q); line(P,Q,'accent');
+          right(Q,Q.map(c=>-c/3),Q.map((c,i)=>(P[i]-c)/length));
+          dot(Q,sign>0?'T':'U',12,-sign*8+4);
+        }
+        const square=v*v-9;
+        result=[tex`PT=PU=\sqrt{${square}}`+(Number.isInteger(length)?'='+length:'')];
+        reason=T('Two contacts. Both right triangles share OP.', 'இரு தொடுபுள்ளிகள். இரு செங்கோண முக்கோணங்களுக்கும் OP பொதுவானது.');
+      } else if (v===3) {
+        line([3,-4],[3,4],'accent'); result=['OP=3'];
+        reason=T('One tangent at P. The contacts coincide.', 'P இல் ஒரே தொடுகோடு. தொடுபுள்ளிகள் ஒன்றாகின்றன.');
+      } else {
+        result=['OP<3']; reason=T('Inside the circle there is no real tangent from P.', 'வட்டத்திற்குள் உள்ள P இலிருந்து மெய்த் தொடுகோடு இல்லை.');
+      }
+    }
+    return {drawing:`<svg viewBox="0 0 300 208" overflow="hidden" role="img">${body}</svg>`,result,reason};
+  }
+
   function anglePanels(route,lesson=null) {
     const sine = route.endsWith('/sine');
     const start = lesson ? {values:[lesson.start],mode:0} : sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
@@ -1474,7 +1647,7 @@ window.ReferenceStudy = (() => {
           'சைன் மிகை, கொசைன் குறை. எனவே கூடுதல் இரண்டாம் கால்பகுதியில் உள்ளது. T(−4/3) குறை. π கூட்டினால் உரிய கோணம் கிடைக்கும்.'),'formulas/twice-tangent']
     }[route.slice('library-4/'.length)];
     const check = disclosure(route+'/check',prompt,'ch2-prediction angle-check');
-    const chapter = conicRoutes.has(route) ? 5 : 4;
+    const chapter = route.startsWith('library-5/') ? 5 : 4;
     const related = GoldBooks[chapter].find(item=>item.id===target.split('/')[1]);
     check.append(math(example),el('p',answer),link(T('Read next · ','அடுத்து வாசிக்க · ')+
       T(related.title.en,related.title.ta),'library-'+chapter+'/'+target,'glee-link-pill'));
@@ -1482,6 +1655,7 @@ window.ReferenceStudy = (() => {
   }
 
   function panels(route) {
+    if (circleRoutes.has(route)) return anglePanels(route,circleLesson(route));
     if (conicRoutes.has(route)) return anglePanels(route,conicLesson(route));
     if (/^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route)) return anglePanels(route);
     if (route.startsWith('library-4/')) return anglePanels(route,branchLesson(route));
@@ -1520,5 +1694,5 @@ window.ReferenceStudy = (() => {
     }
     return panels;
   }
-  return {routes, panels, conicRoutes};
+  return {routes, panels, conicRoutes, circleRoutes};
 })();
