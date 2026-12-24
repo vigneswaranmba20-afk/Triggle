@@ -72,21 +72,30 @@ From P outside a circle of centre O and radius a there are exactly two real tang
 D2F conic 182-183 200-201 16 5.2
 Focus, directrix and eccentricity|குவியம், இயக்குவரை, மையத்தொலைத் தகவு
 A conic is the locus of points P whose distance from a fixed focus F is a constant positive multiple e of the perpendicular distance to a fixed line not containing F. The line is the directrix and e the eccentricity.|நிலையான குவியம் F இலிருந்து P இன் தொலைவு, F வழிச் செல்லாத நிலையான கோட்டுக்கான செங்குத்துத் தொலைவின் மாறாத நேர்ம மடங்கு e ஆக உள்ள நியமப்பாதை கூம்பு வளைவு. கோடு இயக்குவரை. e மையத்தொலைத் தகவு.
-=PF=e\,d(P,L)
-For a line with normal components l and m, not both zero, and constant n, use absolute distance. Compare e with one for ellipse, parabola or hyperbola in increasing order.|செங்குத்துக் கெழுக்கள் l, m இரண்டும் ஒருசேரப் பூச்சியமற்ற கோட்டில் மாறிலி n என்க. தொலைவுக்கு மட்டு எடுக்க. e ஒன்றைவிடக் குறைவு, சமம், அதிகம் எனில் முறையே நீள்வட்டம், பரவளையம், அதிபரவளையம்.
+Drop a perpendicular from P to the directrix L. Its foot is M. Compare the length PF with the shortest distance PM to the line.|P இலிருந்து இயக்குவரை L க்குச் செங்குத்து வரைக. அதன் அடி M. PF ஐக் கோட்டிற்கான மீச்சிறு தொலைவு PM உடன் ஒப்பிடுக.
+=e=\dfrac{PF}{PM},\quad PM=d(P,L);;PF=e\,d(P,L)
+For the line below, l and m cannot both be zero. The absolute value keeps the distance nonnegative on either side. For e below, equal to or above one, the curve is respectively an ellipse, parabola or hyperbola.|கீழுள்ள கோட்டில் l, m ஒரே நேரத்தில் பூச்சியமாக இருக்க முடியாது. கோட்டின் எப்பக்கத்திலும் தொலைவு எதிரற்றதாக இருக்க மட்டு எடுக்கிறோம். e ஒன்றைவிடக் குறைவு, சமம், அதிகம் எனில் முறையே நீள்வட்டம், பரவளையம், அதிபரவளையம்.
 =L:\ lx+my+n=0;;d(P,L)=\dfrac{|lx+my+n|}{\sqrt{l^2+m^2}}
+?For a focus with coordinates h and k, square both distances. Multiplying by the squared length of the normal removes the denominator.|குவியத்தின் ஆயங்கள் h, k என்க. இரு தொலைவுகளையும் வர்க்கமாக்குக. செங்குத்துத் திசையனின் நீளத்தின் வர்க்கத்தால் பெருக்கினால் பகுதி நீங்கும்.
+?Write D for the squared distance from P to the focus.|P இலிருந்து குவியத்திற்கான தொலைவின் வர்க்கம் D என்க.
+=D=(x-h)^2+(y-k)^2;;(l^2+m^2)D=e^2(lx+my+n)^2
 +Equal distances identify a parabola.|சமத் தொலைவுகள் பரவளையத்தைக் குறிக்கும்.
 =PF=d(P,L)=3\implies e=1
 
 D3FT parabola 183-185 201-203 14 5.2 parabola
 Parabola and focal chord|பரவளையமும் குவிய நாணும்
-A parabola has eccentricity one. Its axis passes through the focus F perpendicular to the directrix L. The vertex is where the curve meets the axis. A chord through F is focal. The perpendicular focal chord is the latus rectum.|பரவளையத்தின் மையத்தொலைத் தகவு ஒன்று. குவியம் F வழியே இயக்குவரை L க்குச் செங்குத்தாகச் செல்வது அச்சு. அச்சிலுள்ள வளைவின் புள்ளி முனை. F வழிச் செல்லும் நாண் குவிநாண். அச்சுக்குச் செங்குத்தான குவிநாண் செவ்வகலம்.
+A parabola has eccentricity one. Its axis passes through the focus F perpendicular to the directrix L. The vertex is where the curve meets the axis. A chord through F is focal. The focal chord perpendicular to the axis is the latus rectum.|பரவளையத்தின் மையத்தொலைத் தகவு ஒன்று. குவியம் F வழியே இயக்குவரை L க்குச் செங்குத்தாகச் செல்வது அச்சு. அச்சிலுள்ள வளைவின் புள்ளி முனை. F வழிச் செல்லும் நாண் குவிநாண். அச்சுக்குச் செங்குத்தான குவிநாண் செவ்வகலம்.
 =y^2=4ax,\quad F=(a,0),\quad L:\ x=-a
 Here a is the positive vertex-to-focus distance. Reflect x to open left, interchange coordinates to open up, then reflect y to open down. Use coordinates relative to the vertex for translations.|a என்பது முனைக்கும் குவியத்துக்கும் உள்ள நேர்மத் தொலைவு. இடப்புறம் திறக்க x குறியை மாற்றுக. மேலே திறக்க ஆயங்களை மாற்றுக. பின் கீழே திறக்க y குறியை மாற்றுக. இடப்பெயர்ச்சிக்கு முனையை ஆதியாக்குக.
+On the vertical line through the focus the endpoints A and B have opposite heights. Their distance is the length of the latus rectum.|குவியத்தின் கிடை ஆயத்தில் A, B முனைப்புள்ளிகளின் செங்குத்து ஆயங்கள் எதிரெண்கள். அவற்றின் இடைத்தொலைவு செவ்வகலத்தின் நீளம்.
+=A=(a,2a),\quad B=(a,-2a);;AB=2a-(-2a)=4a
 !Equate squared distances and simplify. Set x equal to a for the latus rectum.|தொலைவுகளின் வர்க்கங்களைச் சமப்படுத்திச் சுருக்குக. செவ்வகலத்துக்கு x இடத்தில் a எடுக்க.
->With vertex at the origin the focus and the foot on the directrix are equally far on opposite sides.|முனை ஆதியில் எனில் குவியமும் இயக்குவரையிலுள்ள செங்குத்து அடியும் எதிர்ப்புறங்களில் சமத் தொலைவில் இருக்கும்.
-=(x-a)^2+y^2=(x+a)^2;;y^2=4ax,\quad y=\pm2a
->Both distances are nonnegative so squaring introduces no extra points. Subtract the two heights to get length four times a.|இரு தொலைவுகளும் எதிரற்றவை என்பதால் வர்க்கமாக்குவது மிகைப் புள்ளிகளைத் தராது. உயரங்களைக் கழித்தால் a இன் நான்கு மடங்கு கிடைக்கும்.
+>For P on the parabola, the perpendicular foot on the directrix is M. The distance to the focus equals the distance to M. Both are nonnegative, so we can square without adding solutions.|பரவளையத்தின் மீதுள்ள P இலிருந்து இயக்குவரைக்கு வரையும் செங்குத்தின் அடி M. குவியத்திற்கும் M க்கும் P இலிருந்து உள்ள தொலைவுகள் சமம். இரண்டும் எதிரற்றவை என்பதால் வர்க்கமாக்கினால் மிகைத் தீர்வுகள் வராது.
+=P=(x,y),\quad M=(-a,y);;PF=PM\Rightarrow PF^2=PM^2;;(x-a)^2+y^2=(x+a)^2
+>Expand the squares. Cancel the common terms and add 2ax to both sides.|வர்க்கங்களை விரிக்க. பொதுவான உறுப்புகளை நீக்கி இருபுறமும் 2ax கூட்டுக.
+=x^2-2ax+a^2+y^2;;{}=x^2+2ax+a^2;;-2ax+y^2=2ax;;y^2=4ax
+>The chord through F perpendicular to the horizontal axis has x equal to a. Its length is the upper height minus the lower height.|கிடை அச்சுக்குச் செங்குத்தாக F வழியே செல்லும் நாணில் x இன் மதிப்பு a. மேல் முனையின் செங்குத்து ஆயத்திலிருந்து கீழ் முனையின் செங்குத்து ஆயத்தைக் கழிக்க.
+=x=a\Rightarrow y^2=4a^2;;y=\pm2a,\quad AB=2a-(-2a)=4a
 +The focus lies two units from the vertex.|முனையிலிருந்து குவியம் இரண்டு அலகுகளில் உள்ளது.
 =y^2=8x\implies F=(2,0),\quad L:\ x=-2
 

@@ -658,6 +658,85 @@ def check_coordinate_lab(page, name, height):
     assert result.all_text_contents() == initial
 
 
+def check_conic_prototypes(page):
+    expected = {'library-5/'+group+'/'+topic
+                for topic in ('conic', 'parabola')
+                for group in ('definitions', 'formulas', 'theorems')
+                if (group, topic) != ('theorems', 'conic')}
+    routes = page.evaluate("""() => GoldBooks[5].flatMap(item =>
+        Object.keys(item.groups).map(group => 'library-5/'+group+'/'+item.id))""")
+    assert len(routes) == 45 and len(set(routes) - expected) == 40
+    main = page.locator('main')
+    for route in sorted(set(routes) - expected):
+        page.evaluate('r => location.hash=r', route)
+        expect(main).to_have_attribute('data-route', route)
+        expect(main.locator('.calm-top-nav,.angle-lab,.angle-check')).to_have_count(0)
+    for width, height in ((360, 802), (390, 844), (412, 915)):
+        page.set_viewport_size({'width': width, 'height': height})
+        for route in sorted(expected):
+            page.evaluate('r => location.hash=r', route)
+            expect(main).to_have_attribute('data-route', route)
+            assert main.locator('.calm-top-nav a').evaluate_all("a=>a.map(x=>x.hash)") == \
+                main.locator('.book-pages:not(.calm-top-nav) a').evaluate_all("a=>a.map(x=>x.hash)")
+            main.locator('.angle-lab > summary').press('Enter')
+            box = main.locator('.angle-lab .reference-study')
+            expect(box).to_be_visible()
+            for lang in ('en', 'ta'):
+                if lang == 'ta':
+                    page.locator('#language').tap()
+                expect(page.locator('html')).to_have_attribute('lang', lang)
+                expect(box).to_be_visible()
+                result = box.locator('.study-result')
+                initial = result.inner_text()
+                assert any('அ' <= c <= '௿' for c in initial) == (lang == 'ta')
+                slider = box.locator('input')
+                slider.press('Home')
+                if route.endswith('/conic'):
+                    slider.press('ArrowRight')
+                    slider.press('ArrowRight')
+                    assert slider.input_value() == '1'
+                    assert ('Parabola' if lang == 'en' else 'பரவளையம்') in result.inner_text()
+                    slider.press('End')
+                    expect(box.locator('svg polyline')).to_have_count(2)
+                elif '/theorems/' in route:
+                    slider.press('End')
+                    assert result.locator('annotation').last.text_content().endswith('=12')
+                else:
+                    for _ in range(6):
+                        slider.press('ArrowRight')
+                    assert slider.input_value() == '0'
+                    assert result.locator('annotation').last.text_content() == 'PF=PM=1'
+                assert box.evaluate("""async e=>{
+                    await document.fonts.ready;
+                    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+                    return e.offsetHeight+document.querySelector('body>header').offsetHeight<=innerHeight &&
+                      document.documentElement.scrollWidth<=innerWidth+1 &&
+                      [...e.querySelectorAll('input,button,.formula')].every(f=>
+                        f.matches('.formula')?f.scrollWidth<=f.clientWidth+1:f.offsetHeight>=44);
+                }"""), (route, lang, width)
+                box.locator('[aria-expanded]').tap()
+                expect(box.locator('svg,.study-result annotation')).to_have_count(0)
+                box.locator('[aria-expanded]').tap()
+                box.locator('button').last.tap()
+                assert initial == result.inner_text()
+                check = main.locator('.angle-check')
+                check.locator('summary').press('Enter')
+                assert check.locator('a').get_attribute('href')[1:] in expected
+                check.locator('summary').press('Enter')
+                if '/theorems/' in route:
+                    proof = main.locator('details.glee-proof-section')
+                    proof.locator('summary').press('Enter')
+                    for mode in ('detailed', 'exam'):
+                        proof.locator(f'[data-proof-mode="{mode}"]').click()
+                        expect(proof.locator(f'[data-proof-panel="{mode}"]')).to_be_visible()
+                    proof.locator('summary').press('Enter')
+                expect(main.locator('.katex-error')).to_have_count(0)
+            page.locator('#language').tap()
+            expect(page.locator('html')).to_have_attribute('lang', 'en')
+            main.locator('.angle-lab > summary').press('Enter')
+            expect(box).not_to_be_visible()
+
+
 def check_angle_pages(page):
     routes = ['library-4/'+key for key in ('definitions/sine', 'formulas/sine',
                                           'formulas/sums', 'theorems/sums')]
@@ -1219,6 +1298,8 @@ def run(url, shots):
                 check_chapter_three_readings(page)
                 page.goto(url + '?lang=en#chapter-4')
                 check_angle_pages(page)
+                page.goto(url + '?lang=en#chapter-5')
+                check_conic_prototypes(page)
             page.close()
         browser.close()
 
