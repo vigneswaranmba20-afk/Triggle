@@ -123,9 +123,12 @@ The centre is the origin. With focal distance c from the centre, eccentricity e,
 =c^2=a^2-b^2,\quad e=\dfrac ca;;F=(\pm c,0),\quad L:\ x=\pm\dfrac ae
 The vertices and the length ℓ of the chord through a focus perpendicular to the major axis are as follows.|முனைகளும் நெட்டச்சுக்குச் செங்குத்தாகக் குவியம் வழிச் செல்லும் நாணின் நீளம் ℓ உம் வருமாறு.
 =(\pm a,0),\quad (0,\pm b),\quad \ell=\dfrac{2b^2}a
+?Call the right focus F₁ and the left focus F₂. On the ellipse, moving P towards one focus increases the distance to the other by the same amount.|வலது குவியம் F₁, இடது குவியம் F₂ என்க. நீள்வட்டத்தில் P ஒரு குவியத்தை நெருங்கும் அளவுக்கு மற்ற குவியத்திலிருந்து விலகும்.
+=F_1=(c,0),\quad F_2=(-c,0);;PF_2=2a-PF_1
 !Multiply the two directrix distances by e and add. The terms involving x cancel.|இரு இயக்குவரைத் தொலைவுகளையும் e ஆல் பெருக்கிக் கூட்டுக. x உள்ள உறுப்புகள் நீங்கும்.
 >The curve lies between the vertices in horizontal extent. Since e is less than one, the right directrix lies beyond the right vertex and similarly on the left.|கிடைத் திசையில் வளைவு முனைகளுக்கு இடையே இருக்கும். e ஒன்றைவிடக் குறைவதால் இரு இயக்குவரைகளும் அந்தந்த முனைகளுக்கு வெளியே இருக்கும்.
 =|x|\le a<\dfrac ae;;PF_1=a-ex,\quad PF_2=a+ex
+=PF_1+PF_2=(a-ex)+(a+ex);;{}=a+a=2a
 >Adding gives the claimed constant. At either focus abscissa the two heights give the latus rectum length below.|கூட்டினால் மாறாத நீளம் கிடைக்கும். குவியத்தின் கிடை ஆயத்தில் இரு உயரங்களால் கீழுள்ள செவ்வகல நீளம் கிடைக்கும்.
 =x=c\implies y=\pm\dfrac{b^2}a,\quad \ell=\dfrac{2b^2}a
 +At the minor vertex each focus is five units away.|குற்றச்சு முனையில் ஒவ்வொரு குவியமும் ஐந்து அலகுத் தொலைவில் உள்ளது.
@@ -136,10 +139,14 @@ From directrix to standard equation|இயக்குவரையிலிர�
 Take the centre as origin and positive a as horizontal semiaxis. With focus at ae and directrix at the horizontal coordinate a divided by e, eccentricity e determines the sign. The vertical semiaxis b is positive.|மையம் ஆதி, கிடை அரையச்சு நேர்ம a என்க. குவியத்தின் கிடை ஆயம் ae. இயக்குவரையின் கிடை ஆயம் a ஐ e ஆல் வகுத்தது. மையத்தொலைத் தகவு e குறியைத் தீர்மானிக்கும். செங்குத்து அரையச்சு b நேர்மம்.
 =F=(ae,0),\quad L:\ x=\dfrac ae;;b^2=a^2|1-e^2|,\quad e>0,\ e\ne1
 =\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\quad(0<e<1);;\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\quad(e>1)
+?First compare the distance c from the centre to a focus with a. If c is smaller, the focus lies inside the ellipse. If c is larger, the focus lies beyond a vertex of the hyperbola.|மையத்திலிருந்து குவியத்திற்கான தொலைவு c ஐ a உடன் ஒப்பிடுக. c சிறியது எனில் குவியம் நீள்வட்டத்திற்குள் உள்ளது. c பெரியது எனில் குவியம் அதிபரவளையத்தின் முனைக்கு அப்பால் உள்ளது.
+=c=ae,\quad b^2=|a^2-c^2|
 !Equate squared focal distance to squared scaled line distance. Cancel the linear terms and divide by the nonzero constant.|குவியத் தொலைவு வர்க்கத்தையும் விகிதப்படி மாற்றிய கோட்டுத் தொலைவு வர்க்கத்தையும் சமமாக்குக. நேரிய உறுப்புகளை நீக்கிப் பூச்சியமற்ற மாறிலியால் வகுக்க.
 >Use absolute distance to include both hyperbola branches. On squaring the same mixed term appears on both sides.|இரு அதிபரவளையக் கிளைகளும் அடங்கத் தொலைவுக்கு மட்டு எடுக்க. வர்க்கமாக்க இருபுறமும் ஒரே கலப்பு உறுப்பு கிடைக்கும்.
-=(x-ae)^2+y^2=(ex-a)^2;;(1-e^2)x^2+y^2=a^2(1-e^2)
->Divide through. For a translated centre h, k replace x and y by their differences from h and k. For a vertical focal axis swap those differences.|முழுவதையும் வகுக்க. நகர்த்திய மையம் h, k எனில் x, y க்குப் பதில் அவற்றிலிருந்து h, k கழித்த வித்தியாசங்களைப் பயன்படுத்துக. செங்குத்துக் குவிய அச்சுக்கு வித்தியாசங்களை இடமாற்றுக.
+=PF=e\left|x-\dfrac ae\right|=|ex-a|;;(x-ae)^2+y^2=(ex-a)^2;;x^2-2aex+a^2e^2+y^2;;{}=e^2x^2-2aex+a^2
+>Cancel the equal linear terms. Collect the squared terms before dividing. The divisor is nonzero because e is positive and different from one.|சமமான நேரிய உறுப்புகளை நீக்குக. வகுக்குமுன் வர்க்க உறுப்புகளைத் தொகுக்க. e நேர்மமாகவும் ஒன்றுக்கு வேறாகவும் உள்ளதால் வகுத்தி பூச்சியமல்ல.
+=(1-e^2)x^2+y^2=a^2(1-e^2);;\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2(1-e^2)}=1
+>The second denominator is positive for an ellipse and negative for a hyperbola. For a translated centre h, k replace x and y by their differences from h and k. For a vertical focal axis swap those differences.|இரண்டாம் பின்னத்தின் பகுதி நீள்வட்டத்திற்கு நேர்மம், அதிபரவளையத்திற்கு எதிர்மம். நகர்த்திய மையம் h, k எனில் x, y க்குப் பதில் அவற்றிலிருந்து h, k கழித்த வித்தியாசங்களைப் பயன்படுத்துக. செங்குத்துக் குவிய அச்சுக்கு வித்தியாசங்களை இடமாற்றுக.
 +A focus five units from the centre lies beyond a vertex three units away.|மையத்திலிருந்து ஐந்து அலகுத் தொலைவிலுள்ள குவியம் மூன்று அலகுத் தொலைவிலுள்ள முனைக்கு அப்பால் உள்ளது.
 =ae=5,\quad a=3\implies e=\dfrac53,\ b=4
 
@@ -151,9 +158,12 @@ The centre is the origin. Write c for each focus distance from it. The positive 
 =c^2=a^2+b^2,\quad e=\dfrac ca;;F=(\pm c,0),\quad L:\ x=\pm\dfrac ae;;\ell=\dfrac{2b^2}a,\quad y=\pm\dfrac ba x
 The vertices are on the transverse axis. The points on the conjugate axis below are construction points outside the curve. The length ℓ is that of the latus rectum.|முனைகள் குறுக்கச்சில் உள்ளன. கீழுள்ள துணையச்சுப் புள்ளிகள் வரைபடம் வரைய உதவும். அவை வளைவின் மீது இல்லை. ℓ என்பது செவ்வகல நீளம்.
 =(\pm a,0),\qquad (0,\pm b)
+?Label the right focus F₁ and the left focus F₂. On the right branch F₁ is nearer. On the left branch F₂ is nearer. Taking the absolute value removes this change of sign.|வலது குவியம் F₁, இடது குவியம் F₂ என்க. வலது கிளையில் F₁ அருகில் உள்ளது. இடது கிளையில் F₂ அருகில் உள்ளது. மட்டு எடுத்தால் இக்குறி மாற்றம் நீங்கும்.
+=F_1=(c,0),\quad F_2=(-c,0)
 !On either branch subtract the directrix distances and multiply by e. The sign swaps across the centre.|ஒவ்வொரு கிளையிலும் இயக்குவரைத் தொலைவுகளைக் கழித்து e ஆல் பெருக்குக. மையத்தைக் கடக்கக் குறி மாறும்.
 >On the right branch x is at least a. Both directrices lie left of it. On the left branch reflection interchanges the foci.|வலக்கிளையில் x குறைந்தது a. இரு இயக்குவரைகளும் அதன் இடப்புறம். இடக்கிளையில் பிரதிபலிப்பு குவியங்களை இடமாற்றும்.
 =PF_1=ex-a,\quad PF_2=ex+a\quad(x\ge a)
+=PF_2-PF_1=(ex+a)-(ex-a);;{}=ex+a-ex+a=2a
 >For the asymptotes rationalise the gap. The denominator grows without bound, so the gap tends to zero. Substitution at a focus abscissa gives the same latus rectum formula as for the ellipse.|அணுகுகோடுகளுக்கான இடைவெளியை விகிதப்படுத்துக. பகுதி வரம்பின்றி வளர்வதால் இடைவெளி பூச்சியத்தை அணுகும். குவியக் கிடை ஆயத்தைப் பிரதியிட நீள்வட்டத்தின் செவ்வகலச் சூத்திரமே கிடைக்கும்.
 =\dfrac ba|x|-|y|=\dfrac{ab}{|x|+\sqrt{x^2-a^2}}
 +The right vertex is two and eight units from the foci.|வலது முனையிலிருந்து குவியங்கள் இரண்டு, எட்டு அலகுகளில் உள்ளன.
@@ -165,6 +175,9 @@ A conic section is the intersection of a plane and a double cone. Away from the 
 =Ax^2+Bxy+Cy^2+Dx+Ey+F=0;;\Delta=B^2-4AC
 For real coefficients with a quadratic term, negative, zero and positive Δ indicate ellipse, parabola and hyperbola types before degeneracy checks. For a circle also require equal squared coefficients and no mixed term.|இருபடி உறுப்பு கொண்ட மெய்க்கெழுக்களுக்கு Δ எதிர்மம், பூச்சியம், நேர்மம் எனில் முறையே நீள்வட்டம், பரவளையம், அதிபரவளைய வகைகள். சிதைவைச் சோதிக்க வேண்டும். வட்டத்துக்கு வர்க்க உறுப்புகளின் கெழுக்கள் சமம், கலப்பு உறுப்பு இல்லை.
 With no mixed term, compare the signs of A and C after completing squares. Like signs give ellipse type, opposite signs hyperbola type. With just one square, a nonzero linear term in the other coordinate gives a parabola. Check for a real locus in each case.|கலப்பு உறுப்பு இல்லையெனில் வர்க்க நிறைவு செய்து A, C ஆகியவற்றின் குறிகளை ஒப்பிடுக. ஒரே குறி நீள்வட்ட வகை, எதிர்க் குறிகள் அதிபரவளைய வகை. ஒரு வர்க்கம் மட்டும் இருந்து மற்ற மாறியின் நேரிய உறுப்பு பூச்சியமற்றதெனில் பரவளையம். ஒவ்வொரு முறையும் மெய் இடப்பாதை உள்ளதா எனச் சோதிக்க.
+?First check the quadratic terms. Then check whether any real points remain. For example, these equations have the same discriminant but different real loci.|முதலில் இருபடி உறுப்புகளைப் பார்க்க. பிறகு மெய்ப் புள்ளிகள் உள்ளனவா எனச் சரிபார்க்க. கீழுள்ள சமன்பாடுகளின் பாகுபாட்டெண் சமம். ஆனால் மெய்ப் புள்ளிகளின் நியமப்பாதைகள் வேறு.
+=x^2+y^2=1,\quad x^2+y^2=0;;A=C=1,\quad B=0,\quad\Delta=-4
+?The first is a circle of radius one. Only the origin satisfies the second.|முதலாவது ஓரலகு ஆரமுள்ள வட்டம். இரண்டாவதை ஆதி மட்டுமே நிறைவு செய்யும்.
 !Rotate to eliminate the mixed term. The product of the new squared-term coefficients is negative Δ divided by four. Complete squares.|கலப்பு உறுப்பை நீக்க அச்சுகளைச் சுழற்றுக. புதிய வர்க்கக் கெழுக்களின் பெருக்கல் Δ இன் எதிரெண்ணில் நான்கில் ஒரு பங்கு. முழு வர்க்கமாக்குக.
 >The symmetric matrix below has determinant unchanged by orthogonal rotation. Its diagonal form has coefficients of like signs, one zero or opposite signs respectively.|கீழுள்ள சமச்சீர் அணியின் அணிக்கோவை செங்குத்துச் சுழற்சியில் மாறாது. மூலைவிட்ட வடிவில் கெழுக்கள் முறையே ஒரே குறி, ஒன்று பூச்சியம் அல்லது எதிர்க்குறிகள்.
 =\begin{vmatrix}A&\dfrac B2\\\dfrac B2&C\end{vmatrix}=-\dfrac{\Delta}{4}

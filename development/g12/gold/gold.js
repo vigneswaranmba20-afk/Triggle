@@ -50,7 +50,8 @@ window.GoldLibrary = (() => {
     }
   }
   function calmPage(route) {
-    return route.startsWith('library-4/') || ReferenceStudy.conicRoutes.has(route) || ReferenceStudy.circleRoutes.has(route);
+    return route.startsWith('library-4/') || ReferenceStudy.conicRoutes.has(route) ||
+      ReferenceStudy.circleRoutes.has(route) || ReferenceStudy.focalRoutes.has(route);
   }
   function proof(route,item) {
     const calm = route.startsWith('library-3/') || calmPage(route);
