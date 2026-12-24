@@ -207,7 +207,7 @@ export async function checkPublicEntry(page, origin, lang) {
        '#examples-'+n,'#library-'+n+'/exercises','#practice/'+n]);
     await hub.locator('a').nth(2).click();
     await page.locator('.glee-row').first().click();
-    if (n === 3 || n === 4) {
+    if (n === 3 || n === 4 || n === 5) {
       const proof = page.locator('details.glee-proof-section');
       assert.equal(await proof.evaluate(node => node.open), false);
       await proof.locator(':scope > summary').click();

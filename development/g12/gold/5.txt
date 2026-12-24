@@ -4,6 +4,8 @@ A circle is the locus of points P in a plane at a fixed positive distance r from
 =(x-h)^2+(y-k)^2=r^2
 In the general form g, f and c are real constants. A zero squared radius gives a single point and a negative value gives no real points.|பொது வடிவில் g, f, c மெய் மாறிலிகள். ஆரத்தின் வர்க்கம் பூச்சியமெனில் ஒரு புள்ளி. எதிர்மமெனில் மெய்ப் புள்ளிகள் இல்லை.
 =S=x^2+y^2+2gx+2fy+c=0;;C=(-g,-f),\quad r=\sqrt{g^2+f^2-c}
+?Group the x and y terms. Add the square of each half coefficient to both sides. The signs inside the squares explain why the centre is (−g, −f).|x, y உறுப்புகளைத் தனித்தனியாகத் தொகுக்க. ஒவ்வொரு கெழுவின் பாதியையும் வர்க்கமாக்கி இருபுறமும் கூட்டுக. வர்க்கங்களின் உள்ளே உள்ள குறிகளால் மையம் (−g, −f) என அறியலாம்.
+=x^2+2gx+y^2+2fy=-c;;(x^2+2gx+g^2)+(y^2+2fy+f^2);;{}=g^2+f^2-c;;(x+g)^2+(y+f)^2=g^2+f^2-c
 !Square the distance formula and complete both squares to pass between forms.|தொலைவுச் சூத்திரத்தை வர்க்கப்படுத்தி இரு முழு வர்க்கங்களையும் அமைக்க.
 >The horizontal and vertical differences form perpendicular sides of a right triangle. Their squared sum is the squared distance.|கிடை, செங்குத்து வித்தியாசங்கள் செங்கோண முக்கோணத்தின் செங்குத்துப் பக்கங்கள். அவற்றின் வர்க்கக் கூடுதல் தொலைவின் வர்க்கம்.
 =S=(x+g)^2+(y+f)^2;;{}-(g^2+f^2-c)
@@ -15,6 +17,9 @@ FT1 pencil 175 192-193 2 5.1
 Circles through a common chord|பொது நாண் வழிச் செல்லும் வட்டங்கள்
 Let S be the monic circle expression and L a line expression with l and m not both zero. For real λ this family retains both common intersections, even algebraically over complex coordinates.|S வட்டக் கோவை, L நேர்க்கோட்டுக் கோவை என்க. l, m இரண்டும் ஒருசேரப் பூச்சியமல்ல. மெய் λ க்கு இக்குடும்பம் பொதுவான இரு வெட்டுப்புள்ளிகளையும் காக்கும். கலப்பெண் ஆயங்களிலும் இயற்கணிதத் தொடர்பு பொருந்தும்.
 =S=x^2+y^2+2gx+2fy+c;;L=lx+my+n;;S+\lambda L=0
+Here monic means the coefficients of both squared terms are one. At a point on L the added term is zero, whatever value λ takes.|இங்கு இரு வர்க்க உறுப்புகளின் கெழுக்களும் ஒன்று. L கோட்டின் மீதுள்ள புள்ளியில் λ இன் மதிப்பு எதுவானாலும் கூட்டப்படும் உறுப்பு பூச்சியம்.
+?For the line y = 0, complete the square in y to see the centre move along the perpendicular bisector of the chord.|y = 0 எனும் கோட்டிற்கு y இல் வர்க்கத்தை நிறைவு செய்க. மையம் நாணின் செங்குத்து இருசமவெட்டியில் நகர்வதைக் காண்க.
+=x^2+y^2+\lambda y=4;;x^2+\left(y+\dfrac{\lambda}{2}\right)^2=4+\dfrac{\lambda^2}{4}
 !At a common point both terms vanish. The quadratic part stays unchanged.|பொதுப்புள்ளியில் இரு உறுப்புகளும் பூச்சியம். இருபடிப் பகுதி மாறாது.
 >Adding a linear expression changes only centre and radius data. For another monic circle through two distinct common points, subtract S. The difference is linear and vanishes at both points.|நேரிய கோவை சேர்த்தால் மையம், ஆரம் சார்ந்த தரவுகளே மாறும். இரு வெவ்வேறு பொதுப்புள்ளிகள் வழிச் செல்லும் மற்றொரு வட்டத்திலிருந்து S ஐக் கழிக்க. வித்தியாசம் நேரியதாகி இரு புள்ளிகளிலும் பூச்சியமாகும்.
 =L=0\implies S+\lambda L=S
@@ -26,8 +31,11 @@ FT2 diameter 176 193 4 5.1
 Circle on a diameter|விட்டத்தை அடிப்படையாகக் கொண்ட வட்டம்
 For distinct endpoints A and B with subscripts one and two, the circle on AB as diameter consists of points P with perpendicular displacements to the endpoints, together with A and B.|ஒன்று, இரண்டு குறியீடுகள் கொண்ட வெவ்வேறு முனைகள் A, B என்க. AB விட்டமுள்ள வட்டத்தில் முனைகளுக்கான இடப்பெயர்ச்சிகள் செங்குத்தாக உள்ள புள்ளிகள் P உடன் A, B உம் அடங்கும்.
 =(x-x_1)(x-x_2);;+ (y-y_1)(y-y_2)=0
+?Use the coordinates of A and B to find the midpoint M. Half the distance AB is the radius.|A, B இன் ஆயங்களிலிருந்து நடுப்புள்ளி M ஐக் காண்க. AB இன் பாதியே ஆரம்.
+=M=\left(\dfrac{x_1+x_2}{2},\dfrac{y_1+y_2}{2}\right);;r=\dfrac{AB}{2}
 !The dot product vanishes by the right angle in a semicircle. The converse gives the locus.|அரைவட்டக் கோணம் செங்கோணம் என்பதால் புள்ளிப் பெருக்கல் பூச்சியம். மறுதலை நியமப்பாதையைத் தரும்.
 >Let M be the midpoint. Write the two displacement vectors as a common part plus or minus half the diameter vector.|நடுப்புள்ளி M என்க. இரு இடப்பெயர்ச்சிகளையும் பொதுப் பகுதியுடன் அரை விட்ட வெக்டரைக் கூட்டியும் கழித்தும் எழுதுக.
+=\overrightarrow{PA}=\overrightarrow{PM}+\overrightarrow{MA};;\overrightarrow{PB}=\overrightarrow{PM}-\overrightarrow{MA}
 =\overrightarrow{PA}\cdot\overrightarrow{PB}=PM^2-MA^2
 >Zero therefore means exactly that P has the radius MA, including the endpoints where the angle argument alone is undefined.|ஆகப் பூச்சியம் எனில் P இன் மையத் தொலைவு MA. கோணம் வரையறுக்கப்படாத முனைகளும் இதில் அடங்கும்.
 +The centre is the midpoint of the two intercepts.|இரு முனைகளின் நடுப்புள்ளியே மையம்.
@@ -37,6 +45,8 @@ FT3 position 176-177 194 5 5.1
 Inside, on or outside|உள்ளே, வட்டத்தின் மீது அல்லது வெளியே
 For a real circle of centre C and positive radius r evaluate its normalised expression S at P. Negative, zero and positive mean inside, on and outside respectively.|மையம் C, நேர்ம ஆரம் r கொண்ட வட்டத்தின் சீராக்கிய கோவை S ஐ P இல் மதிப்பிடுக. எதிர்மம், பூச்சியம், நேர்மம் எனில் முறையே உள்ளே, வட்டத்தின் மீது, வெளியே.
 =S(P)=CP^2-r^2
+?For a circle centred at the origin with radius 3, compare three points on the horizontal axis.|ஆதியை மையமாகவும் 3 ஐ ஆரமாகவும் கொண்ட வட்டத்தில் கிடை அச்சிலுள்ள மூன்று புள்ளிகளை ஒப்பிடுக.
+=S(2,0)=4-9=-5<0;;S(3,0)=9-9=0;;S(4,0)=16-9=7>0
 !Factor the difference of squares. The sum of lengths is positive.|வர்க்க வித்தியாசத்தைக் காரணிப்படுத்துக. நீளங்களின் கூடுதல் நேர்மம்.
 >Complete the squares first. If the original quadratic has a negative leading coefficient divide by it before testing the sign.|முதலில் முழு வர்க்கமாக்குக. தலைமைக் கெழு எதிர்மமெனில் குறியைச் சோதிக்குமுன் அதனால் வகுக்க.
 =S(P)=(CP-r)(CP+r)
@@ -51,9 +61,12 @@ The tangent is the limiting secant at contact P with coordinates u, v. The norma
 The tangent is followed by the normal. Use the contact angle θ in the second pair.|முதலில் தொடுகோடு, அடுத்து செங்கோடு. இரண்டாம் சோடியில் தொடுபுள்ளிக் கோணம் θ பயன்படுத்துக.
 =X(u+g)+Y(v+f)=r^2;;X(v+f)-Y(u+g)=0
 =X\cos\theta+Y\sin\theta=r;;X\sin\theta-Y\cos\theta=0
+?At the origin the radius to P has components u and v. A tangent direction is perpendicular to that radius. The normal is the line through the centre and P.|மையம் ஆதியெனில் P க்கான ஆரத்தின் கூறுகள் u, v. தொடுகோட்டின் திசை ஆரத்திற்குச் செங்குத்து. மையத்தையும் P ஐயும் இணைக்கும் கோடு செங்கோடு.
+=u(x-u)+v(y-v)=0;;ux+vy=u^2+v^2=r^2;;vx-uy=0
 !The contact radius is normal. Take its dot product with displacement along the tangent, and test parallelism for the normal.|தொடுபுள்ளி ஆரம் செங்குத்தானது. தொடுகோட்டு இடப்பெயர்ச்சியுடன் புள்ளிப் பெருக்கல் எடுக்க. செங்கோட்டுக்கு இணைத் தன்மையைச் சோதிக்க.
 >A line at distance r meets the circle only at the perpendicular foot. Subtract the contact vector from the moving vector before taking the dot product.|r தொலைவிலுள்ள கோடு செங்குத்து அடியில் மட்டுமே வட்டத்தைச் சந்திக்கும். புள்ளிப் பெருக்கலுக்கு முன் நகரும் வெக்டரிலிருந்து தொடுபுள்ளி வெக்டரைக் கழிக்க.
 =(u+g)^2+(v+f)^2=r^2;;(u+g,v+f)=r(\cos\theta,\sin\theta)
+=(u+g)(x-u)+(v+f)(y-v)=0;;X(u+g)+Y(v+f)=r^2
 >Expansion gives the tangent. Setting the two-coordinate determinant to zero gives the normal without dividing by a possibly zero coordinate.|விரிக்கத் தொடுகோடு கிடைக்கும். இரு ஆயங்களின் அணிக்கோவையைப் பூச்சியமாக்கினால் பூச்சியத்தால் வகுக்காமல் செங்கோடு கிடைக்கும்.
 +At the rightmost point the tangent is vertical.|வலக்கோடிப் புள்ளியில் தொடுகோடு செங்குத்தாகும்.
 =C=(0,0),\ P=(3,0)\implies x=3,\ y=0
@@ -62,9 +75,12 @@ FT4 outside 181 198 12 5.1
 Tangents from an exterior point|வெளிப்புள்ளியிலிருந்து தொடுகோடுகள்
 From P outside a circle of centre O and radius a there are exactly two real tangents. Each has contact point T and the same length.|மையம் O, ஆரம் a கொண்ட வட்டத்தின் வெளிப்புள்ளி P இலிருந்து சரியாக இரு மெய்த் தொடுகோடுகள் உள்ளன. அவற்றின் தொடுபுள்ளி T எனில் நீளங்கள் சமம்.
 =OP>a>0,\quad PT=\sqrt{OP^2-a^2}
+?The radius OT is perpendicular to PT. Apply Pythagoras in triangle OTP. If P is on the circle there is just one tangent. If P is inside there is none.|ஆரம் OT ஆனது PT க்குச் செங்குத்து. OTP முக்கோணத்தில் பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக. P வட்டத்தின் மீது எனில் ஒரே தொடுகோடு. உள்ளே எனில் தொடுகோடு இல்லை.
+=OP^2=OT^2+PT^2;;PT^2=OP^2-a^2
 !Intersect the given circle with the circle on diameter OP. At each intersection radius and tangent are perpendicular.|OP விட்டமுள்ள வட்டத்தால் கொடுத்த வட்டத்தை வெட்டுக. ஒவ்வொரு வெட்டிலும் ஆரமும் தொடுகோடும் செங்குத்து.
 >Choose the horizontal axis along OP and write d for its length. A right angle at T gives a dot product of zero.|OP ஐக் கிடை அச்சாகவும் அதன் நீளத்தை d எனவும் கொள்க. T இல் செங்கோணம் என்பதால் புள்ளிப் பெருக்கல் பூச்சியம்.
-=x^2+y^2=a^2,\quad x(x-d)+y^2=0;;x=\dfrac{a^2}d,\quad y=\pm\sqrt{a^2-x^2}
+=O=(0,0),\quad P=(d,0),\quad T=(x,y);;\overrightarrow{TO}\cdot\overrightarrow{TP}=0;;(-x)(d-x)+(-y)(-y)=0
+=x^2+y^2=a^2,\quad x(x-d)+y^2=0;;x^2+y^2-dx=0;;a^2-dx=0\Rightarrow x=\dfrac{a^2}d;;y=\pm\sqrt{a^2-x^2}
 >Since d exceeds a the two heights are distinct. Each contact gives one line. Pythagoras gives their common length.|d ஆனது a ஐ விடப் பெரியதால் இரு உயரங்கள் வேறு. ஒவ்வொரு தொடுபுள்ளியும் ஒரு கோட்டைத் தரும். பிதாகரஸ் விதியால் சம நீளம் கிடைக்கும்.
 +An exterior point five units away gives length four.|ஐந்து அலகுத் தொலைவிலுள்ள வெளிப்புள்ளிக்கு நீளம் நான்கு.
 =OP=5,\ a=3\implies PT=4
