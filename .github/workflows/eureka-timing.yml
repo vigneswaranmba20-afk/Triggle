@@ -1,0 +1,22 @@
+name: EUREKA live timing
+on:
+  push:
+    branches: ['qa/eureka-live-timing-781']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check production byte ranges
+        run: |
+          for host in samacheermaths.in 1fa3e739.triggle-direct.pages.dev f7b18daf.triggle-direct.pages.dev; do
+            echo "$host"
+            for id in 02 03 04 05; do
+              curl -sS --max-time 25 -r 0-1023 -o /dev/null -D - "https://$host/site/g12-preview/eureka-platinum-$id.mp4" -w "EP$id %{http_code} %{size_download} %{time_starttransfer} %{time_total}\n" | grep -Ei '^(HTTP|EP|content-|accept-ranges|cache-control|cf-cache-status|etag:)'
+            done
+          done
