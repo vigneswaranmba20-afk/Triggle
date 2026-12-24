@@ -1900,6 +1900,86 @@ window.ReferenceStudy = (() => {
         T('The slope and intercept are reciprocals here.', 'இங்கு சாய்வும் வெட்டுத்துண்டும் ஒன்றுக்கொன்று தலைகீழ் மதிப்புகள்.'));
   }
 
+  const vectorRoutes = new Set([
+    'library-6/definitions/products','library-6/formulas/products','library-6/theorems/products',
+    'library-6/definitions/projection','library-6/formulas/projection'
+  ]);
+
+  function vectorLesson(route) {
+    const [,group,id] = route.split('/');
+    const projection = id === 'projection', theorem = group === 'theorems';
+    const [start,question,...check] = {
+      'definitions/products':[60,
+        T('At 90°, which product vanishes?', '90° இல் எந்தப் பெருக்கல் பூச்சியமாகும்?'),
+        T('What happens at 180°?', '180° இல் என்ன நிகழும்?'),
+        tex`\vec a\cdot\vec b=-6,\quad\vec a\times\vec b=\vec0`,
+        T('Opposite arrows give a negative dot product and enclose no area.', 'எதிர்த்திசைகளில் புள்ளிப் பெருக்கல் எதிரெண். பரப்பளவு பூச்சியம்.'),
+        'formulas/products'],
+      'formulas/products':[30,
+        T('Compare 30° and 150°. What stays equal?', '30°, 150° இல் எது மாறாது?'),
+        T('Does reversing the order change the area?', 'வரிசை மாறினால் பரப்பளவு மாறுமா?'),
+        tex`\vec b\times\vec a=-(\vec a\times\vec b)`,
+        T('The nonzero normal reverses. Its length stays fixed.', 'பூச்சியமற்ற குறுக்குப் பெருக்கலின் திசை மாறும். நீளம் மாறாது.'),
+        'theorems/products'],
+      'theorems/products':[90,
+        T('Why is the sum of squares fixed?', 'வர்க்கங்களின் கூடுதல் ஏன் மாறவில்லை?'),
+        T('Which identity explains the sum?', 'கூடுதலை விளக்கும் முற்றொருமை எது?'),
+        tex`36(\cos^2\theta+\sin^2\theta)=36`,
+        T('Both products use the same lengths. Squaring removes the sign.', 'இரு பெருக்கல்களிலும் அதே நீளங்கள் வருகின்றன. வர்க்கத்தில் குறி மறையும்.'),
+        'definitions/projection'],
+      'definitions/projection':[3,
+        T('Move left of zero. Which way does p point?', 'பூச்சியத்திற்கு இடப்புறம் நகர்த்துக. p எத்திசையில் அமையும்?'),
+        T('Can a nonzero vector have zero projection?', 'பூச்சியமற்ற வெக்டரின் வீழல் பூச்சியமாகுமா?'),
+        tex`(0,3,0)\cdot(2,0,0)=0`,
+        T('Yes. A perpendicular arrow has no component along the axis.', 'ஆம். செங்குத்தான வெக்டருக்கு அச்சின் திசையில் கூறு இல்லை.'),
+        'formulas/projection'],
+      'formulas/projection':[-2,
+        T('The length of b is two. What is s?', 'b இன் நீளம் இரண்டு. s இன் மதிப்பு என்ன?'),
+        T('Reverse the axis. What changes?', 'அச்சுத் திசையை மாற்றினால் எது மாறும்?'),
+        tex`(-s)(-\hat b)=s\hat b`,
+        T('The signed length and unit direction both reverse. The projected vector stays fixed.', 'குறியும் அலகுத் திசையும் மாறும். வெக்டர் வீழல் மாறாது.'),
+        'definitions/products']
+    }[group+'/'+id];
+    return {id,question,check,step:1,start,
+      symbol:projection?'x':'θ°', min:projection?-4:0, max:projection?4:180,
+      hint:projection?tex`\vec a=(x,3,0),\quad\vec b=2\hat i`:
+        tex`|\vec a|=2,\quad|\vec b|=3`,
+      draw(value) {
+        const angle=value*Math.PI/180;
+        const x=projection?value:3*Math.cos(angle);
+        const y=projection?3:3*Math.sin(angle);
+        const scale=projection?30:32, o=projection?150:116;
+        const X=o+scale*x, Y=126-scale*y, end=o+2*scale;
+        const arrow=(dx,dy,colour)=>`<g transform="translate(${o} 126) rotate(${Math.atan2(dy,dx)*180/Math.PI})" stroke="${colour}">
+          <path d="M0 0H${Math.hypot(dx,dy)}m-9 -4l9 4-9 4"/></g>`;
+        const drawing=`<svg viewBox="0 0 300 158" role="img">
+          <path class="axes" d="M8 126H292"/>
+          ${projection?'':`<path fill="#e0eee5" stroke-width="1" d="M${o} 126L${X} ${Y}h64L${end} 126Z"/>`}
+          <path class="guide" d="M${X} ${Y}V126"/>
+          ${arrow(X-o,Y-126,'#793974')}${arrow(end-o,0,'#166353')}
+          <text x="${X}" y="${Y-10}">${projection?'a':'b'}</text>
+          <text x="${end}" y="148">${projection?'b':'a'}</text>
+          <text x="${o}" y="148">0</text>
+          ${projection && value?`<path stroke="#994600" d="M${o} 119H${X}l${-7*Math.sign(x)} -4m0 8l${7*Math.sign(x)} -4"/>
+          <text x="${(X+o)/2}" y="109">p</text>`:''}
+          </svg>`;
+        if (projection) return {drawing,result:[
+          tex`s=\dfrac{${2*x}}{2}=${x},\quad\vec p=(${x},0,0)`],
+          reason:x===0?T('Perpendicular. The projection is zero.','செங்குத்து. வீழல் பூச்சியம்.'):
+            x<0?T('The projection points opposite to b.', 'வீழல் b க்கு எதிர்த்திசையில் உள்ளது.'):
+            T('The projection points along b.', 'வீழல் b இன் திசையில் உள்ளது.')};
+        const show=n=> (Math.abs(n-Math.round(n))<1e-9?'=':tex`\approx `)+Number(n.toFixed(2));
+        const result=[tex`\vec a\cdot\vec b=6\cos${value}^\circ${show(2*x)}`,
+          tex`|\vec a\times\vec b|=6\sin${value}^\circ${show(2*y)}`];
+        if (theorem) result.push(tex`36(\cos^2\theta+\sin^2\theta)=36`);
+        return {drawing,result,reason:value===90?
+          T('Zero dot product, maximum area.', 'புள்ளிப் பெருக்கல் பூச்சியம். பரப்பளவு உச்சம்.'):
+          value===0||value===180?T('Parallel arrows enclose no area.', 'இணை வெக்டர்களின் இணைகரப் பரப்பளவு பூச்சியம்.'):
+          value<90?T('Foot on the right. Positive dot product.', 'பாதம் வலப்புறம். புள்ளிப் பெருக்கல் மிகை.'):
+          T('Foot on the left. Negative dot product.', 'பாதம் இடப்புறம். புள்ளிப் பெருக்கல் குறை.')};
+      }};
+  }
+
   function anglePanels(route,lesson=null) {
     const sine = route.endsWith('/sine');
     const start = lesson ? {values:[lesson.start],mode:0} : sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
@@ -2004,7 +2084,7 @@ window.ReferenceStudy = (() => {
           'சைன் மிகை, கொசைன் குறை. எனவே கூடுதல் இரண்டாம் கால்பகுதியில் உள்ளது. T(−4/3) குறை. π கூட்டினால் உரிய கோணம் கிடைக்கும்.'),'formulas/twice-tangent']
     }[route.slice('library-4/'.length)];
     const check = disclosure(route+'/check',prompt,'ch2-prediction angle-check');
-    const chapter = route.startsWith('library-5/') ? 5 : 4;
+    const chapter = Number(route.split('/')[0].slice(8));
     const related = GoldBooks[chapter].find(item=>item.id===target.split('/')[1]);
     check.append(math(example),el('p',answer),link(T('Read next · ','அடுத்து வாசிக்க · ')+
       T(related.title.en,related.title.ta),'library-'+chapter+'/'+target,'glee-link-pill'));
@@ -2012,6 +2092,7 @@ window.ReferenceStudy = (() => {
   }
 
   function panels(route) {
+    if (vectorRoutes.has(route)) return anglePanels(route,vectorLesson(route));
     if (contactRoutes.has(route)) return anglePanels(route,contactLesson(route));
     if (focalRoutes.has(route)) return anglePanels(route,focalLesson(route));
     if (circleRoutes.has(route)) return anglePanels(route,circleLesson(route));
@@ -2053,5 +2134,5 @@ window.ReferenceStudy = (() => {
     }
     return panels;
   }
-  return {routes, panels, conicRoutes, circleRoutes, focalRoutes, contactRoutes};
+  return {routes, panels, conicRoutes, circleRoutes, focalRoutes, contactRoutes, vectorRoutes};
 })();

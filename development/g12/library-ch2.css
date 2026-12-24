@@ -741,6 +741,7 @@ main:is([data-route^="library-2/"],[data-route^="library-3/"],
   [data-route="library-5/definitions/conic"],[data-route="library-5/formulas/conic"],
   [data-route="library-5/definitions/parabola"],[data-route="library-5/formulas/parabola"],
   [data-route="library-5/theorems/parabola"],
+  [data-route^="library-6/"]:has(> .calm-reference),
   [data-route^="library-5/"]:has(> .calm-reference)) .glee-shell:is(.glee-group-definitions,.glee-group-formulas,.glee-group-theorems) {
   --book-green:#095d4b;
   --book-ink:#122f28;

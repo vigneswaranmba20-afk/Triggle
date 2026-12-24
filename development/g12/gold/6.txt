@@ -13,11 +13,21 @@ The dot product sums corresponding component products. The cross product is the 
 =\vec a\cdot\vec b=\sum_{i=1}^3 a_i b_i;;=|\vec a||\vec b|\cos\theta
 =\vec a\times\vec b=\begin{vmatrix}\hat i&\hat j&\hat k\\a_1&a_2&a_3\\b_1&b_2&b_3\end{vmatrix};;|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta
 For nonzero vectors zero dot means perpendicular and zero cross means parallel. The cross magnitude is parallelogram area.|பூச்சியமற்ற வெக்டர்களுக்குப் புள்ளிப் பெருக்கல் பூச்சியமெனில் செங்குத்து. குறுக்குப் பெருக்கல் பூச்சியமெனில் இணை. குறுக்குப் பெருக்கலின் அளவு இணைகரப் பரப்பளவு.
+?The dot gives a number. The cross gives a vector. For nonparallel arrows curl the fingers of your right hand from a towards b through the smaller angle. Your thumb points along their cross product.|புள்ளிப் பெருக்கல் ஒரு எண். குறுக்குப் பெருக்கல் ஒரு வெக்டர். இணையாக இல்லாதபோது வலக்கை விரல்களை a இலிருந்து b நோக்கிச் சிறிய கோணத்தில் வளைக்கவும். கட்டைவிரல் குறுக்குப் பெருக்கலின் திசையைக் காட்டும்.
+?The sum symbol means multiply matching components and add the three results.|கூட்டல் குறியீடு ஒத்த கூறுகளைப் பெருக்கி மூன்று விடைகளையும் கூட்டுவதைக் குறிக்கிறது.
+=\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3
 !Expand the squared difference and compare with the cosine rule. The complementary squared area follows by expanding the cross components.|வித்தியாசத்தின் வர்க்கத்தை விரித்துக் கொசைன் விதியுடன் ஒப்பிடுக. குறுக்குக் கூறுகளின் வர்க்கங்களை விரித்துப் பரப்பளவு பெறுக.
 >Subtract the two length squares from the squared difference. The mixed term equals minus twice the dot product.|வித்தியாச வர்க்கத்திலிருந்து இரு நீள வர்க்கங்களைக் கழிக்க. கலப்பு உறுப்பு புள்ளிப் பெருக்கலின் எதிர் இருமடங்கு.
 =|\vec a-\vec b|^2=|\vec a|^2+|\vec b|^2-2\vec a\cdot\vec b
->Pair terms with different indices in the determinant expansion. Taking the positive square root is valid because sine is nonnegative. Parallel vectors include opposite directions.|அணிக்கோவை விரிவில் வெவ்வேறு குறியீடுள்ள உறுப்புகளைச் சேர்க்க. சைன் எதிரற்றதால் எதிரற்ற வர்க்கமூலம் எடுக்கலாம். எதிர்த்திசைகளும் இணைதான்.
+>The cosine rule gives the same squared length. Cancel the two common squares, then divide by negative two.|கொசைன் விதியும் அதே நீளத்தின் வர்க்கத்தைத் தரும். பொதுவான இரு வர்க்கங்களை நீக்கி எதிர் இரண்டால் வகுக்கவும்.
+=|\vec a-\vec b|^2=|\vec a|^2+|\vec b|^2;;\qquad-2|\vec a||\vec b|\cos\theta
+=-2\vec a\cdot\vec b=-2|\vec a||\vec b|\cos\theta
+>Pair terms with different indices in the determinant expansion. Taking the nonnegative square root is valid because sine is nonnegative. Parallel vectors include opposite directions.|அணிக்கோவை விரிவில் வெவ்வேறு குறியீடுள்ள உறுப்புகளைச் சேர்க்க. சைன் எதிரற்றதால் எதிரற்ற வர்க்கமூலம் எடுக்கலாம். எதிர்த்திசைகளும் இணைதான்.
 =|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2
+>Substitute the dot product. The remaining factor is sine squared.|புள்ளிப் பெருக்கலைப் பிரதியிடுக. எஞ்சிய காரணி சைனின் வர்க்கம்.
+=1-\cos^2\theta=\sin^2\theta;;|\vec a\times\vec b|^2=|\vec a|^2|\vec b|^2\sin^2\theta
++The first two unit axes are perpendicular. Their dot product is zero and their cross product points along the third axis.|முதல் இரு அலகு அச்சுகளும் செங்குத்தானவை. அவற்றின் புள்ளிப் பெருக்கல் பூச்சியம். குறுக்குப் பெருக்கல் மூன்றாம் அச்சின் திசையில் அமையும்.
+=\hat i\cdot\hat j=1(0)+0(1)+0(0)=0
 +Reversing the order reverses the arrow but leaves the area unchanged.|வரிசையை மாற்றினால் அம்பு எதிராகும், பரப்பளவு மாறாது.
 =\hat i\times\hat j=\hat k,\quad\hat j\times\hat i=-\hat k
 
@@ -25,9 +35,13 @@ DF projection 224-225 244-245 9 6.1 projection
 Projection onto a direction|ஒரு திசையில் வீழல்
 Scalar projection s measures signed length along a nonzero vector b. The vector projection p points along that axis. A negative sign means the opposite direction.|பூச்சியமற்ற b திசையில் குறியுடனான நீளம் திசையிலி வீழல் s. வெக்டர் வீழல் p அந்த அச்சில் அமையும். எதிர்க்குறி எதிர்த்திசையைக் குறிக்கும்.
 =s=\dfrac{\vec a\cdot\vec b}{|\vec b|},\quad \vec p=s\hat b
+First divide b by its length to get a unit direction. Multiplying that direction by the signed length gives the vector projection.|முதலில் b ஐ அதன் நீளத்தால் வகுத்து அலகுத் திசையைப் பெறுக. அதைக் குறியுடன் கூடிய நீளத்தால் பெருக்கினால் வெக்டர் வீழல் கிடைக்கும்.
+=\hat b=\dfrac{\vec b}{|\vec b|},\quad\vec b\ne\vec0;;\vec p=\dfrac{\vec a\cdot\vec b}{|\vec b|^2}\vec b
 ?Subtract the component along the axis. What remains has zero dot product with b.|அச்சு வழிக் கூறைக் கழிக்க. எஞ்சியதன் b உடனான புள்ளிப் பெருக்கல் பூச்சியம்.
+=(\vec a-\vec p)\cdot\vec b=0
 +The horizontal part is three units. The vertical part contributes nothing along i.|கிடைக் கூறு மூன்று அலகுகள். செங்குத்துக் கூறு i திசையில் பங்களிக்காது.
-=\vec a=(3,2,0),\quad\vec b=\hat i;;s=3,\quad\vec p=(3,0,0)
+=\vec a=(3,2,0),\quad\vec b=\hat i;;\vec a\cdot\hat i=3(1)+2(0)+0(0)=3
+=s=\dfrac31=3,\quad\vec p=3\hat i=(3,0,0)
 
 FT laws 225 245 3 6.1
 Product laws|பெருக்கல் விதிகள்
