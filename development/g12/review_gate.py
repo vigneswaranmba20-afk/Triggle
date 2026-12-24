@@ -101,8 +101,8 @@ def partition(out, rows):
                 keep.add(asset)
             scripts += '<script src="library-data.js"></script><script src="library.js"></script>'
         if 2 in public:
-            # Only the three approved chapter menu videos, never the retired lab clips.
-            for episode in ('02', '03', '04'):
+            # Only the approved chapter menu videos, never the retired lab clips.
+            for episode in ('02', '03', '04', '05'):
                 video = f'eureka-platinum-{episode}.mp4'
                 if not (out / video).is_file() or not (out / video).stat().st_size:
                     raise ValueError(f'Missing Chapter 2 video: {video}')
