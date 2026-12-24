@@ -786,3 +786,12 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
   & > .quick h2, & > #deep summary {color:var(--platinum-green);font-weight:650}
   & > #deep summary {min-height:44px;padding-block:.65rem}
 }
+
+.eureka-lessons{margin:1rem auto;max-width:42rem;color:var(--text-primary);background:white;border:1px solid var(--bond-border);border-radius:1rem;padding:0 .9rem}
+.eureka-lessons summary{padding:.9rem 0;cursor:pointer;font-weight:650}
+.eureka-lessons summary small{display:block;margin:.2rem 0 0 1.1rem;color:var(--text-secondary);font-weight:400}
+.eureka-lessons button{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.65rem;width:100%;min-height:48px;padding:.7rem .3rem;background:white;color:inherit;border:0;border-top:1px solid var(--bond-border);text-align:left;font:inherit;cursor:pointer}
+.eureka-lessons button[aria-pressed=true]{background:var(--surface-correct)}
+.eureka-lessons b{color:var(--text-correct);font-size:.85rem}
+.eureka-lessons video{display:block;margin:.6rem auto;width:min(100%,36vh);aspect-ratio:9/16;background:#071120;border-radius:.7rem}
+.eureka-lessons p:empty{display:none}

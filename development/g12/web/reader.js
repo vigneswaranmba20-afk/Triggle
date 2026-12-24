@@ -914,6 +914,60 @@ function home(){
   root.append(chHub);
 }
 
+function eurekaLessons(){
+  const panel=el('details','','eureka-lessons');
+  const heading=el('summary',T('EUREKA · 3 video lessons','EUREKA · 3 காணொளிகள்'));
+  heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
+  panel.append(heading);
+  const stage=el('div');
+  const message=el('p');
+  message.setAttribute('role','status');
+  const lessons=[
+    ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
+    ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
+    ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44']
+  ];
+  function stop(){
+    const player=stage.querySelector('video');
+    if(player){
+      player.pause();
+      player.removeAttribute('src');
+      player.load();
+      player.remove();
+    }
+    message.textContent='';
+    panel.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));
+  }
+  for(const [id,title,duration] of lessons){
+    const button=el('button');
+    button.type='button';
+    button.setAttribute('aria-pressed','false');
+    button.append(el('b','▶ '+id),el('span',title),el('small',duration));
+    button.onclick=()=>{
+      stop();
+      button.setAttribute('aria-pressed','true');
+      const player=el('video');
+      player.controls=true;
+      player.playsInline=true;
+      player.setAttribute('aria-label',title);
+      player.src='eureka-platinum-'+id+'.mp4';
+      player.onerror=()=>{
+        if(stage.contains(player))message.textContent=T('Check your connection and select the lesson again.','இணைய இணைப்பைச் சரிபார்த்து மீண்டும் தேர்வு செய்யவும்.');
+      };
+      stage.append(player);
+      player.play().catch(()=>{
+        if(stage.contains(player)&&!player.error)message.textContent=T('Tap play to start.','தொடங்க இயக்கவும்.');
+      });
+      player.onplaying=()=>{message.textContent='';};
+      player.scrollIntoView({block:'center'});
+    };
+    panel.append(button);
+  }
+  panel.append(stage,message);
+  panel.ontoggle=()=>{if(!panel.open)stop();};
+  return panel;
+}
+
 function chapterView(ch){
   root.append(
     breadcrumb([
@@ -923,6 +977,7 @@ function chapterView(ch){
     ch===1?renderChapter1Block():ch===2?renderChapter2Block():renderExerciseChapter(ch)
   );
   window.InfinityReview?.chapterLinks(ch);
+  if(ch===2)root.querySelector('.chapter-block').append(eurekaLessons());
   if(ch===2&&!window.PrismFusion)window.PrismLessons?.mount(root,'chapter-2',lang);
 }
 
@@ -1885,6 +1940,7 @@ function complexGlossaryView(){
 }
 
 function render(keepOpen=false){
+  root.querySelector('.eureka-lessons video')?.pause();
   window.ChapterOneLibrary?.leave();
   window.ChapterTwoLibrary?.leave();
   window.PrismLessons?.dispose();
