@@ -916,17 +916,18 @@ function home(){
 
 function eurekaLessons(){
   const panel=el('details','','eureka-lessons');
-  const heading=el('summary',T('EUREKA · 3 video lessons','EUREKA · 3 காணொளிகள்'));
+  const lessons=[
+    ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
+    ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
+    ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44'],
+    ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '2:46']
+  ];
+  const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
   panel.append(heading);
   const stage=el('div');
   const message=el('p');
   message.setAttribute('role','status');
-  const lessons=[
-    ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
-    ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
-    ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44']
-  ];
   function stop(){
     const player=stage.querySelector('video');
     if(player){
