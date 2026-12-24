@@ -191,6 +191,8 @@ A parameter determines both coordinates of a moving point. In order these are th
 =(a\cos\theta,a\sin\theta);;(at^2,2at),\quad t\in\mathbb R;;(a\cos\theta,b\sin\theta);;(a\sec\theta,b\tan\theta)
 Use a full turn for the circle and ellipse. For the hyperbola use the interval below. The parameter need not be the polar angle.|வட்டம், நீள்வட்டத்துக்கு முழுச்சுற்று எடுக்க. அதிபரவளையத்துக்குக் கீழுள்ள இடைவெளியை எடுக்க. துணையலகு துருவக் கோணமாக வேண்டியதில்லை.
 =-\pi\le\theta\le\pi,\quad\theta\ne\pm\dfrac\pi2
+?For the parabola, use the same t in both coordinates. With a equal to one, opposite parameters give points mirrored across the horizontal axis.|பரவளையத்தின் இரு ஆயங்களிலும் ஒரே t ஐப் பயன்படுத்துக. a இன் மதிப்பு ஒன்று எனில் எதிரெண் துணையலகுகள் கிடை அச்சில் பிரதிபலிக்கும் புள்ளிகளைத் தரும்.
+=t=2\Rightarrow P=(4,4);;t=-2\Rightarrow P=(4,-4)
 !Substitution gives the Pythagorean identities for the central curves and direct equality for the parabola.|பிரதியீட்டால் மைய வளைவுகளுக்கு முக்கோணவியல் முற்றொருமைகளும் பரவளையத்துக்கு நேரடிச் சமமும் கிடைக்கும்.
 >Divide by the corresponding axis lengths before squaring. The circle is the equal-axis case.|வர்க்கப்படுத்துமுன் உரிய அரை அச்சு நீளங்களால் வகுக்க. இரண்டும் சமமானால் வட்டம்.
 =\cos^2\theta+\sin^2\theta=1;;\sec^2\theta-\tan^2\theta=1;;(2at)^2=4a(at^2)
@@ -203,6 +205,10 @@ Parabolic normals and their number|பரவளையச் செங்கோ�
 For positive a consider the right-opening parabola. At contact u, v the first line is tangent and the second normal. A real point admits at least one and at most three distinct real normals.|நேர்ம a உடைய வலப்புறப் பரவளையத்தில் u, v தொடுபுள்ளி என்க. முதற்கோடு தொடுகோடு, அடுத்தது செங்கோடு. மெய்ப்புள்ளியிலிருந்து குறைந்தது ஒன்று அதிகபட்சம் மூன்று வெவ்வேறு மெய்ச் செங்கோடுகள் உண்டு.
 =y^2=4ax,\quad (u,v)=(at^2,2at)
 =yv=2a(x+u),\quad ty=x+at^2;;v(x-u)+2a(y-v)=0;;y+tx=2at+at^3
+?To find normals through a given point Q, substitute its coordinates into the normal equation. Each distinct real value of t selects one contact and one normal.|கொடுக்கப்பட்ட Q வழியே செல்லும் செங்கோடுகளைக் காண அதன் ஆயங்களைச் செங்கோட்டுச் சமன்பாட்டில் பிரதியிடுக. ஒவ்வொரு வெவ்வேறு மெய் மதிப்பு t க்கும் ஒரு தொடுபுள்ளியும் ஒரு செங்கோடும் கிடைக்கும்.
+=Q=(h,k),\quad k+th=2at+at^3;;at^3+(2a-h)t-k=0
+?For a = 1 and h = 5, try k = 2. A repeated root gives just one line.|a = 1, h = 5 என வைத்து k = 2 ஐ முயல்க. மீண்டும் வரும் மூலம் ஒரே கோட்டைத் தரும்.
+=t^3-3t-2=(t-2)(t+1)^2
 !Insert the point h, k into the normal. The resulting real cubic has at least one real root and at most three.|செங்கோட்டில் h, k ஐப் பிரதியிடுக. கிடைக்கும் மெய் முப்படிக்குக் குறைந்தது ஒன்று அதிகபட்சம் மூன்று மெய் மூலங்கள்.
 >A secant through parameters t and s has direction proportional to their sum and two. Let s approach t. Rotate this limiting direction through a right angle for the normal.|t, s துணையலகுப் புள்ளிகளின் வெட்டுக்கோட்டுத் திசை அவற்றின் கூடுதல், இரண்டு ஆகிய கூறுகளுக்கு விகிதமானது. s ஐ t க்கு அணுகச் செய்க. எல்லைத் திசையைச் செங்கோணம் திருப்பச் செங்கோட்டுத் திசை கிடைக்கும்.
 =(s+t,2)\to 2(t,1),\quad (1,-t)\perp(t,1);;at^3+(2a-h)t-k=0
@@ -220,6 +226,9 @@ For parameter θ substitute the following pair in both lines. Exclude zero cosin
 In parameter form the first row below gives the ellipse tangent and normal. The second pair gives the hyperbola tangent and normal. These normal equations also cover the vertices.|அளபுரு வடிவில் முதல் சோடி நீள்வட்டத்தின் தொடுகோட்டையும் செங்குத்துக் கோட்டையும் தரும். அடுத்த சோடி அதிபரவளையத்திற்குரியது. இச்செங்குத்துக் கோட்டுச் சமன்பாடுகள் முனைகளுக்கும் பொருந்தும்.
 =\dfrac{x\cos\theta}{a}+\dfrac{y\sin\theta}{b}=1;;ax\sin\theta-by\cos\theta;;=(a^2-b^2)\sin\theta\cos\theta
 =\dfrac{x\sec\theta}{a}-\dfrac{y\tan\theta}{b}=1;;ax\tan\theta+by\sec\theta;;=(a^2+b^2)\sec\theta\tan\theta
+?The two coefficients in the tangent equation form a direction perpendicular to the tangent. Use that direction for the normal through the contact point.|தொடுகோட்டுச் சமன்பாட்டில் உள்ள இரு கெழுக்களும் தொடுகோட்டிற்குச் செங்குத்தான திசையைத் தரும். அத்திசையில் தொடுபுள்ளி வழியே செங்கோடு வரைக.
+=N=\left(\dfrac{u}{a^2},\dfrac{\varepsilon v}{b^2}\right);;N\cdot(x-u,y-v)=0
+?The last equation describes the tangent. A displacement along the normal is parallel to N.|கடைசிச் சமன்பாடு தொடுகோட்டைக் குறிக்கிறது. செங்கோட்டின் வழியிலான இடப்பெயர்ச்சி N க்கு இணையாகும்.
 !Subtract the equations at two points. Let the second approach the first. The limiting perpendicular gives the normal.|இரு புள்ளிகளின் சமன்பாடுகளைக் கழிக்க. இரண்டாவதை முதலாவதற்கு அணுகச் செய்க. எல்லைச் செங்குத்து செங்கோட்டைத் தரும்.
 >Let the second point be displaced by h and k. After subtraction the secant direction is perpendicular to the vector below.|இரண்டாம் புள்ளியின் இடப்பெயர்ச்சி h, k என்க. கழித்தபின் வெட்டுக்கோட்டுத் திசை கீழுள்ள வெக்டருக்குச் செங்குத்து.
 =\left(\dfrac{2u+h}{a^2},\varepsilon\dfrac{2v+k}{b^2}\right);;\longrightarrow 2\left(\dfrac u{a^2},\varepsilon\dfrac v{b^2}\right)
@@ -233,6 +242,8 @@ For a nonvertical tangent with slope m and intercept c use positive lengths a, b
 =y=mx+c,\quad c^2=a^2m^2+\varepsilon b^2;;(u,v)=\left(-\dfrac{a^2m}c,\dfrac{\varepsilon b^2}c\right)
 Use plus for ellipse and circle with b equal to a for the circle. Use minus for hyperbola and require a strictly positive right side. Zero gives an asymptote. For the parabola use the next pair.|நீள்வட்டம், வட்டத்துக்குக் கூட்டல் குறி. வட்டத்தில் b என்பது a. அதிபரவளையத்துக்குக் கழித்தல் குறி, வலப்பக்கம் நேர்மம் தேவை. பூச்சியமானால் அணுகுகோடு. பரவளையத்துக்கு அடுத்த சோடி.
 =y^2=4ax,\quad c=\dfrac am,\quad m\ne0;;(u,v)=\left(\dfrac a{m^2},\dfrac{2a}m\right)
+?For a parabola, divide the parameter tangent by t only when t is nonzero. Read off the slope m and intercept c. At zero, use the original equation.|பரவளையத்தில் t பூச்சியமல்லாதபோது மட்டுமே துணையலகுத் தொடுகோட்டுச் சமன்பாட்டை t ஆல் வகுக்க. சாய்வு m, வெட்டுத்துண்டு c ஆகியவற்றைக் காண்க. பூச்சியத்தில் முதற் சமன்பாட்டைப் பயன்படுத்துக.
+=ty=x+at^2;;y=\dfrac1t x+at,\quad t\ne0;;m=\dfrac1t,\quad c=at=\dfrac am;;t=0\Rightarrow x=0
 !Compare the tangent at u, v with the slope equation and impose the curve equation.|u, v இல் தொடுகோட்டைச் சாய்வு வடிவுடன் ஒப்பிட்டு வளைவின் சமன்பாட்டைப் பயன்படுத்துக.
 >Divide the slope equation by nonzero c and compare the coefficients of x and y with the central tangent. Insert those coordinates back into the conic.|சாய்வு வடிவைப் பூச்சியமற்ற c ஆல் வகுத்து x, y கெழுக்களை மைய வளைவின் தொடுகோட்டுடன் ஒப்பிடுக. அவ்வாயங்களை மீண்டும் வளைவில் இடுக.
 =\dfrac u{a^2}=-\dfrac mc,\quad\dfrac{\varepsilon v}{b^2}=\dfrac1c
@@ -245,6 +256,8 @@ Perpendicular tangents|செங்குத்துத் தொடுகோ�
 For a pair of perpendicular tangents meeting at h, k, the locus is the directrix for the right-opening parabola and the director circle for the central curves. Use horizontal semiaxis a and vertical semiaxis b. Retain only two actual contacts.|h, k இல் சந்திக்கும் இரு செங்குத்துத் தொடுகோடுகளுக்கு நியமப்பாதை வலப்புறப் பரவளையத்தின் இயக்குவரை அல்லது மைய வளைவுகளின் இயக்குவட்டம். கிடை அரையச்சு a, செங்குத்து அரையச்சு b. இரு உண்மைத் தொடுபுள்ளிகள் அவசியம்.
 =y^2=4ax\implies h=-a;;h^2+k^2=a^2+b^2\quad(e<1);;h^2+k^2=a^2-b^2\quad(e>1)
 Here e is eccentricity. For the hyperbola require a greater than b and exclude asymptotic contacts.|e மையத்தொலைத் தகவு. அதிபரவளையத்துக்கு a ஆனது b ஐ விடப் பெரியதாக வேண்டும். அணுகுகோட்டுத் தொடுதல்களை நீக்குக.
+?For the parabola substitute the intersection point Q in the slope equation. Multiply by m to remove the denominator. The product of roots gives the product of slopes.|பரவளையத்தின் சாய்வுச் சமன்பாட்டில் வெட்டுப்புள்ளி Q இன் ஆயங்களைப் பிரதியிடுக. பகுதியை நீக்க m ஆல் பெருக்குக. மூலங்களின் பெருக்கற்பலனே சாய்வுகளின் பெருக்கற்பலன்.
+=k=mh+\dfrac am;;hm^2-km+a=0;;m_1m_2=\dfrac ah=-1\Rightarrow h=-a
 !Set the product of the two finite tangent slopes to negative one. Check verticals separately.|இரு முடிவுறு தொடுகோட்டுச் சாய்வுகளின் பெருக்கலை எதிர் ஒன்றாக்குக. செங்குத்துக் கோடுகளைத் தனியே சோதிக்க.
 >Put the intercept equal to k minus mh. For the parabola and then the central pair the slope equations are as follows. Choose plus for the ellipse and minus for the hyperbola in the tangent condition.|வெட்டுத்துண்டு k இலிருந்து mh கழித்தது. முதலில் பரவளையம், பின் மைய வளைவுகளுக்கான சாய்வுச் சமன்பாடுகள். தொடு நிபந்தனையில் நீள்வட்டத்துக்குக் கூட்டல், அதிபரவளையத்துக்குக் கழித்தல்.
 =hm^2-km+a=0;;(h^2-a^2)m^2-2hkm+k^2\mp b^2=0
@@ -258,6 +271,9 @@ At an external point count distinct real tangency points, excluding asymptotes. 
 =\dfrac{u^2}{a^2}+\varepsilon\dfrac{v^2}{b^2}=1;;\varepsilon=\pm1
 For semiaxes a and b and given point h, k, the contact coordinates u, v must satisfy the following line for tangency or quadratic for normality.|அரையச்சுகள் a, b, கொடுத்த புள்ளி h, k எனில் தொடுபுள்ளி u, v தொடுதலுக்குக் கீழுள்ள கோட்டையும் செங்கோட்டுக்கு இருபடித் தொடர்பையும் நிறைவு செய்ய வேண்டும்.
 =\dfrac{hu}{a^2}+\varepsilon\dfrac{kv}{b^2}=1;;v[a^2h-(a^2-\varepsilon b^2)u]=\varepsilon b^2ku
+?Count points of contact first, then count different lines. At the centre of a noncircular ellipse the four endpoints of the axes give just two normal lines.|முதலில் தொடுபுள்ளிகளையும் பின்னர் வெவ்வேறு கோடுகளையும் எண்ணுக. வட்டமல்லாத நீள்வட்டத்தின் மையத்தில் அச்சுகளின் நான்கு முனைகளும் இரு செங்கோடுகளை மட்டுமே தருகின்றன.
+?For the parabola, inserting Q into the parameter tangent gives a quadratic. A double root represents a single contact.|பரவளையத்தின் துணையலகுத் தொடுகோட்டுச் சமன்பாட்டில் Q இன் ஆயங்களைப் பிரதியிட்டால் இருபடிச் சமன்பாடு கிடைக்கும். இரட்டை மூலம் ஒரே தொடுபுள்ளியைக் குறிக்கும்.
+=tk=h+at^2;;at^2-kt+h=0,\quad D=k^2-4ah
 !Intersect the line with the conic for at most two tangencies. Eliminate v from the normal condition to obtain degree at most four.|கோட்டைக் கூம்பு வளைவுடன் வெட்ட அதிகபட்சம் இரு தொடுபுள்ளிகள். செங்கோட்டு நிபந்தனையில் v ஐ நீக்க அதிகபட்சம் நான்காம் படி.
 >Call the bracket B. Square and substitute for the square of v. Substitute candidates back to remove extraneous signs.|அடைப்பை B என்க. வர்க்கமாக்கி v இன் வர்க்கத்தைப் பிரதியிடுக. மிகைக் குறிகளை நீக்க மீண்டும் மூலத்தில் சோதிக்க.
 =\varepsilon b^2(1-\dfrac{u^2}{a^2})B^2=b^4k^2u^2
@@ -271,6 +287,9 @@ Reflection at a conic|கூம்பு வளைவில் பிரதி�
 At a smooth contact the incident and reflected rays make equal angles with the normal. An axial beam on a parabola converges at its focus. An ellipse sends one focus to the other. For a hyperbola a ray aimed at one focus reflects away from the other.|சீரான தொடுபுள்ளியில் படுகதிரும் பிரதிபலிப்புக் கதிரும் செங்கோட்டுடன் சம கோணங்கள் அமைக்கும். பரவளையத்தில் அச்சுக்கு இணையான உள்வரும் கதிர்கள் குவியத்தில் கூடும். நீள்வட்டத்தில் ஒரு குவியத்திலிருந்து மற்றதற்குச் செல்லும். அதிபரவளையத்தில் ஒரு குவியத்தை நோக்கிய கதிர் மற்றதிலிருந்து விலகிச் செல்லும்.
 =v=u-2(u\cdot n)n
 Here u, v are the incoming and outgoing unit directions and n is a unit normal.|u, v முறையே வரும், செல்லும் அலகுத் திசைகள். n அலகுச் செங்குத்து வெக்டர்.
+?Measure the angles of incidence i and reflection r from the normal. The component along the tangent stays the same. The normal component reverses. Subtract it once to remove it and once more to reverse it.|படுகோணம் i, பிரதிபலிப்புக் கோணம் r இரண்டையும் செங்கோட்டிலிருந்து அளக்க. தொடுகோட்டின் திசைக் கூறு மாறாது. செங்கோட்டின் திசைக் கூறு எதிராகும். அக்கூறை ஒருமுறை கழித்தால் அது நீங்கும். மீண்டும் கழித்தால் அதன் திசை மாறும்.
+=i=r,\quad u_n=(u\cdot n)n;;v=(u-u_n)-u_n
+?A satellite dish sends parallel incoming rays to its focus. Reversing the path explains a searchlight.|செயற்கைக்கோள் உணர்தட்டு இணையாக வரும் கதிர்களைக் குவியத்திற்கு அனுப்பும். பாதையைத் திருப்பினால் தேடுவிளக்கின் செயல்பாடு விளங்கும்.
 !The tangent preserves the component along it. Reflection reverses the perpendicular component. The focal distance conditions give exactly this equality of tangential components.|தொடுகோட்டுக் கூறு மாறாது. செங்குத்துக் கூறு எதிராகும். குவியத் தொலைவு நிபந்தனைகள் தொடுகோட்டுக் கூறுகளின் சமத்துவத்தைத் தரும்.
 >Along a unit tangent t the instantaneous change of distance from a focus is the projection onto t of the unit vector w pointing from that focus. This follows by differentiating the squared distance.|அலகுத் தொடுதிசை t இல் குவியத் தொலைவின் மாற்ற வீதம் குவியத்திலிருந்து வரும் அலகு வெக்டர் w இன் t மீதான வீழல். தொலைவின் வர்க்கத்தை வகையிட இது கிடைக்கும்.
 =\dfrac{d}{ds}|P-F|=w\cdot t,\quad t=\dfrac{dP}{ds}

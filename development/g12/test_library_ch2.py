@@ -677,12 +677,15 @@ def check_chapter_five_labs(page):
              if (group, topic) != ('definitions', 'focal-equation')}
     assert len(focal) == 11 and not focal & expected
     expected |= focal
-    assert len(routes) == 45 and len(set(routes) - expected) == 15
+    contacts = {'library-5/'+group+'/'+topic
+                for topic in ('parameters', 'normals', 'central', 'slope', 'perpendicular',
+                              'contact-count', 'reflection')
+                for group in ('definitions', 'formulas', 'theorems')
+                if group != 'definitions' or topic == 'parameters'}
+    assert len(expected) == 30 and len(contacts) == 15 and not contacts & expected
+    expected |= contacts
+    assert len(routes) == 45 and set(routes) == expected
     main = page.locator('main')
-    for route in sorted(set(routes) - expected):
-        page.evaluate('r => location.hash=r', route)
-        expect(main).to_have_attribute('data-route', route)
-        expect(main.locator('.calm-top-nav,.angle-lab,.angle-check')).to_have_count(0)
     for width, height in ((360, 802), (390, 844), (412, 915)):
         page.set_viewport_size({'width': width, 'height': height})
         for route in sorted(expected):
@@ -703,7 +706,35 @@ def check_chapter_five_labs(page):
                 assert any('அ' <= c <= '௿' for c in initial) == (lang == 'ta')
                 slider = box.locator('input')
                 slider.press('Home')
-                if route in focal:
+                if route in contacts:
+                    start = result.inner_text()
+                    slider.press('ArrowRight')
+                    expect(box.locator('svg[role=img]')).to_have_count(1)
+                    def choose(value):
+                        slider.evaluate('''(e,v) => {
+                            e.value = v;
+                            e.dispatchEvent(new Event('input', {bubbles:true}));
+                        }''', value)
+                    if route.endswith('theorems/normals'):
+                        for k, lines in [(0, 3), (2, 2), (3, 1)]:
+                            choose(k)
+                            expect(box.locator('svg path.accent')).to_have_count(lines)
+                    elif route.endswith('formulas/contact-count'):
+                        for h, lines in [(-1, 2), (0, 1), (1, 0)]:
+                            choose(h)
+                            expect(box.locator('svg path.accent')).to_have_count(lines)
+                    elif route.endswith('/slope'):
+                        choose(0)
+                        assert result.locator('annotation').last.text_content() == (
+                            'x=0' if '/theorems/' in route else 'm=0')
+                    elif route.endswith('/reflection'):
+                        expect(box.locator('svg path.accent')).to_have_count(3)
+                    elif route.endswith('/perpendicular'):
+                        assert r'90^\circ' in result.locator('annotation').last.text_content()
+                    else:
+                        assert result.inner_text() != start
+                    assert 'NaN' not in result.inner_text()
+                elif route in focal:
                     topic = route.split('/')[-1]
                     if topic in ('ellipse', 'hyperbola'):
                         marker = '=10' if topic == 'ellipse' else '=6'
