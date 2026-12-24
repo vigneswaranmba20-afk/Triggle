@@ -1707,6 +1707,199 @@ window.ReferenceStudy = (() => {
     return {drawing:`<svg viewBox="0 0 300 194" role="img">${body}</svg>`,result,reason};
   }
 
+  const contactRoutes = new Set(['parameters','normals','central','slope','perpendicular','contact-count','reflection']
+    .flatMap(id=>(id==='parameters'?['definitions','formulas','theorems']:['formulas','theorems'])
+      .map(group=>'library-5/'+group+'/'+id)));
+
+  function contactLesson(route) {
+    const [,group,id]=route.split('/');
+    const theorem=group==='theorems', key=group+'/'+id;
+    const parabola=tex`y^2=4x,\quad P=(t^2,2t)`;
+    const ellipse=tex`P=(5\cos\theta,3\sin\theta)`;
+    const activities={
+      'definitions/parameters':['t',-2,2,0.25,1,parabola,T('How does one number move both coordinates?', 'ஓர் எண் இரு ஆயங்களையும் எவ்வாறு மாற்றுகிறது?')],
+      'formulas/parameters':['θ',0,360,15,60,ellipse,T('Turn θ in degrees. Which coordinate reaches 5?', 'θ ஐப் பாகைகளில் மாற்றுக. எந்த ஆயம் 5 ஐ அடையும்?')],
+      'theorems/parameters':['t',-2,2,0.25,-1.5,parabola,T('Reverse t. Does P still satisfy the equation?', 't இன் குறியை மாற்றுக. P சமன்பாட்டை இன்னும் நிறைவு செய்யுமா?')],
+      'formulas/normals':['t',-2,2,0.25,1,parabola,T('When is the normal horizontal?', 'செங்கோடு எப்போது கிடைமட்டமாகும்?')],
+      'theorems/normals':['k',-3,3,0.25,0,tex`Q=(5,k),\quad t^3-3t=k`,T('How many normals pass through Q?', 'Q வழியே எத்தனை செங்கோடுகள் செல்லும்?')],
+      'formulas/central':['θ',0,360,15,30,ellipse,T('Move θ in degrees. Does the normal always pass through O?', 'θ ஐப் பாகைகளில் மாற்றுக. செங்கோடு எப்போதும் O வழியே செல்லுமா?')],
+      'theorems/central':['y',-5,5,0.5,2,tex`\frac{x^2}{9}-\frac{y^2}{16}=1`,T('Move P to the right vertex. Which line is vertical?', 'P ஐ வலது முனைக்கு நகர்த்துக. எந்தக் கோடு செங்குத்தாகும்?')],
+      'formulas/slope':['m',-2,2,0.5,1,tex`y^2=4x,\quad y=mx+c`,T('Try a zero slope. Can this tangent exist?', 'சாய்வைப் பூச்சியமாக்குக. இத்தொடுகோடு அமையுமா?')],
+      'theorems/slope':['t',-2,2,0.25,0,tex`ty=x+t^2`,T('What happens to the slope at the vertex?', 'முனையில் சாய்வுக்கு என்ன நிகழும்?')],
+      'formulas/perpendicular':['k',-1.5,1.5,0.25,0,tex`Q=(-1,k),\quad y^2=4x`,T('Move Q on the directrix. Does the angle change?', 'இயக்குவரையில் Q ஐ நகர்த்துக. கோணம் மாறுமா?')],
+      'theorems/perpendicular':['k',-1.5,1.5,0.25,1,tex`t^2-kt-1=0`,T('Compare the slopes of the two tangents from Q.', 'Q இலிருந்து வரையும் இரு தொடுகோடுகளின் சாய்வுகளை ஒப்பிடுக.')],
+      'formulas/contact-count':['h',-4,2,0.5,-1,tex`Q=(h,0),\quad y^2=4x`,T('Move Q through the vertex. Count the contacts.', 'முனை வழியே Q ஐ நகர்த்துக. தொடுபுள்ளிகளை எண்ணுக.')],
+      'theorems/contact-count':['h',-3,3,0.25,0,tex`\frac{x^2}{4}+y^2=1,\quad Q=(h,0)`,T('Do four normal contacts give four lines?', 'நான்கு தொடுபுள்ளிகள் நான்கு செங்கோடுகளைத் தருமா?')],
+      'formulas/reflection':['t',-1.75,1.75,0.25,1,parabola,T('Where does a horizontal ray go after hitting P?', 'கிடைமட்டக் கதிர் P இல் பட்டபின் எங்கு செல்கிறது?')],
+      'theorems/reflection':['θ',15,165,15,75,ellipse,T('Move θ in degrees. Follow the ray from F₁.', 'θ ஐப் பாகைகளில் மாற்றுக. F₁ இலிருந்து வரும் கதிரைப் பின்தொடர்க.')]
+    };
+    const checks={
+      'definitions/parameters':[T('What changes at t = −2?', 't = −2 எனில் என்ன மாறும்?'),tex`P=(4,-4)`,
+        T('The square keeps x positive. The height changes sign.', 'வர்க்கத்தால் x நேர்மமாகும். உயரத்தின் குறி மாறும்.'),'theorems/parameters'],
+      'formulas/parameters':[T('Where is P at a quarter turn?', 'கால் சுற்றில் P எங்கே?'),tex`P=(5\cdot0,3\cdot1)=(0,3)`,
+        T('Cosine vanishes and sine reaches one.', 'கொசைன் பூச்சியமாகும். சைன் ஒன்றை அடையும்.'),'formulas/ellipse'],
+      'theorems/parameters':[T('Can you recover t from the height?', 'உயரத்திலிருந்து t ஐக் காணலாமா?'),tex`y=2t\Rightarrow t=\frac y2`,
+        T('The height keeps the sign that squaring loses.', 'வர்க்கமாக்கும்போது மறையும் குறியை உயரம் காட்டும்.'),'formulas/normals'],
+      'formulas/normals':[T('At t = 0, what is the normal?', 't = 0 எனில் செங்கோடு எது?'),tex`y+0x=0\Rightarrow y=0`,
+        T('The tangent is vertical, so the normal is the horizontal axis.', 'தொடுகோடு செங்குத்து. எனவே கிடை அச்சே செங்கோடு.'),'theorems/slope'],
+      'theorems/normals':[T('Why only two lines at k = 2?', 'k = 2 இல் ஏன் இரு கோடுகள் மட்டும்?'),tex`(t-2)(t+1)^2=0`,
+        T('The repeated root −1 gives the same line twice.', 'மீண்டும் வரும் மூலம் −1 ஒரே கோட்டை இருமுறை தரும்.'),'theorems/contact-count'],
+      'formulas/central':[T('Which normal passes through the right vertex?', 'வலது முனை வழியே செல்லும் செங்கோடு எது?'),tex`P=(5,0)\Rightarrow y=0`,
+        T('The tangent is x = 5. Its perpendicular is horizontal.', 'தொடுகோடு x = 5. அதற்குச் செங்குத்தான கோடு கிடைமட்டம்.'),'theorems/central'],
+      'theorems/central':[T('Why avoid division by the height?', 'உயரத்தால் வகுப்பதை ஏன் தவிர்க்கிறோம்?'),tex`P=(3,0),\quad x=3`,
+        T('The height is zero but the vertex tangent still exists.', 'உயரம் பூச்சியம். எனினும் முனையில் தொடுகோடு உண்டு.'),'formulas/slope'],
+      'formulas/slope':[T('Where does slope −1 touch?', 'சாய்வு −1 எனில் தொடுபுள்ளி எது?'),tex`y=-x-1,\quad P=(1,-2)`,
+        T('The point satisfies both the line and the parabola.', 'புள்ளி கோடு, பரவளையம் ஆகிய இரண்டிலும் உள்ளது.'),'theorems/slope'],
+      'theorems/slope':[T('Is zero slope the same as vertical?', 'பூச்சியச் சாய்வும் செங்குத்தும் ஒன்றா?'),tex`t=0\Rightarrow x=0`,
+        T('A vertical line has undefined slope. Zero slope means horizontal.', 'செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படாது. பூச்சியச் சாய்வு கிடைமட்டம்.'),'formulas/normals'],
+      'formulas/perpendicular':[T('What happens at k = 0?', 'k = 0 எனில் என்ன நிகழும்?'),tex`t^2=1\Rightarrow t=\pm1`,
+        T('The contacts have opposite heights and equal x coordinates.', 'தொடுபுள்ளிகளின் உயரங்கள் எதிரெண்கள். x ஆயங்கள் சமம்.'),'theorems/perpendicular'],
+      'theorems/perpendicular':[T('Why does the angle stay fixed?', 'கோணம் ஏன் மாறுவதில்லை?'),tex`m_1m_2=\frac1{t_1t_2}=-1`,
+        T('The constant term fixes the product even as the roots move.', 'மூலங்கள் மாறினாலும் மாறிலி உறுப்பு பெருக்கற்பலனை நிர்ணயிக்கும்.'),'formulas/contact-count'],
+      'formulas/contact-count':[T('Why one contact at the origin?', 'ஆதியில் ஏன் ஒரு தொடுபுள்ளி மட்டும்?'),tex`t^2=0\Rightarrow t=0`,
+        T('Both roots give the vertex and the same vertical tangent.', 'இரு மூலங்களும் ஒரே முனையையும் செங்குத்துத் தொடுகோட்டையும் தருகின்றன.'),'theorems/normals'],
+      'theorems/contact-count':[T('At the centre, how many normal lines?', 'மையத்தில் எத்தனை செங்கோடுகள்?'),tex`x=0,\quad y=0`,
+        T('Opposite vertices share a line. Four contacts give two axes.', 'எதிர் முனைகளுக்கு ஒரே கோடு. நான்கு தொடுபுள்ளிகள் இரு அச்சுகளைத் தரும்.'),'formulas/central'],
+      'formulas/reflection':[T('What if the light starts at F?', 'ஒளி F இலிருந்து புறப்பட்டால்?'),tex`F=(1,0)`,
+        T('Reverse the path. The outgoing beam is parallel to the axis.', 'பாதையைத் திருப்புக. வெளிச்செல்லும் கதிர் அச்சுக்கு இணையாகும்.'),'theorems/reflection'],
+      'theorems/reflection':[T('Does the total path length change?', 'மொத்தப் பாதை நீளம் மாறுமா?'),tex`F_1P+PF_2=2a=10`,
+        T('The ellipse keeps the sum fixed at every contact.', 'நீள்வட்டத்தில் ஒவ்வொரு தொடுபுள்ளியிலும் கூடுதல் மாறாது.'),'theorems/ellipse']
+    };
+    const [symbol,min,max,step,start,hint,question]=activities[key];
+    return {symbol,min,max,step,start,hint,question,check:checks[key],draw:v=>contactView(id,theorem,symbol,v)};
+  }
+
+  // At Q=(5,k) the normal cubic is t³−3t=k. Count each repeated
+  // parameter once, and avoid a numerical root search near a double root.
+  function normalRoots(k) {
+    if (Math.abs(k)===2) return k>0?[-1,2]:[-2,1];
+    if (Math.abs(k)>2) return [Math.sign(k)*2*Math.cosh(Math.acosh(Math.abs(k)/2)/3)];
+    return [0,1,2].map(i=>2*Math.cos((Math.acos(k/2)+2*i*Math.PI)/3));
+  }
+
+  function contactView(id,theorem,symbol,v) {
+    const central=id==='central', reflect=id==='reflection', count=id==='contact-count';
+    const ellipse=symbol==='θ', small=count && theorem;
+    const rad=v*Math.PI/180, round=x=>Number(x.toFixed(2));
+    const E=[5*Math.cos(rad),3*Math.sin(rad)];
+    const coordinates=([x,y])=>{
+      const exact=[x,y].every(z=>Math.abs(z-round(z))<1e-10);
+      return tex`P${exact?'=':'\\approx '}(${round(x)},${round(y)})`;
+    };
+    if (id==='parameters' && ellipse) {
+      const view=focalView(true,1,v);
+      view.result=[coordinates(E),tex`\frac{x^2}{25}+\frac{y^2}{9}=1`];
+      view.reason=T('The horizontal reach is 5. The vertical reach is 3.', 'கிடைத் திசையில் அதிகபட்சத் தொலைவு 5. செங்குத்துத் திசையில் 3.');
+      return view;
+    }
+    const scale=small?36:ellipse?21:17, ox=central||small||ellipse?150:105;
+    const xy=([x,y])=>[ox+scale*x,104-scale*y];
+    const move=([x,y],[u,w],k)=>[x+k*u,y+k*w];
+    const unit=d=>d.map(x=>x/Math.hypot(...d));
+    const rotate=([x,y])=>[-y,x];
+    let body=`<path class="axes" d="M5 104H295M${ox} 5V203"/>`;
+    const segment=(p,q,c='')=>{body+=`<path class="${c}" d="M${xy(p)}L${xy(q)}"/>`;};
+    const line=(p,d,c)=>segment(move(p,d,-24),move(p,d,24),c);
+    const mark=(p,label='',dx=12,dy=-7)=>{
+      const [x,y]=xy(p);
+      body+=`<circle class="point" cx="${x}" cy="${y}" r="3.5"/>`;
+      if (label) body+=`<text x="${x+dx}" y="${y+dy}">${label}</text>`;
+    };
+    const ray=(p,q,c)=>{
+      segment(p,q,c);
+      const d=unit([q[0]-p[0],q[1]-p[1]]), tip=move(p,[q[0]-p[0],q[1]-p[1]],0.56);
+      for (const s of [-1,1]) segment(tip,move(move(tip,d,-0.32),rotate(d),s*0.18),c);
+    };
+    const curve=fn=>{
+      const pts=Array.from({length:161},(_,i)=>xy(fn((i-80)/80)));
+      body+=`<polyline points="${pts.join(' ')}"/>`;
+    };
+    const par=t=>[t*t,2*t];
+    const finish=(result,reason)=>({drawing:`<svg viewBox="0 0 300 208" overflow="hidden" role="img">${body}</svg>`,result,reason});
+    if (ellipse||small) body+=`<ellipse cx="150" cy="104" rx="${scale*(small?2:5)}" ry="${scale*(small?1:3)}"/>`;
+    else if (central) for (const sign of [-1,1]) curve(t=>[sign*3*Math.hypot(1,1.5*t),6*t]);
+    else curve(t=>par(3*t));
+
+    if (small) {
+      // For k=0 the normal condition factors as v(4h−3u)=0.
+      const u=4*v/3, y=Math.sqrt(Math.max(0,1-u*u/4));
+      line([0,0],[1,0],'accent');
+      mark([-2,0]); mark([2,0]);
+      if (y>0) for (const sign of [-1,1]) {
+        const p=[u,sign*y];
+        line(p,[u/4,sign*y],'accent'); mark(p);
+      }
+      mark([v,0],'Q',0,21);
+      const lines=y===0?1:v===0?2:3;
+      return finish([tex`v(${4*v}-3u)=0`],T(
+        `${y?4:2} contacts, ${lines} distinct normal ${lines===1?'line':'lines'}. Both horizontal vertices share one line.`,
+        `${y?4:2} தொடுபுள்ளிகள், ${lines} வெவ்வேறு செங்கோடுகள். கிடை முனைகளுக்கு ஒரே செங்கோடு.`));
+    }
+    if (central) {
+      const p=ellipse?E:[3*Math.hypot(1,v/4),v];
+      const normal=ellipse?[p[0]/25,p[1]/9]:[p[0]/9,-p[1]/16];
+      line(p,unit(normal),'guide'); line(p,unit(rotate(normal)),'accent');
+      mark([0,0],'O',-12,17); mark(p,'P',p[0]<0?-14:14,p[1]<0?12:-7);
+      return finish([coordinates(p),Math.abs(p[1])<1e-9?`x=${round(p[0])}`:
+        ellipse?tex`\frac{ux}{25}+\frac{vy}{9}=1`:tex`\frac{ux}{9}-\frac{vy}{16}=1`],
+        T('P = (u, v). The purple tangent meets the dashed normal at 90°.', 'P = (u, v). ஊதா தொடுகோடும் கோடிட்ட செங்கோடும் 90° கோணத்தில் சந்திக்கும்.'));
+    }
+    if (reflect) {
+      const p=ellipse?E:par(v), from=ellipse?[4,0]:[9,p[1]], to=ellipse?[-4,0]:[1,0];
+      const normal=unit(ellipse?[p[0]/25,p[1]/9]:[1,-v]);
+      line(p,normal,'guide'); ray(from,p,''); ray(p,to,'accent');
+      mark(p,'P',-12,p[1]<0?14:-10);
+      if (ellipse) mark(from,'F₁',0,20);
+      mark(to,ellipse?'F₂':'F',0,20);
+      const incoming=unit([p[0]-from[0],p[1]-from[1]]);
+      const cosine=Math.abs(incoming[0]*normal[0]+incoming[1]*normal[1]);
+      const angle=round(Math.acos(Math.min(1,cosine))*180/Math.PI);
+      return finish([angle===0?tex`i=r=0^\circ`:tex`i=r\approx ${angle}^\circ`],
+        T('Measure both angles from the dashed normal. Purple shows the reflected ray.',
+          'இரு கோணங்களையும் கோடிட்ட செங்கோட்டிலிருந்து அளக்க. ஊதா நிறம் பிரதிபலித்த கதிரைக் காட்டும்.'));
+    }
+    if (id==='normals' && theorem) {
+      const roots=normalRoots(v);
+      for (const t of roots) {line(par(t),[1,-t],'accent'); mark(par(t));}
+      mark([5,v],'Q',15,-8);
+      return finish([tex`t^3-3t=${v}`],roots.length===3?T('Three distinct roots give three normals.', 'மூன்று வெவ்வேறு மூலங்கள் மூன்று செங்கோடுகளைத் தரும்.'):
+        roots.length===2?T('Two normals. Count the repeated root once.', 'இரு செங்கோடுகள். இரட்டை மூலத்தை ஒருமுறை எண்ணுக.'):
+          T('One real root gives one normal.', 'ஒரு மெய் மூலம் ஒரு செங்கோட்டைத் தரும்.'));
+    }
+    if (count || id==='perpendicular') {
+      const h=count?v:-1, k=count?0:v, D=k*k-4*h;
+      const roots=D<0?[]:D===0?[k/2]:[(k+Math.sqrt(D))/2,(k-Math.sqrt(D))/2];
+      if (!count) line([-1,0],[0,1],'guide');
+      for (const t of roots) {
+        line(par(t),[t,1],'accent');
+        mark(par(t),count?'':t>0?'A':'B',12,t>0?-6:14);
+      }
+      mark([h,k],'Q',-13,-8);
+      if (count) return finish([tex`t^2=${-h}`],D<0?T('No real contacts.', 'மெய்த் தொடுபுள்ளிகள் இல்லை.'):
+        D===0?T('One contact at the vertex.', 'முனையில் ஒரு தொடுபுள்ளி.'):T('Two distinct contacts.', 'இரு வெவ்வேறு தொடுபுள்ளிகள்.'));
+      return finish([tex`t_1t_2=-1,\quad m_1m_2=-1`,tex`\angle AQB=90^\circ`],
+        T('The two contacts A and B stay on the parabola. Q stays on the directrix.',
+          'A, B தொடுபுள்ளிகள் பரவளையத்திலும் Q இயக்குவரையிலும் உள்ளன.'));
+    }
+    if (symbol==='m' && !v) return finish(['m=0'],T('No horizontal tangent. The vertex tangent is vertical.',
+      'கிடைமட்டத் தொடுகோடு இல்லை. முனையில் தொடுகோடு செங்குத்து.'));
+    const t=symbol==='m'?1/v:v, p=par(t);
+    if (id==='parameters') {
+      segment([p[0],0],p,'guide');segment([0,p[1]],p,'guide');mark(p,'P');
+      return finish([`P=(${p[0]},${p[1]})`,tex`y^2=4x=${4*p[0]}`],
+        T('The sign of t determines the sign of y. The square keeps x nonnegative.',
+          't இன் குறியே y இன் குறி. வர்க்கத்தால் x எதிரற்றதாகும்.'));
+    }
+    line(p,[t,1],'accent');
+    if (id==='normals') line(p,[1,-t],'guide');
+    mark(p,'P');
+    if (id==='normals') return finish([tex`m_n=${-t}`,tex`y+tx=${2*t+t**3}`],
+      T('The dashed normal has slope −t. The purple line is the tangent.', 'கோடிட்ட செங்கோட்டின் சாய்வு −t. ஊதா கோடு தொடுகோடு.'));
+    return finish([coordinates(p),!t?'x=0':tex`m${Math.abs(round(1/t)-1/t)<1e-10?'=':'\\approx '}${round(1/t)},\quad c\approx ${round(t)}`],
+      !t?T('The tangent is vertical. Its slope is undefined.', 'தொடுகோடு செங்குத்து. சாய்வு வரையறுக்கப்படாது.'):
+        T('The slope and intercept are reciprocals here.', 'இங்கு சாய்வும் வெட்டுத்துண்டும் ஒன்றுக்கொன்று தலைகீழ் மதிப்புகள்.'));
+  }
+
   function anglePanels(route,lesson=null) {
     const sine = route.endsWith('/sine');
     const start = lesson ? {values:[lesson.start],mode:0} : sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
@@ -1819,6 +2012,7 @@ window.ReferenceStudy = (() => {
   }
 
   function panels(route) {
+    if (contactRoutes.has(route)) return anglePanels(route,contactLesson(route));
     if (focalRoutes.has(route)) return anglePanels(route,focalLesson(route));
     if (circleRoutes.has(route)) return anglePanels(route,circleLesson(route));
     if (conicRoutes.has(route)) return anglePanels(route,conicLesson(route));
@@ -1859,5 +2053,5 @@ window.ReferenceStudy = (() => {
     }
     return panels;
   }
-  return {routes, panels, conicRoutes, circleRoutes, focalRoutes};
+  return {routes, panels, conicRoutes, circleRoutes, focalRoutes, contactRoutes};
 })();
