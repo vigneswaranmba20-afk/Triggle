@@ -671,7 +671,13 @@ def check_chapter_five_labs(page):
                if group != 'definitions' or topic in ('circle', 'tangents')}
     assert len(circles) == 14 and len(expected) == 5 and not circles & expected
     expected |= circles
-    assert len(routes) == 45 and len(set(routes) - expected) == 26
+    focal = {'library-5/'+group+'/'+topic
+             for topic in ('ellipse', 'hyperbola', 'classify', 'focal-equation')
+             for group in ('definitions', 'formulas', 'theorems')
+             if (group, topic) != ('definitions', 'focal-equation')}
+    assert len(focal) == 11 and not focal & expected
+    expected |= focal
+    assert len(routes) == 45 and len(set(routes) - expected) == 15
     main = page.locator('main')
     for route in sorted(set(routes) - expected):
         page.evaluate('r => location.hash=r', route)
@@ -697,7 +703,31 @@ def check_chapter_five_labs(page):
                 assert any('அ' <= c <= '௿' for c in initial) == (lang == 'ta')
                 slider = box.locator('input')
                 slider.press('Home')
-                if route in circles:
+                if route in focal:
+                    topic = route.split('/')[-1]
+                    if topic in ('ellipse', 'hyperbola'):
+                        marker = '=10' if topic == 'ellipse' else '=6'
+                        assert result.locator('annotation').last.text_content().endswith(marker)
+                        slider.press('ArrowRight')
+                        assert result.locator('annotation').last.text_content().endswith(marker)
+                        expect(box.locator('svg circle.point')).to_have_count(3)
+                    elif topic == 'focal-equation':
+                        slider.press('ArrowRight')
+                        slider.press('ArrowRight')
+                        assert result.locator('annotation').last.text_content() == '1-e^2=0'
+                        slider.press('End')
+                        expect(box.locator('svg polyline')).to_have_count(2)
+                    elif '/formulas/' in route:
+                        slider.press('ArrowRight')
+                        slider.press('ArrowRight')
+                        assert r'x=\pm1' in result.locator('annotation').last.text_content()
+                    else:
+                        for _ in range(4):
+                            slider.press('ArrowRight')
+                        assert slider.input_value() == '1'
+                        slider.press('ArrowRight')
+                        expect(box.locator('svg polyline')).to_have_count(4)
+                elif route in circles:
                     topic = route.split('/')[-1]
                     if topic == 'outside':
                         assert result.locator('annotation').first.text_content() == 'OP<3'

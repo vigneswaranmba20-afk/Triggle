@@ -1543,6 +1543,170 @@ window.ReferenceStudy = (() => {
     return {drawing:`<svg viewBox="0 0 300 208" overflow="hidden" role="img">${body}</svg>`,result,reason};
   }
 
+  const focalRoutes = new Set(['ellipse','hyperbola','classify','focal-equation']
+    .flatMap(id=>(id==='focal-equation'?['formulas','theorems']:['definitions','formulas','theorems'])
+      .map(group=>'library-5/'+group+'/'+id)));
+
+  function focalLesson(route) {
+    const [,group,id]=route.split('/');
+    const theorem=group==='theorems', formula=group==='formulas';
+    const checks={
+      'definitions/ellipse':[T('What happens at the top vertex?', 'மேல் முனையில் என்ன நிகழும்?'),
+        tex`PF_1=PF_2=\sqrt{4^2+3^2}=5`,
+        T('The two distances are equal here. Their sum is still 10.', 'இங்கு இரு தொலைவுகளும் சமம். அவற்றின் கூடுதல் 10 ஆகவே உள்ளது.'),'formulas/ellipse'],
+      'formulas/ellipse':[T('Can a focus lie beyond the vertex?', 'குவியம் முனைக்கு அப்பால் இருக்குமா?'),
+        tex`c^2=25-9=16<25`,
+        T('Here c is 4 and a is 5. Both foci are inside the ellipse.', 'இங்கு c என்பது 4, a என்பது 5. இரு குவியங்களும் நீள்வட்டத்திற்குள் உள்ளன.'),'theorems/ellipse'],
+      'theorems/ellipse':[T('If one distance is 7, what is the other?', 'ஒரு தொலைவு 7 எனில் மற்றது என்ன?'),
+        tex`2a-7=10-7=3`,
+        T('Every unit gained on one side is lost on the other.', 'ஒரு தொலைவு ஓர் அலகு கூடினால் மற்றது ஓர் அலகு குறையும்.'),'theorems/hyperbola'],
+      'definitions/hyperbola':[T('Why take the absolute value?', 'ஏன் மட்டு எடுக்க வேண்டும்?'),
+        tex`|2-8|=|8-2|=6`,
+        T('Changing branches swaps the nearer focus. The distance difference changes sign.', 'கிளை மாறும்போது அருகிலுள்ள குவியம் மாறும். தொலைவுகளின் வித்தியாசத்தின் குறியும் மாறும்.'),'formulas/hyperbola'],
+      'formulas/hyperbola':[T('Is an asymptote part of the curve?', 'அணுகுகோடு வளைவின் பகுதியா?'),
+        tex`y=\frac43x\Rightarrow \frac{x^2}{9}-\frac{y^2}{16}=0`,
+        T('The curve requires 1. The line approaches the branch but never meets it.', 'வளைவுக்கு மதிப்பு 1 வேண்டும். கோடு கிளையை நெருங்கும். வெட்டாது.'),'theorems/hyperbola'],
+      'theorems/hyperbola':[T('If the nearer focus is 4 units away?', 'அருகிலுள்ள குவியத்தின் தொலைவு 4 எனில்?'),
+        tex`4+2a=4+6=10`,
+        T('Add the constant difference to find the farther distance.', 'தொலைவிலுள்ள குவியத்தின் தூரம் காண மாறாத வித்தியாசத்தைக் கூட்டுக.'),'theorems/ellipse'],
+      'formulas/focal-equation':[T('If a = 3 and c = 5, which sign?', 'a = 3, c = 5 எனில் எந்தக் குறி?'),
+        tex`e=\frac53>1,\quad b^2=25-9=16`,
+        T('The focus is beyond the vertex. Subtract the squared y term.', 'குவியம் முனைக்கு அப்பால் உள்ளது. y இன் வர்க்க உறுப்பைக் கழிக்க.'),'formulas/hyperbola'],
+      'theorems/focal-equation':[T('Why exclude e = 1 here?', 'இங்கு e = 1 ஐ ஏன் விலக்குகிறோம்?'),
+        tex`1-e^2=0`,
+        T('We cannot divide by zero. Derive the parabola directly from equal distances.', 'பூச்சியத்தால் வகுக்க இயலாது. சமத் தொலைவுகளிலிருந்து பரவளையச் சமன்பாட்டைப் பெறுக.'),'theorems/parabola'],
+      'definitions/classify':[T('What if the cut misses the apex and is horizontal?', 'உச்சி வழியே செல்லாத கிடைமட்ட வெட்டு எது?'),
+        tex`z=1\Rightarrow x^2+y^2=1`,
+        T('The plane is perpendicular to the cone axis. The section is a circle.', 'தளம் கூம்பின் அச்சுக்குச் செங்குத்து. வெட்டுமுகம் வட்டம்.'),'definitions/circle'],
+      'formulas/classify':[T('Does a negative discriminant guarantee an ellipse?', 'பாகுபாட்டெண் எதிர்மம் எனில் எப்போதும் நீள்வட்டமா?'),
+        tex`x^2+y^2=-1,\quad\Delta=-4`,
+        T('No real point satisfies this equation. Check the constant after completing squares.', 'மெய்ப் புள்ளி எதுவும் இச்சமன்பாட்டை நிறைவு செய்யாது. வர்க்கத்தை நிறைவு செய்தபின் மாறிலியைச் சரிபார்க்க.'),'theorems/classify'],
+      'theorems/classify':[T('Why do two straight lines appear?', 'இரு நேர்கோடுகள் ஏன் தோன்றுகின்றன?'),
+        tex`x^2-y^2=(x-y)(x+y)=0`,
+        T('Either factor may vanish. Both lines pass through the origin.', 'ஏதேனும் ஒரு காரணி பூச்சியமாகலாம். இரு கோடுகளும் ஆதி வழியே செல்கின்றன.'),'definitions/classify']
+    };
+    const check=checks[group+'/'+id];
+    if (id==='focal-equation') return {
+      check,symbol:'e',min:0.5,max:1.5,step:0.25,start:theorem?1.25:0.75,
+      question:T('Keep F and L fixed. When can we divide by 1 − e²?',
+        'F, L ஐ நிலையாக வைக்க. எப்போது 1 − e² ஆல் வகுக்கலாம்?'),
+      hint:tex`F=(1,0),\quad L:x=-1`,
+      draw:e=>{
+        const view=conicView('ratio',e);
+        view.result.push(tex`1-e^2=${1-e*e}`);
+        if (e===1) view.reason=T('Parabola. The divisor is zero. Use PF = PM directly.',
+          'பரவளையம். வகுத்தி பூச்சியம். PF = PM ஐ நேரடியாகப் பயன்படுத்துக.');
+        return view;
+      }
+    };
+    if (id==='classify') return {
+      check,symbol:formula?'k':'m',min:formula?-2:0,max:2,step:formula?1:0.25,start:theorem?1.5:formula?-1:0.5,
+      question:formula?T('When does the curve split into lines?', 'வளைவு எப்போது கோடுகளாகப் பிரியும்?'):
+        theorem?T('Tilt the plane through the apex. Count the lines.', 'உச்சி வழியே செல்லும் தளத்தைச் சாய்க்க. கோடுகளை எண்ணுக.'):
+        T('Tilt the cut. Compare the side view with the section.', 'வெட்டுத் தளத்தைச் சாய்க்க. பக்கத் தோற்றத்தையும் வெட்டுமுகத்தையும் ஒப்பிடுக.'),
+      hint:formula?tex`x^2+ky^2=1`:tex`x^2+y^2=z^2,\quad z=mx${theorem?'':'+1'}`,
+      draw:v=>sectionView(v,formula,theorem)
+    };
+    const ellipse=id==='ellipse';
+    return {
+      check,symbol:ellipse?'θ':'y',min:ellipse?0:-6,max:ellipse?360:6,step:ellipse?15:0.5,
+      start:ellipse?(formula?0:theorem?60:90):(formula?5:theorem?-3:0),
+      question:ellipse?T('Vary θ in degrees. What stays fixed as P moves?', 'θ ஐப் பாகைகளில் மாற்றுக. P நகரும்போது எது மாறாது?'):
+        theorem?T('On the left branch, which focus is nearer?', 'இடது கிளையில் எந்தக் குவியம் அருகில் உள்ளது?'):
+        T('Move P on the right branch. Compare the two distances.', 'வலது கிளையில் P ஐ நகர்த்துக. இரு தொலைவுகளையும் ஒப்பிடுக.'),
+      hint:ellipse?tex`P=(5\cos\theta,3\sin\theta)`:tex`\frac{x^2}{9}-\frac{y^2}{16}=1`,
+      draw:v=>focalView(ellipse,theorem?-1:1,v)
+    };
+  }
+
+  // Extend the existing 5-3-4 and 3-4-5 textbook figures. F1 is always
+  // the positive focus. Distances are measured before display rounding.
+  function focalView(ellipse,side,v) {
+    const c=ellipse?4:5, scale=ellipse?22:14, angle=v*Math.PI/180;
+    const x=ellipse?5*Math.cos(angle):side*3*Math.hypot(1,v/4);
+    const y=ellipse?3*Math.sin(angle):v;
+    const xy=(u,w)=>[150+scale*u,104-scale*w];
+    let body='<path class="axes" d="M8 104H292M150 8V200"/>';
+    if (ellipse) body+='<ellipse cx="150" cy="104" rx="110" ry="66"/>';
+    else for (const sign of [-1,1]) {
+      const points=Array.from({length:141},(_,i)=>{
+        const h=(i-70)/10;
+        return xy(sign*3*Math.hypot(1,h/4),h);
+      });
+      body+=`<polyline points="${points.join(' ')}"/><path class="guide" d="M78 ${104-96*sign}L222 ${104+96*sign}"/>`;
+    }
+    const [px,py]=xy(x,y);
+    const dist=[];
+    for (const sign of [1,-1]) {
+      const fx=xy(sign*c,0)[0];
+      dist.push(Math.hypot(x-sign*c,y));
+      body+=`<path class="${sign===1?'accent':'guide'}" d="M${fx} 104L${px} ${py}"/><circle class="point" cx="${fx}" cy="104" r="3"/><text x="${fx}" y="${y<0?88:125}">${sign===1?'F₁':'F₂'}</text>`;
+    }
+    body+=`<circle class="point" cx="${px}" cy="${py}" r="4"/><text x="${px+(x>=0?14:-14)}" y="${py+4}">P</text>`;
+    const show=(d,i)=>tex`PF_${i+1}${Math.abs(d-Math.round(d))<1e-10?'=':'\\approx '}${Number(d.toFixed(2))}`;
+    const result=[...dist.map(show),ellipse?tex`PF_1+PF_2=10`:tex`|PF_1-PF_2|=6`];
+    const reason=ellipse?T('One distance grows as the other shrinks. Their sum is 2a.', 'ஒரு தொலைவு கூடும்போது மற்றது குறையும். கூடுதல் 2a.'):
+      side>0?T('F₁ is nearer. Subtract PF₁ from PF₂.', 'F₁ அருகில் உள்ளது. PF₂ இலிருந்து PF₁ ஐக் கழிக்க.'):
+      T('F₂ is nearer. The absolute difference is still 2a.', 'F₂ அருகில் உள்ளது. வித்தியாசத்தின் மட்டு இங்கும் 2a.');
+    return {drawing:`<svg viewBox="0 0 300 208" role="img">${body}</svg>`,result,reason};
+  }
+
+  function sectionView(v,formula,apex) {
+    const names={
+      point:T('Single point','ஒரு புள்ளி'),line:T('Repeated line','இரட்டைக் கோடு'),
+      lines:T('Intersecting lines','வெட்டும் கோடுகள்'),parallel:T('Parallel lines','இணைக் கோடுகள்'),
+      circle:T('Circle','வட்டம்'),ellipse:T('Ellipse','நீள்வட்டம்'),
+      parabola:T('Parabola','பரவளையம்'),hyperbola:T('Hyperbola','அதிபரவளையம்')
+    };
+    let body='',kind,result;
+    const curve=(a,b,fn)=>{
+      const points=Array.from({length:121},(_,i)=>fn(a+(b-a)*i/120));
+      body+=`<polyline points="${points.join(' ')}"/>`;
+    };
+    if (formula) {
+      body='<path class="axes" d="M16 96H284M150 6V186"/>';
+      if (v>0) curve(0,2*Math.PI,t=>[150+62*Math.cos(t),96-62*Math.sin(t)/Math.sqrt(v)]);
+      else for (const sign of [-1,1]) curve(-1.5,1.5,y=>[150+sign*54*Math.sqrt(1-v*y*y),96-54*y]);
+      kind=v===0?'parallel':v<0?'hyperbola':v===1?'circle':'ellipse';
+      result=[tex`\Delta=-4k=${-4*v}`,v===0?tex`x^2=1\Rightarrow x=\pm1`:tex`A=1,\ B=0,\ C=${v}`];
+    } else {
+      // INFINITY coneSlice in true in-plane distances u,v. The left panel
+      // looks along the y axis. The right looks normal to the cutting plane.
+      const h=apex?0:1, m=v, factor=Math.hypot(1,m);
+      kind=apex?(m<1?'point':m===1?'line':'lines'):
+        m===0?'circle':m<1?'ellipse':m===1?'parabola':'hyperbola';
+      body='<path class="axes" d="M8 24L136 152M8 152L136 24M72 8V168M148 6V186"/>';
+      const lo=Math.max(-64,(-78-20*h)/(m||0.01)),hi=Math.min(64,(78-20*h)/(m||0.01));
+      body+=`<path class="accent" d="M${72+lo} ${88-20*h-m*lo}L${72+hi} ${88-20*h-m*hi}"/><circle cx="72" cy="88" class="point" r="3"/>`;
+      const limit=m>1 && !apex?8:5;
+      const bounds=[-limit,limit];
+      if (apex) bounds.push(0);
+      else for (const d of [1-m,-1-m]) {
+        if (!d) continue;
+        const root=factor/d;
+        if (Math.abs(root)<limit) bounds.push(root);
+      }
+      bounds.sort((a,b)=>a-b);
+      const square=u=>(h+m*u/factor)**2-(u/factor)**2;
+      // Fit both branches in the same frame without joining across gaps.
+      const centre=!apex && m<1?factor*m/(1-m*m):0;
+      const unit=!apex && m<1?59*(1-m*m)/factor:65/limit;
+      if (kind==='point') body+='<circle class="point" cx="224" cy="88" r="4"/>';
+      else for (let i=1;i<bounds.length;i++) {
+        const a=bounds[i-1],b=bounds[i];
+        if (square((a+b)/2)<0) continue;
+        for (const sign of kind==='line'?[1]:[1,-1]) curve(a,b,u=>
+          [224+unit*(u-centre),88-sign*unit*Math.sqrt(Math.max(0,square(u)))]);
+      }
+      body+=`<text x="72" y="184">${T('Side','பக்கம்')}</text><text x="224" y="184">${T('Section','வெட்டு')}</text>`;
+      result=[tex`m=${m}${m===1?'=':m<1?'<':'>'}1`];
+    }
+    const reason=names[kind]+(kind==='parallel'?T(' · Check degeneracy before naming a parabola.', ' · பரவளையம் எனக் கூறுமுன் சிதைவைச் சரிபார்க்க.'):
+      apex?T(' · The cut passes through the apex.', ' · தளம் உச்சி வழியே செல்கிறது.'):
+      kind==='parabola'?T(' · The cut is parallel to a generator.', ' · தளம் ஆக்கிக்கு இணையாக உள்ளது.'):'');
+    return {drawing:`<svg viewBox="0 0 300 194" role="img">${body}</svg>`,result,reason};
+  }
+
   function anglePanels(route,lesson=null) {
     const sine = route.endsWith('/sine');
     const start = lesson ? {values:[lesson.start],mode:0} : sine ? {values:[route.includes('/definitions/')?0.5:-1],mode:0}
@@ -1655,6 +1819,7 @@ window.ReferenceStudy = (() => {
   }
 
   function panels(route) {
+    if (focalRoutes.has(route)) return anglePanels(route,focalLesson(route));
     if (circleRoutes.has(route)) return anglePanels(route,circleLesson(route));
     if (conicRoutes.has(route)) return anglePanels(route,conicLesson(route));
     if (/^library-4\/(?:(?:definitions|formulas)\/sine|(?:formulas|theorems)\/sums)$/.test(route)) return anglePanels(route);
@@ -1694,5 +1859,5 @@ window.ReferenceStudy = (() => {
     }
     return panels;
   }
-  return {routes, panels, conicRoutes, circleRoutes};
+  return {routes, panels, conicRoutes, circleRoutes, focalRoutes};
 })();
