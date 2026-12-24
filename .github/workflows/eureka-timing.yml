@@ -12,7 +12,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b197f21dd8ccb36b27020729fc05138ff0ae882d
+          persist-credentials: false
+          path: prior
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /development/g12/web/eureka-platinum-*.mp4
+            /development/g12/web/reader.js
       - name: Install pinned test driver
         run: npm install --prefix "$RUNNER_TEMP/driver" --ignore-scripts --no-fund --no-audit playwright-core@1.56.1
-      - name: Measure live video startup
+      - name: Isolate previous player and media changes on the same local server
         run: NODE_PATH="$RUNNER_TEMP/driver/node_modules" node eureka-timing.cjs
