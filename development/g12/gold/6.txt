@@ -4,8 +4,11 @@ A vector represents displacement from A to B. Equal vectors have the same compon
 =\vec v=\overrightarrow{AB}=\vec b-\vec a;;|\vec v|=\sqrt{v_1^2+v_2^2+v_3^2}
 Components are measured along the perpendicular unit axes i, j, k. Add corresponding components and scale each by the scalar multiplier. Divide by length for a unit vector. Zero has no unique direction.|செங்குத்து அலகு அச்சுகள் i, j, k வழியே கூறுகள் அளக்கப்படும். ஒத்த கூறுகளைக் கூட்டுக. திசையிலியால் ஒவ்வொன்றையும் பெருக்குக. நீளத்தால் வகுத்தால் அலகு வெக்டர். பூச்சியத்துக்குத் தனித்த திசை இல்லை.
 =\hat v=\dfrac{\vec v}{|\vec v|},\quad\vec v\ne\vec0
-+These three direction cosines have squared sum one.|இம்மூன்று திசைக் கொசைன்களின் வர்க்கக் கூடுதல் ஒன்று.
-=\vec v=(2,3,6)\implies\hat v=\dfrac17(2,3,6)
++Find the length before finding the direction cosines.|திசைக் கொசைன்களைக் காணும் முன் நீளத்தைக் காண்க.
+=\vec v=(2,3,6),\quad|\vec v|=\sqrt{2^2+3^2+6^2}
+=|\vec v|=\sqrt{4+9+36}=\sqrt{49}=7
++Divide each component by seven. The resulting components are the cosines of the angles with the three positive axes.|ஒவ்வொரு கூறையும் ஏழால் வகுக்கவும். கிடைக்கும் கூறுகள் மூன்று நேர்ம அச்சுகளுடன் வெக்டர் அமைக்கும் கோணங்களின் கொசைன் மதிப்புகள்.
+=\hat v=\dfrac17(2,3,6);;\left(\dfrac27\right)^2+\left(\dfrac37\right)^2+\left(\dfrac67\right)^2=1
 
 D1FT products 224-225 244-245 1 6.1 cross
 Scalar and vector products|திசையிலி மற்றும் வெக்டர் பெருக்கல்கள்
@@ -52,7 +55,9 @@ For either dot or cross, denoted here by a star, multiplication distributes over
 >For the dot product apply ordinary distribution to each coordinate. For the cross product expand each two-row minor separately.|புள்ளிப் பெருக்கலில் ஒவ்வொரு ஆயத்திலும் பங்கீடு செய்க. குறுக்குப் பெருக்கலில் ஒவ்வொரு இருநிரைச் சிற்றணிக்கோவையையும் தனியே விரிக்க.
 =(\lambda a_2+b_2)c_3-(\lambda a_3+b_3)c_2;;=\lambda(a_2c_3-a_3c_2)+b_2c_3-b_3c_2
 >Cycling the indices proves the remaining coordinates. Swapping the vectors then proves distribution in the other slot.|குறியீடுகளைச் சுழற்சியாக மாற்ற மற்ற கூறுகள் கிடைக்கும். வெக்டர்களை இடமாற்றி மற்ற இடத்துக்கும் நிரூபிக்கலாம்.
-+The mixed cross terms cancel.|கலப்புக் குறுக்கு உறுப்புகள் நீங்கும்.
++Distribute first. Each vector crossed with itself gives zero. The two remaining terms cancel because reversing the order changes the sign.|முதலில் பங்கீட்டு விதியைப் பயன்படுத்துக. ஒவ்வொரு வெக்டரையும் அதனுடனேயே குறுக்குப் பெருக்கினால் பூச்சியம் கிடைக்கும். வரிசையை மாற்றும்போது குறி மாறுவதால் எஞ்சிய இரு உறுப்புகளும் நீங்கும்.
+=\vec a\times\vec a=\vec b\times\vec b=\vec0
+=\vec a\times\vec b+\vec b\times\vec a;;=\vec a\times\vec b-\vec a\times\vec b=\vec0
 =(\vec a+\vec b)\times(\vec a+\vec b)=\vec0
 
 FT triangle 225-228 245-248 4 6.1
@@ -63,23 +68,33 @@ In a nondegenerate triangle ABC let a, b, c denote opposite side lengths and K t
 !Square the difference of side vectors. Equate the three cross magnitudes and divide by the product of side lengths.|பக்க வெக்டர்களின் வித்தியாசத்தை வர்க்கப்படுத்துக. மூன்று குறுக்குப் பெருக்கல் அளவுகளைச் சமப்படுத்திப் பக்க நீளங்களின் பெருக்கலால் வகுக்க.
 >Subtracting two displacements from A gives the opposite side. Its squared length gives the cosine rule because the mixed term is twice the negative dot product.|A இலிருந்து இரு இடப்பெயர்ச்சிகளைக் கழித்தால் எதிர்ப்பக்கம் கிடைக்கும். அதன் நீள வர்க்கத்தில் கலப்பு உறுப்பு புள்ளிப் பெருக்கலின் எதிர் இருமடங்கு என்பதால் கொசைன் விதி கிடைக்கும்.
 =\overrightarrow{BC}=\overrightarrow{AC}-\overrightarrow{AB}
+=a^2=|\overrightarrow{AC}-\overrightarrow{AB}|^2;;=b^2+c^2-2bc\cos A
 >Each pair of sides spans a parallelogram of twice the triangle area. The result is independent of which vertex was chosen. All three lengths are positive so division is valid.|ஒவ்வொரு பக்கச் சோடியும் முக்கோணப் பரப்பின் இருமடங்கு பரப்புள்ள இணைகரம் தரும். எந்த முனையைத் தேர்ந்தாலும் பரப்பு ஒன்றே. நீளங்கள் நேர்மம் என்பதால் வகுக்கலாம்.
-+The right angle kills the dot term and maximises the area for these two lengths.|செங்கோணத்தில் புள்ளிப் பெருக்கல் பூச்சியம். இவ்விரு நீளங்களுக்கு மிகப்பெரிய பரப்பு கிடைக்கும்.
-=b=3,\ c=4,\ A=\dfrac\pi2\implies a=5,\ K=6
+=\dfrac{2K}{abc}=\dfrac{bc\sin A}{abc}=\dfrac{\sin A}{a}
++At a right angle the dot product vanishes and the area is greatest for these two lengths.|செங்கோணத்தில் புள்ளிப் பெருக்கல் பூச்சியம். இவ்விரு நீளங்களுக்கு மிகப்பெரிய பரப்பு கிடைக்கும்.
+=b=3,\quad c=4,\quad A=\dfrac\pi2
+=a^2=3^2+4^2-2(3)(4)(0)=25
+=a=\sqrt{25}=5,\quad K=\dfrac{3(4)(1)}2=6
 
 D2F work 229 249 9 6.1
 Work by a constant force|மாறாத விசை செய்த வேலை
 Work W is the dot product of constant force F and displacement d. With newtons and metres the unit is the joule.|மாறாத விசை F மற்றும் இடப்பெயர்ச்சி d இன் புள்ளிப் பெருக்கலே வேலை W. நியூட்டன், மீட்டர் பயன்படுத்தினால் அலகு ஜூல்.
 =W=\vec F\cdot\vec d
+For nonzero force and displacement, θ is the angle between them. Only the force component along the displacement contributes.|விசையும் இடப்பெயர்ச்சியும் பூச்சியமற்றபோது அவற்றுக்கு இடைப்பட்ட கோணம் θ. இடப்பெயர்ச்சித் திசையில் உள்ள விசைக்கூறு மட்டுமே வேலை செய்கிறது.
+=W=(|\vec F|\cos\theta)|\vec d|
 +The opposing component makes the work negative.|எதிர்த்திசைக் கூறால் வேலை எதிர்மமாகிறது.
-=\vec F=(2,1,0),\quad\vec d=(-3,0,0);;W=-6\,\mathrm J
+=\vec F=(2,1,0),\quad\vec d=(-3,0,0)
+=W=2(-3)+1(0)+0(0)=-6\,\mathrm J
 
 D3F torque 230 250 11 6.1
 Torque about a point|ஒரு புள்ளியைப் பொறுத்த திருப்புத்திறன்
 Torque is the cross product of the position r relative to the pivot and the applied force F, in that order. Its magnitude is force times perpendicular lever arm.|சுழல் மையத்தைப் பொறுத்த நிலை r, விசை F என்ற வரிசையில் குறுக்குப் பெருக்கல் திருப்புத்திறன். அதன் அளவு விசைக்கும் செங்குத்து நெம்புத் தொலைவுக்கும் உள்ள பெருக்கல்.
 =\vec\tau=\vec r\times\vec F
+For nonzero r and F, θ is the angle between them. The lever arm is the shortest distance from the pivot to the line of action of the force.|பூச்சியமற்ற r, F இடையிலான கோணம் θ. சுழல் மையத்திலிருந்து விசையின் செயல்கோட்டிற்கான குறைந்த தொலைவே நெம்புத் தொலைவு.
+=d_\perp=|\vec r|\sin\theta;;|\vec\tau|=d_\perp|\vec F|
 +Two metres along i and three newtons along j give positive k torque.|i வழியே இரண்டு மீட்டரும் j வழியே மூன்று நியூட்டனும் நேர்ம k திசையில் திருப்புத்திறன் தரும்.
-=2\hat i\times3\hat j=6\hat k\,\mathrm{N}\,\mathrm{m}
+=\hat i\times\hat j=\hat k
+=\vec\tau=2(3)(\hat i\times\hat j)\,\mathrm{N\,m};;=6\hat k\,\mathrm{N\,m}
 
 D4FT1 determinant 231-232 252-253 12 6.2 volume
 Scalar triple product and volume|திசையிலி முப்பெருக்கலும் கனஅளவும்

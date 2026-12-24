@@ -825,9 +825,12 @@ def check_chapter_six_labs(page):
                 for topic in ('projection', 'products')
                 for group in ('definitions', 'formulas', 'theorems')
                 if (group, topic) != ('theorems', 'projection')}
+    expected |= {'library-6/'+group+'/'+topic
+                 for topic in ('vector', 'laws', 'triangle', 'work', 'torque')
+                 for group in ('formulas', 'theorems' if topic in ('laws', 'triangle') else 'definitions')}
     routes = page.evaluate("""() => GoldBooks[6].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-6/'+group+'/'+item.id))""")
-    assert len(expected) == 5 and len(set(routes) - expected) == 72
+    assert len(expected) == 15 and len(set(routes) - expected) == 62
     assert set(page.evaluate('Array.from(ReferenceStudy.vectorRoutes)')) == expected
     main = page.locator('main')
     for width, height in ((360, 802), (390, 844), (412, 915)):
@@ -850,15 +853,21 @@ def check_chapter_six_labs(page):
                 assert any('அ' <= c <= '௿' for c in initial) == (lang == 'ta')
                 slider = box.locator('input')
                 slider.press('Home')
-                projection = route.endswith('/projection')
-                for value, expected_values in ([
-                    (-4, ['=(-4,0,0)']), (0, ['=(0,0,0)']), (4, ['=(4,0,0)'])
-                ] if projection else [
-                    (0, ['=6', '=0']), (90, ['=0', '=6']), (180, ['=-6', '=0'])
-                ]):
+                topic = route.split('/')[-1]
+                cases = {
+                    'projection': [(-4, ['=(-4,0,0)']), (0, ['=(0,0,0)']), (4, ['=(4,0,0)'])],
+                    'products': [(0, ['=6', '=0']), (90, ['=0', '=6']), (180, ['=-6', '=0'])],
+                    'vector': [(-3, ['=15', '(-3,-4,0)']), (3, ['=15', '(3,4,0)']), (0, ['=0'])],
+                    'laws': [(v, [str(2*v)+r'\hat k', str(-2*v)+r'\hat k', '=0' if '/theorems/' in route else '=2'])
+                             for v in (-3, 0, 3)],
+                    'triangle': [(30, ['2.05', '=3']), (150, ['6.77', '=3']), (90, ['=5', '=6'])],
+                    'work': [(v, ['='+str(w)+r'\,\mathrm J']) for v, w in [(0, 6), (90, 0), (180, -6)]],
+                    'torque': [(v, ['='+str(2*v)+r'\,\mathrm{N\,m}']) for v in (-4, 0, 4)],
+                }
+                for value, expected_values in cases[topic]:
                     slider.fill(str(value))
                     actual = result.locator('annotation').all_text_contents()
-                    assert len(actual) == len(expected_values) + int('/theorems/' in route)
+                    assert len(actual) == len(expected_values) + int(route.endswith('theorems/products'))
                     assert all(a.endswith(b) for a, b in zip(actual, expected_values))
                     expect(box.locator('.study-plot > svg')).to_have_count(1)
                 assert box.evaluate("""async e=>{
