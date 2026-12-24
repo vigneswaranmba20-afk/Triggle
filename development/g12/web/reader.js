@@ -928,7 +928,17 @@ function eurekaLessons(){
   const stage=el('div');
   const message=el('p');
   message.setAttribute('role','status');
+  // Prepare only the pressed lesson. Reuse its media request on activation.
+  let pending=null;
+  function cancelPending(){
+    if(!pending)return;
+    clearTimeout(pending.timer);
+    pending.player.removeAttribute('src');
+    pending.player.load();
+    pending=null;
+  }
   function stop(){
+    cancelPending();
     const player=stage.querySelector('video');
     if(player){
       player.pause();
@@ -944,14 +954,33 @@ function eurekaLessons(){
     button.type='button';
     button.setAttribute('aria-pressed','false');
     button.append(el('b','▶ '+id),el('span',title),el('small',duration));
-    button.onclick=()=>{
-      stop();
-      button.setAttribute('aria-pressed','true');
+    function prepare(){
       const player=el('video');
       player.controls=true;
       player.playsInline=true;
       player.setAttribute('aria-label',title);
+      player.preload='metadata';
       player.src='eureka-platinum-'+id+'.mp4';
+      return player;
+    }
+    button.onpointerdown=event=>{
+      if(!event.isPrimary||event.button!==0||navigator.connection?.saveData)return;
+      cancelPending();
+      pending={id,player:prepare(),timer:setTimeout(cancelPending,1500)};
+    };
+    button.onpointercancel=cancelPending;
+    // Touch browsers can dispatch pointerleave between pointerup and click.
+    button.onpointerleave=event=>{if(event.pointerType==='mouse')cancelPending();};
+    button.onclick=()=>{
+      let player;
+      if(pending?.id===id){
+        clearTimeout(pending.timer);
+        player=pending.player;
+        pending=null;
+      }
+      stop();
+      button.setAttribute('aria-pressed','true');
+      if(!player||player.error)player=prepare();
       player.onerror=()=>{
         if(stage.contains(player))message.textContent=T('Check your connection and select the lesson again.','இணைய இணைப்பைச் சரிபார்த்து மீண்டும் தேர்வு செய்யவும்.');
       };
