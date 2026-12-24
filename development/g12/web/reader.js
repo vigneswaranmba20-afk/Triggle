@@ -928,59 +928,77 @@ function eurekaLessons(){
   const stage=el('div');
   const message=el('p');
   message.setAttribute('role','status');
-  // Prepare only the pressed lesson. Reuse its media request on activation.
-  let pending=null;
-  function cancelPending(){
-    if(!pending)return;
-    clearTimeout(pending.timer);
-    pending.player.removeAttribute('src');
-    pending.player.load();
-    pending=null;
+  // Stay idle on the chapter page. Only an explicit expansion signals interest.
+  const prepared=new Map();
+  function prepare(id,title){
+    const player=el('video');
+    player.controls=true;
+    player.playsInline=true;
+    player.setAttribute('aria-label',title);
+    player.preload='metadata';
+    player.src='eureka-platinum-'+id+'.mp4';
+    return player;
+  }
+  function release(player){
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+    player.remove();
+  }
+  function discard(id){
+    const item=prepared.get(id);
+    if(!item)return;
+    clearTimeout(item.timer);
+    prepared.delete(id);
+    item.player.onprogress=null;
+    release(item.player);
+  }
+  function prime(id,title){
+    if(prepared.has(id))return;
+    const player=prepare(id,title);
+    // Metadata is a hint. Drop unselected requests if the browser keeps loading.
+    const timer=setTimeout(()=>discard(id),5000);
+    prepared.set(id,{player,timer});
+    player.onprogress=()=>{
+      // A browser may ignore preload=metadata. Stop a speculative download
+      // if it has already buffered several seconds of the lesson.
+      if(player.buffered.length&&player.buffered.end(0)>6)discard(id);
+    };
   }
   function stop(){
-    cancelPending();
+    for(const id of prepared.keys())discard(id);
     const player=stage.querySelector('video');
-    if(player){
-      player.pause();
-      player.removeAttribute('src');
-      player.load();
-      player.remove();
-    }
+    if(player)release(player);
     message.textContent='';
     panel.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));
+  }
+  function canPrime(){
+    const net=navigator.connection;
+    return !document.hidden&&!net?.saveData&&!['slow-2g','2g','3g'].includes(net?.effectiveType);
   }
   for(const [id,title,duration] of lessons){
     const button=el('button');
     button.type='button';
     button.setAttribute('aria-pressed','false');
     button.append(el('b','▶ '+id),el('span',title),el('small',duration));
-    function prepare(){
-      const player=el('video');
-      player.controls=true;
-      player.playsInline=true;
-      player.setAttribute('aria-label',title);
-      player.preload='metadata';
-      player.src='eureka-platinum-'+id+'.mp4';
-      return player;
-    }
     button.onpointerdown=event=>{
-      if(!event.isPrimary||event.button!==0||navigator.connection?.saveData)return;
-      cancelPending();
-      pending={id,player:prepare(),timer:setTimeout(cancelPending,1500)};
+      if(!event.isPrimary||event.button!==0)return;
+      for(const key of prepared.keys())if(key!==id)discard(key);
+      if(canPrime())prime(id,title);
     };
-    button.onpointercancel=cancelPending;
-    // Touch browsers can dispatch pointerleave between pointerup and click.
-    button.onpointerleave=event=>{if(event.pointerType==='mouse')cancelPending();};
+    button.onpointercancel=()=>discard(id);
     button.onclick=()=>{
-      let player;
-      if(pending?.id===id){
-        clearTimeout(pending.timer);
-        player=pending.player;
-        pending=null;
+      if(prepared.get(id)?.player.error)discard(id);
+      const item=prepared.get(id);
+      if(item){
+        clearTimeout(item.timer);
+        prepared.delete(id);
+        item.player.onprogress=null;
       }
       stop();
       button.setAttribute('aria-pressed','true');
-      if(!player||player.error)player=prepare();
+      const player=item?.player??prepare(id,title);
+      player.preload='auto';
       player.onerror=()=>{
         if(stage.contains(player))message.textContent=T('Check your connection and select the lesson again.','இணைய இணைப்பைச் சரிபார்த்து மீண்டும் தேர்வு செய்யவும்.');
       };
@@ -994,7 +1012,14 @@ function eurekaLessons(){
     panel.append(button);
   }
   panel.append(stage,message);
-  panel.ontoggle=()=>{if(!panel.open)stop();};
+  panel.ontoggle=()=>{
+    if(!panel.open)return stop();
+    if(panel.isConnected&&canPrime()&&!stage.querySelector('video')){
+      // Give the largest opening sample (05) a head start on shared links.
+      for(const [id,title] of [...lessons].reverse())prime(id,title);
+    }
+  };
+  panel.disposeEureka=stop;
   return panel;
 }
 
@@ -1970,7 +1995,7 @@ function complexGlossaryView(){
 }
 
 function render(keepOpen=false){
-  root.querySelector('.eureka-lessons video')?.pause();
+  root.querySelector('.eureka-lessons')?.disposeEureka();
   window.ChapterOneLibrary?.leave();
   window.ChapterTwoLibrary?.leave();
   window.PrismLessons?.dispose();
