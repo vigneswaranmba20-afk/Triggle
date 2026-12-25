@@ -924,7 +924,8 @@ function eurekaLessons(){
     ['06',T('The Magic Mirror','மாயக் கண்ணாடி'), '1:45'],
     ['07',T('The Invisible Ruler','கண்ணுக்குத் தெரியாத அளவுகோல்'), '1:35'],
     ['08',T('The Invisible Bridge','கண்ணுக்குத் தெரியாத பாலம்'), '0:48'],
-    ['09',T('The Impossible Hideout','சாத்தியமற்ற மறைவிடம்'), '1:05']
+    ['09',T('The Impossible Hideout','சாத்தியமற்ற மறைவிடம்'), '1:05'],
+    ['10',T('The Secret Compass','ரகசியத் திசைகாட்டி'), '0:59']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
@@ -1002,6 +1003,14 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
+      if(id==='10'){
+        const track=el('track');
+        track.kind='captions';
+        track.srclang='en';
+        track.label='English';
+        track.src='eureka-platinum-10.en.vtt';
+        player.append(track);
+      }
       player.preload='auto';
       player.onerror=()=>{
         if(stage.contains(player))message.textContent=T('Check your connection and select the lesson again.','இணைய இணைப்பைச் சரிபார்த்து மீண்டும் தேர்வு செய்யவும்.');
