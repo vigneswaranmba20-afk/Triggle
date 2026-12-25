@@ -8,6 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'docs/exam-intelligence/v3'))
 from build_catalogue import check
+sys.path.insert(0, str(ROOT / 'development/g12'))
+from test_record321_dec25 import check_release, check_mathematics
 
 with tempfile.TemporaryDirectory() as tmp:
     site = Path(tmp)
@@ -39,7 +41,8 @@ with tempfile.TemporaryDirectory() as tmp:
     assert sum(row['chapter'] == 2 for row in public) == 148
     assert len(full) == 1563 and sum(row.get('kind') == 'textbook-example' for row in full) == 467
     assert [sum(row['chapter'] == n for row in public) for n in (3, 4, 5, 6)] == [86, 110, 134, 158]
-    assert public == [row for row in full if row['chapter'] in (1, 2, 3, 4, 5, 6)]
+    check_release(reader)
+    check_mathematics()
     release = json.loads((reader / 'release.js').read_text().removeprefix('window.G12Release=').rstrip(';\n'))
     assert release['reviewed'] == sorted(row['id'] for row in full if row['chapter'] in (1, 2))
     assert release['ownerReleased'] == sorted(row['id'] for row in full if row['chapter'] in (3, 4, 5, 6))

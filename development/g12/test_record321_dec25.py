@@ -61,13 +61,25 @@ def check_mathematics():
 
 
 def check_release(directory):
-    def bank(root):
-        return {q['id']: q for q in json.loads((root/'questions.json').read_text())}
-    public, teacher = bank(directory), bank(directory/'teacher')
+    from edition2025.record321_dec25 import attach
+
+    released = json.loads((directory/'questions.json').read_text())
+    full = json.loads((directory/'teacher/questions.json').read_text())
+    # Enforce exact parity, including ordering, after applying only the pending revision.
+    # Authored step maps are integer-indexed before JSON serialisation.
+    expected = json.loads((directory/'questions.json').read_text(),
+                          object_hook=lambda obj: {int(k) if k.isdecimal() else k: v for k, v in obj.items()})
+    attach(expected, directory/'teacher')
+    assert json.loads(json.dumps(expected)) == [q for q in full if q['chapter'] in (1, 2, 3, 4, 5, 6)]
+    public = {q['id']: q for q in released}
+    teacher = {q['id']: q for q in full}
     old = json.loads(REGISTRY.read_text())['chapters']['2']['reviewedContentVersion']
     assert len(old) == 148 and snapshot(directory, 2) == old
     changed = {k for k in public if public[k] != teacher[k]}
-    assert len(changed) == 42 and changed <= old.keys()
+    ledger = REGISTRY.parents[2]/'docs/curriculum/guru/reviews.json'
+    reviewed = {k for k, entry in json.loads(ledger.read_text()).items()
+                if entry['reason'].startswith('Record 321 (25 Dec, teacher reader)')}
+    assert len(changed) == 42 and changed == reviewed and changed <= old.keys()
     overlay = load_data(directory/'teacher')
     for key in changed:
         q = teacher[key]

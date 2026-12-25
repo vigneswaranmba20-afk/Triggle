@@ -241,6 +241,8 @@ def principal(by, work):
 
     for part in ('i', 'ii'):
         q = by['ex2.4-q6-'+part]
+        # The two parts share an authored first step. Extend each exactly once.
+        q['examSteps'] = deepcopy(q['examSteps'])
         blocks, short = angle(S, '1', P6, 'I', P6, name='w')
         blocks[0]['math'][:0] = q['derivations'][1][0]['math'][:2]
         blocks[-1]['math'].append(r'\cos\theta=\dfrac{\sqrt3}2,\quad\sin\theta=\dfrac12')
