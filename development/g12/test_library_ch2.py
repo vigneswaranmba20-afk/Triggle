@@ -846,9 +846,15 @@ def check_chapter_six_labs(page):
              if group != 'definitions' or topic in ('line', 'coplanar', 'skew')}
     assert len(lines) == 15 and not expected & lines
     expected |= lines
+    planes = {'library-6/definitions/normal'} | {
+        'library-6/'+group+'/'+topic
+        for topic in ('normal', 'cartesian', 'three', 'contained', 'planes', 'coefficients', 'inclination')
+        for group in ('formulas', 'theorems')}
+    assert len(planes) == 15 and not expected & planes
+    expected |= planes
     routes = page.evaluate("""() => GoldBooks[6].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-6/'+group+'/'+item.id))""")
-    assert len(expected) == 52 and len(set(routes) - expected) == 25
+    assert len(expected) == 67 and len(set(routes) - expected) == 10
     assert set(page.evaluate('Array.from(ReferenceStudy.vectorRoutes)')) == expected
     main = page.locator('main')
     for width, height in ((360, 802), (390, 844), (412, 915)):
@@ -873,6 +879,16 @@ def check_chapter_six_labs(page):
                 slider.press('Home')
                 topic = route.split('/')[-1]
                 cases = {
+                    'normal': ([(x, [f'=({x},0,3)', '=3']) for x in (-3, 0, 3)]
+                               if '/theorems/' in route else [(p, [f'=(0,0,{p})', f'={p}']) for p in (0, 4, 5)]),
+                    'cartesian': [(t, [f'={6*t}', f'=({2*t},{3*t},{6*t})']) for t in (-2, 0, 1)],
+                    'three': [(h, [f'=(1,{h},0)', fr'={2*h}\hat k']) for h in (-3, 0, 3)],
+                    'contained': [(v, ['=0', f'={v}'] if '/theorems/' in route else
+                                   [f'={v}', '=0']) for v in (-2, 0, 2)],
+                    'planes': [(v, [fr'={v}^\circ', fr'={min(v,180-v)}^\circ'])
+                               for v in (0, 60, 90, 120, 180)],
+                    'coefficients': [(d, [f'=({1+d/2:g},{1-d/2:g},0)', r'=90^\circ']) for d in (-4, 1, 4)],
+                    'inclination': [(v, [fr'={v}^\circ', fr'={90-v}^\circ']) for v in (0, 30, 90)],
                     'line': [(t, [f'=({1+t},2,{3-t})', '=4']) for t in (-3, 0, 3)],
                     'two-points': [(t, ['=A+t(B-A)', f'=({int(4*t)},{int(2*t)},0)'])
                                    for t in (-1, 0, 0.5, 1, 2)],

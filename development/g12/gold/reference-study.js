@@ -2231,7 +2231,140 @@ window.ReferenceStudy = (() => {
     return view(plot,[parallel?tex`Q=(0,${h},0)`:tex`[h\hat k,\hat i,\hat j]=${h}`,tex`\delta=|${h}|=${Math.abs(h)}`],reason);
   }
 
+  const planeRoutes = new Set(['library-6/definitions/normal',
+    ...['normal','cartesian','three','contained','planes','coefficients','inclination']
+      .flatMap(id=>['formulas','theorems'].map(group=>'library-6/'+group+'/'+id))
+  ]);
+
+  function planeLesson(route) {
+    const [,group,id]=route.split('/');
+    const proof=group==='theorems';
+    const [start,question,...check]={
+      'definitions/normal':[2,T('Move the plane. Which way does its normal point?', 'தளத்தை நகர்த்துக. அதன் செங்குத்து வெக்டர் எத்திசையில் உள்ளது?'),
+        T('What happens at zero distance?', 'தொலைவு பூச்சியமானால் என்ன ஆகும்?'),tex`p=0\Rightarrow z=0`,
+        T('The plane contains the origin. Either normal orientation works.', 'தளம் ஆதி வழியே செல்கிறது. இரு செங்குத்துத் திசைகளும் பொருந்தும்.'),'formulas/normal'],
+      'formulas/normal':[4,T('Which coordinate must equal p?', 'எந்த ஆயம் p க்குச் சமம்?'),
+        T('Why do x and y disappear?', 'x, y ஏன் நீங்குகின்றன?'),tex`(x,y,z)\cdot(0,0,1)=z`,
+        T('The first two components of the normal are zero.', 'செங்குத்து வெக்டரின் முதல் இரு கூறுகள் பூச்சியம்.'),'theorems/normal'],
+      'theorems/normal':[-2,T('Slide P sideways. Does its projection change?', 'P ஐப் பக்கவாட்டில் நகர்த்துக. வீழல் மாறுமா?'),
+        T('Why is the projection fixed?', 'வீழல் ஏன் மாறாது?'),tex`(x,0,0)\cdot\hat k=0`,
+        T('A sideways step has no vertical component.', 'பக்கவாட்டு நகர்வில் செங்குத்துக் கூறு இல்லை.'),'formulas/cartesian'],
+      'formulas/cartesian':[1,T('Double t. Which intercepts double?', 't ஐ இரட்டிப்பாக்குக. எந்த வெட்டுத்துண்டுகள் இரட்டிப்பாகும்?'),
+        T('How do we find the x intercept?', 'x அச்சு வெட்டுத்துண்டைக் காண்பது எப்படி?'),tex`y=z=0\Rightarrow 3x=6t`,
+        T('On the x axis both other coordinates vanish.', 'x அச்சில் மற்ற இரு ஆயங்களும் பூச்சியம்.'),'theorems/cartesian'],
+      'theorems/cartesian':[0,T('Why does intercept form fail at zero?', 'பூச்சியத்தில் வெட்டுத்துண்டு வடிவம் ஏன் பொருந்தாது?'),
+        T('Is there still a plane?', 'அப்போதும் தளம் உண்டா?'),tex`3x+2y+z=0`,
+        T('Yes. The normal is nonzero and the plane contains the origin.', 'ஆம். செங்குத்து வெக்டர் பூச்சியமல்ல. தளம் ஆதி வழியே செல்லும்.'),'formulas/three'],
+      'formulas/three':[2,T('Move C onto AB. Is the plane unique?', 'C ஐ AB மீது நகர்த்துக. ஒரே ஒரு தளம் கிடைக்குமா?'),
+        T('What happens to the cross product?', 'குறுக்குப் பெருக்கல் என்ன ஆகும்?'),tex`h=0\Rightarrow\overrightarrow{AB}\times\overrightarrow{AC}=\vec0`,
+        T('The two directions become parallel.', 'இரு திசைகளும் இணையாகின்றன.'),'theorems/three'],
+      'theorems/three':[-2,T('Move C across AB. Does the plane change?', 'C ஐ AB இன் மறுபக்கம் நகர்த்துக. தளம் மாறுமா?'),
+        T('Does reversing a normal change this plane?', 'செங்குத்துத் திசையை மாற்றினால் இத்தளம் மாறுமா?'),tex`-z=0\iff z=0`,
+        T('The same points satisfy both equations.', 'ஒரே புள்ளிகள் இரு சமன்பாடுகளையும் நிறைவு செய்கின்றன.'),'definitions/normal'],
+      'formulas/contained':[1,T('Slide the line vertically. When is it in the plane?', 'கோட்டைச் செங்குத்தாக நகர்த்துக. எப்போது அது தளத்தில் அமையும்?'),
+        T('Is a parallel direction sufficient?', 'இணையான திசை மட்டும் போதுமா?'),tex`(t,0,1)\notin\{z=0\}`,
+        T('A base point must also lie in the plane.', 'கோட்டின் தொடக்கப் புள்ளியும் தளத்தில் இருக்க வேண்டும்.'),'theorems/contained'],
+      'theorems/contained':[0,T('Tilt the line through the origin. How many points remain?', 'ஆதி வழிச் செல்லும் கோட்டைச் சாய்க்கவும். தளத்தில் எத்தனை புள்ளிகள் எஞ்சும்?'),
+        T('What if the slope is nonzero?', 'சாய்வு பூச்சியமல்ல எனில்?'),tex`mt=0,\ m\ne0\Rightarrow t=0`,
+        T('Only the origin remains on the plane.', 'ஆதி மட்டும் தளத்தில் இருக்கும்.'),'formulas/inclination'],
+      'formulas/planes':[120,T('Compare normal angles of 60° and 120°.', 'செங்குத்து வெக்டர்களின் 60°, 120° கோணங்களை ஒப்பிடுக.'),
+        T('Why take the absolute value?', 'தனிமதிப்பு ஏன் தேவை?'),tex`|\cos120^\circ|=\cos60^\circ`,
+        T('Reversing a normal leaves the plane unchanged.', 'செங்குத்துத் திசையை மாற்றினாலும் தளம் மாறாது.'),'theorems/planes'],
+      'theorems/planes':[45,T('Compare the solid traces and dashed normals.', 'திடக் கோடுகளையும் செங்குத்தான துண்டுக் கோடுகளையும் ஒப்பிடுக.'),
+        T('Why do the smaller angles match?', 'சிறிய கோணங்கள் ஏன் சமம்?'),tex`(\phi+90^\circ)-90^\circ=\phi`,
+        T('Rotate both traces through the same right angle.', 'இரு கோடுகளையும் ஒரே திசையில் செங்கோணம் அளவு சுழற்றுக.'),'formulas/coefficients'],
+      'formulas/coefficients':[2,T('Move the second plane. Does the angle change?', 'இரண்டாம் தளத்தை நகர்த்துக. கோணம் மாறுமா?'),
+        T('Which coefficients give the second normal?', 'எந்தக் கெழுக்கள் இரண்டாம் செங்குத்து வெக்டரைத் தரும்?'),tex`x-y=d\Rightarrow n_2=(1,-1,0)`,
+        T('Read the coefficients of x, y and z.', 'x, y, z இன் கெழுக்களைப் படிக்கவும்.'),'theorems/coefficients'],
+      'theorems/coefficients':[0,T('What moves when only d changes?', 'd மட்டும் மாறும்போது எது நகரும்?'),
+        T('Which calculation ignores the constants?', 'எந்தக் கணக்கில் மாறிலிகள் தேவையில்லை?'),tex`n_1\cdot n_2=1-1+0=0`,
+        T('The normals remain perpendicular as the intersection moves.', 'வெட்டுக்கோடு நகர்ந்தாலும் செங்குத்து வெக்டர்கள் ஒன்றுக்கொன்று செங்குத்தாகவே இருக்கும்.'),'formulas/planes'],
+      'formulas/inclination':[30,T('When is the line perpendicular to the plane?', 'கோடு எப்போது தளத்திற்குச் செங்குத்தாகும்?'),
+        T('What if it follows the normal?', 'கோடு செங்குத்து வெக்டரின் திசையில் அமைந்தால்?'),tex`\phi=0^\circ\Rightarrow\theta=90^\circ`,
+        T('The line makes a right angle with the plane.', 'கோடு தளத்துடன் செங்கோணம் அமைக்கும்.'),'theorems/inclination'],
+      'theorems/inclination':[90,T('As the normal angle grows, what shrinks?', 'செங்குத்து வெக்டருடனான கோணம் வளரும்போது எது குறையும்?'),
+        T('Why use sine for inclination?', 'சாய்வுக் கோணத்திற்கு ஏன் சைன் பயன்படுத்துகிறோம்?'),tex`\sin\theta=\cos(90^\circ-\theta)`,
+        T('The normal and plane are perpendicular.', 'செங்குத்து வெக்டர் தளத்திற்குச் செங்குத்தானது.'),'formulas/contained']
+    }[group+'/'+id];
+    const [symbol,min,max,hint]={
+      normal:proof?['x',-3,3,tex`P=(x,0,3),\quad\hat d=\hat k`]:['p',0,5,tex`\hat d=\hat k,\quad\vec r\cdot\hat d=p`],
+      cartesian:['t',-2,2,tex`3x+2y+z=6t`],
+      three:['h',-3,3,tex`\begin{gathered}A=(0,0,0),\ B=(2,0,0)\\ C=(1,h,0)\end{gathered}`],
+      contained:proof?['m',-3,3,tex`(t,0,mt),\quad z=0`]:['h',-3,3,tex`(t,0,h),\quad z=0`],
+      planes:['φ°',0,180,tex`\cos\theta=|\cos\phi|`],
+      coefficients:['d',-4,4,tex`x+y=2,\quad x-y=d`],
+      inclination:['φ°',0,90,tex`\theta+\phi=90^\circ`]
+    }[id];
+    return {id,start,question,check,symbol,min,max,hint,step:1,draw:v=>planeView(id,v,proof)};
+  }
+
+  function planeView(id,v,proof) {
+    const path=(d,cls='')=>`<path class="${cls}" d="${d}"/>`;
+    const label=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
+    const point=(x,y)=>`<circle cx="${x}" cy="${y}" r="4" stroke="none" fill="#793974"/>`;
+    const face=d=>`<path fill="#d9eee6" stroke-width="1.5" d="${d}Z"/>`;
+    const view=(body,result,reason)=>({drawing:`<svg role="img" viewBox="0 0 300 196">${body}</svg>`,result,reason});
+    if(id==='normal'){
+      const p=proof?3:v,y=158-23*p,x=150+(proof?26*v:0);
+      return view(face(`M30 ${y+17}h190l50 -34H80`)+path(`M150 158V${y}`,'guide')+
+        path(`M150 ${y}v-26m-5 8l5 -8 5 8`,'accent')+point(150,158)+point(x,y)+
+        label(150,184,p?'O':'O = P')+(p?label(x+14,y+6,'P'):''),
+        [tex`P=(${proof?v:0},0,${p})`,tex`P\cdot\hat k=${p}`],
+        p?T('The normal measures vertical height.', 'செங்குத்து வெக்டர் உயரத்தை அளக்கிறது.'):T('The plane passes through O.', 'தளம் O வழியே செல்கிறது.'));
+    }
+    if(id==='cartesian'){
+      const X=[150-24*v,98+18*v],Y=[150+53*v,98],Z=[150,98-35*v];
+      return view(path('M78 152L222 44M21 98H279M150 12V184','axes')+
+        (v?face(`M${X}L${Y}L${Z}`):face('M49 169L203 133L251 27L97 63'))+
+        point(150,98)+label(137,90,'O')+label(68,164,'x')+label(282,93,'y')+label(164,17,'z')+
+        (v?[X,Y,Z].map(([x,y])=>point(x,y)).join(''):''),
+        [tex`3x+2y+z=${6*v}`,tex`(A,B,C)=(${2*v},${3*v},${6*v})`],
+        v?T('Set two coordinates to zero for each intercept.', 'ஒவ்வொரு வெட்டுக்கும் இரு ஆயங்களைப் பூச்சியமாக்குக.'):
+          T('All intercepts meet at O. Do not divide by zero.', 'மூன்றும் ஆதியில் சந்திக்கும். பூச்சியத்தால் வகுக்கக் கூடாது.'));
+    }
+    if(id==='three'){
+      const y=98-22*v;
+      return view((v?face(`M128 98H172L150 ${y}`):'')+path('M30 98H270','axes')+
+        point(128,98)+point(172,98)+point(150,y)+label(113,118,'A')+label(187,118,'B')+label(150,y+(v<0?20:-12),'C'),
+        [tex`\overrightarrow{AC}=(1,${v},0)`,tex`\overrightarrow{AB}\times\overrightarrow{AC}=${2*v}\hat k`],
+        v?T('Top view. The unique plane is z = 0.', 'மேல் பார்வை. ஒரே தளம் z = 0.'):
+          T('Collinear points lie in infinitely many planes.', 'ஒரே கோட்டில் உள்ள புள்ளிகள் எண்ணற்ற தளங்களில் அமையும்.'));
+    }
+    if(id==='contained'){
+      // Specialize INFINITY linePlane to n=k and p=0.
+      const h=proof?0:v,m=proof?v:0,y=98-22*h,w=proof?72/Math.max(1,Math.abs(m)):115;
+      return view(face('M18 118H231L282 78H69')+path('M24 98H276','guide')+
+        path(`M${150-w} ${y+w*m}L${150+w} ${y-w*m}`,'accent')+point(150,y)+label(246,136,'z = 0'),
+        [tex`a\cdot\hat k=${h}`,tex`b\cdot\hat k=${m}`],
+        m?T('Only the origin lies on both.', 'ஆதி மட்டுமே இரண்டிலும் உள்ளது.'):
+        h?T('Parallel and disjoint.', 'இணையானவை. பொதுப்புள்ளி இல்லை.'):T('Every point of the line is in the plane.', 'கோட்டின் அனைத்துப் புள்ளிகளும் தளத்தில் உள்ளன.'));
+    }
+    if(id==='coefficients'){
+      // INFINITY twoPlanes with normals (1,1,0) and (1,-1,0).
+      const x=1+v/2,y=1-v/2,X=150+16*x,Y=98-16*y;
+      return view(path('M25 98H275M150 12V184','axes')+path('M104 20L260 176')+
+        path(`M${X-140+Y} 140L${X-32+Y} 32`,'accent')+point(X,Y)+label(X+17,Y,'P'),
+        [tex`P=(${x},${y},0)`,tex`\theta=90^\circ`],
+        T('Top view. P moves while the angle stays fixed.', 'மேல் பார்வை. P நகர்கிறது. கோணம் மாறாது.'));
+    }
+    const planes=id==='planes',theta=planes?Math.min(v,180-v):90-v;
+    const ray=(a,r,cls)=>{
+      const x=r*Math.cos(a*Math.PI/180),y=r*Math.sin(a*Math.PI/180);
+      return path(`M${150-x} ${98+y}l${2*x} ${-2*y}`,cls);
+    };
+    const tip=(a,r)=>`<g transform="translate(150 98) rotate(${-a})"><path d="M${r-7} -4l7 4 -7 4"/></g>`;
+    const side=planes&&v>90?-1:1, rad=theta*Math.PI/180;
+    const arc=theta?path(`M${150+34*side} 98A34 34 0 0 ${side<0?1:0} ${150+34*side*Math.cos(rad)} ${98-34*Math.sin(rad)}`):'';
+    return view(ray(0,120,'')+ray(90,82,'guide')+ray(planes?v:theta,78,'accent')+
+      (planes?ray(90+v,60,'guide')+tip(90+v,60):'')+tip(90,82)+arc+point(150,98)+label(246,32,'θ = '+theta+'°'),
+      [tex`\phi=${v}^\circ`,tex`\theta=${theta}^\circ`],
+      planes?T('In this section φ is between the dashed normal arrows.', 'குறுக்குவெட்டில் செங்குத்து அம்புகளுக்கு இடையேயான கோணம் φ.'):
+        T('Measure φ from the dashed normal and θ from the plane.', 'φ ஐத் துண்டுக் கோட்டிலிருந்தும் θ ஐத் தளத்திலிருந்தும் அளக்கவும்.'));
+  }
+
+
   const vectorRoutes = new Set([
+    ...planeRoutes,
     ...lineRoutes,
     ...identityRoutes,
     ...tripleRoutes,
@@ -2340,6 +2473,7 @@ window.ReferenceStudy = (() => {
 
 
   function vectorLesson(route) {
+    if (planeRoutes.has(route)) return planeLesson(route);
     if (lineRoutes.has(route)) return lineLesson(route);
     if (identityRoutes.has(route)) return identityLesson(route);
     if (tripleRoutes.has(route)) return tripleLesson(route);
