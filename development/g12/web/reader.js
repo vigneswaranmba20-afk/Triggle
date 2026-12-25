@@ -925,7 +925,8 @@ function eurekaLessons(){
     ['07',T('The Invisible Ruler','கண்ணுக்குத் தெரியாத அளவுகோல்'), '1:35'],
     ['08',T('The Invisible Bridge','கண்ணுக்குத் தெரியாத பாலம்'), '0:48'],
     ['09',T('The Impossible Hideout','சாத்தியமற்ற மறைவிடம்'), '1:05'],
-    ['10',T('The Secret Compass','ரகசியத் திசைகாட்டி'), '0:59']
+    ['10',T('The Secret Compass','ரகசியத் திசைகாட்டி'), '0:59'],
+    ['11',T('The Laser Duel','லேசர் மோதல்'), '1:04']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
@@ -1003,12 +1004,12 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
-      if(id==='10'){
+      if(id==='10'||id==='11'){
         const track=el('track');
         track.kind='captions';
         track.srclang='en';
         track.label='English';
-        track.src='eureka-platinum-10.en.vtt';
+        track.src='eureka-platinum-'+id+'.en.vtt';
         player.append(track);
       }
       player.preload='auto';
