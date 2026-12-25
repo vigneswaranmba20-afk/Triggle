@@ -1117,7 +1117,7 @@
   "g12-ch2-ex2.8-q6": {
     "status": "repaired",
     "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "e6d690caaa5c0a223f8a444d242a5791e1edb7e5fdf76ee5231d57be827a8ba8"
+    "sha256": "ceda3e46bbdb8a5fbb1e3190ecdc290ac0c88979b10c05d6060cb534dc2e2b57"
   },
   "g12-ch2-ex2.8-q7": {
     "status": "repaired",
@@ -1362,7 +1362,7 @@
   "g12-ch2-example-2.19": {
     "status": "repaired",
     "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · normalise before comparing the centre and positive radius, preserve boundary conditions",
-    "sha256": "9cc55143c8e5b79e6cbae40cc41c38b88ea720f560dc3c3fda114931e1832327"
+    "sha256": "1c696c6c32ac3b9f590c9c390eb1725957918eec7345cde6c138a51639626dca"
   },
   "g12-ch2-example-2.20": {
     "status": "repaired",
@@ -1432,7 +1432,7 @@
   "g12-ch2-example-2.33": {
     "status": "repaired",
     "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "771d706631a0d966793f70803469cddd2baf4da66ecf028ab86002c454bbb6ab"
+    "sha256": "dc834a917ed6f731f581db4c201f7aabc286fc306c1b74bd7386c5b9be541461"
   },
   "g12-ch2-example-2.34": {
     "status": "repaired",

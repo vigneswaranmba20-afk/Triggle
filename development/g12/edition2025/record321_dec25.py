@@ -77,6 +77,10 @@ def circles(by):
         assert first['math'][0].startswith('|z-z_0|')
         first['math'] = first['math'][2:]
         q['derivations'][1][0]['math'] = first['math']
+        if key == 'example-2.19':
+            q['derivations'][1][0].update(
+                en='Factor out «3» and divide both sides by it. Keep the point subtracted from «z» in parentheses.',
+                ta='«3» ஐப் பொதுக்காரணியாக எடுத்து இருபுறமும் அதனால் வகுக்கவும். «z» இலிருந்து கழிக்கும் எண்ணை அடைப்புக்குறிக்குள் எழுதுக.')
         comparison = [fr'z_0={centre},\quad R={radius}', fr'z_0\longleftrightarrow {point}']
         last['math'] = [FORM, *comparison]
         q['derivations'][2] = [B(COMPARE['en'], COMPARE['ta'], *last['math'])]
@@ -487,6 +491,8 @@ def root_work(by):
                              *start[0]['math'], start[-1]['math'][-1], full['math'][0],
                              *theorem['math'], *product)], notes)
             continue
+        if values is FOUR:
+            q['answer']['ta'] = r'ஒன்றின் நான்காம் படி மூலங்கள் «1, i, -1, -i». அதாவது «1, \omega, \omega^2, \omega^3». இங்கு «\omega = i».'
         if values is RADICAL:
             notes.append(B('These angles have no simple standard sine and cosine values. Keep the exact polar forms.',
                            'இக்கோணங்களின் சைன், கொசைன் மதிப்புகள் எளிய அட்டவணை மதிப்புகள் அல்ல. துல்லியமான துருவ வடிவிலேயே எழுதுக.',
@@ -522,6 +528,7 @@ def root_work(by):
                 b['at'] = 2
             q['derivations'][3].extend(notes)
         else:
+            q['answer'].update(en='The three roots', ta='மூன்று மூலங்கள்')
             q['derivations'][3][:0] = notes
     by['ex2.9-q25']['deep'].append(B('Zero has no argument. A positive integer power is zero only when the base is zero, giving one distinct root.',
                                      'பூச்சியத்திற்கு வீச்சு இல்லை. நேர்ம முழு எண் அடுக்கு பூச்சியமாக அடிமானம் பூச்சியமாகவே இருக்க வேண்டும். எனவே ஒரே ஒரு மூலம்.',
