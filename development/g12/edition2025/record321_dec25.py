@@ -1,6 +1,6 @@
-"""Record 321, 25 December. Canonical revisions for the bilingual teacher reader.
+"""Record 321, 25 December. Canonical revisions for the bilingual reader.
 
-Keep the approved student edition intact pending review. See RECORD_321.md.
+The approved release and its scope are documented in RECORD_321.md.
 Each correction is scoped by route, not a substitution over the textbook.
 """
 from copy import deepcopy
