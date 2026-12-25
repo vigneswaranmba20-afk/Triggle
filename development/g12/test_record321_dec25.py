@@ -6,7 +6,7 @@ from pathlib import Path
 from math import pi, sqrt, isclose
 
 from sympy import I, symbols, expand, simplify, sqrt as radical, Rational
-from review_gate import load_data, snapshot, REGISTRY
+from review_gate import snapshot, REGISTRY
 
 
 def check_mathematics():
@@ -61,40 +61,19 @@ def check_mathematics():
 
 
 def check_release(directory):
-    from edition2025.record321_dec25 import attach
-
-    released = json.loads((directory/'questions.json').read_text())
+    public = json.loads((directory/'questions.json').read_text())
     full = json.loads((directory/'teacher/questions.json').read_text())
-    # Enforce exact parity, including ordering, after applying only the pending revision.
-    # Authored step maps are integer-indexed before JSON serialisation.
-    expected = json.loads((directory/'questions.json').read_text(),
-                          object_hook=lambda obj: {int(k) if k.isdecimal() else k: v for k, v in obj.items()})
-    attach(expected, directory/'teacher')
-    assert json.loads(json.dumps(expected)) == [q for q in full if q['chapter'] in (1, 2, 3, 4, 5, 6)]
-    public = {q['id']: q for q in released}
-    teacher = {q['id']: q for q in full}
-    old = json.loads(REGISTRY.read_text())['chapters']['2']['reviewedContentVersion']
-    assert len(old) == 148 and snapshot(directory, 2) == old
-    changed = {k for k in public if public[k] != teacher[k]}
-    ledger = REGISTRY.parents[2]/'docs/curriculum/guru/reviews.json'
-    reviewed = {k for k, entry in json.loads(ledger.read_text()).items()
-                if entry['reason'].startswith('Record 321 (25 Dec, teacher reader)')}
-    assert len(changed) == 42 and changed == reviewed and changed <= old.keys()
-    overlay = load_data(directory/'teacher')
-    for key in changed:
-        q = teacher[key]
-        for field in ('prompt', 'key', 'id', 'pages', 'options', 'correct', 'correctByLanguage',
-                      'assessmentHold', 'difficulty', 'examProfiles'):
-            assert q.get(field) == public[key].get(field), (key, field)
-        def marks(row):
-            return [s['m'] for s in row.get('examSteps', overlay[key]['steps'])]
-        assert marks(q) == marks(public[key]), key
-    assert 'ex2-27-upper.svg' not in (directory/'sw.js').read_text()
-    assert (directory/'teacher/ex2-27-upper.svg').is_file()
-    assert not (directory/'ex2-27-upper.svg').exists()
+    assert public == [q for q in full if q['chapter'] in (1, 2, 3, 4, 5, 6)]
+    approved = json.loads(REGISTRY.read_text())['chapters']['2']['reviewedContentVersion']
+    assert len(approved) == 148 and snapshot(directory, 2) == approved
+    assert snapshot(directory/'teacher', 2) == approved
+    figure = 'ex2-27-upper.svg'
+    assert figure in (directory/'sw.js').read_text()
+    assert (directory/figure).read_bytes() == (directory/'teacher'/figure).read_bytes()
+    assert next(q for q in public if q['id'] == 'g12-ch2-example-2.27')['figure']['src'] == figure
 
 
 if __name__ == '__main__':
     check_mathematics()
     check_release(Path(sys.argv[1]))
-    print('PASS Record 321 mathematics, 148 approved routes, 42 teacher changes and release separation')
+    print('PASS Record 321 mathematics, 148 approved routes, public/teacher parity and offline diagram')

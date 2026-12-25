@@ -38,9 +38,9 @@ Build outside the checkout with `python development/g12/build.py --curriculum-ch
 
 ## 25 December 2026 · Complex Numbers
 
-Rajeswaran’s written instructions in PROJECT GURU and the accompanying Record 321 addendum prescribe the five methods below. The two proof photographs were unavailable. The conjugate expansions, independent checks and new arc diagram are editorial. The earlier approval applies only to the build named above.
+Rajeswaran’s written instructions in PROJECT GURU and the accompanying Record 321 addendum prescribe the five methods below. The two proof photographs were unavailable. The conjugate expansions, independent checks and new arc diagram are editorial. The earlier approval applies only to the build named above. The owner subsequently approved the 42 revisions in commit `7149c7b9` and requested public deployment. The fresh reference `684b11c2928d0b42` matches the Teacher View question bank byte for byte. Only these 42 Chapter 2 content fingerprints were updated.
 
-The [authoring module](../../../development/g12/edition2025/record321_dec25.py) applies the revisions to the full bilingual reader for teacher review. The production student edition continues to match its existing approved records. No teacher approval of this revision, new official mark allocation, or Tamil editorial certification is implied. Access rules, questions, subdivisions, answer choices and holds are unchanged.
+The [authoring module](../../../development/g12/edition2025/record321_dec25.py) applies the revisions to both the public and teacher editions before the release check. This records the owner’s release approval. It does not claim separate Tamil certification, new official marks or an additional independent review. Access rules, questions, subdivisions, answer choices and holds are unchanged.
 
 ### Coverage
 
@@ -64,4 +64,4 @@ Inspected all 148 routes. Cartesian requests in Example 2.21 and Exercise 2.6 Q3
 
 Reopened the two Drive Volume I books linked above and checked the revised 2025 imprint in both. The [route crosswalk](chapter2-coverage.csv) lists the English and Tamil PDF pages. Subtract eight for printed pages. The relevant pairs (EN / TA PDF) are 73/79, 79/85, 80/86, 82/88, 83/89, 86/92, 87/93, 88/94, 90/96, 91/97, 93/99, 97/103, 98/104, 99/105, 100/106, 101/107, 102/108 and 103/109. Exercise 2.9 Q24 starts on English PDF 102 and Tamil PDF 109. Use the signed quadrant rule even where the book uses the equivalent reversed subtraction. The printed tangent at a right angle in 2.27 is undefined.
 
-Run the existing curriculum and production builds in separate empty directories outside the checkout. Run `python development/g12/test_record321_dec25.py <production-reader>` for independent algebra, root, source and release checks. Compare the curriculum bank with the production teacher bank. The CI teacher session in `test_live_reader.mjs` checks the five anchors in both languages. The GURU editorial register tracks the solution evidence independently of the production teacher-approval registry.
+Run the existing curriculum and production builds in separate empty directories outside the checkout. Run `python development/g12/test_record321_dec25.py <production-reader>` for independent algebra, root, source and release checks. Compare the curriculum bank with the production teacher bank. The authenticated CI session in `test_live_reader.mjs` checks the five anchors in both languages. The GURU editorial register tracks the solution evidence independently of the production teacher-approval registry.
