@@ -368,11 +368,15 @@ Unit normal and plane|அலகுச் செங்குத்தும் �
 A normal is a nonzero vector perpendicular to every direction of a plane. Orient the unit normal d towards the plane at distance p from the origin. Every position r in that plane has projection p and conversely.|தளத்தின் எல்லாத் திசைகளுக்கும் செங்குத்தான பூச்சியமற்ற வெக்டர் தளச் செங்குத்து. ஆதியிலிருந்து p தொலைவிலுள்ள தளத்தை நோக்கி அலகுச் செங்குத்து d அமைக. தளத்திலுள்ள ஒவ்வொரு நிலை r இன் வீழல் p. மறுதலையும் உண்மை.
 =\vec r\cdot\hat d=p,\quad p\ge0;;lx+my+nz=p,\quad l^2+m^2+n^2=1
 Here l, m, n are the direction cosines. Through the origin either orientation works.|l, m, n திசைக் கொசைன்கள். ஆதி வழிச் சென்றால் இரு திசைகளும் பொருந்தும்.
+?A unit normal has length one. If the normal is longer, divide both sides by its length before reading the distance. Choose the sign so that p is nonnegative.|அலகுச் செங்குத்து வெக்டரின் நீளம் ஒன்று. செங்குத்து வெக்டரின் நீளம் அதிகமெனில் தொலைவைக் காணும் முன் இரு பக்கங்களையும் அந்த நீளத்தால் வகுக்கவும். p எதிர்மமாகாதவாறு குறியைத் தேர்க.
+=2z=8\Rightarrow z=\dfrac82=4
 !Subtract the foot of the perpendicular and take the dot with the unit normal.|செங்குத்து அடியின் நிலையை கழித்து அலகுச் செங்குத்துடன் புள்ளிப் பெருக்கல் எடுக்க.
 >The foot lies p units along d. Displacement from that point stays in the plane precisely when its normal component is zero.|அடிப்புள்ளி d திசையில் p அலகுகளில் உள்ளது. அங்கிருந்து இடப்பெயர்ச்சி தளத்தில் இருக்கச் செங்குத்துக் கூறு பூச்சியமாக வேண்டும்.
 =(\vec r-p\hat d)\cdot\hat d=0
 >Expanding uses the unit length twice. A non-unit normal would scale the distance.|விரிக்கும்போது அலகு நீளத்தின் வர்க்கம் ஒன்று. அலகல்லாத செங்குத்து தொலைவை அளவுமாற்றும்.
 +This plane is four units above the origin.|இத்தளம் ஆதிக்கு மேலே நான்கு அலகுகளில் உள்ளது.
+=\vec r=(x,y,z),\quad\hat k=(0,0,1)
+=\vec r\cdot\hat k=0x+0y+1z=z
 =\hat d=\hat k,\quad p=4\implies z=4
 
 FT16 cartesian 256-257 281-282 41 6.6
@@ -388,7 +392,10 @@ Write the known point u with subscript one and take the component products.|த�
 =\vec u=-\dfrac{d}{|\vec n|^2}\vec n,\quad\vec u\cdot\vec n=-d
 >All remaining displacements must be perpendicular to n. To find an intercept set the other two coordinates to zero.|எஞ்சிய இடப்பெயர்ச்சிகள் n க்குச் செங்குத்து. ஒரு வெட்டுத்துண்டு காண மற்ற இரு ஆயங்களைப் பூச்சியமாக்குக.
 +Read the three intercepts after dividing by six.|ஆறால் வகுத்து மூன்று வெட்டுத்துண்டுகளையும் காண்க.
-=3x+2y+z=6\implies(A,B,C)=(2,3,6)
+=3x+2y+z=6
+=\dfrac{3x}6+\dfrac{2y}6+\dfrac z6=1
+=\dfrac x2+\dfrac y3+\dfrac z6=1
+=(A,B,C)=(2,3,6)
 
 FT17 three 260-262 284-287 44 6.7
 Plane through three points|மூன்று புள்ளிகள் வழிச் செல்லும் தளம்
@@ -396,11 +403,17 @@ For noncollinear positions a, b, c use two independent differences u, v. The par
 =\vec u=\vec b-\vec a,\quad\vec v=\vec c-\vec a;;\vec r=\vec a+s\vec u+t\vec v;;[\vec r-\vec a,\vec u,\vec v]=0
 With points indexed one to three, expand the determinant for Cartesian form. Given two parallel-to-plane directions use them directly as u and v if independent.|புள்ளிகளுக்கு ஒன்று முதல் மூன்று வரை குறியீடிட்டு அணிக்கோவையை விரிக்க கார்டீசியன் வடிவம் கிடைக்கும். தளத்துக்கு இணையான சார்பற்ற திசைகள் இரண்டைக் கொடுத்தால் நேரடியாக u, v ஆக எடுக்க.
 =\begin{vmatrix}x-x_1&y-y_1&z-z_1\\x_2-x_1&y_2-y_1&z_2-z_1\\x_3-x_1&y_3-y_1&z_3-z_1\end{vmatrix}=0
+?Given two distinct points and a direction, use the difference of the points as the first direction and the given vector as the second. A unique plane requires two nonparallel directions.|இரு வெவ்வேறு புள்ளிகளும் ஒரு திசையும் கொடுத்தால் புள்ளிகளின் நிலை வெக்டர்களின் வித்தியாசத்தை முதல் திசையாகவும் கொடுத்த வெக்டரை இரண்டாம் திசையாகவும் எடுக்கவும். ஒரே தளம் கிடைக்க இரு திசைகளும் இணையாக இருக்கக்கூடாது.
+=\vec u=\vec b-\vec a,\quad\vec u\times\vec v\ne\vec0
+=\vec r=\vec a+s\vec u+t\vec v
 !The differences span the plane. Their cross is a nonzero normal.|வித்தியாசங்கள் தளத்தை விரிக்கும். அவற்றின் குறுக்குப் பெருக்கல் பூச்சியமற்ற செங்குத்து.
 >Starting at a, use one step along each direction. Parameters zero and one recover the given points in pairs.|a இல் தொடங்கி இரு திசைகளிலும் நகர்க. பூச்சியம், ஒன்று ஆகியவற்றின் உரிய சோடிகள் கொடுத்த புள்ளிகளைத் தரும்.
 =(s,t)=(0,0),(1,0),(0,1)
 >Every displacement perpendicular to the cross lies in this span. Hence the determinant condition is sufficient as well as necessary, even when a point is the origin.|குறுக்குப் பெருக்கலுக்குச் செங்குத்தான ஒவ்வோர் இடப்பெயர்ச்சியும் இவ்விரிப்பில் உண்டு. ஒரு புள்ளி ஆதியானாலும் அணிக்கோவை நிபந்தனை அவசியமும் போதுமானதும்.
 +The origin and the first two unit points give the horizontal plane.|ஆதியும் முதல் இரு அலகுப் புள்ளிகளும் கிடைத் தளத்தைத் தரும்.
+=A=(0,0,0),\ B=(1,0,0),\ C=(0,1,0)
+=\overrightarrow{AB}=\hat i,\quad\overrightarrow{AC}=\hat j
+=\hat i\times\hat j=\hat k,\quad\vec r\cdot\hat k=z
 =\vec r=s\hat i+t\hat j\implies z=0
 
 FT contained 263-264 289 45 6.8
@@ -412,6 +425,8 @@ A line with base a and nonzero direction b lies in the plane with nonzero normal
 =\vec a\cdot\vec n+t(\vec b\cdot\vec n)=p
 >These two tests make the equality independent of t. Direction alone permits a parallel offset.|இரு சோதனைகளாலும் சமன்பாடு t ஐச் சாராது. திசை மட்டும் பொருந்தினால் விலகிய இணைக் கோடாகவும் இருக்கலாம்.
 +Changing the last coordinate to one would move this line off the plane.|கடைசி ஆயத்தை ஒன்றாக்கினால் கோடு தளத்திலிருந்து விலகும்.
+=\vec a=(0,0,0),\quad\vec b=(1,2,0)
+=\vec a\cdot\hat k=0,\quad\vec b\cdot\hat k=0
 =(t,2t,0)\in\{z=0\}
 
 FT18 planes 266 292 47 6.9
@@ -423,6 +438,9 @@ For two planes with nonzero normals the smaller angle θ equals the smaller angl
 =\cos\theta=|\hat n_1\cdot\hat n_2|
 >Taking the modulus removes the arbitrary orientation. Parallel planes give zero directly.|மட்டு எடுத்தல் திசைத் தேர்வின் விளைவை நீக்கும். இணைத் தளங்களுக்கு நேரடியாகப் பூச்சியம்.
 +The two coordinate planes are perpendicular.|இரு ஆயத் தளங்களும் செங்குத்து.
+=x=0\Rightarrow\vec n_1=\hat i
+=z=0\Rightarrow\vec n_2=\hat k
+=\cos\theta=\dfrac{|0|}{1\cdot1}=0
 =\hat i\cdot\hat k=0\implies\theta=\dfrac\pi2
 
 FT19 coefficients 266-267 292-293 47 6.9
@@ -435,7 +453,10 @@ For planes indexed by i equal to one and two, use real coefficients with positiv
 =\hat n_i=\dfrac1{L_i}(a_i,b_i,c_i)
 >Dot these unit vectors. The modulus keeps the answer unchanged when either equation is multiplied by a negative number.|இவ்வலகு வெக்டர்களின் புள்ளிப் பெருக்கல் எடுக்க. சமன்பாட்டை எதிர்ம எண்ணால் பெருக்கினாலும் மட்டு விடையைக் காக்கும்.
 +The constants differ but the normals are orthogonal.|மாறிலிகள் வேறுபட்டாலும் செங்குத்து வெக்டர்களின் பெருக்கல் பூச்சியம்.
-=x+y=2,\quad x-y=7;;1-1=0\implies\theta=\dfrac\pi2
+=x+y=2,\quad x-y=7
+=\vec n_1=(1,1,0),\ \vec n_2=(1,-1,0)
+=\vec n_1\cdot\vec n_2=1(1)+1(-1)+0=0
+=\cos\theta=\dfrac{0}{\sqrt2\sqrt2}=0;;\theta=\dfrac\pi2
 
 FT inclination 267 293-294 48 6.9
 Angle of a line with a plane|கோட்டுக்கும் தளத்துக்கும் இடையேயுள்ள கோணம்
@@ -446,7 +467,10 @@ For nonzero line direction b and plane normal n the inclination θ is the smalle
 =\theta+\phi=\dfrac\pi2,\quad\sin\theta=\cos\phi
 >Use the dot formula for φ. A parallel direction has zero normal component. A normal direction gives ratio one.|φ க்குப் புள்ளிப் பெருக்கல் விதி பயன்படுத்துக. இணைத் திசையின் செங்குத்துக் கூறு பூச்சியம். செங்குத்துத் திசைக்கு விகிதம் ஒன்று.
 +Equal horizontal and vertical steps give half a right angle.|சம கிடை, செங்குத்து நகர்வுகள் அரைச் செங்கோணம் தரும்.
-=\vec b=(1,0,1),\ \vec n=\hat k\implies\theta=\dfrac\pi4
+=\vec b=(1,0,1),\quad\vec n=\hat k
+=\vec b\cdot\hat k=1,\quad|\vec b|=\sqrt{1+0+1}=\sqrt2
+=\sin\theta=\dfrac{|1|}{\sqrt2\cdot1}=\dfrac1{\sqrt2}
+=\theta=\dfrac\pi4
 
 FT20 point-plane 268-269 295-296 49 6.9
 Point to plane distance|புள்ளியிலிருந்து தளத் தொலைவு
