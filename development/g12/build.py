@@ -186,6 +186,12 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     if gate:
         from review_gate import partition
         partition(out, rows)
+    # Pending Record 321 revisions belong only in the full reader. The
+    # public snapshot has already passed partition() against the approved edition.
+    from edition2025 import record321_dec25
+    review = out / "teacher" if gate else out
+    record321_dec25.attach(rows, review)
+    (review / "questions.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
     client = (site/'tools/fresh_client.js').read_text()
     for name, script in [('reader.js', './sw.js'), ('revision/revision.js', '../sw.js')]:
         bundle = out/name

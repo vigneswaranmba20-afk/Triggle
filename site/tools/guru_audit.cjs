@@ -14,7 +14,10 @@ assert(build, 'Supply the built Grade 12 directory');
 const out = 'docs/curriculum/guru';
 // A chapter review can run independently of the archived Grade 9 runtime.
 const record321 = process.argv.includes('--record-321');
-const batch = record321 ? new Set([
+const december = process.argv.includes('--record-321-dec25');
+const batch = december ? new Set(Object.entries(require('../../docs/curriculum/guru/reviews.json'))
+  .filter(([,entry])=>entry.reason.startsWith('Record 321 (25 Dec, teacher reader)'))
+  .map(([id])=>id)) : record321 ? new Set([
   ...[2,8,12,13,15,16,17].map(n=>'example-2.'+n),
   'ex2.2-q3','ex2.4-q7-i','ex2.4-q7-ii',
   ...[2,4,5,6,7,'10-i','10-ii','10-iii'].map(n=>'ex2.5-q'+n),
@@ -163,7 +166,7 @@ for(const grade of chapterTwo ? [12] : [9,10,12]){
 }
 const order = (a,b)=>a.grade-b.grade||a.chapter-b.chapter||a.lang.localeCompare(b.lang)||(a.id||'').localeCompare(b.id||'');
 if(chapterTwo){
-  assert.equal(ids.size,record321?18:batch?27:148);
+  assert.equal(ids.size,december?42:record321?18:batch?27:148);
   const byKey = new Map(inventory.map(row=>[row.id+','+row.lang,row]));
   const file = path.join(out,'routes.csv');
   const rows = read(file).split('\n').map(line=>{

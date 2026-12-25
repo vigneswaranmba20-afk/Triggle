@@ -795,3 +795,8 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
 .eureka-lessons b{color:var(--text-correct);font-size:.85rem}
 .eureka-lessons video{display:block;margin:.6rem auto;width:min(100%,36vh);aspect-ratio:9/16;background:#071120;border-radius:.7rem}
 .eureka-lessons p:empty{display:none}
+
+/* Allow for KaTeX radicals and subscript glyphs overhanging their inline box. */
+main[data-route^="g12-ch2-"] .prompt .formula-inline:not(.formula-scroll) {
+  padding-inline-end: .16em;
+}

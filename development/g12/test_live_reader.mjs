@@ -25,10 +25,14 @@ export async function checkComplexSolutions(page, preview) {
     'ex2.5-q10-ii': ['2xy=8', '1+2i'],
     'ex2.5-q10-iii': ['2xy=-12', '2-3i'],
     'example-2.17': ['2xy=-8', '6-8i'],
+    'example-2.19': ['|z-z_0|=R', 'R=\\dfrac43'],
+    'example-2.23': ['\\theta=-(\\pi-\\alpha)', '-\\dfrac{3\\pi}4'],
+    'example-2.27': ['\\operatorname{Im}w=|w|>0', 'y>0'],
+    'ex2.8-q5': ['\\sqrt[3]{27}', '\\pi+2k\\pi', 'k=0,1,2'],
     'example-2.20': ['-2+i'],
-    'ex2.6-q4-i': ['(2,1)', 'r=3'],
-    'ex2.6-q4-ii': ['(-1,2)', 'r=1'],
-    'ex2.6-q4-iii': ['(2,-4)', 'r=\\dfrac{8}{3}'],
+    'ex2.6-q4-i': ['(2,1)', 'R=3'],
+    'ex2.6-q4-ii': ['(-1,2)', 'R=1'],
+    'ex2.6-q4-iii': ['(2,-4)', 'R=\\dfrac{8}{3}'],
     'ex2.6-q5-i': ['|x+iy-4|=16', '|(x-4)+iy|=16', '16^2', '=256'],
     'ex2.7-q1-iv': ['5\\pi', '{12}'],
     'ex2.7-q2-i': ['{12}', '{1+i}'],
@@ -60,6 +64,13 @@ export async function checkComplexSolutions(page, preview) {
         };
         const required = !detailed && examAngle[key] ? examAngle[key] : expected;
         for (const expression of required) assert(math.includes(expression), `${lang} ${key} ${mode} missing ${expression}`);
+        if (detailed && (key === 'example-2.17' || key.startsWith('ex2.5-q10-'))) {
+          assert(math.includes('|z|+a') && math.includes('|z|-a') && math.includes('w_2^2'), key);
+        }
+        if (detailed && key === 'ex2.8-q5') {
+          assert.equal(await panel.locator('[data-solution-step]').count(), 3);
+          assert(math.includes('z_3=z_0') && math.includes('z_2^3=27'));
+        }
         if (key === 'ex2.5-q7') assert.equal(math.includes('504+72S'), mode === 'detailed');
         if (lang === 'ta') assert.match(await panel.innerText(), /[\u0B80-\u0BFF]/u);
         assert.equal(await main.locator('.katex-error,.math-fallback').count(), 0);

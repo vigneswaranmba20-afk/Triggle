@@ -165,3 +165,17 @@ Apply these refinements to the existing GOLD rules. A beginner should be able to
 | P08, P09 | GOLD-08, 10, 11 | Compare analogous examples and exercises in both languages. Transfer the method using each problem’s own givens. Keep distinct useful methods and all subdivisions under the original question. |
 | P10, P12 | GOLD-12 | Check denominators and formula domains before substitution or cancellation. Separate zero and other exceptional cases first. Verify every candidate when a step may lose equivalence. |
 | Equality addendum | GOLD-01, 06 | For equal complex numbers, write the complete equality in standard form before comparing real parts and imaginary coefficients. Show both rearrangements, elimination and back-substitution. |
+
+### Record 321 · 25 December · Chapter 2 applications
+
+Rajeswaran’s five instructions in the [Chapter 2 addendum](../guru/RECORD_321.md#25-december-2026--complex-numbers) refine the existing standards. Use these checks when the corresponding method occurs.
+
+| Rule | Teaching check |
+|---|---|
+| C2-01 · GOLD-03, 06, 12 | Name the mathematical object directly. For square roots compute \(\lvert z\rvert\) before using it in the formula. Explain the sign of the imaginary part, keep both components inside the outer sign, and handle real inputs separately. |
+| C2-02 · GOLD-04, 05 | Obtain the specific equation, then show \(\lvert z-z_0\rvert=R\) before comparing parameters. Keep a compound centre in parentheses. Restore the original inequality after examining a boundary. |
+| C2-03 · GOLD-01, 11, 12 | For off-axis points show the signed coordinates and the acute reference angle. Name the quadrant, then give its rule before substitution. In order I–IV use \(\alpha,\ \pi-\alpha,\ -(\pi-\alpha),\ -\alpha\). Read axes directly. |
+| C2-04 · GOLD-01, 07, 12 | Justify each inference. Use polar form to translate a direction into component equations and signs. Check which denominators are positive, which points are excluded and whether a reverse implication holds. |
+| C2-05 · GOLD-06, 08, 16 | Separate ordinary polar form, full turns and De Moivre’s theorem. Root the modulus and divide the entire angle. Evaluate each distinct index and explain repetition. Retain valid algebraic alternatives. |
+
+Apply the same reasoning in both languages. Keep mark allocations and concise Exam working. Editorial checks and teacher acceptance remain separate.
