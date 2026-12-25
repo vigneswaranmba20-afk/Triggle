@@ -752,7 +752,7 @@
   "g12-ch2-ex2.1-q3": {
     "status": "repaired",
     "reason": "Start the second group four powers later and the third eight powers later. Each is a copy of the first group.",
-    "sha256": "1d4127828ba887d5363c57a26d0313c2963bee74a07d40a7aa80df08b746c31c"
+    "sha256": "ba0b1e72c4e6142fecc8062d092f910c1c2d063d96e3e816de6ad06926d75908"
   },
   "g12-ch2-ex2.1-q4": {
     "status": "repaired",
@@ -772,32 +772,32 @@
   "g12-ch2-ex2.2-q1-i": {
     "status": "repaired",
     "reason": "Group the terms containing i. Their coefficients add just like signed real numbers.",
-    "sha256": "0219805a7ca8d4c5ec137eb090373ccb78bc8cb36aaf8bd2ffeb755769f8c3d4"
+    "sha256": "81b6f62c469de8fbe41e52ab17da37914795003c85ad870c1f1006baa828d1b2"
   },
   "g12-ch2-ex2.2-q1-ii": {
     "status": "repaired",
     "reason": "Subtracting the entire product reverses both signs inside its brackets.",
-    "sha256": "f24269bd8a168674862ab3a25eb5dd52826d2e5c86400aec3c43f0fd8a643c1e"
+    "sha256": "0bec62f285a5d8ce0c03dd92e5f22d3aeccf780552bd336306377d4fc9f38dd9"
   },
   "g12-ch2-ex2.2-q1-iii": {
     "status": "repaired",
     "reason": "Each multiplier acts on both parts, including their signs.",
-    "sha256": "e37cfcc3468452bdac9ee29482a7e9556871462216869900b5b9d42a9cef20cb"
+    "sha256": "18b17537b81bd2b9f35b879d83ef6b47b14be436f50b9eb64460f30a6540f790"
   },
   "g12-ch2-ex2.2-q1-iv": {
     "status": "repaired",
     "reason": "Multiply each term in the first bracket by both terms in the second. The last product is real because it contains the square of i.",
-    "sha256": "2c54348ee38b58f6610f79002325cf57ada74d2031cc1d95353981099865e77e"
+    "sha256": "a84e944ee3d9d0cb5227e915e933696f8826d4946bfae5e6ae176fac59295995"
   },
   "g12-ch2-ex2.2-q1-v": {
     "status": "repaired",
     "reason": "Multiplying the sum by itself produces two identical cross terms. This explains the coefficient two.",
-    "sha256": "7d3798bf0d0e7f8762aa4fb8e6174fa8594b31d800f30807048b18ddac3bfdbf"
+    "sha256": "0b41f0660fadb3e459bc7306dbb5492d4209d0118940b209111560e2c74f8539"
   },
   "g12-ch2-ex2.2-q1-vi": {
     "status": "repaired",
     "reason": "Keep both cross terms. Squaring each part separately would lose the imaginary term.",
-    "sha256": "08107bfcd4b218efa4d2d34751074d54cc35fe4395b872efee1da406ab0c18a1"
+    "sha256": "8a8bc4b15808c03b8414eb157f89957cc430a013ee3a17b3a902b5d27c380c2b"
   },
   "g12-ch2-ex2.2-q2-i": {
     "status": "repaired",
@@ -837,7 +837,7 @@
   "g12-ch2-ex2.3-q3": {
     "status": "repaired",
     "reason": "Multiply back to check that the proposed reciprocal gives one.",
-    "sha256": "7f639e0e1f61319477aae13be1d293cc129e405e4058a8e2e1dda6e7f2ba425c"
+    "sha256": "15cc245b13dc7c8790eb49d7e9b1dc838008d2f0670487982cc5684bb2c5f62c"
   },
   "g12-ch2-ex2.4-q1-i": {
     "status": "repaired",
@@ -882,12 +882,12 @@
   "g12-ch2-ex2.4-q5-i": {
     "status": "repaired",
     "reason": "Prove both directions of the real number criterion using the imaginary part.",
-    "sha256": "30351504a02718f34f1df615b44fd5d1db91d1e77bae54abf735f378b1349d57"
+    "sha256": "5e7c26c100c617e0811369be7495680324e449d53bfadca42692396ddca1705e"
   },
   "g12-ch2-ex2.4-q5-ii": {
     "status": "repaired",
-    "reason": "Prove both directions of the real number criterion using the imaginary part.",
-    "sha256": "37271e6ac7f713a144f9143b1942066ee8cb3b5a5357c036004c11281e254dbb"
+    "reason": "For z = x + iy, adding z and its conjugate gives 2x. Subtracting the conjugate from z gives 2iy. Divide by 2 and 2i respectively to recover the real and imaginary parts.",
+    "sha256": "5a93aa76283157dcee7371de3b17f8a546412ec8fa67ec270915bc5e9a816cd0"
   },
   "g12-ch2-ex2.4-q6-i": {
     "status": "repaired",
@@ -1062,7 +1062,7 @@
   "g12-ch2-ex2.7-q2-i": {
     "status": "repaired",
     "reason": "Multiply polar forms by adding arguments and give the rectangular result.",
-    "sha256": "e6e0ebcbfd3531a05bf2651c2f5606b5498c57ef118cfbc86db6df5945274b3b"
+    "sha256": "9e32aaa075e3d6c13a5234c524cc87e4f6c7e453a824bac3ea3c460297ff2215"
   },
   "g12-ch2-ex2.7-q2-ii": {
     "status": "repaired",
@@ -1181,8 +1181,8 @@
   },
   "g12-ch2-ex2.9-q8": {
     "status": "repaired",
-    "reason": "Test both endpoints in the original equation. Read the lower endpoint for the English question and the upper endpoint for the Tamil question.",
-    "sha256": "ccc4cdaa8fe109447a95434182e3d8508ec2fad4e49e91b7744afae93a18bff3"
+    "reason": "Check both endpoints in the original equation. English asks for the minimum of |z|, 1 (option 1). Tamil asks for the maximum, 3 (option 3). Both printed keys give option 1. Keep the language-specific answers and the discrepancy note.",
+    "sha256": "6901eb8a531f9183ecaf390fb468e1aede5f999be092207d77e0546db296385b"
   },
   "g12-ch2-ex2.9-q9": {
     "status": "repaired",

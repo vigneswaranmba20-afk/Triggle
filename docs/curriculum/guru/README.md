@@ -84,13 +84,20 @@ The Detailed Mode blocks in `development/g12/edition2025/complex_reasoning.py` u
 Run the Chapter 2 preflight with `--exercise 2.1` through `--exercise 2.9` and `--exercise examples-2`. The new regression tests cover the 142 overlays and six conditional disclosures, step placement, sign comparison, root branches, conjugate products, extrema and the determinant reductions. The tests support content review and do not certify teacher approval.
 
 
+### Chapter 2 editorial renewal · 25 December 2026
+
+The 12 older GURU fingerprints matched the 17 December reference (`6c9e7506`). The renewed fingerprints match the curriculum build at `6f34790d`. The Exam Mode revision (`15e7400d`) added steps to Exercise 2.1 Q3, 2.2 Q1(i–vi), 2.3 Q3, 2.4 Q5(i–ii) and 2.9 Q8, plus exam references for 2.1 Q3. Exercise 2.7 Q2(i) changed the layout of the polar product (`df1155f5`). The questions, final answers and step marks stayed the same. The renewal affects the editorial register only.
+
+* Exercise 2.4 Q5(i) proves the criterion for a real number in both directions. For Q5(ii), add the conjugate to obtain twice the real part and subtract it to obtain $2i$ times the imaginary part.
+* Exercise 2.9 Q8 (Volume I, English PDF 101 and Tamil PDF 107) asks for the **least** value in English and the **greatest** value in Tamil. With $r=|z|>0$, the reverse triangle inequality gives $|r-3/r|\le 2$, hence $1\le r\le 3$. Substituting $z=1$ and $z=3$ into the original equation verifies both endpoints. Keep option 1 in English and option 3 in Tamil, even though both printed keys give option 1. Check all four buttons in each language.
+
 ### Chapter 2 source crosswalk
 
 [Chapter 2 coverage](chapter2-coverage.csv) maps each exercise part or worked example to both Volume I PDF pages and the corresponding pages in the 142-record GURU and 148-record NEON handoffs. A blank GURU page means that the earlier document omitted the question. These are PDF indices, including front matter. The register preserves record-level source locations and assessment decisions. It does not certify every sentence of the translation. The reader groups shared stems with individual parts and typesets the operands in KaTeX.
 
 * Exercise 2.7 Q3(ii) needs the quadrant correction on each factor and the product. The displayed difference is an even multiple of π only if the correction difference is even.
 * Exercise 2.8 Q4(i–iv) leaves both reciprocal pairs unordered. Check the four sign combinations independently. The powered forms use integer exponents. The chosen positive angles give a sufficient additional hypothesis.
-* For Exercise 2.9 Q3 preserve the missing vertex in Tamil as a source issue. For Q8 check both extremal values. For Q23 see Example 2.32, PDF pages 97 and 103, for the choice of ω.
+* For Exercise 2.9 Q3 preserve the missing vertex in Tamil as a source issue. For Q23 see Example 2.32, PDF pages 97 and 103, for the choice of ω.
 * The solution to Exercise 2.6 Q2 completes the square explicitly. Example 2.10(i) checks the quotient by multiplying −i by the original denominator.
 
 Use `python development/g12/test_neon_browser.py /tmp/guru-reader /tmp/guru-phones` after building. It visits the 148 routes at 360, 390 and 412 CSS pixels in each language, checks formula annotations, images and overflow, and exercises every choice, including disabled Tamil Q3. The scoped Socrates preflight covers the 142 overlays in both modes.
