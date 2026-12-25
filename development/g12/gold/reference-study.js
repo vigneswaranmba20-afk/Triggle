@@ -2015,7 +2015,108 @@ window.ReferenceStudy = (() => {
   }
 
 
+  const identityRoutes = new Set(['library-6/definitions/nested',
+    ...['nested','expansion','jacobi','lagrange'].flatMap(id=>
+      ['formulas','theorems'].map(group=>'library-6/'+group+'/'+id))
+  ]);
+
+  function identityLesson(route) {
+    const [,group,id]=route.split('/');
+    const [start,question,...check]={
+      'definitions/nested':[1,T('Move t. When do both groupings agree?', 't ஐ மாற்றுக. இரு அடைப்புக்குறி முறைகளும் எப்போது ஒரே விடை தரும்?'),
+        T('Which operation comes first?', 'எந்தச் செயலை முதலில் செய்வது?'),
+        tex`b\times c=\hat i\times\hat j=\hat k`,
+        T('In the right grouping, cross b with c first.', 'வலப்புற அடைப்புக்குறியில் முதலில் b, c இன் குறுக்குப் பெருக்கலைக் காண்க.'),'formulas/nested'],
+      'formulas/nested':[-2,T('Which grouping stays fixed as t changes?', 't மாறும்போது எந்த விடை மாறாது?'),
+        T('Why does the left grouping stay fixed?', 'இடப்புற அடைப்புக்குறியின் விடை ஏன் மாறாது?'),
+        tex`(t\hat i+\hat j)\times\hat i=-\hat k`,
+        T('Crossing i with itself removes the term containing t.', 'i ஐ அதனுடனேயே குறுக்குப் பெருக்குவதால் t உள்ள உறுப்பு நீங்கும்.'),'formulas/expansion'],
+      'theorems/nested':[2,T('Increase t by one. Which component changes?', 't ஐ ஒன்றால் கூட்டுக. எந்தக் கூறு மாறும்?'),
+        T('What does one extra i contribute?', 'கூடுதலான ஓர் i இன் பங்கு என்ன?'),
+        tex`\hat i\times(\hat i\times\hat j)=-\hat j`,
+        T('With the inner pair fixed, the extra term adds separately.', 'உள் சோடி நிலையாக இருக்கும்போது கூடுதல் உறுப்பின் பங்கைத் தனியே கூட்டலாம்.'),'theorems/expansion'],
+      'formulas/expansion':[2,T('Which term turns the arrow downwards?', 'எந்த உறுப்பு அம்பைக் கீழ்நோக்கித் திருப்புகிறது?'),
+        T('Which dot product multiplies b?', 'எந்தப் புள்ளிப் பெருக்கல் b இன் கெழு?'),
+        tex`a\cdot c=(t,1,0)\cdot(0,1,0)=1`,
+        T('Keep b and take the dot product of the other two vectors.', 'b ஐ வைத்துக்கொண்டு மற்ற இரு வெக்டர்களின் புள்ளிப் பெருக்கலைக் காண்க.'),'theorems/expansion'],
+      'theorems/expansion':[-1,T('Can the result have a k component?', 'விடையில் k திசைக் கூறு இருக்கலாமா?'),
+        T('Why is the result perpendicular to a?', 'விடை ஏன் a க்குச் செங்குத்து?'),
+        tex`(t,1,0)\cdot(1,-t,0)=t-t=0`,
+        T('The two contributions cancel for every t.', 'எல்லா t மதிப்புகளுக்கும் இரு உறுப்புகளும் ஒன்றையொன்று நீக்கும்.'),'formulas/jacobi'],
+      'formulas/jacobi':[2,T('Follow P, Q, R. Where do you finish?', 'P, Q, R வழியே செல்க. எங்கு முடிகிறது?'),
+        T('Does every term have to vanish?', 'ஒவ்வோர் உறுப்பும் பூச்சியமாக வேண்டுமா?'),
+        tex`t=0:\quad\hat i+\vec0-\hat i=\vec0`,
+        T('Only the sum must vanish.', 'கூடுதல் மட்டும் பூச்சியமாக வேண்டும்.'),'theorems/jacobi'],
+      'theorems/jacobi':[-2,T('Reverse t. Which two vertical parts cancel?', 't இன் குறியை மாற்றுக. எந்த இரு செங்குத்துக் கூறுகள் நீங்குகின்றன?'),
+        T('What cancels the horizontal step?', 'கிடை நகர்வை எது நீக்குகிறது?'),
+        tex`P_x+Q_x+R_x=1+0-1=0`,
+        T('R returns the unit step taken by P.', 'P இன் ஓரலகு நகர்வை R எதிர்த்திசையில் ஈடு செய்கிறது.'),'theorems/nested'],
+      'formulas/lagrange':[-1,T('When do the two normals point opposite ways?', 'இரு செங்குத்து வெக்டர்களும் எப்போது எதிர்த்திசையில் அமையும்?'),
+        T('Can this dot product be negative?', 'இப்புள்ளிப் பெருக்கல் எதிர்மமாகுமா?'),
+        tex`(-\hat k)\cdot(2\hat k)=-2`,
+        T('Yes. The two cross products can point in opposite directions.', 'ஆம். இரு குறுக்குப் பெருக்கல்களும் எதிர்த்திசைகளில் அமையலாம்.'),'theorems/lagrange'],
+      'theorems/lagrange':[2,T('Repeat the pair. Can the result be negative?', 'அதே சோடியை மீண்டும் எடுக்கவும். விடை எதிர்மமாகுமா?'),
+        T('What happens when the edges coincide?', 'விளிம்புகள் ஒன்றும்போது என்ன நிகழும்?'),
+        tex`t=0\Rightarrow 1(1)-1^2=0`,
+        T('The parallelogram collapses to a line.', 'இணைகரம் ஒரு கோடாகச் சுருங்கும்.'),'formulas/laws']
+    }[group+'/'+id];
+    const repeat=group==='theorems';
+    const hint=id==='lagrange' ? (repeat?tex`a=c=\hat i,\ b=d=\hat i+t\hat j`:
+      tex`\begin{gathered}a=c=\hat i\\ b=\hat i+t\hat j,\ d=\hat i+2\hat j\end{gathered}`) :
+      tex`a=t\hat i+\hat j,\ b=\hat i,\ c=\hat j`;
+    return {id,start,question,check,hint,symbol:'t',min:-3,max:3,step:1,
+      draw:t=>identityView(id,t,repeat)};
+  }
+
+  function identityView(id,t,repeat) {
+    const label=(x,y,name)=>`<text x="${x}" y="${y}">${name}</text>`;
+    const arrow=(x,y,u,v,color='#166353')=>!u&&!v?'':
+      `<g transform="translate(${x} ${y}) rotate(${Math.atan2(v,u)*180/Math.PI})" stroke="${color}">
+        <path d="M0 0H${Math.hypot(u,v)}m-7 -4l7 4-7 4"/></g>`;
+    const view=(body,result,reason)=>({drawing:`<svg role="img" viewBox="0 0 300 186">${body}</svg>`,result,reason});
+    const plum='#793974', gold='#985500';
+    if(id==='lagrange'){
+      const panel=(x,h,name)=>`<path d="M${x} 93h24l24 ${-24*h}h-24Z" fill="#d9eee6" stroke-width="1"/>
+        ${arrow(x,93,24,-24*h,plum)}${arrow(x,93,24,0)}
+        ${label(x+24,h>=0?116:80,name)}`;
+      const u=repeat?t:2;
+      return view(panel(51,t,'a, b')+panel(201,u,'c, d'),
+        [repeat?tex`b\cdot b=1+(${t})^2=${1+t*t}`:tex`b\cdot d=1+2(${t})=${1+2*t}`,
+          tex`1(${1+t*u})-1(1)=${t*u}`],
+        !t?T('The first pair has zero area.', 'முதல் சோடியின் பரப்பளவு பூச்சியம்.'):
+        repeat?T('The result is the square of the area.', 'விடை பரப்பளவின் வர்க்கம்.'):
+        t<0?T('Opposite normals give a negative dot product.', 'எதிர்த்திசைச் செங்குத்துகளின் புள்ளிப் பெருக்கல் எதிர்மம்.'):
+          T('Both normals point out of the page.', 'இரு செங்குத்துகளும் தாளிலிருந்து வெளியே நோக்குகின்றன.'));
+    }
+    // In the i,j plane a=(t,1). The screen y direction is reversed.
+    const unit=24;
+    const dy=unit*t;
+    const origin=(x,y)=>`<circle cx="${x}" cy="${y}" r="3" class="point"/>`;
+    if(id==='nested'){
+      return view(`<path class="guide" d="M38 93h24M62 93v${dy}"/>`+
+        arrow(38,93,unit,dy,plum)+origin(38,93)+label(57+unit,98+dy,'R')+
+        arrow(186,93,unit,0)+origin(186,93)+label(205+unit,98,'L'),
+        [tex`R=a\times(b\times c)=(1,${-t},0)`,tex`L=(a\times b)\times c=(1,0,0)`],
+        t?T('Different vertical components.', 'செங்குத்துக் கூறுகள் வேறுபடுகின்றன.'):
+          T('Both give i at zero.', 'பூச்சியத்தில் இரண்டின் விடையும் i.'));
+    }
+    const left=150-unit/2, right=150+unit/2, y=93-dy/2;
+    if(id==='expansion'){
+      return view(arrow(left,y,unit,0)+arrow(right,y,0,dy,gold)+arrow(left,y,unit,dy,plum)+
+        label(left-15,y+5,'O')+label(right+17,y+dy+5,'V'),
+        [tex`a\cdot c=1,\quad a\cdot b=${t}`,tex`V=b-(${t})c=(1,${-t},0)`],
+        t?T('One step right, then the signed vertical step.', 'வலப்புறம் ஓரலகு. அடுத்து குறிக்கேற்ப செங்குத்து நகர்வு.'):
+          T('The second term vanishes.', 'இரண்டாம் உறுப்பு பூச்சியம்.'));
+    }
+    return view(arrow(left,y,unit,dy,plum)+arrow(right,y+dy,0,-dy,gold)+arrow(right,y,-unit,0)+origin(left,y)+
+      label(132,dy?98:74,'P')+label(right+30,98,t?'Q':'Q = 0')+label(150,y+(t>0?-12:22),'R'),
+      [tex`P=(1,${-t}),\ Q=(0,${t})`,tex`R=(-1,0),\ P+Q+R=\vec0`],
+      T('The arrows close. All third components are zero.', 'அம்புகள் தொடக்கத்திற்குத் திரும்புகின்றன. மூன்றாம் கூறுகள் பூச்சியம்.'));
+  }
+
+
   const vectorRoutes = new Set([
+    ...identityRoutes,
     ...tripleRoutes,
     ...foundationRoutes,
     'library-6/definitions/products','library-6/formulas/products','library-6/theorems/products',
@@ -2122,6 +2223,7 @@ window.ReferenceStudy = (() => {
 
 
   function vectorLesson(route) {
+    if (identityRoutes.has(route)) return identityLesson(route);
     if (tripleRoutes.has(route)) return tripleLesson(route);
     if (foundationRoutes.has(route)) return foundationLesson(route);
     const [,group,id] = route.split('/');
