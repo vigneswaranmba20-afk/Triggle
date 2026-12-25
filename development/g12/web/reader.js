@@ -923,7 +923,8 @@ function eurekaLessons(){
     ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '2:46'],
     ['06',T('The Magic Mirror','மாயக் கண்ணாடி'), '1:45'],
     ['07',T('The Invisible Ruler','கண்ணுக்குத் தெரியாத அளவுகோல்'), '1:35'],
-    ['08',T('The Invisible Bridge','கண்ணுக்குத் தெரியாத பாலம்'), '0:48']
+    ['08',T('The Invisible Bridge','கண்ணுக்குத் தெரியாத பாலம்'), '0:48'],
+    ['09',T('The Impossible Hideout','சாத்தியமற்ற மறைவிடம்'), '1:05']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
