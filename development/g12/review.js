@@ -58,6 +58,12 @@ window.G12Review = (() => {
     dialog.showModal();
   }
   function guard(id) {
+    // Review links to published Chapter 2 routes still require Teacher View.
+    if(!registry.privateBuild && new URLSearchParams(location.search).get('review')==='321' &&
+       (id==='chapter-2' || (id.startsWith('g12-ch2-') && publicIds.has(id)))){
+      open('?lang='+document.documentElement.lang+'#'+id);
+      return true;
+    }
     if(registry.privateBuild || id==='home' || publicIds.has(id))return false;
     if(registry.public.includes(1) && window.ChapterOneLibrary?.accepts(id))return false;
     if(registry.public.includes(2) && window.ChapterTwoLibrary?.accepts(id))return false;

@@ -156,6 +156,9 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       }
     }
     console.log('PASS public content');
+    const reviewLink=base+'?review=321&lang=en#g12-ch2-example-2.27';
+    await page.goto(reviewLink);
+    await page.locator('#review-key').waitFor();
     await page.goto(base+'?lang=en#concepts-1');
     await page.locator('#review-key').waitFor();
     await capture('dialog');
@@ -178,6 +181,9 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       assert.equal(r.status(),200,file);
       assert.match(r.headers()['cache-control'],/no-store/);
     }
+    await page.goto(reviewLink);
+    await page.waitForURL(url=>url.href===base+'teacher/?lang=en#g12-ch2-example-2.27');
+    await page.locator('main[data-route="g12-ch2-example-2.27"] .vp-toggle').waitFor();
     console.log('PASS login and protected content');
     await study(page,host.origin,true);
     console.log('PASS teacher study');
