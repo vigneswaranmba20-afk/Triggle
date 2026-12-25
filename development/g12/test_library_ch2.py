@@ -840,9 +840,15 @@ def check_chapter_six_labs(page):
         for group in ('formulas', 'theorems')}
     assert len(identities) == 9 and not expected & identities
     expected |= identities
+    lines = {'library-6/'+group+'/'+topic
+             for topic in ('line', 'two-points', 'line-angle', 'coplanar', 'parallel', 'skew')
+             for group in ('definitions', 'formulas', 'theorems')
+             if group != 'definitions' or topic in ('line', 'coplanar', 'skew')}
+    assert len(lines) == 15 and not expected & lines
+    expected |= lines
     routes = page.evaluate("""() => GoldBooks[6].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-6/'+group+'/'+item.id))""")
-    assert len(expected) == 37 and len(set(routes) - expected) == 40
+    assert len(expected) == 52 and len(set(routes) - expected) == 25
     assert set(page.evaluate('Array.from(ReferenceStudy.vectorRoutes)')) == expected
     main = page.locator('main')
     for width, height in ((360, 802), (390, 844), (412, 915)):
@@ -867,6 +873,16 @@ def check_chapter_six_labs(page):
                 slider.press('Home')
                 topic = route.split('/')[-1]
                 cases = {
+                    'line': [(t, [f'=({1+t},2,{3-t})', '=4']) for t in (-3, 0, 3)],
+                    'two-points': [(t, ['=A+t(B-A)', f'=({int(4*t)},{int(2*t)},0)'])
+                                   for t in (-1, 0, 0.5, 1, 2)],
+                    'line-angle': [(v, [fr'={v}^\circ', fr'={min(v,180-v)}^\circ'])
+                                   for v in (0, 60, 90, 120, 180)],
+                    'coplanar': [(h, [f'={h}', f'={abs(h)}']) for h in (-3, 0, 3)],
+                    'parallel': [(h, [f'={25+h*h}', '=5'] if '/theorems/' in route else
+                                  [f'=(0,{h},0)', f'={abs(h)}']) for h in (-3, 0, 3)],
+                    'skew': [(h, [f'={9+h*h}', '=3'] if '/theorems/' in route else
+                              [f'={h}', f'={abs(h)}']) for h in (-3, 0, 3)],
                     'nested': [(t, [f'=(1,{-t},0)', '=(1,0,0)']) for t in (-3, 0, 3)],
                     'expansion': [(t, [f'={t}', f'=(1,{-t},0)']) for t in (-3, 0, 3)],
                     'jacobi': [(t, [f'=(0,{t})', r'=\vec0']) for t in (-3, 0, 3)],

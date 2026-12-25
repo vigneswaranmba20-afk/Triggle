@@ -2115,7 +2115,124 @@ window.ReferenceStudy = (() => {
   }
 
 
+  const lineRoutes = new Set(['line','two-points','line-angle','coplanar','parallel','skew'].flatMap(id=>
+    (['line','coplanar','skew'].includes(id)?['definitions','formulas','theorems']:['formulas','theorems'])
+      .map(group=>'library-6/'+group+'/'+id)));
+
+  function lineLesson(route) {
+    const [,group,id]=route.split('/');
+    const proof=group==='theorems';
+    const [start,question,...check]={
+      'definitions/line':[0,T('Move P. Which coordinate never changes?', 'P ஐ நகர்த்துக. எந்த ஆயம் மாறாது?'),
+        T('Where does the journey start?', 'பயணம் எங்கே தொடங்குகிறது?'),tex`t=0\Rightarrow P=(1,2,3)`,
+        T('Zero steps leave P at the base point A.', 'பூச்சிய அடிகள் எனில் P தொடக்கப் புள்ளி A இல் இருக்கும்.'),'formulas/line'],
+      'formulas/line':[2,T('What happens for negative t?', 't எதிர்மமானால் என்ன நடக்கும்?'),
+        T('Why keep y separate?', 'y ஐ ஏன் தனியாக வைக்கிறோம்?'),tex`y=2+t(0)=2`,
+        T('The direction has zero y component. Never divide by it.', 'திசையின் y கூறு பூச்சியம். அதனால் வகுக்க முடியாது.'),'theorems/line'],
+      'theorems/line':[-1,T('Increase t by one. How does P move?', 't ஐ ஒன்றால் கூட்டுக. P எப்படி நகரும்?'),
+        T('Which sum stays fixed?', 'எந்தக் கூடுதல் மாறாது?'),tex`x+z=(1+t)+(3-t)=4`,
+        T('Each gain in x cancels the loss in z.', 'x இன் அதிகரிப்பும் z இன் குறைவும் சமம்.'),'formulas/two-points'],
+      'formulas/two-points':[0.5,T('Which t places P halfway?', 'எந்த t மதிப்பில் P நடுவில் இருக்கும்?'),
+        T('What is the midpoint?', 'நடுப்புள்ளி எது?'),tex`M=(2,1,0)`,
+        T('Average each pair of coordinates.', 'ஒத்த ஆயங்களின் சராசரியைக் காண்க.'),'theorems/two-points'],
+      'theorems/two-points':[1.5,T('Can P move beyond B?', 'P ஆனது B ஐத் தாண்டிச் செல்லுமா?'),
+        T('Which values trace just the segment?', 'கோட்டுத்துண்டை மட்டும் தரும் மதிப்புகள் எவை?'),tex`0\le t\le1`,
+        T('Zero gives A and one gives B. The line continues both ways.', 'பூச்சியம் A ஐயும் ஒன்று B ஐயும் தரும். கோடு இருபுறமும் நீளும்.'),'definitions/line'],
+      'formulas/line-angle':[120,T('Compare 60° and 120°. What stays equal?', '60°, 120° இல் எது மாறாது?'),
+        T('Which angle do we report?', 'எந்தக் கோணத்தை எடுப்போம்?'),tex`\min(120^\circ,60^\circ)=60^\circ`,
+        T('Choose the smaller angle between the lines.', 'கோடுகளுக்கு இடையேயான சிறிய கோணத்தை எடுக்கவும்.'),'theorems/line-angle'],
+      'theorems/line-angle':[180,T('Reverse one arrow. Does the line turn?', 'ஓர் அம்பைத் திருப்பினால் கோடு திரும்புமா?'),
+        T('Why use the absolute value?', 'ஏன் தனிமதிப்பு எடுக்கிறோம்?'),tex`|\cos180^\circ|=1`,
+        T('Reversal changes the sign of the dot product, but preserves its magnitude.', 'திசை மாறினால் புள்ளிப் பெருக்கலின் குறி மாறும். தனிமதிப்பு மாறாது.'),'definitions/coplanar'],
+      'definitions/coplanar':[0,T('Lift the second line. Do they still meet?', 'இரண்டாம் கோட்டை உயர்த்துக. இன்னும் சந்திக்குமா?'),
+        T('Where do they meet at zero height?', 'உயரம் பூச்சியமானால் எங்கு சந்திக்கும்?'),tex`s=t=0\Rightarrow(0,0,0)`,
+        T('All three coordinates must agree.', 'மூன்று ஆயங்களும் சமமாக வேண்டும்.'),'formulas/coplanar'],
+      'formulas/coplanar':[2,T('When does the triple product vanish?', 'முப்பெருக்கல் எப்போது பூச்சியமாகும்?'),
+        T('Why does only height matter here?', 'இங்கு உயரம் மட்டும் ஏன் முக்கியம்?'),tex`\hat i\times\hat j=\hat k`,
+        T('The common normal picks out the vertical component.', 'பொதுச் செங்குத்து செங்குத்துக் கூறை மட்டும் தருகிறது.'),'theorems/coplanar'],
+      'theorems/coplanar':[-1,T('Does a negative height allow intersection?', 'எதிர்ம உயரத்தில் வெட்டுப்புள்ளி கிடைக்குமா?'),
+        T('Would the same test prove parallel lines meet?', 'இதே சோதனை இணைக் கோடுகள் சந்திப்பதை நிரூபிக்குமா?'),tex`\hat i\times\hat i=\vec0`,
+        T('No. Their triple product is always zero.', 'இல்லை. அவற்றின் முப்பெருக்கல் எப்போதும் பூச்சியம்.'),'formulas/parallel'],
+      'formulas/parallel':[2,T('Move the upper line through the lower one.', 'மேல் கோட்டைக் கீழ்க் கோட்டின் வழியே நகர்த்துக.'),
+        T('Can the distance be negative?', 'தொலைவு எதிர்மமாகுமா?'),tex`h=-2\Rightarrow\delta=|-2|=2`,
+        T('Height has a sign. Distance is a length.', 'உயரத்திற்குக் குறி உண்டு. தொலைவு ஒரு நீளம்.'),'theorems/parallel'],
+      'theorems/parallel':[2,T('Slide Q along the x direction. When is PQ shortest?', 'Q ஐ x திசையில் நகர்த்துக. PQ எப்போது மிகச் சிறியது?'),
+        T('When is the slant removed?', 'சாய்வு எப்போது நீங்கும்?'),tex`t=0\Rightarrow PQ=5`,
+        T('The perpendicular has no component along the line.', 'செங்குத்திற்கு கோட்டின் திசையில் கூறு இல்லை.'),'definitions/skew'],
+      'definitions/skew':[3,T('Can a crossing on screen hide a gap?', 'படத்தில் கோடுகள் வெட்டினாலும் இடைவெளி இருக்குமா?'),
+        T('What changes at zero height?', 'உயரம் பூச்சியமானால் என்ன மாறும்?'),tex`h=0\Rightarrow\delta=0`,
+        T('The lines intersect and are no longer skew.', 'கோடுகள் சந்திப்பதால் ஒரே தளத்தில் அமையும்.'),'formulas/skew'],
+      'formulas/skew':[-3,T('Compare equal heights above and below.', 'மேலும் கீழும் சம உயரங்களை ஒப்பிடுக.'),
+        T('What changes sign?', 'எதன் குறி மாறும்?'),tex`|-3|=|3|=3`,
+        T('The signed projection reverses. Distance stays fixed.', 'வீழலின் குறி மாறும். தொலைவு மாறாது.'),'theorems/skew'],
+      'theorems/skew':[2,T('Slide P. Can the gap be less than three?', 'P ஐ நகர்த்துக. இடைவெளி மூன்றைவிடக் குறையுமா?'),
+        T('Why is the perpendicular shortest?', 'செங்குத்து ஏன் மிகச் சிறியது?'),tex`PQ^2=s^2+9\ge9`,
+        T('Every nonzero sideways step adds a positive square.', 'பூச்சியமற்ற ஒவ்வொரு பக்க நகர்வும் நேர்ம வர்க்கத்தைக் கூட்டும்.'),'formulas/coplanar']
+    }[group+'/'+id];
+    const [symbol,min,max,step,hint]={
+      line:['t',-3,3,1,tex`P=(1,2,3)+t(1,0,-1)`],
+      'two-points':['t',-1,2,0.5,tex`A=(0,0,0),\ B=(4,2,0)`],
+      'line-angle':['φ°',0,180,1,tex`\theta=\min(\phi,180^\circ-\phi)`],
+      coplanar:['h',-3,3,1,tex`(s,0,0),\ (0,t,h)`],
+      parallel:proof?['t',-3,3,1,tex`P=(0,0,0),\ Q=(t,3,4)`]:['h',-3,3,1,tex`(s,0,0),\ (t,h,0)`],
+      skew:proof?['s',-3,3,1,tex`P=(s,0,0),\ Q=(0,0,3)`]:['h',-3,3,1,tex`(s,0,0),\ (0,t,h)`]
+    }[id];
+    return {id,start,question,check,symbol,min,max,step,hint,draw:v=>lineView(id,v,proof)};
+  }
+
+  function lineView(id,v,proof) {
+    const line=(x,y,u,w,cls='')=>`<path class="${cls}" d="M${x} ${y}L${u} ${w}"/>`;
+    const text=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
+    const point=(x,y,t,dy=-12)=>`<circle cx="${x}" cy="${y}" r="5" fill="#793974" stroke="none"/>`+text(x,y+dy,t);
+    const view=(body,result,reason)=>({drawing:`<svg role="img" viewBox="0 0 300 192">${body}</svg>`,result,reason});
+    if(id==='line'){
+      const x=150+21*v,y=96+21*v;
+      return view(line(68,14,232,178)+line(150,96,x,96,'guide')+line(x,96,x,y,'guide')+
+        (v?point(150,96,'A',v>0?21:-13):'')+point(x,y,v?'P':'A = P'),
+        [tex`P=(${1+v},2,${3-v})`,tex`x+z=${1+v}+(${3-v})=4`],
+        T('View along the y axis. The y coordinate stays at two.', 'y அச்சு வழிக் காட்சி. y ஆயம் இரண்டாகவே இருக்கும்.'));
+    }
+    if(id==='two-points'){
+      const x=110+80*v,y=116-40*v;
+      return view(line(10,166,290,26,'axes')+line(110,116,190,76)+
+        (v===0?'':point(110,116,'A',22))+(v===1?'':point(190,76,'B',22))+point(x,y,v===0?'A = P':v===1?'B = P':'P'),
+        [tex`P=A+t(B-A)`,tex`P=(${4*v},${2*v},0)`],
+        v<0?T('Before A.', 'A க்கு முன்.'):v>1?T('Beyond B.', 'B க்கு அப்பால்.'):T('On the segment AB.', 'AB கோட்டுத்துண்டில் உள்ளது.'));
+    }
+    if(id==='line-angle'){
+      const a=v*Math.PI/180, x=Math.cos(a), y=Math.sin(a), side=v>90?-1:1;
+      const angle=Math.min(v,180-v);
+      return view(line(24,96,276,96)+line(150-76*x,96+76*y,150+76*x,96-76*y,'accent')+
+        `<path class="accent" d="M150 96l${76*x} ${-76*y}l${-9*x-4*y} ${9*y-4*x}m${8*y} ${8*x}l${9*x-4*y} ${-9*y-4*x}"/>
+        <path d="M276 96l-8 -4v8Z"/>`+
+        (angle?`<path d="M${150+32*side} 96A32 32 0 0 ${side<0?1:0} ${150+32*x} ${96-32*y}"/>`:'')+
+        text(150-side*94,24,'θ = '+angle+'°'),
+        [tex`\phi=${v}^\circ`,tex`\theta=${angle}^\circ`],
+        v>90?T('Use the supplement.', 'மிகைநிரப்புக் கோணத்தை எடுக்கவும்.'):T('The arrow angle is already at most 90°.', 'அம்புகளின் கோணம் 90° ஐத் தாண்டவில்லை.'));
+    }
+    // INFINITY closestLines, specialized to unit axes. Parallel lines use
+    // the perpendicular remainder. For i,j the unit normal is k.
+    const parallel=id==='parallel', slide=proof&&(parallel||id==='skew');
+    const h=slide?(parallel?5:3):v;
+    const y=96+11*h, z=96-11*h;
+    const px=150+(!parallel&&slide?22*v:0), qx=150+(parallel&&slide?22*v:0);
+    // A small break at an apparent crossing distinguishes skew lines from a shared point.
+    const crossing=150-90*(y-z)/39;
+    const first=!parallel && h && crossing>60 && crossing<240
+      ?line(24,y,crossing-9,y)+line(crossing+9,y,276,y):line(24,y,276,y);
+    const corner=h?`<path stroke="#985500" stroke-width="1.6" d="M150 ${y-8*Math.sign(h)}h8v${8*Math.sign(h)}"/>`:'';
+    const plot=first+(parallel?line(24,z,276,z,'accent'):line(60,z+39,240,z-39,'accent'))+corner+
+      line(150,y,150,z,'guide')+(slide?line(px,y,qx,z,'axes'):'')+
+      (h?point(px,y,'P',h>0?21:-13)+point(qx,z,'Q',h>0?-13:21):point(150,96,'P = Q',-18));
+    if(slide) return view(plot,[tex`PQ^2=(${v})^2+${h*h}=${v*v+h*h}`,tex`\delta=${h}`],
+      v?T('The sloping connector is longer.', 'சாய்வான இணைப்பு நீளமானது.'):T('The connector is perpendicular to both lines.', 'இணைப்பு இரு கோடுகளுக்கும் செங்குத்து.'));
+    const reason=parallel?(h?T('Distinct parallel lines.', 'வெவ்வேறு இணைக் கோடுகள்.'):T('The lines coincide.', 'கோடுகள் ஒன்றுகின்றன.')):
+      h?T('Skew lines in different horizontal planes.', 'வெவ்வேறு கிடைத் தளங்களில் ஒருதளம் அமையாக் கோடுகள்.'):T('The lines meet at the origin.', 'கோடுகள் ஆதியில் சந்திக்கின்றன.');
+    return view(plot,[parallel?tex`Q=(0,${h},0)`:tex`[h\hat k,\hat i,\hat j]=${h}`,tex`\delta=|${h}|=${Math.abs(h)}`],reason);
+  }
+
   const vectorRoutes = new Set([
+    ...lineRoutes,
     ...identityRoutes,
     ...tripleRoutes,
     ...foundationRoutes,
@@ -2223,6 +2340,7 @@ window.ReferenceStudy = (() => {
 
 
   function vectorLesson(route) {
+    if (lineRoutes.has(route)) return lineLesson(route);
     if (identityRoutes.has(route)) return identityLesson(route);
     if (tripleRoutes.has(route)) return tripleLesson(route);
     if (foundationRoutes.has(route)) return foundationLesson(route);

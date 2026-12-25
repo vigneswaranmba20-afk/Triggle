@@ -267,11 +267,16 @@ For position coordinates x, y, z and base coordinates with subscript one use the
 =\dfrac{x-x_1}{b_1}=\dfrac{y-y_1}{b_2}=\dfrac{z-z_1}{b_3}=t
 If a direction component vanishes, that coordinate stays fixed. The parametric equations always work.|திசை உறுப்புகளில் ஒன்று பூச்சியமெனில் உரிய ஆயம் மாறாது. அளபுருச் சமன்பாடுகளை எப்போதும் பயன்படுத்தலாம்.
 =x=x_1+tb_1,\quad y=y_1+tb_2;;z=z_1+tb_3
+?The parameter t counts signed steps along the direction vector. For a unit direction, the distance from the base point is the absolute value of t.|திசை வெக்டரின் வழியே குறியுடன் எத்தனை அடிகள் நகர்கிறோம் என்பதை t குறிக்கிறது. திசை வெக்டர் அலகு வெக்டராக இருந்தால் தொடக்கப் புள்ளியிலிருந்து தொலைவு t இன் தனிமதிப்பு.
+=|\vec r-\vec a|=|t|\,|\vec b|
 !The displacement is parallel to b or zero, hence a scalar multiple. Conversely all multiples lie on the line.|இடப்பெயர்ச்சி b க்கு இணை அல்லது பூச்சியம். எனவே திசையிலி மடங்கு. மறுதிசையில் எல்லா மடங்குகளும் கோட்டில் உள்ளன.
 >Equate coordinates. The same parameter controls all three displacements.|ஆயங்களை ஒப்பிடுக. ஒரே துணையலகு மூன்று இடப்பெயர்ச்சிகளையும் கட்டுப்படுத்தும்.
 =x=x_1+tb_1,\quad y=y_1+tb_2;;z=z_1+tb_3
 >A zero direction component fixes that coordinate. Retain the equality instead of forming a fraction.|திசைக் கூறு பூச்சியமெனில் அந்த ஆயம் மாறாது. பின்னமாக்காமல் சமன்பாட்டை வைத்திருக்க.
 +The second coordinate stays fixed.|இரண்டாம் ஆயம் மாறவில்லை.
+=x=1+t,\quad y=2+t(0)=2
+=z=3-t,\quad t=2
+=x=1+2=3,\quad z=3-2=1
 =(1,2,3)+2(1,0,-1)=(3,2,1)
 
 FT12 two-points 244-245 266-267 26 6.4
@@ -280,22 +285,33 @@ For distinct positions a and b the joining line has direction given by their dif
 =\vec r=\vec a+t(\vec b-\vec a),\quad t\in\mathbb R
 =\dfrac{x-x_1}{x_2-x_1}=\dfrac{y-y_1}{y_2-y_1}=\dfrac{z-z_1}{z_2-z_1}
 Use only the fractions with nonzero denominators. When the endpoints share a coordinate, keep that coordinate fixed.|பகுதி பூச்சியமற்ற பின்னங்களை மட்டுமே பயன்படுத்துக. முனைப்புள்ளிகளில் ஓர் ஆயம் சமமெனில் அந்த ஆயம் மாறாது.
+?A and B are distinct. Subtract A from B to get one complete step. A negative parameter moves the other way. Values greater than one take us past B.|A, B வெவ்வேறு புள்ளிகள். முழு அடியைக் காண B இலிருந்து A ஐக் கழிக்கவும். எதிர்மத் துணையலகு எதிர்த்திசையில் நகர்த்தும். ஒன்றைவிட அதிகமான மதிப்பு B ஐத் தாண்டிச் செல்லும்.
+=A=(0,0,0),\quad B=(4,2,0)
+=\overrightarrow{AB}=(4,2,0)
+=P=(4t,2t,0)
 !Use the endpoint displacement as direction in the point-direction form.|முனைகளின் இடப்பெயர்ச்சியைக் கோட்டின் திசையாகப் பயன்படுத்துக.
 >The difference is nonzero. Parameters zero and one recover the two endpoints. All points between them come from the closed unit interval.|வித்தியாசம் பூச்சியமல்ல. பூச்சியம், ஒன்று முனைகளைத் தரும். இடைப்பட்ட புள்ளிகள் மூடிய அலகு இடைவெளியால் கிடைக்கும்.
 =\vec r=(1-t)\vec a+t\vec b
 >Eliminate t only where the coordinate difference is nonzero. Equal coordinates remain fixed.|ஆய வித்தியாசம் பூச்சியமல்லாத இடத்தில் மட்டும் t ஐ நீக்குக. சம ஆயங்கள் மாறா.
 +Halfway gives the midpoint.|பாதி மதிப்பில் நடுப்புள்ளி கிடைக்கும்.
+=\vec r=\vec a+\dfrac12(\vec b-\vec a)
+==\dfrac12\vec a+\dfrac12\vec b
 =t=\dfrac12\implies\vec r=\dfrac{\vec a+\vec b}2
 
 FT line-angle 247 269 29 6.4
 Angle between lines|கோடுகளுக்கு இடைப்பட்ட கோணம்
 For lines of nonzero directions b and d choose the smaller angle θ including zero and a right angle.|பூச்சியமற்ற திசைகள் b, d உள்ள கோடுகளுக்கு பூச்சியம் முதல் செங்கோணம் வரையுள்ள சிறிய கோணம் θ எடுக்க.
 =\theta=\cos^{-1}\dfrac{|\vec b\cdot\vec d|}{|\vec b||\vec d|}
+?Let φ be the angle between the chosen direction arrows. A line extends in both directions. Compare φ with its supplement.|தேர்ந்தெடுத்த திசை அம்புகளுக்கு இடையேயான கோணம் φ என்க. கோடு இரு திசைகளிலும் நீளும். φ ஐ அதன் மிகைநிரப்புக் கோணத்துடன் ஒப்பிடுக.
+=\phi=120^\circ,\quad180^\circ-120^\circ=60^\circ
+=\theta=\min(120^\circ,60^\circ)=60^\circ
 !Apply the dot formula and take the absolute value since either direction may be reversed.|புள்ளிப் பெருக்கல் விதியில் திசையைத் திருப்பலாம் என்பதால் மட்டு எடுக்க.
 >Translate the directions to a common point. Reversing one changes their angle φ to its supplement.|திசைகளைப் பொதுப்புள்ளிக்கு நகர்த்துக. ஒன்றைத் திருப்பினால் கோணம் φ அதன் மிகைநிரப்புக் கோணமாகும்.
 =\cos(\pi-\phi)=-\cos\phi
->The positive cosine selects the smaller angle. A zero cosine gives perpendicular directions even on skew lines.|நேர்ம கொசைன் சிறிய கோணத்தைத் தேரும். பூச்சிய கொசைன் ஒருதளம் அமையாக் கோடுகளிலும் செங்குத்துத் திசைகளைக் காட்டும்.
+>The nonnegative cosine selects the smaller angle. A zero cosine gives perpendicular directions even on skew lines.|நேர்ம கொசைன் சிறிய கோணத்தைத் தேரும். பூச்சிய கொசைன் ஒருதளம் அமையாக் கோடுகளிலும் செங்குத்துத் திசைகளைக் காட்டும்.
 +Reversed arrows along a line give zero line angle.|ஒரே கோட்டில் எதிர் அம்புகளுக்குக் கோட்டுக் கோணம் பூச்சியம்.
+=|\cos180^\circ|=|-1|=1
+=\cos^{-1}(1)=0
 =\vec b=-\vec d\implies\theta=0
 
 D6FT coplanar 250-265 274-290 46 6.8
@@ -306,34 +322,46 @@ Use component rows in the determinant, with the first row the differences of the
 =(\vec r-\vec a)\cdot(\vec b\times\vec d)=0
 Write the two base points with subscripts one and two. For parallel lines the determinant always vanishes, so test separately for coincidence.|இரு தொடக்கப்புள்ளிகளுக்கும் ஒன்று, இரண்டு என்ற கீழ்ச்சுட்டுகளை இடுக. இணைக்கோடுகளுக்கு அணிக்கோவை எப்போதும் பூச்சியம். கோடுகள் ஒன்றுகின்றனவா எனத் தனியாகச் சோதிக்க.
 =\begin{vmatrix}x_2-x_1&y_2-y_1&z_2-z_1\\b_1&b_2&b_3\\d_1&d_2&d_3\end{vmatrix}=0
+?For the two lines below, the directions are the first two unit vectors. The third coordinate must agree at a meeting point. The triple product gives the same test.|கீழுள்ள கோடுகளின் திசைகள் முதல் இரு அலகு வெக்டர்கள். சந்திப்பில் மூன்றாம் ஆயங்கள் சமமாக வேண்டும். முப்பெருக்கலும் இதே சோதனையைத் தருகிறது.
+=(s,0,0),\quad(0,t,h)
+=[h\hat k,\hat i,\hat j]=h\hat k\cdot\hat k=h
+=(s,0,0)=(0,t,h)\iff s=t=h=0
 !The joining vector lies in the span of the two directions exactly when perpendicular to their nonzero cross product.|இரு திசைகளின் பூச்சியமற்ற குறுக்குப் பெருக்கலுக்குச் செங்குத்தாக இருந்தால் மட்டுமே இணைப்பு வெக்டர் அவற்றின் விரிப்பில் இருக்கும்.
 >Rewrite a linear combination with the second coefficient negated. Rearrange to obtain the same point on both lines.|இரண்டாம் கெழுவை எதிர்க்குறியுடன் எழுதி நேரியல் சேர்க்கையை மாற்றியமைக்க. இரு கோடுகளிலும் ஒரே புள்ளி கிடைக்கும்.
 =\vec c-\vec a=s\vec b-t\vec d
 >Conversely intersection gives that relation. For parallel lines the cross vanishes automatically even when no point is shared.|மறுதிசையில் வெட்டுப்புள்ளி அத்தொடர்பைத் தரும். இணைக் கோடுகளுக்குப் பொதுப்புள்ளி இல்லாவிட்டாலும் குறுக்குப் பெருக்கல் பூச்சியம்.
-+Two horizontal lines at different heights are coplanar but disjoint.|வெவ்வேறு உயரங்களிலுள்ள இரு கிடை இணைக் கோடுகள் ஒருதளத்தில் இருந்தும் சந்திக்காது.
++Both lines lie in the plane z = 0. Their y coordinates are always different, so they never meet.|இரு கோடுகளும் z = 0 தளத்தில் உள்ளன. அவற்றின் y ஆயங்கள் எப்போதும் வேறுபடுவதால் அவை சந்திக்காது.
 =(s,0,0),\quad(t,1,0)
 
 FT13 parallel 250-251 274-275 35 6.5
 Distance between parallel lines|இணைக் கோடுகளுக்கு இடைத்தொலைவு
 Parallel lines through a and c share a nonzero direction b. Their distance is the height of the parallelogram built on b.|a, c வழிச் செல்லும் இணைக் கோடுகளின் பொதுவான பூச்சியமற்ற திசை b. b அடியாக அமைந்த இணைகர உயரமே இடைத்தொலைவு.
 =\delta=\dfrac{|(\vec c-\vec a)\times\vec b|}{|\vec b|}
+?For distinct parallel lines, the cross product of the two directions is zero. Use one direction and the vector joining the base points instead.|வெவ்வேறு இணைக் கோடுகளின் திசை வெக்டர்களின் குறுக்குப் பெருக்கல் பூச்சியம். எனவே ஒரு திசையையும் தொடக்கப் புள்ளிகளை இணைக்கும் வெக்டரையும் பயன்படுத்துக.
 !Divide cross-product area by base length.|குறுக்குப் பெருக்கல் தரும் பரப்பை அடிநீளத்தால் வகுக்க.
 >Resolve the joining vector into a parallel part and a perpendicular part. Sliding along one line cancels the first.|இணைப்பு வெக்டரை இணை, செங்குத்துக் கூறுகளாகப் பிரிக்க. ஒரு கோட்டில் நகர்த்தி முதல் கூறை நீக்கலாம்.
 =\vec c-\vec a=t\vec b+\vec h,\quad\vec h\cdot\vec b=0
 >Every other connector adds a squared parallel length. Only h contributes to the cross product. Coincident lines give zero.|மற்ற இணைப்புகளில் இணைக் கூறின் நீள வர்க்கம் சேரும். குறுக்குப் பெருக்கலுக்கு h மட்டுமே பங்களிக்கும். ஒன்றிய கோடுகளுக்குத் தொலைவு பூச்சியம்.
 +Ignore the shift in the common direction.|பொதுத் திசையில் நகர்வை நீக்குக.
-=\vec b=\hat i,\quad\vec c-\vec a=(2,3,4);;\delta=\sqrt{9+16}=5
+=\vec b=\hat i,\quad\vec c-\vec a=(2,3,4)
+=(2,3,4)-2(1,0,0)=(0,3,4)
+=\delta=\sqrt{3^2+4^2}=\sqrt{25}=5
 
 D7FT14 skew 250-252 274-276 36 6.5 skew
 Skew lines and shortest distance|ஒருதளம் அமையாக் கோடுகளின் மீச்சிறு தொலைவு
 Skew lines are neither parallel nor intersecting. For base points a, c and directions b, d their shortest distance δ is the length of a common perpendicular.|இணையாகவும் இல்லாமல் வெட்டிக்கொள்ளாமலும் உள்ளவை ஒருதளம் அமையாக் கோடுகள். a, c அடிப்புள்ளிகள், b, d திசைகள் எனில் மீச்சிறு தொலைவு δ பொதுச் செங்குத்தின் நீளம்.
 =\vec n=\vec b\times\vec d\ne\vec0;;\delta=\dfrac{|(\vec c-\vec a)\cdot\vec n|}{|\vec n|}
+?The cross product gives a direction perpendicular to both lines. Divide by its length before projecting. If it vanishes, use the parallel case. For nonparallel lines a zero distance means intersection.|குறுக்குப் பெருக்கல் இரு கோடுகளுக்கும் செங்குத்தான திசையைத் தருகிறது. வீழலைக் காணும் முன் அதன் நீளத்தால் வகுக்கவும். அது பூச்சியமெனில் இணைக் கோடுகளுக்கான முறையைப் பயன்படுத்துக. இணையாக இல்லாத கோடுகளின் தொலைவு பூச்சியமெனில் அவை சந்திக்கும்.
+=\hat n=\dfrac{\vec n}{|\vec n|},\quad\vec n\ne\vec0
 !Project any connector onto the common normal. The projection is invariant and attainable.|எந்த இணைப்பையும் பொதுச் செங்குத்தில் வீழ்த்துக. வீழல் மாறாது, அந்நீளத்தை அடையலாம்.
 >Changing the endpoints only adds multiples of b and d. Both disappear on taking the dot with n.|முனைகளை நகர்த்தினால் b, d மடங்குகளே சேரும். n உடன் புள்ளிப் பெருக்கலில் இரண்டும் நீங்கும்.
 =\vec w=\vec c-\vec a+t\vec d-s\vec b;;|\vec w|\ge|\vec w\cdot\hat n|
 >Choose s and t to cancel the part in the plane spanned by the independent directions. The remaining connector is normal to both, giving equality.|சார்பற்ற இரு திசைகளின் தளத்தில் உள்ள கூறை நீக்க s, t தேர்க. எஞ்சிய இணைப்பு இரண்டுக்கும் செங்குத்து என்பதால் சமம் கிடைக்கும்.
 +Perpendicular directions in horizontal planes three units apart give this gap.|மூன்று அலகு இடைவெளியுள்ள கிடைத் தளங்களில் செங்குத்துத் திசைகளுக்கான இடைவெளி இது.
-=(s,0,0),\ (0,t,3)\implies\delta=3
+=(s,0,0),\quad(0,t,3)
+=\vec n=\hat i\times\hat j=\hat k
+=\vec c-\vec a=(0,0,3)
+=\delta=\dfrac{|3\hat k\cdot\hat k|}{1}=3
 
 D8FT15 normal 255-256 279-281 38 6.6
 Unit normal and plane|அலகுச் செங்குத்தும் தளமும்
