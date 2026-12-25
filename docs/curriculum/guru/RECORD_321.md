@@ -35,3 +35,33 @@ Consulted the 2025 revised Higher Secondary Second Year Mathematics Volume I PDF
 ## Reproduction
 
 Build outside the checkout with `python development/g12/build.py --curriculum-check /tmp/record321/site/g12-preview`. Run `node site/tools/guru_audit.cjs /tmp/record321/site/g12-preview --record-321` for the edited records and `--g12-ch2` for the separate chapter audit. The baseline has stale editorial reviews outside this scope, beginning with Example 2.31. Run `python -m unittest discover -s development/g12 -p test_record321.py`. Serve the local build on loopback and run `node development/g12/test_record321.cjs "$READER_URL" chromium` and repeat with WebKit using the lowercase engine name. The URL ends in /site/g12-preview/. Keep this curriculum build local.
+
+## 25 December 2026 · Complex Numbers
+
+Rajeswaran’s written instructions in PROJECT GURU and the accompanying Record 321 addendum prescribe the five methods below. The two proof photographs were unavailable. The conjugate expansions, independent checks and new arc diagram are editorial. The earlier approval applies only to the build named above.
+
+The [authoring module](../../../development/g12/edition2025/record321_dec25.py) applies the revisions to the full bilingual reader for teacher review. The production student edition continues to match its existing approved records. No teacher approval of this revision, new official mark allocation, or Tamil editorial certification is implied. Access rules, questions, subdivisions, answer choices and holds are unchanged.
+
+### Coverage
+
+All IDs follow `g12-ch2-`. Both languages use the same mathematical displays. D means Detailed, E means Exam. Each suffix after a shared question stem identifies a separate route. The 42 routes include 14 examples and 28 exercise parts. Example 2.35 appears under two principles.
+
+| Rule | IDs | Modes and decisions |
+|---|---|---|
+| C2-01 | example-2.17, ex2.5-q10-i, ii, iii | D uses the explicit modulus, signed roots, their squares and the real-input cases. The component method remains available in D and is the concise E method. |
+| C2-02 | example-2.19, example-2.20, ex2.6-q4-i, ii, iii, ex2.9-q7 | D/E compare the boundary with the standard circle. The strict interior excludes the boundary in 2.20. The closed disk includes it in Q7. |
+| C2-02 | example-2.36 | D identifies the origin and radius before rotation. E rotates directly. |
+| C2-03 | example-2.22, example-2.23, example-2.24, example-2.31, example-2.35, ex2.4-q6-i, ii, ex2.7-q1-i, ii, iii, iv, ex2.8-q2, ex2.9-q16, q17, q20, q24 | D/E use the signed coordinates and the acute reference angle. The interval is (−π,π]. E preserves concise powers. In Q1(iv) keep the reciprocal via the conjugate. |
+| C2-03 | ex2.8-q9-i, ii, iii | E distinguishes the fourth-quadrant starting angle from the rotation. D already derives it once in the common working. |
+| C2-04 | example-2.27, ex2.7-q6 | D/E justify the components by polar form. In 2.27 the printed request is to prove the circle equation. D includes the stronger converse and open upper semicircle. Q6 uses equal positive components and the condition 2y−x−2 > 0. |
+| C2-04 | ex2.9-q14 | D explains the zero real part. An imaginary quotient alone does not select an upper arc. |
+| C2-05 | example-2.32, example-2.33, example-2.34, example-2.35, ex2.8-q5, ex2.9-q22 | D enumerates all indices. E retains concise working and the original marks. Keep exact polar answers at the nonstandard angles in 2.35, all three methods in Q5 and the product check in Q22. |
+| C2-05 | example-2.16, ex2.5-q9, ex2.8-q6, ex2.9-q25 | D adds the relevant root calculation on the nonzero branch or after normalisation. E retains the algebraic method. Q25 has one distinct zero and no polar argument. |
+
+Inspected all 148 routes. Cartesian requests in Example 2.21 and Exercise 2.6 Q3 and Q5 retain Cartesian answers. Given polar angles, conjugation, complementary-angle identities and rotations do not require a fresh rectangular argument. Exercise 2.7 Q3(ii) is a held statement about inverse tangents modulo a half turn. Exercise 2.8 Q4 retains its branch restrictions. Identities involving a given root of unity do not ask for enumeration. No exercise, question or exam section was added.
+
+### Source and checks
+
+Reopened the two Drive Volume I books linked above and checked the revised 2025 imprint in both. The [route crosswalk](chapter2-coverage.csv) lists the English and Tamil PDF pages. Subtract eight for printed pages. The relevant pairs (EN / TA PDF) are 73/79, 79/85, 80/86, 82/88, 83/89, 86/92, 87/93, 88/94, 90/96, 91/97, 93/99, 97/103, 98/104, 99/105, 100/106, 101/107, 102/108 and 103/109. Exercise 2.9 Q24 starts on English PDF 102 and Tamil PDF 109. Use the signed quadrant rule even where the book uses the equivalent reversed subtraction. The printed tangent at a right angle in 2.27 is undefined.
+
+Run the existing curriculum and production builds in separate empty directories outside the checkout. Run `python development/g12/test_record321_dec25.py <production-reader>` for independent algebra, root, source and release checks. Compare the curriculum bank with the production teacher bank. The CI teacher session in `test_live_reader.mjs` checks the five anchors in both languages. The GURU editorial register tracks the solution evidence independently of the production teacher-approval registry.

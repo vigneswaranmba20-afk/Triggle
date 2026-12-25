@@ -891,13 +891,13 @@
   },
   "g12-ch2-ex2.4-q6-i": {
     "status": "repaired",
-    "reason": "Evaluate powers 1 through 6 in order to establish the first real and imaginary powers.",
-    "sha256": "c981e09d9db5762bfdf7e6614e033ead738bcba442d263d3ba562e605b43eabf"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "9140a1bbba8095f17146701444affae82836caa89a57e3a1dd8b6da6478865f6"
   },
   "g12-ch2-ex2.4-q6-ii": {
     "status": "repaired",
-    "reason": "Evaluate powers 1 through 6 in order to establish the first real and imaginary powers.",
-    "sha256": "3b0f8ba67a52252bbe34dc051e7f7e798e766cd0e5ad5a6c3d1f01b1cbdc1915"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "651522a95a5f7a2a4a6f9fb492f72850275947fb3f3f5f8f86e3bd5c649c4b1f"
   },
   "g12-ch2-ex2.4-q7-i": {
     "status": "repaired",
@@ -966,23 +966,23 @@
   },
   "g12-ch2-ex2.5-q9": {
     "status": "repaired",
-    "reason": "Complete a square and subtract the extra term. Factoring the difference of squares gives two quadratics. Complete the square in each to read both signs.",
-    "sha256": "2d72e8476c8c322d5a16991e576ae69f854d80f16bb0c5297045ce3ece55c61f"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "f4f7a46e89c832b8ce8a320f84a39b5dca028595a68909ef853ab1d47bf51ae1"
   },
   "g12-ch2-ex2.5-q10-i": {
     "status": "repaired",
-    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
-    "sha256": "a7613a8858efd0d6d020c9d87080b0526beedb42eedacf554489a69011387d0d"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-01 · explicit modulus and signed substitution, opposite roots checked by squaring",
+    "sha256": "5f11220f7bc560da216c263ff0ab466c00c6d37558cd6fef934f1bfa866fa525"
   },
   "g12-ch2-ex2.5-q10-ii": {
     "status": "repaired",
-    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
-    "sha256": "62cdea3234f148bfada393df934c72ca66a8ccc8e1d51108640c2ab85906f12e"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-01 · explicit modulus and signed substitution, opposite roots checked by squaring",
+    "sha256": "81c0b983fa3d935938fd4ccfc8879b3f9bb2471f0500d2658b8bd200b4c4872e"
   },
   "g12-ch2-ex2.5-q10-iii": {
     "status": "repaired",
-    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
-    "sha256": "73edfce6d2461545490851f4dca49848ef1f63696578177eadcc5a3d60220b9e"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-01 · explicit modulus and signed substitution, opposite roots checked by squaring",
+    "sha256": "dcd4eb5af7027429e839ddfa33e9110b3fe278c4ada0d1c338e8591d0d507483"
   },
   "g12-ch2-ex2.6-q1": {
     "status": "repaired",
@@ -1016,18 +1016,18 @@
   },
   "g12-ch2-ex2.6-q4-i": {
     "status": "repaired",
-    "reason": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3.",
-    "sha256": "fecdd852ae3373e91925d822f27e15643d8bacbe68d1cbe4472779258a266237"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · normalise before comparing the centre and positive radius, preserve boundary conditions",
+    "sha256": "ea7f34a95d78ec2c9e4c9986106cbf4b663aa23ce45e4eb56bfa784bfec47bc1"
   },
   "g12-ch2-ex2.6-q4-ii": {
     "status": "repaired",
-    "reason": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3.",
-    "sha256": "7f1d10807c13e9a58610a98f0146787a4f07e576b73634c03c90e4de16a4ea95"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · normalise before comparing the centre and positive radius, preserve boundary conditions",
+    "sha256": "523b23dc4eea835c4bbdda7c714fcbcc732122f452440684a249eb1ebd3a8796"
   },
   "g12-ch2-ex2.6-q4-iii": {
     "status": "repaired",
-    "reason": "Compare to |z−z₀|=r first and factor absolute coefficients. The centres are (2,1), (−1,2), (2,−4), with radii 3, 1, 8/3.",
-    "sha256": "30cb94b5e0433aaceeee36998ca7ef0dd91493949c35d77aaa6f28b60480c86f"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · normalise before comparing the centre and positive radius, preserve boundary conditions",
+    "sha256": "6620df29640d39c88fd4d522afb932f5e9b84b6e86012ef9667b566164a64c08"
   },
   "g12-ch2-ex2.6-q5-i": {
     "status": "repaired",
@@ -1041,23 +1041,23 @@
   },
   "g12-ch2-ex2.7-q1-i": {
     "status": "repaired",
-    "reason": "Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.",
-    "sha256": "50c57d1562cc1a272076f7ff9dda1e3b05a786709e3ea662b2f81fdcbfb9aa25"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "e418882cd9416e081effcbfc6c49d203292b93cb06ccc211b78a4d9a35c2cc36"
   },
   "g12-ch2-ex2.7-q1-ii": {
     "status": "repaired",
-    "reason": "Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.",
-    "sha256": "913d8c9f00645f02fb1bea839d6bdf2587dd59b65b95de94961dc69f8eed0863"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "aa2c480f556dfe3fc783fd48ab9c0afba37b0eb77e361e55ce21b761623f5022"
   },
   "g12-ch2-ex2.7-q1-iii": {
     "status": "repaired",
-    "reason": "Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.",
-    "sha256": "a3938e299437238898cbff45c87481bdcd4933399866bfd38ed62b70a8986859"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "1c8078dc643ca7beb44a75e840dbdbacd1a20674c88d98b019da9ff226feb93b"
   },
   "g12-ch2-ex2.7-q1-iv": {
     "status": "repaired",
-    "reason": "Restate the quotient after finding the numerator. Use the unit conjugate at π/3, convert to a negative angle, then multiply to obtain √2 at 5π/12.",
-    "sha256": "64dab5ec80d7866028c93ce97166b0d6b03113faf6127ead75c67091ee041436"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "bfa9845fbcf2f3f63ab006b5cce53dc9cbd7a4e50493e2f24d897609fe41d185"
   },
   "g12-ch2-ex2.7-q2-i": {
     "status": "repaired",
@@ -1091,8 +1091,8 @@
   },
   "g12-ch2-ex2.7-q6": {
     "status": "repaired",
-    "reason": "Substitute and multiply by the conjugate. Take the ratio in quadrant I, expand, and keep 2y−x−2>0 on the circle, excluding −2 and i.",
-    "sha256": "b80a790d6aa56612ff299bc7e2aa4d78db2ed25b3d6b949fc24d3f6a9a2d4364"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-04 · conjugate product, polar direction, positive denominator and exact arc",
+    "sha256": "526458422fc311338631314b58d6a9e0233cd2c4d2ef9231521abdda93106f3a"
   },
   "g12-ch2-ex2.8-q1": {
     "status": "repaired",
@@ -1101,8 +1101,8 @@
   },
   "g12-ch2-ex2.8-q2": {
     "status": "repaired",
-    "reason": "Rajeswaran Ex 2.8 Q2 Detailed Mode: modulus, reference angle, quadrant, polar form, De Moivre fifth power and conjugate, explicit addition, and second-quadrant cosine reduction.",
-    "sha256": "1fe5d76aebad4a9c8aa483139bd51dc81b8fb8f902c2f5220ca33b111f203174"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "32d17b9375e7963ba7fa1ee51bb38f66e1e6f0a6afa8746a0b60ebfd82272b8d"
   },
   "g12-ch2-ex2.8-q3": {
     "status": "repaired",
@@ -1111,13 +1111,13 @@
   },
   "g12-ch2-ex2.8-q5": {
     "status": "repaired",
-    "reason": "Rajeswaran Ex 2.8 Q5 Detailed Mode: all three complete methods (De Moivre theorem, algebraic factorisation, cube roots of unity) presented under separate headings yielding the same three roots.",
-    "sha256": "0fcf44b9495e6366cbb2dad8f6a69c77ce130c599bffd97eb81b74e36eb68e79"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "5a393ce30a6fbe08bb43de4f653426d902be2f44c712562601f90c2040b0d890"
   },
   "g12-ch2-ex2.8-q6": {
     "status": "repaired",
-    "reason": "Rajeswaran Ex 2.8 Q6 Detailed Mode: direct cube-roots-of-unity method via normalized ((z−1)/(−2))³=1 without trigonometry, solving all three cases explicitly.",
-    "sha256": "d4d9d852dcdb8ea29ad235819605c80e637d73507ee9021d046a6a9c1ea7207e"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "e6d690caaa5c0a223f8a444d242a5791e1edb7e5fdf76ee5231d57be827a8ba8"
   },
   "g12-ch2-ex2.8-q7": {
     "status": "repaired",
@@ -1136,18 +1136,18 @@
   },
   "g12-ch2-ex2.8-q9-i": {
     "status": "repaired",
-    "reason": "Rajeswaran Ex 2.8 Q9(i) Detailed Mode: grouped Q9(i)–(iii) with one-time polar/exponential form of z=2−2i and distinct rotation symbol φ=π/3.",
-    "sha256": "327d0c1e1a5788285bdbc5d287ac646cfd8b98aee09fe64d02de24bd09090957"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · distinguish the initial fourth-quadrant angle from the rotation",
+    "sha256": "21507579f710d4362164853186cb85c1ee201bb411bf2134caa302173cbc9021"
   },
   "g12-ch2-ex2.8-q9-ii": {
     "status": "repaired",
-    "reason": "Rajeswaran Ex 2.8 Q9(ii) Detailed Mode: grouped under Q9 common exponential form with rotation φ=2π/3 and common-denominator exponent sum.",
-    "sha256": "9ab60d85c58a2345b7bfa36b6f6e3acfd69f93297351ffc04690e0d36e2f1d82"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · distinguish the initial fourth-quadrant angle from the rotation",
+    "sha256": "36376afde9120bb283fe11261cccbd5943db1a635b383a36985da35f0bfef5cc"
   },
   "g12-ch2-ex2.8-q9-iii": {
     "status": "repaired",
-    "reason": "Rajeswaran Ex 2.8 Q9(iii) Detailed Mode: grouped under Q9 common exponential form with rotation φ=3π/2 and coterminal angle note for 5π/4 and −3π/4.",
-    "sha256": "305325ad6909d155ed4dc441399d0e08493f406dfd623e0c2f241ec9da4be9e2"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · distinguish the initial fourth-quadrant angle from the rotation",
+    "sha256": "5a4464763b0b8cc9ca583116af23f7b9b8b89a28f1ae52c24a1a568cd9da02bc"
   },
   "g12-ch2-ex2.9-q1": {
     "status": "repaired",
@@ -1176,8 +1176,8 @@
   },
   "g12-ch2-ex2.9-q7": {
     "status": "repaired",
-    "reason": "The constructed point is allowed because its distance from the centre is exactly the permitted radius. The upper bound is therefore a maximum.",
-    "sha256": "831fb56533c8ce77e7eb71f804c47064e1fefcc20cb27bd87336fa4fd3640611"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · compare the boundary circle before the distance or rotation argument",
+    "sha256": "fa05bf1961684d26c44e51a535e388289ced3a5dd84790b842a0d9fa45c7a97b"
   },
   "g12-ch2-ex2.9-q8": {
     "status": "repaired",
@@ -1211,8 +1211,8 @@
   },
   "g12-ch2-ex2.9-q14": {
     "status": "repaired",
-    "reason": "The conjugate factor makes the denominator positive. The difference of a number and its conjugate has zero real part. A fraction with positive denominator is zero only when its numerator vanishes. Take the nonnegative square root.",
-    "sha256": "3baf5c79f6fe70bdbfe7135c5c724e9f4543645fb59e6b907292c6992a74afe9"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-04 · zero real part without imposing an unwarranted direction",
+    "sha256": "e32ab9a42bcfe9f48b9d4bd2ca463d11e1dcd694bd08a4195686521791ec1bd3"
   },
   "g12-ch2-ex2.9-q15": {
     "status": "repaired",
@@ -1221,13 +1221,13 @@
   },
   "g12-ch2-ex2.9-q16": {
     "status": "repaired",
-    "reason": "The two negative coordinates have the same magnitude. Their ratio is positive, but the point is below the negative real axis.",
-    "sha256": "d4986ad0642147a24617c0a4b9546325aa07658df4215cf07a353bf8d42232f8"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "a109bde7390d0ba135f0f4047bb7b63214bd4187a41f4dc6af74ea1b283ab05f"
   },
   "g12-ch2-ex2.9-q17": {
     "status": "repaired",
-    "reason": "Swap sine and cosine using complementary angles. A fifth power multiplies the angle by five. The principal interval allows angles above negative 180 degrees through positive 180 degrees.",
-    "sha256": "e4dbe565f876b484be804ab02fcda4799ddc7b66192cc6afd8e212aebaac81bd"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "fa807d91feae956c0a63f0e081527e7a22c6c0f41f2f693718c65dfe631d62ed"
   },
   "g12-ch2-ex2.9-q18": {
     "status": "repaired",
@@ -1241,8 +1241,8 @@
   },
   "g12-ch2-ex2.9-q20": {
     "status": "repaired",
-    "reason": "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor «4i» adds a right angle.",
-    "sha256": "0b850dda2179ded8138e79a882618cdfe5eeab05c5b2605adc96df836cd52e73"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "01db2c79f66ad4a6e2dce35ec94034b46741572e4019f3a564d02da2e85d28ba"
   },
   "g12-ch2-ex2.9-q21": {
     "status": "repaired",
@@ -1251,8 +1251,8 @@
   },
   "g12-ch2-ex2.9-q22": {
     "status": "repaired",
-    "reason": "Check by pairing conjugates. Each pair contributes its squared modulus.",
-    "sha256": "b7f644318b0d7f0e2a421bdd6f1ee13980c850fc23594ae7abf1cec161281b69"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "e98d76f9581eb83992bba01542b62587c7b22c1af16ad2277e04216d68705d55"
   },
   "g12-ch2-ex2.9-q23": {
     "status": "repaired",
@@ -1261,13 +1261,13 @@
   },
   "g12-ch2-ex2.9-q24": {
     "status": "repaired",
-    "reason": "The numerator and denominator have equal length and opposite angles. Division cancels the lengths and subtracts the angles.",
-    "sha256": "4eae454e2b788640a4bceca9b2c1d505a5a27351c19e565d79859554c9662dc6"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "48f0dee1609a5ada8302eb30c8b46c7376259484697d7fa8f0d73204db444a21"
   },
   "g12-ch2-ex2.9-q25": {
     "status": "repaired",
-    "reason": "The two constant terms cancel. A repeated zero counts as just one distinct root.",
-    "sha256": "d32396169075ed7d9f04ea7a981ac1cd227d47b2a3b21b5b4514aa29fd92a771"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · zero has one distinct root and no argument",
+    "sha256": "169f55815f59ae002ba3de83f0ed6d8689dd30dfb031f4b2e054b7390cef19c7"
   },
   "g12-ch2-example-2.1": {
     "status": "repaired",
@@ -1346,13 +1346,13 @@
   },
   "g12-ch2-example-2.16": {
     "status": "repaired",
-    "reason": "Retain zero and verify all three unit roots in the original equation.",
-    "sha256": "fa6f673596f8e4938b0bb88801076bb980be7dfa218eafe445e6375512f4e57f"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "ed1d05db4feb79d36967977d8672345c91ec84f6b5d58927eddd5f11e89f949b"
   },
   "g12-ch2-example-2.17": {
     "status": "repaired",
-    "reason": "Apply the signed square-root formula to both roots and retain the Cartesian method.",
-    "sha256": "7ff39fe8482fb3a9febd52fd860f606aa11ca8665a9c0431a878ba989f974668"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-01 · explicit modulus and signed substitution, opposite roots checked by squaring",
+    "sha256": "7693ca1abb9fd9e689fc13afd333692a689dfd0657a2d41dc3aa80ce4201505b"
   },
   "g12-ch2-example-2.18": {
     "status": "repaired",
@@ -1361,13 +1361,13 @@
   },
   "g12-ch2-example-2.19": {
     "status": "repaired",
-    "reason": "For |3z−5+i|=4 factor out three. The subtracted centre is (5/3,−1/3) and the radius is 4/3.",
-    "sha256": "89624acd1ce125a5801e1edb8bd40bd7107dbad845e4a038fb37018c30bfb597"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · normalise before comparing the centre and positive radius, preserve boundary conditions",
+    "sha256": "9cc55143c8e5b79e6cbae40cc41c38b88ea720f560dc3c3fda114931e1832327"
   },
   "g12-ch2-example-2.20": {
     "status": "repaired",
-    "reason": "Compare |z+2−i|=2 with the circle form, then restore <2. The open disk has centre (−2,1), radius 2 and excludes its boundary.",
-    "sha256": "f9588b442bd9bb4cb7fb13b6e597a9ea9e22888be48fdc5dec552306c8e5c2bd"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · normalise before comparing the centre and positive radius, preserve boundary conditions",
+    "sha256": "2340f48e4085c5a4c5839dd70a4091af844c3b14e6eecea9991b9297b34aebc6"
   },
   "g12-ch2-example-2.21": {
     "status": "repaired",
@@ -1376,18 +1376,18 @@
   },
   "g12-ch2-example-2.22": {
     "status": "repaired",
-    "reason": "The absolute ratio gives only a reference angle. The signs of cosine and sine select the correct direction for each point.",
-    "sha256": "a7c9b319ec2858d397c987a499d56bb83bec8cfec989afcdae27750c478c9c64"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "4dc8d754ddff6fe7f1aef5f02ad0a2bd28676a4ed51b7903aec493f00ae78d5a"
   },
   "g12-ch2-example-2.23": {
     "status": "repaired",
-    "reason": "Convert −1−i and 1+i√3 by radius and reference angle. Quadrants III and I give −3π/4 and π/3, with radii √2 and 2.",
-    "sha256": "c1058b149d352b5324d14371dab1aadb94d731c94bbcc1d5b8c327f2cecb477c"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "d4e048df702b6e0cd0bba895a9ea136c85b9082a1895f4f1d0f01a097285c8ab"
   },
   "g12-ch2-example-2.24": {
     "status": "repaired",
-    "reason": "Subtract the denominator angle from π for −2/(1+i√3). The result 2π/3 is already principal.",
-    "sha256": "d4933930c50ddeb8411cdf12025113ddc20c4b7567dea5b975c16c9624626747"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "ca6f38557936c62f6741ec099fa7eee3ddd6176f70a99f1bd3c710e2bdb9b8a2"
   },
   "g12-ch2-example-2.25": {
     "status": "repaired",
@@ -1401,8 +1401,8 @@
   },
   "g12-ch2-example-2.27": {
     "status": "repaired",
-    "reason": "Conjugate (z−1)/(z+1) and separate components. At π/2 use zero real and positive imaginary parts, avoiding undefined tan(π/2). The unit circle requires y>0 and z≠±1.",
-    "sha256": "dcd59fd82c47213cef2e655d135c8fb631c8a26e3b30dadb67382f8b967a9aa3"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-04 · conjugate product, polar direction, positive denominator and exact arc",
+    "sha256": "5913967742903ff68a1bebdb1cca5c18014970665de94079e762ea69f11c386a"
   },
   "g12-ch2-example-2.28": {
     "status": "repaired",
@@ -1421,33 +1421,33 @@
   },
   "g12-ch2-example-2.31": {
     "status": "repaired",
-    "reason": "Multiply the angle by the exponent and subtract whole turns. The radius is raised to the power separately.",
-    "sha256": "8ed2da08e4861643b8745af925a8964737bf09b70c62e5e89869bfc3cde6fc35"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
+    "sha256": "30a8943e8e7c58a93d7a2855f90fb2d8a779cf27263f4d6033c8f1778d1c1ca3"
   },
   "g12-ch2-example-2.32": {
     "status": "repaired",
-    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
-    "sha256": "fcb47d2ad3937d6fcaeb95e54670759b3a17e3ec0d1d4b91101b3565cd78c782"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "4b60f8e720bda40d5298a4d270cffffe13a022e56c0404820ade24aa0b6d9b9d"
   },
   "g12-ch2-example-2.33": {
     "status": "repaired",
-    "reason": "Here the generating fourth root is i. The symbol used for it here has a different meaning in the questions about cube roots. Multiply successively by i to check the cycle.",
-    "sha256": "3830c8e412e6a3a256857fc900d5c3db5259248badb6f46a70a6fe250ee65752"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "771d706631a0d966793f70803469cddd2baf4da66ecf028ab86002c454bbb6ab"
   },
   "g12-ch2-example-2.34": {
     "status": "repaired",
-    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
-    "sha256": "fbd8a000fb5aa69d82062f664a2e9558d88d7993aa0b7bb08bee066f6199b247"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
+    "sha256": "3db03b7634b7e7960a82d3e88a97ae7584abf215862dfd62179d8fdb92a9d639"
   },
   "g12-ch2-example-2.35": {
     "status": "repaired",
-    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
-    "sha256": "ca47add205500ce1f6ef27baaae8fb632f2679432559ed1227097b89dd5a1d68"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 and C2-05 · first quadrant then three exact polar roots",
+    "sha256": "76da848005fbeb965caa974b16a93ac9008d296b4759cb1107a489f2f58ca210"
   },
   "g12-ch2-example-2.36": {
     "status": "repaired",
-    "reason": "Rotate once more in the same direction. Both new vertices lie on the given circle. Reversing the order simply interchanges their labels.",
-    "sha256": "c3a4f951ccbb32d24da8fa1b96e1df678de28c65036f0196dccf8e7ee3ef975d"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · compare the boundary circle before the distance or rotation argument",
+    "sha256": "534e019481f2da85d84ef42262486152709b1406a4b8f0eaa91d5fe5a99015b1"
   },
   "g12-ch2-ex2.7-q3-ii": {
     "status": "repaired",
