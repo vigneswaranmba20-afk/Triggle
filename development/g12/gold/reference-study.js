@@ -2298,12 +2298,17 @@ window.ReferenceStudy = (() => {
     return {id,start,question,check,symbol,min,max,hint,step:1,draw:v=>planeView(id,v,proof)};
   }
 
-  function planeView(id,v,proof) {
+  function planeDrawing() {
     const path=(d,cls='')=>`<path class="${cls}" d="${d}"/>`;
     const label=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
     const point=(x,y)=>`<circle cx="${x}" cy="${y}" r="4" stroke="none" fill="#793974"/>`;
     const face=d=>`<path fill="#d9eee6" stroke-width="1.5" d="${d}Z"/>`;
     const view=(body,result,reason)=>({drawing:`<svg role="img" viewBox="0 0 300 196">${body}</svg>`,result,reason});
+    return {path,label,point,face,view};
+  }
+
+  function planeView(id,v,proof) {
+    const {path,label,point,face,view}=planeDrawing();
     if(id==='normal'){
       const p=proof?3:v,y=158-23*p,x=150+(proof?26*v:0);
       return view(face(`M30 ${y+17}h190l50 -34H80`)+path(`M150 158V${y}`,'guide')+
@@ -2363,7 +2368,123 @@ window.ReferenceStudy = (() => {
   }
 
 
+  const distanceRoutes = new Set(['point-plane','separation','family','mirror','meeting']
+    .flatMap(id=>['formulas','theorems'].map(group=>'library-6/'+group+'/'+id)));
+
+  function distanceLesson(route) {
+    const [,group,id]=route.split('/');
+    const proof=group==='theorems';
+    const [symbol,min,max,start,hint,question,...check]={
+      'formulas/point-plane':['k',-3,3,2,tex`O=(0,0,0),\quad 3x+4y=5k`,
+        T('Reverse the sign of k. Does the distance change?', 'k இன் குறியை மாற்றுக. தொலைவு மாறுமா?'),
+        T('Why divide by five?', 'ஐந்தால் ஏன் வகுக்கிறோம்?'),tex`|(3,4,0)|=\sqrt{9+16}=5`,
+        T('Dividing by the normal length converts the equation value to a distance.', 'செங்குத்து வெக்டரின் நீளத்தால் வகுத்தால் தொலைவு கிடைக்கும்.'),'theorems/point-plane'],
+      'theorems/point-plane':['x',-3,3,2,tex`P=(x,0,3),\quad Q=(0,0,1)`,
+        T('Slide P. When is Q the nearest point on z = 1?', 'P ஐ நகர்த்துக. எப்போது z = 1 தளத்தில் Q மிக அருகில் இருக்கும்?'),
+        T('Why is the perpendicular shortest?', 'செங்குத்து ஏன் மிகச் சிறியது?'),tex`PQ^2=x^2+4\ge4`,
+        T('Any sideways displacement adds a positive square.', 'பக்கவாட்டில் நகர்ந்தால் நேர்ம வர்க்கம் கூடும்.'),'formulas/separation'],
+      'formulas/separation':['h',0,6,5,tex`x=3,\quad 2x=2h`,
+        T('When do the two planes coincide?', 'இரு தளங்களும் எப்போது ஒன்றும்?'),
+        T('Why compare 3 with h?', '3 ஐ ஏன் h உடன் ஒப்பிடுகிறோம்?'),tex`2x=2h\Rightarrow x=h`,
+        T('Divide both sides by two to match the normals.', 'செங்குத்து வெக்டர்கள் சமமாக இரு பக்கங்களையும் இரண்டால் வகுக்கவும்.'),'theorems/separation'],
+      'theorems/separation':['y',-3,3,1,tex`x=3,\quad x=5,\quad P=(3,y,0)`,
+        T('Move P along the first plane. Does the gap change?', 'முதல் தளத்தில் P ஐ நகர்த்துக. இடைவெளி மாறுமா?'),
+        T('Which coordinate controls the distance?', 'எந்த ஆயம் தொலைவைத் தீர்மானிக்கிறது?'),tex`\delta=|5-3|=2`,
+        T('Only the step along the common normal counts.', 'பொதுச் செங்குத்துத் திசையில் உள்ள நகர்வு மட்டுமே தேவை.'),'formulas/point-plane'],
+      'formulas/family':['λ',-4,4,2,tex`F_1=x,\ F_2=y,\quad x+\lambda y=0`,
+        T('Rotate the plane. Which line stays inside it?', 'தளத்தைச் சுழற்றுக. எந்தக் கோடு அதில் நிலைத்திருக்கும்?'),
+        T('Does every height work?', 'எல்லா உயரங்களும் பொருந்துமா?'),tex`(0,0,z)\Rightarrow 0+\lambda(0)=0`,
+        T('Every point on the z axis satisfies every equation.', 'z அச்சின் ஒவ்வொரு புள்ளியும் எல்லாச் சமன்பாடுகளையும் நிறைவு செய்யும்.'),'theorems/family'],
+      'theorems/family':['α',-4,4,0,tex`\alpha x+y=0,\quad\beta=1`,
+        T('At α = 0, which original plane returns?', 'α = 0 எனில் எந்த மூலத் தளம் கிடைக்கும்?'),
+        T('Why keep the second plane separately?', 'இரண்டாம் தளத்தை ஏன் தனியே வைக்கிறோம்?'),tex`\lambda=\dfrac1\alpha,\quad\alpha\ne0`,
+        T('Division by zero would lose the plane y = 0.', 'பூச்சியத்தால் வகுக்க முடியாது. எனவே y = 0 தளத்தைத் தனியே சேர்க்கவும்.'),'formulas/family'],
+      'formulas/mirror':['h',-2,4,3,tex`U=(2,0,h),\quad z=1`,
+        T('Move U across the mirror. Where does V go?', 'U ஐத் தளத்தின் மறுபக்கம் நகர்த்துக. பிம்பம் V எங்கே செல்லும்?'),
+        T('Which point stays fixed?', 'எந்தப் புள்ளி மாறாது?'),tex`h=1\Rightarrow U=V=(2,0,1)`,
+        T('A point on the mirror is its own image.', 'தளத்திலுள்ள புள்ளியே அதன் பிம்பம்.'),'theorems/mirror'],
+      'theorems/mirror':['p',0,4,2,tex`U=(2,0,3),\quad z=p`,
+        T('Raise the mirror one unit. How far does V move?', 'தளத்தை ஓரலகு உயர்த்துக. V எவ்வளவு நகரும்?'),
+        T('Why does V rise two units?', 'V ஏன் இரு அலகுகள் உயரும்?'),tex`z_V=2p-3`,
+        T('The moving foot must remain the midpoint.', 'நகரும் செங்குத்தின் அடி நடுப்புள்ளியாகவே இருக்க வேண்டும்.'),'formulas/point-plane'],
+      'formulas/meeting':['m',-2,2,1,tex`(t,0,1+mt),\quad z=0`,
+        T('Flatten the line. Can it still reach z = 0?', 'கோட்டின் சாய்வைப் பூச்சியமாக்குக. அது z = 0 தளத்தைச் சந்திக்குமா?'),
+        T('Which step gives the meeting point?', 'எந்த மதிப்பில் வெட்டுப்புள்ளி கிடைக்கும்?'),tex`1+mt=0\Rightarrow t=-\dfrac1m,\quad m\ne0`,
+        T('Substitute this value into all three coordinates.', 'இந்த மதிப்பை மூன்று ஆயங்களிலும் பிரதியிடுக.'),'theorems/meeting'],
+      'theorems/meeting':['m',-2,2,0,tex`(t,0,mt),\quad z=0`,
+        T('This line starts on the plane. What if m is zero?', 'கோடு தளத்தில் தொடங்குகிறது. m பூச்சியமானால் என்ன ஆகும்?'),
+        T('Why are there infinitely many common points?', 'எண்ணற்ற பொதுப்புள்ளிகள் ஏன் உள்ளன?'),tex`m=0\Rightarrow mt=0\quad\forall t`,
+        T('The base is on the plane and the direction has no vertical component.', 'தொடக்கப் புள்ளி தளத்தில் உள்ளது. திசையில் செங்குத்துக் கூறு இல்லை.'),'theorems/contained']
+    }[group+'/'+id];
+    return {id,symbol,min,max,start,hint,question,check,step:1,draw:v=>distanceView(id,v,proof)};
+  }
+
+  function distanceView(id,v,proof) {
+    const {path,label,point,face,view}=planeDrawing();
+    const horizontal=y=>face(`M24 ${y+12}H232L276 ${y-12}H68`);
+    const vertical=x=>path(`M${x} 16V180`);
+    if(id==='point-plane' && !proof){
+      // In the xy section the foot is k times the unit normal (3/5,4/5).
+      const x=150+15*v,y=98-20*v;
+      return view(path(`M${x-44} ${y-33}l88 66`)+path(`M150 98L${x} ${y}`,'guide')+
+        point(150,98)+point(x,y)+label(v?130:115,98,v?'O':'O = H')+(v?label(x+15,y-9,'H'):''),
+        [tex`3x+4y=${5*v}`,tex`\delta=\dfrac{|${5*v}|}{5}=${Math.abs(v)}`],
+        v?T('Top view. OH is perpendicular to the plane.', 'மேல் பார்வை. OH தளத்திற்குச் செங்குத்து.'):
+          T('The plane contains the origin.', 'தளம் ஆதி வழியே செல்கிறது.'));
+    }
+    if(id==='point-plane'){
+      const x=150+28*v;
+      return view(horizontal(134)+path(`M150 134L${x} 78`,'axes')+path(`M${x} 78V134`,'guide')+
+        point(x,78)+point(x,134)+point(150,134)+label(x,62,'P')+label(150,164,v?'Q':'Q = H')+(v?label(x,164,'H'):''),
+        [tex`PQ^2=${v*v}+4=${v*v+4}`,tex`PH=3-1=2`],
+        v?T('H is the foot. PQ is longer than PH.', 'H செங்குத்தின் அடி. PQ இன் நீளம் PH ஐ விட அதிகம்.'):
+          T('Q is now the foot H.', 'இப்போது Q செங்குத்தின் அடி H ஆகும்.'));
+    }
+    if(id==='separation'){
+      const x=proof?210:150+30*(v-3),y=proof?98-20*v:98;
+      return view(vertical(150)+path(`M${x} 16V180`,'accent')+path(`M150 ${y}H${x}`,'guide')+
+        point(150,y)+point(x,y)+label(136,y-8,'P')+(x===150?'':label(x+12,y-8,'H')),
+        [proof?tex`H=(5,${v},0)`:tex`2x=${2*v}\Rightarrow x=${v}`,
+         proof?tex`PH=|5-3|=2`:tex`\delta=|3-${v}|=${Math.abs(3-v)}`],
+        x===150?T('Both equations give the same plane.', 'இரு சமன்பாடுகளும் ஒரே தளத்தைத் தருகின்றன.'):
+          T('Top view. PH follows the common normal.', 'மேல் பார்வை. PH பொதுச் செங்குத்தின் திசையில் உள்ளது.'));
+    }
+    if(id==='family'){
+      const a=proof?v:1,b=proof?1:v,k=79/Math.hypot(a,b);
+      const x=-b*k,y=-a*k;
+      return view(path('M24 98H276M150 12V184','axes')+
+        path(`M${150-x} ${98-y}l${2*x} ${2*y}`,'accent')+point(150,98)+label(286,103,'x')+label(166,16,'y'),
+        [tex`\vec n=(${a},${b},0)`,tex`\vec n\cdot\hat k=0`],
+        proof&&!v?T('The second plane y = 0 appears.', 'இரண்டாம் தளம் y = 0 கிடைக்கிறது.'):
+          T('Looking down the z axis, the common line appears as a dot.', 'z அச்சின் வழியே பார்க்கும்போது பொதுக்கோடு ஒரு புள்ளியாகத் தெரியும்.'));
+    }
+    if(id==='mirror'){
+      const h=proof?3:v,p=proof?v:1,image=2*p-h;
+      const Y=z=>116-18*z;
+      return view(horizontal(Y(p))+path(`M150 ${Y(h)}V${Y(image)}`,'guide')+
+        point(150,Y(h))+point(150,Y(p))+point(150,Y(image))+
+        (h===p?label(150,Y(p)-20,'U = H = V'):label(130,Y(h)+5,'U')+label(172,Y(p)+5,'H')+label(130,Y(image)+5,'V')),
+        [tex`t=${p}-(${h})=${p-h}`,tex`V=(2,0,${image})`],
+        h===p?T('The point is on the mirror.', 'புள்ளி தளத்தில் உள்ளது.'):
+          T('H is halfway between U and V.', 'U, V இன் நடுப்புள்ளி H ஆகும்.'));
+    }
+    // INFINITY linePlane with unit normal k. Check the denominator first.
+    const h=proof?0:1,y=98-32*h,w=v?62/Math.abs(v):112;
+    const t=v?-h/v:null;
+    const step=Math.abs(t)===0.5?(t<0?'-':'')+tex`\dfrac12`:t;
+    return view(horizontal(98)+path(`M${150-w} ${y+v*w}L${150+w} ${y-v*w}`,'accent')+
+      point(150,y)+(t===null?'':point(150+32*t,98)+label(150+32*t+(v<0?18:-18),86,'U'))+
+      label(248,134,'z = 0'),
+      [tex`\vec b\cdot\hat k=${v}`,t===null?(h?tex`1\ne0`:tex`0=0`):
+        tex`U=(${step},0,0),\quad t=${step}`],
+      t!==null?T('U is the only intersection.', 'U மட்டுமே வெட்டுப்புள்ளி.'):
+      h?T('Parallel and disjoint. No solution.', 'இணையானவை. பொதுப்புள்ளி இல்லை.'):
+        T('Every point of the line lies in the plane.', 'கோட்டின் எல்லாப் புள்ளிகளும் தளத்தில் உள்ளன.'));
+  }
+
+
   const vectorRoutes = new Set([
+    ...distanceRoutes,
     ...planeRoutes,
     ...lineRoutes,
     ...identityRoutes,
@@ -2473,6 +2594,7 @@ window.ReferenceStudy = (() => {
 
 
   function vectorLesson(route) {
+    if (distanceRoutes.has(route)) return distanceLesson(route);
     if (planeRoutes.has(route)) return planeLesson(route);
     if (lineRoutes.has(route)) return lineLesson(route);
     if (identityRoutes.has(route)) return identityLesson(route);

@@ -852,9 +852,14 @@ def check_chapter_six_labs(page):
         for group in ('formulas', 'theorems')}
     assert len(planes) == 15 and not expected & planes
     expected |= planes
+    distances = {'library-6/'+group+'/'+topic
+                 for topic in ('point-plane', 'separation', 'family', 'mirror', 'meeting')
+                 for group in ('formulas', 'theorems')}
+    assert len(distances) == 10 and not expected & distances
+    expected |= distances
     routes = page.evaluate("""() => GoldBooks[6].flatMap(item =>
         Object.keys(item.groups).map(group => 'library-6/'+group+'/'+item.id))""")
-    assert len(expected) == 67 and len(set(routes) - expected) == 10
+    assert len(routes) == len(expected) == 77 and set(routes) == expected
     assert set(page.evaluate('Array.from(ReferenceStudy.vectorRoutes)')) == expected
     main = page.locator('main')
     for width, height in ((360, 802), (390, 844), (412, 915)):
@@ -878,7 +883,19 @@ def check_chapter_six_labs(page):
                 slider = box.locator('input')
                 slider.press('Home')
                 topic = route.split('/')[-1]
+                theorem = '/theorems/' in route
                 cases = {
+                    'point-plane': [(v, [f'={v*v+4}', '=2'] if theorem else
+                                     [f'={5*v}', f'={abs(v)}']) for v in (-3, 0, 3)],
+                    'separation': ([(v, [f'=(5,{v},0)', '=2']) for v in (-3, 0, 3)] if theorem else
+                                   [(h, [f'={h}', f'={abs(3-h)}']) for h in (0, 3, 5)]),
+                    'family': [(v, [f'=({v},1,0)' if theorem else f'=(1,{v},0)', '=0'])
+                               for v in (-4, 0, 4)],
+                    'mirror': ([(p, [f'={p-3}', f'=(2,0,{2*p-3})']) for p in (0, 3, 4)] if theorem else
+                               [(h, [f'={1-h}', f'=(2,0,{2-h})']) for h in (-2, 1, 3)]),
+                    'meeting': [(m, [f'={m}', answer]) for m, answer in zip(range(-2, 3),
+                                ['=0', '=0', '0=0', '=0', '=0'] if theorem else
+                                [r'=\dfrac12', '=1', r'1\ne0', '=-1', r'=-\dfrac12'])],
                     'normal': ([(x, [f'=({x},0,3)', '=3']) for x in (-3, 0, 3)]
                                if '/theorems/' in route else [(p, [f'=(0,0,{p})', f'={p}']) for p in (0, 4, 5)]),
                     'cartesian': [(t, [f'={6*t}', f'=({2*t},{3*t},{6*t})']) for t in (-2, 0, 1)],

@@ -479,23 +479,31 @@ For a point u with coordinates indexed one and a plane of nonzero normal n and c
 =\vec n=(a,b,c),\quad L=\sqrt{a^2+b^2+c^2};;\delta=\dfrac{|ax_1+by_1+cz_1-p|}L
 For the origin and plane with constant term d the numerator becomes the modulus of d.|ஆதிக்கும் மாறிலி உறுப்பு d உடைய தளத்துக்கும் தொகுதி d இன் மட்டு.
 =ax+by+cz+d=0\implies\delta_O=\dfrac{|d|}{L}
+?The residual is what remains after substituting the point and subtracting the right side. Its sign tells which side of the plane contains the point. Divide by the normal length before taking the absolute value.|புள்ளியின் ஆயங்களைப் பிரதியிட்டு வலப்பக்க மதிப்பைக் கழித்தால் கிடைப்பது மீதம். அதன் குறி புள்ளி தளத்தின் எப்பக்கத்தில் உள்ளது என்பதைக் காட்டும். செங்குத்து வெக்டரின் நீளத்தால் வகுத்துத் தனிமதிப்பு எடுக்கவும்.
+=s=\dfrac{\vec u\cdot\vec n-p}{L},\qquad\delta=|s|
 !Project displacement from any plane point onto the unit normal and take its absolute value.|தளத்தின் ஏதேனும் புள்ளியிலிருந்து இடப்பெயர்ச்சியை அலகுச் செங்குத்தில் வீழ்த்தி மட்டு எடுக்க.
 >Choose a plane point q. Tangential travel cannot change normal displacement.|தளப்புள்ளி q தேர்க. தளத்தில் நகர்ந்தாலும் செங்குத்து இடப்பெயர்ச்சி மாறாது.
 =(\vec u-\vec q)\cdot\hat n=\dfrac{\vec u\cdot\vec n-p}L
 >The foot cancels all tangential travel. This connector is shortest by Pythagoras.|செங்குத்து அடியில் தளத்திசை நகர்வு நீங்கும். பிதாகரஸ் விதியால் இந்த இணைப்பே மீச்சிறியது.
 +Normalising matters even at the origin.|ஆதியிலும் அலகாக்குதல் அவசியம்.
-=3x+4y=10\implies\delta_O=\dfrac{10}5=2
+=3x+4y=10,\quad O=(0,0,0)
+=L=\sqrt{3^2+4^2+0^2}=\sqrt{25}=5
+=\delta_O=\dfrac{|3(0)+4(0)-10|}5;;=\dfrac{10}5=2
 
 FT21 separation 270 297 51 6.9
 Spacing of parallel planes|இணைத் தள இடைவெளி
 First scale parallel plane equations to the same nonzero normal. With constants indexed one and two the distance is as follows.|இணைத் தளச் சமன்பாடுகளை ஒரே பூச்சியமற்ற செங்குத்துக்கு மாற்றுக. ஒன்று, இரண்டு குறியீடுள்ள மாறிலிகளுக்கு இடைத்தொலைவு கீழே.
 =ax+by+cz+d_i=0;;\delta=\dfrac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}}
+?If the normals point in opposite directions, change the sign of the whole second equation first. Once the normals match, equal constants mean the planes coincide.|செங்குத்து வெக்டர்கள் எதிர்த்திசையில் இருந்தால் முதலில் இரண்டாம் சமன்பாடு முழுவதன் குறியையும் மாற்றுக. செங்குத்து வெக்டர்கள் சமமான பின் மாறிலிகளும் சமமெனில் தளங்கள் ஒன்றும்.
+=-2x=-10\Rightarrow 2x=10
 !Take any point on the first plane and evaluate its distance to the second.|முதல் தளத்தின் ஒரு புள்ளியிலிருந்து இரண்டாவதற்குத் தொலைவு காண்க.
 >At the chosen point the shared linear part equals the negative of the first constant.|தேர்ந்த புள்ளியில் பொது நேரியல் பகுதி முதல் மாறிலியின் எதிரெண்.
 =ax_1+by_1+cz_1+d_2=d_2-d_1
 >This residual is independent of the chosen point. Normalise and take its magnitude.|எஞ்சியது தேர்ந்த புள்ளியைச் சாராது. அலகாக்கி மட்டு எடுக்க.
 +Divide the second equation by two first.|முதலில் இரண்டாம் சமன்பாட்டை இரண்டால் வகுக்க.
-=x=3,\quad 2x=10\implies\delta=|3-5|=2
+=x=3,\qquad 2x=10
+=x=\dfrac{10}2=5
+=\delta=|3-5|=|-2|=2
 
 FT22 family 271-272 298-299 53 6.9
 Planes through a common line|பொதுக் கோடு வழிச் செல்லும் தளங்கள்
@@ -504,13 +512,19 @@ For nonparallel planes write their left sides as F with indices one and two. The
 =\alpha F_1+\beta F_2=0,\quad(\alpha,\beta)\ne(0,0)
 For a nonzero first coefficient divide through by it. The remaining case is the second plane itself.|முதல் கெழு பூச்சியமற்றதெனில் அதனால் வகுக்க. எஞ்சும் நிலை இரண்டாவது தளமே.
 =F_1+\lambda F_2=0,\quad \lambda=\dfrac\beta\alpha
+?For the coordinate planes x = 0 and y = 0 the common line is the z axis. Viewed along that axis, each plane looks like a line through the origin.|x = 0, y = 0 என்ற ஆயத் தளங்களின் பொதுக்கோடு z அச்சு. அந்த அச்சின் வழியே பார்த்தால் ஒவ்வொரு தளமும் ஆதி வழிச் செல்லும் கோடாகத் தெரியும்.
+=\alpha x+\beta y=0,\quad\vec n=(\alpha,\beta,0)
+=\vec n\cdot\hat k=0
 !Both expressions vanish on the line. Every normal perpendicular to its direction is in the span of the two normals.|கோட்டில் இரு கோவைகளும் பூச்சியம். அதன் திசைக்குச் செங்குத்தான ஒவ்வொரு வெக்டரும் இரு செங்குத்துகளின் விரிப்பில் உள்ளது.
 >Find a shared point q by solving both equations. Adding any multiple of v to it stays in both planes.|இரு சமன்பாடுகளையும் தீர்த்துப் பொதுப்புள்ளி q காண்க. v இன் எந்த மடங்கையும் அதனுடன் சேர்த்தாலும் இரு தளங்களிலும் அமையும்.
 =\vec r=\vec q+t\vec v,\quad t\in\mathbb R
 >The new normal fixes orientation and q fixes its constant. Divide by α when nonzero to recover the textbook form. Keep the second plane separately when α vanishes.|புதிய செங்குத்து திசையையும் q மாறிலியையும் தீர்மானிக்கும். α பூச்சியமல்ல எனில் அதனால் வகுக்க நூல் வடிவம் கிடைக்கும். பூச்சியமெனில் இரண்டாம் தளத்தைத் தனியே சேர்க்க.
 =F_1+\lambda F_2=0,\quad\lambda=\dfrac\beta\alpha
 +This plane contains the vertical axis.|இத்தளம் செங்குத்து அச்சைக் கொண்டது.
-=F_1=x,\quad F_2=y\implies x+2y=0
+=F_1=x,\quad F_2=y,\quad\lambda=2
+=F_1+2F_2=0\Rightarrow x+2y=0
++Check any point on the common line. The height z is unrestricted.|பொதுக்கோட்டின் ஏதேனும் புள்ளியைச் சோதிக்கவும். உயரம் z க்குக் கட்டுப்பாடு இல்லை.
+=(0,0,z)\Rightarrow 0+2(0)=0
 
 FT mirror 273-274 300-301 55 6.9 mirror
 Reflection in a plane|தளத்தில் பிம்பம்
@@ -518,12 +532,18 @@ The image v of point u across a plane with nonzero normal n and constant p lies 
 =\vec r\cdot\vec n=p,\quad t=\dfrac{p-\vec u\cdot\vec n}{|\vec n|^2};;\vec H=\vec u+t\vec n,\quad\vec v=\vec u+2t\vec n
 With normal components a, b, c add each component times twice t to the corresponding coordinate. The factor two is used once.|செங்குத்தின் உறுப்புகள் a, b, c எனில் அவற்றைத் தனித்தனியே 2t ஆல் பெருக்கி உரிய ஆயங்களுடன் கூட்டுக. இரண்டு என்ற காரணியை ஒரு முறை மட்டுமே பயன்படுத்துக.
 =v_1=u_1+2ta,\quad v_2=u_2+2tb;;v_3=u_3+2tc
+?The foot H is halfway from U to its image V. Travel from U to H, then take the same step again. For a horizontal plane only the height changes.|U க்கும் அதன் பிம்பம் V க்கும் நடுவில் செங்குத்தின் அடி H உள்ளது. U இலிருந்து H வரை சென்று அதே திசையில் அதே தொலைவை மீண்டும் கடக்கவும். கிடைத் தளத்திற்கு உயரம் மட்டுமே மாறும்.
+=\vec v-\vec H=\vec H-\vec u;;\vec v=2\vec H-\vec u
 !Substitute the normal line into the plane. Double the step to the foot.|செங்குத்துக் கோட்டைத் தளத்தில் பிரதியிடுக. அடிவரை நகர்வை இரட்டிப்பாக்குக.
 >The foot differs from u by a multiple of the normal. Solve the linear equation for that multiple.|அடிப்புள்ளி u இலிருந்து செங்குத்தின் மடங்கால் வேறுபடும். அந்த மடங்குக்கு நேரிய சமன்பாட்டைத் தீர்க்க.
 =\vec u\cdot\vec n+t|\vec n|^2=p;;\vec H=\dfrac{\vec u+\vec v}2
 >The midpoint lies on the plane and the joining segment is normal. A point already on the plane remains fixed.|நடுப்புள்ளி தளத்தில் உள்ளது. இணைப்புக் கோட்டுத்துண்டு செங்குத்து. தளத்திலுள்ள புள்ளி மாறாது.
 +Reflecting across height one reverses the signed offset two.|உயரம் ஒன்றில் பிரதிபலித்தால் இரண்டாக உள்ள விலகலின் குறி மாறும்.
-=z=1,\quad(2,0,3)\mapsto(2,0,-1)
+=z=1,\quad U=(2,0,3),\quad\vec n=\hat k
+=t=\dfrac{1-3}{1}=-2
+=H=(2,0,3-2)=(2,0,1)
+=z_V=3+2(-2)=-1
+=V=(2,0,-1)
 
 FT23 meeting 274-275 301-302 56 6.9
 Meeting point of a line and a plane|கோடும் தளமும் சந்திக்கும் புள்ளி
@@ -531,9 +551,14 @@ A line based at a with direction b meets a plane with normal n and constant p in
 =\vec r=\vec a+t\vec b,\quad\vec r\cdot\vec n=p;;\vec b\cdot\vec n\ne0;;t=\dfrac{p-\vec a\cdot\vec n}{\vec b\cdot\vec n}
 The required position vector u is obtained by taking this step from a.|a இலிருந்து இந்த இடப்பெயர்ச்சியால் தேவையான நிலை வெக்டர் u கிடைக்கும்.
 =\vec u=\vec a+\dfrac{p-\vec a\cdot\vec n}{\vec b\cdot\vec n}\vec b
+?Check the denominator first. When it is zero, the line has no motion along the normal. Test its base point to distinguish a line in the plane from a parallel line outside it.|முதலில் பகுதியைச் சோதிக்கவும். அது பூச்சியமெனில் கோட்டிற்குச் செங்குத்து வெக்டர் திசையில் நகர்வு இல்லை. கோடு தளத்தில் உள்ளதா அல்லது வெளியே இணையாக உள்ளதா எனத் தொடக்கப் புள்ளியைச் சோதிக்கவும்.
+=\vec b\cdot\vec n=0,\quad\vec r\cdot\vec n=\vec a\cdot\vec n
 !Insert the line in the plane equation. Divide by the nonzero direction dot normal and substitute back.|தளச் சமன்பாட்டில் கோட்டைப் பிரதியிடுக. பூச்சியமற்ற புள்ளிப் பெருக்கலால் வகுத்து மீண்டும் பிரதியிடுக.
 >The coefficient of t is the rate of change in the plane expression. Only a nonzero rate determines a single parameter.|t இன் கெழு தளக் கோவையின் மாற்ற வீதம். பூச்சியமற்ற வீதம் மட்டுமே ஒரே துணையலகைத் தரும்.
 =t(\vec b\cdot\vec n)=p-\vec a\cdot\vec n
 >At zero rate the whole line lies in the plane if the right side is zero. Otherwise no point lies in it. A cross-product test would wrongly exclude a perpendicular line.|வீதம் பூச்சியமெனில் வலப்பக்கமும் பூச்சியமாகும்போது முழுக்கோடும் தளத்தில் அமையும். இல்லையேல் சந்திப்பில்லை. குறுக்குப் பெருக்கல் சோதனை செங்குத்துக் கோட்டையே தவறாக நீக்கும்.
 +A normal line meets the plane once although the cross product vanishes.|குறுக்குப் பெருக்கல் பூச்சியமானாலும் செங்குத்துக் கோடு தளத்தை ஒருமுறை சந்திக்கும்.
-=\vec r=t\hat k,\quad z=3\implies t=3
+=\vec r=t\hat k,\quad z=3
+=\vec a=\vec0,\quad\vec b=\vec n=\hat k
+=\vec b\cdot\vec n=1,\quad t=\dfrac{3-0}{1}=3
+=\vec u=3\hat k=(0,0,3)
