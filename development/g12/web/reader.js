@@ -917,6 +917,7 @@ function home(){
 function eurekaLessons(){
   const panel=el('details','','eureka-lessons');
   const lessons=[
+    ['01',T('The Invisible Turn','கண்ணுக்குத் தெரியாத திருப்பம்'), '2:05'],
     ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
     ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
     ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44'],
@@ -1009,7 +1010,7 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
-      if(id==='05'||id==='10'||id==='11'){
+      if(id==='01'||id==='05'||id==='10'||id==='11'){
         const track=el('track');
         track.kind='captions';
         track.srclang='en';
