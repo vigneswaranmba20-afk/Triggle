@@ -918,7 +918,6 @@ function eurekaLessons(){
   const panel=el('details','','eureka-lessons');
   const lessons=[
     ['01',T('The Invisible Turn','கண்ணுக்குத் தெரியாத திருப்பம்'), '2:05'],
-    ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
     ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
     ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44'],
     ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '1:00'],
@@ -1032,15 +1031,8 @@ function eurekaLessons(){
     panel.append(button);
   }
   panel.append(stage,message);
-  panel.ontoggle=()=>{
-    if(!panel.open)return stop();
-    if(panel.isConnected&&canPrime()&&!stage.querySelector('video')){
-      // Give episode 05 a head start on shared links.
-      const priority=lessons.find(([id])=>id==='05');
-      if(priority)prime(...priority);
-      for(const [id,title] of [...lessons].reverse())prime(id,title);
-    }
-  };
+  // Prime only the pressed lesson. Parallel metadata loads compete with seeks on mobile.
+  panel.ontoggle=()=>{if(!panel.open)stop();};
   panel.disposeEureka=stop;
   return panel;
 }

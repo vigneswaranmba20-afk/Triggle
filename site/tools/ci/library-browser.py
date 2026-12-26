@@ -19,6 +19,7 @@ class Handler(SimpleHTTPRequestHandler):
 # Owner-requested Chapter 2 retirement. Keep an independent list so removing
 # a filename from the build cleanup cannot silently weaken this publication gate.
 RETIRED_CHAPTER_TWO_MEDIA = (
+    'eureka-platinum-02.mp4',
     'imaginary-unit-v5.mp4',
     'eureka-02-rectangular-form.mp4',
     'eureka-03-equality-gold.mp4',
@@ -58,7 +59,7 @@ def verify_no_chapter_two_media(stage, url):
             except HTTPError as error:
                 status = error.code
             assert status == 404, (asset_url, status)
-    print('PASS all 13 retired Chapter 2 videos absent from public/teacher outputs and URLs', flush=True)
+    print('PASS all 14 retired Chapter 2 videos absent from public/teacher outputs and URLs', flush=True)
 
 
 def main():
