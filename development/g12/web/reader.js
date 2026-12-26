@@ -920,12 +920,12 @@ function eurekaLessons(){
     ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
     ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
     ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44'],
-    ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '2:46'],
+    ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '1:00'],
     ['06',T('The Magic Mirror','மாயக் கண்ணாடி'), '1:45'],
     ['07',T('The Invisible Ruler','கண்ணுக்குத் தெரியாத அளவுகோல்'), '1:35'],
     ['08',T('The Invisible Bridge','கண்ணுக்குத் தெரியாத பாலம்'), '0:48'],
     ['09',T('The Impossible Hideout','சாத்தியமற்ற மறைவிடம்'), '1:05'],
-    ['10',T('The Secret Compass','ரகசியத் திசைகாட்டி'), '0:59'],
+    ['10',T('The Secret Compass','ரகசியத் திசைகாட்டி'), '1:00'],
     ['11',T('The Laser Duel','லேசர் மோதல்'), '1:04']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
@@ -936,13 +936,18 @@ function eurekaLessons(){
   message.setAttribute('role','status');
   // Stay idle on the chapter page. Only an explicit expansion signals interest.
   const prepared=new Map();
+  // Keep primed video, playback and captions on the same cut for returning viewers.
+  const revisions={'05':'c7f042d8','06':'b1ddd6cb','10':'437b6e46'};
+  function lessonAsset(id,extension){
+    return 'eureka-platinum-'+id+extension+(revisions[id]?'?v='+revisions[id]:'');
+  }
   function prepare(id,title){
     const player=el('video');
     player.controls=true;
     player.playsInline=true;
     player.setAttribute('aria-label',title);
     player.preload='metadata';
-    player.src='eureka-platinum-'+id+'.mp4';
+    player.src=lessonAsset(id,'.mp4');
     return player;
   }
   function release(player){
@@ -1004,12 +1009,12 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
-      if(id==='10'||id==='11'){
+      if(id==='05'||id==='10'||id==='11'){
         const track=el('track');
         track.kind='captions';
         track.srclang='en';
         track.label='English';
-        track.src='eureka-platinum-'+id+'.en.vtt';
+        track.src=lessonAsset(id,'.en.vtt');
         player.append(track);
       }
       player.preload='auto';
@@ -1029,7 +1034,7 @@ function eurekaLessons(){
   panel.ontoggle=()=>{
     if(!panel.open)return stop();
     if(panel.isConnected&&canPrime()&&!stage.querySelector('video')){
-      // Give the largest opening sample (05) a head start on shared links.
+      // Give episode 05 a head start on shared links.
       const priority=lessons.find(([id])=>id==='05');
       if(priority)prime(...priority);
       for(const [id,title] of [...lessons].reverse())prime(id,title);
