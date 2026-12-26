@@ -40,6 +40,7 @@ LAB_ROUTES = (
 # Owner-directed student retirement, 20 December 2026. These exact former
 # output names are removed from reused builds, never from source archives.
 RETIRED_CHAPTER_TWO_MEDIA = (
+    'eureka-platinum-02.mp4',
     'imaginary-unit-v5.mp4',
     'eureka-02-rectangular-form.mp4',
     'eureka-03-equality-gold.mp4',

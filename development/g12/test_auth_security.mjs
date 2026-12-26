@@ -370,6 +370,42 @@ async function runUnitAndSecurityChecks(worker) {
   assert.equal(pubData.status, 200);
   assert.equal(pubData.headers.get('X-G12-Access-Mode'), 'PUBLIC');
 
+  // Some Pages locations ignore Range after the first request for a video.
+  const videoURL = httpsBase + '/site/g12-preview/eureka-platinum-01.mp4?v=test';
+  const videoEnv = { ...publicEnv, ASSETS: {fetch: async () => new Response(
+    new ReadableStream({ start(c) {
+      for (const part of ['012', '345', '6789']) c.enqueue(new TextEncoder().encode(part));
+      c.close();
+    }}), {headers: {'Content-Type':'video/mp4', 'Content-Length':'10', ETag:'"current"'}})}};
+  for (const [range, status, contentRange, body] of [
+    ['bytes=0-', 206, 'bytes 0-9/10', '0123456789'],
+    ['bytes=4-7', 206, 'bytes 4-7/10', '4567'],
+    ['bytes=8-', 206, 'bytes 8-9/10', '89'],
+    ['bytes=-4', 206, 'bytes 6-9/10', '6789'],
+    ['bytes=0-0', 206, 'bytes 0-0/10', '0'],
+    ['bytes=7-99', 206, 'bytes 7-9/10', '789'],
+    ['bytes=10-', 416, 'bytes */10', ''],
+    ['bytes=-0', 416, 'bytes */10', ''],
+    ['bytes=1-2,7-8', 200, null, '0123456789'],
+  ]) {
+    const res = await worker.handleRequest(new Request(videoURL, {headers:{Range:range}}), videoEnv);
+    assert.equal(res.status, status);
+    assert.equal(res.headers.get('Content-Range'), contentRange);
+    assert.equal(res.headers.get('Accept-Ranges'), 'bytes');
+    assert.equal(res.headers.get('Content-Length'), String(body.length));
+    assert.equal(await res.text(), body);
+  }
+  const stale = new Request(videoURL, {headers:{Range:'bytes=2-', 'If-Range':'"old"'}});
+  assert.equal((await worker.handleRequest(stale, videoEnv)).status, 200);
+  assert.equal((await worker.handleRequest(stale, env)).status, 401);
+  const removed = new Request(videoURL.replace('01.mp4','02.mp4'));
+  assert.equal((await worker.handleRequest(removed, videoEnv)).status, 404);
+  const partial = await worker.handleRequest(new Request(videoURL, {headers:{Range:'bytes=2-3'}}),
+    {...publicEnv, ASSETS:{fetch:async () => new Response('23', {status:206,
+      headers:{'Content-Type':'video/mp4','Content-Range':'bytes 2-3/10'}})}});
+  assert.equal(partial.status, 206);
+  assert.equal(await partial.text(), '23');
+
   // A Pages HTML fallback is valid for the navigation shell, but never for a
   // missing Grade 12 asset. Locked mode still authorizes requests before lookup.
   const missingAsset = httpsBase + '/site/g12-preview/infinity-content.js';

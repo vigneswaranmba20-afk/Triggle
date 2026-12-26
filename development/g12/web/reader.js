@@ -918,7 +918,6 @@ function eurekaLessons(){
   const panel=el('details','','eureka-lessons');
   const lessons=[
     ['01',T('The Invisible Turn','கண்ணுக்குத் தெரியாத திருப்பம்'), '2:05'],
-    ['02',T('Meet the imaginary unit i','கற்பனை அலகு i'), '1:10'],
     ['03',T('When are two complex numbers equal?','இரு கலப்பெண்கள் எப்போது சமம்?'), '1:38'],
     ['04',T('Why do i and −i have the same square?','i மற்றும் −i இன் வர்க்கங்கள் ஏன் சமம்?'), '1:44'],
     ['05',T('The Infinite Loop','முடிவில்லாச் சுழற்சி'), '1:00'],
@@ -927,7 +926,8 @@ function eurekaLessons(){
     ['08',T('The Invisible Bridge','கண்ணுக்குத் தெரியாத பாலம்'), '0:48'],
     ['09',T('The Impossible Hideout','சாத்தியமற்ற மறைவிடம்'), '1:05'],
     ['10',T('The Secret Compass','ரகசியத் திசைகாட்டி'), '1:00'],
-    ['11',T('The Laser Duel','லேசர் மோதல்'), '1:04']
+    ['11',T('The Laser Duel','லேசர் மோதல்'), '1:04'],
+    ['12',T('The Secret Identity','ரகசிய அடையாளம்'), '1:17']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
@@ -1010,7 +1010,7 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
-      if(id==='01'||id==='05'||id==='10'||id==='11'){
+      if(id==='01'||id==='05'||id==='10'||id==='11'||id==='12'){
         const track=el('track');
         track.kind='captions';
         track.srclang='en';
@@ -1032,15 +1032,8 @@ function eurekaLessons(){
     panel.append(button);
   }
   panel.append(stage,message);
-  panel.ontoggle=()=>{
-    if(!panel.open)return stop();
-    if(panel.isConnected&&canPrime()&&!stage.querySelector('video')){
-      // Give episode 05 a head start on shared links.
-      const priority=lessons.find(([id])=>id==='05');
-      if(priority)prime(...priority);
-      for(const [id,title] of [...lessons].reverse())prime(id,title);
-    }
-  };
+  // Prime only the pressed lesson. Parallel metadata loads compete with seeks on mobile.
+  panel.ontoggle=()=>{if(!panel.open)stop();};
   panel.disposeEureka=stop;
   return panel;
 }

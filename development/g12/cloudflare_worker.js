@@ -720,6 +720,56 @@ body:lang(ta) .status-row{border-radius:10px;font-size:.73rem;padding:.24rem .58
 </html>`;
 }
 
+// Pages sometimes returns the entire MP4 on a repeated Range request.
+// Keep native partial responses and stream just the requested bytes on a 200.
+function videoResponse(request, asset) {
+  if (![200, 206].includes(asset.status) || !/^video\/mp4\b/i.test(asset.headers.get('Content-Type') || '')) return asset;
+  const headers = new Headers(asset.headers);
+  headers.set('Accept-Ranges', 'bytes');
+  const full = () => new Response(asset.body, {status: asset.status, headers});
+  const range = request.headers.get('Range');
+  if (asset.status === 206 || request.method !== 'GET' || !range) return full();
+
+  const validator = request.headers.get('If-Range');
+  if (validator && (validator.startsWith('W/') ||
+      (validator !== headers.get('ETag') && validator !== headers.get('Last-Modified')))) return full();
+  const match = /^bytes=(\d*)-(\d*)$/i.exec(range.trim());
+  const size = Number(headers.get('Content-Length'));
+  if (!match || !(match[1] || match[2]) || !Number.isSafeInteger(size) || size <= 0 ||
+      !asset.body || headers.has('Content-Encoding')) return full();
+  const start = match[1] ? Number(match[1]) : Math.max(0, size - Number(match[2]));
+  const end = match[1] && match[2] ? Math.min(Number(match[2]), size - 1) : size - 1;
+  if (start > end) {
+    asset.body.cancel().catch(() => {});
+    headers.set('Content-Range', 'bytes */' + size);
+    headers.set('Content-Length', '0');
+    return new Response(null, {status: 416, headers});
+  }
+  const length = end - start + 1;
+  headers.set('Content-Range', 'bytes ' + start + '-' + end + '/' + size);
+  headers.set('Content-Length', String(length));
+  if (length === size) return new Response(asset.body, {status: 206, headers});
+
+  let offset = 0;
+  const slice = new TransformStream({
+    transform(chunk, controller) {
+      const from = Math.max(0, start - offset);
+      const to = Math.min(chunk.length, end + 1 - offset);
+      if (to > from) controller.enqueue(chunk.subarray(from, to));
+      offset += chunk.length;
+      if (offset > end) controller.terminate();
+    }
+  });
+  let stream = asset.body.pipeThrough(slice);
+  // Workers derives Content-Length from the stream, ignoring a manually set header.
+  if (typeof FixedLengthStream !== 'undefined') {
+    const fixed = new FixedLengthStream(length);
+    stream.pipeTo(fixed.writable).catch(() => {}); // Seeking again cancels this transfer.
+    stream = fixed.readable;
+  }
+  return new Response(stream, {status: 206, headers});
+}
+
 function withProtectedAssetHeaders(assetResponse, url, publicMode) {
   const headers = new Headers(assetResponse.headers);
   const isPagesDev = url.hostname.endsWith('.pages.dev');
@@ -920,6 +970,11 @@ export async function handleRequest(request, env, options = {}) {
     const { pathname } = url;
     const publicMode = isPublicMode(env);
 
+    // Keep retired bookmarks from falling back to a cached clip or the HTML shell.
+    if (/^\/(?:site\/)?g12-preview\/(?:teacher\/)?eureka-platinum-02\.mp4$/i.test(pathname)) {
+      return jsonResponse({error:'not_found'}, 404);
+    }
+
     // Pages can still return a cached 200 for retired revision files after
     // removing them from the release. Reject them before the asset cache.
     if (/^\/site\/revision\/g9-ch\d+\.json$/i.test(pathname)) {
@@ -983,7 +1038,10 @@ export async function handleRequest(request, env, options = {}) {
 
     // Public release switch (server-side only): serve Grade 12 directly when explicitly set to PUBLIC.
     if (publicMode) {
-      const assetRes = await env.ASSETS.fetch(request);
+      let assetRes = await env.ASSETS.fetch(request);
+      if (/^\/site\/g12-preview\/eureka-platinum-\d{2}\.mp4$/.test(pathname)) {
+        assetRes = videoResponse(request, assetRes);
+      }
       return withProtectedAssetHeaders(assetRes, url, true);
     }
 
