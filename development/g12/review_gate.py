@@ -102,12 +102,12 @@ def partition(out, rows):
             scripts += '<script src="library-data.js"></script><script src="library.js"></script>'
         if 2 in public:
             # Only the approved chapter menu videos, never the retired lab clips.
-            for episode in ('01', '03', '04', '05', '06', '07', '08', '09', '10', '11'):
+            for episode in ('01', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'):
                 video = f'eureka-platinum-{episode}.mp4'
                 if not (out / video).is_file() or not (out / video).stat().st_size:
                     raise ValueError(f'Missing Chapter 2 video: {video}')
                 keep.add(video)
-            for episode in ('01', '05', '10', '11'):
+            for episode in ('01', '05', '10', '11', '12'):
                 captions = f'eureka-platinum-{episode}.en.vtt'
                 if not (out / captions).is_file() or not (out / captions).stat().st_size:
                     raise ValueError(f'Missing Chapter 2 captions: {captions}')
