@@ -722,21 +722,21 @@ body:lang(ta) .status-row{border-radius:10px;font-size:.73rem;padding:.24rem .58
 
 // Pages sometimes returns the entire MP4 on a repeated Range request.
 // Keep native partial responses and stream just the requested bytes on a 200.
-function videoResponse(request, asset) {
+const videoSizes = {} /* EUREKA_SIZES */;
+function videoResponse(request, asset, range, sizeHint) {
   if (![200, 206].includes(asset.status) || !/^video\/mp4\b/i.test(asset.headers.get('Content-Type') || '')) return asset;
   const headers = new Headers(asset.headers);
   headers.set('Accept-Ranges', 'bytes');
   const full = () => new Response(asset.body, {status: asset.status, headers});
-  const range = request.headers.get('Range');
   if (asset.status === 206 || request.method !== 'GET' || !range) return full();
 
   const validator = request.headers.get('If-Range');
   if (validator && (validator.startsWith('W/') ||
       (validator !== headers.get('ETag') && validator !== headers.get('Last-Modified')))) return full();
   const match = /^bytes=(\d*)-(\d*)$/i.exec(range.trim());
-  const size = Number(headers.get('Content-Length'));
+  const size = Number(headers.get('Content-Length')) || sizeHint;
   if (!match || !(match[1] || match[2]) || !Number.isSafeInteger(size) || size <= 0 ||
-      !asset.body || headers.has('Content-Encoding')) return full();
+      !asset.body || !/^(identity)?$/i.test(headers.get('Content-Encoding') || '')) return full();
   const start = match[1] ? Number(match[1]) : Math.max(0, size - Number(match[2]));
   const end = match[1] && match[2] ? Math.min(Number(match[2]), size - 1) : size - 1;
   if (start > end) {
@@ -750,23 +750,32 @@ function videoResponse(request, asset) {
   headers.set('Content-Length', String(length));
   if (length === size) return new Response(asset.body, {status: 206, headers});
 
-  let offset = 0;
-  const slice = new TransformStream({
-    transform(chunk, controller) {
-      const from = Math.max(0, start - offset);
-      const to = Math.min(chunk.length, end + 1 - offset);
-      if (to > from) controller.enqueue(chunk.subarray(from, to));
-      offset += chunk.length;
-      if (offset > end) controller.terminate();
+  // Use the Workers fixed-length stream directly, so a late seek does not
+  // buffer an entire video and the response has a trustworthy Content-Length.
+  const output = typeof FixedLengthStream === 'undefined'
+    ? new TransformStream() : new FixedLengthStream(length);
+  const reader = asset.body.getReader();
+  const writer = output.writable.getWriter();
+  async function copyRange() {
+    let offset = 0;
+    try {
+      while (offset <= end) {
+        const {done, value} = await reader.read();
+        if (done) throw new Error('Short video response');
+        const from = Math.max(0, start - offset);
+        const to = Math.min(value.length, end + 1 - offset);
+        if (to > from) await writer.write(value.subarray(from, to));
+        offset += value.length;
+      }
+      await writer.close();
+    } catch (error) {
+      await writer.abort(error).catch(() => {});
+    } finally {
+      await reader.cancel().catch(() => {});
     }
-  });
-  let stream = asset.body.pipeThrough(slice);
-  // Workers derives Content-Length from the stream, ignoring a manually set header.
-  if (typeof FixedLengthStream !== 'undefined') {
-    const fixed = new FixedLengthStream(length);
-    stream.pipeTo(fixed.writable).catch(() => {}); // Seeking again cancels this transfer.
-    stream = fixed.readable;
   }
+  copyRange();
+  const stream = output.readable;
   return new Response(stream, {status: 206, headers});
 }
 
@@ -1038,10 +1047,10 @@ export async function handleRequest(request, env, options = {}) {
 
     // Public release switch (server-side only): serve Grade 12 directly when explicitly set to PUBLIC.
     if (publicMode) {
+      const video = /^\/site\/g12-preview\/(eureka-platinum-\d{2}\.mp4)$/.exec(pathname);
+      const range = video && request.headers.get('Range');
       let assetRes = await env.ASSETS.fetch(request);
-      if (/^\/site\/g12-preview\/eureka-platinum-\d{2}\.mp4$/.test(pathname)) {
-        assetRes = videoResponse(request, assetRes);
-      }
+      if (video) assetRes = videoResponse(request, assetRes, range, videoSizes[video[1]]);
       return withProtectedAssetHeaders(assetRes, url, true);
     }
 

@@ -395,6 +395,17 @@ async function runUnitAndSecurityChecks(worker) {
     assert.equal(res.headers.get('Content-Length'), String(body.length));
     assert.equal(await res.text(), body);
   }
+  // A warm asset fetch can return a stream without a Content-Length header.
+  // Seek into a real staged file using the release-generated size table.
+  const firstClip = await fs.readFile(path.join(releaseRoot, 'site/g12-preview/eureka-platinum-01.mp4'));
+  const warmAssets = {fetch: async () => new Response(firstClip, {headers:{'Content-Type':'video/mp4'}})};
+  for (const start of [0, firstClip.length - 100, 127]) {
+    const res = await worker.handleRequest(new Request(videoURL, {headers:{Range:`bytes=${start}-${start+31}`}}),
+      {...publicEnv, ASSETS:warmAssets});
+    assert.equal(res.status, 206);
+    assert.equal(res.headers.get('Content-Range'), `bytes ${start}-${start+31}/${firstClip.length}`);
+    assert.deepEqual(Buffer.from(await res.arrayBuffer()), firstClip.subarray(start, start+32));
+  }
   const stale = new Request(videoURL, {headers:{Range:'bytes=2-', 'If-Range':'"old"'}});
   assert.equal((await worker.handleRequest(stale, videoEnv)).status, 200);
   assert.equal((await worker.handleRequest(stale, env)).status, 401);

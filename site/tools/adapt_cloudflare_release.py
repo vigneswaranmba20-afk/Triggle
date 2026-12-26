@@ -279,7 +279,12 @@ def adapt(root):
     assert G12_WORKER_SRC.is_file() and G12_ROUTES_SRC.is_file(), "Missing Grade 12 Cloudflare worker sources"
     routes_data = json.loads(G12_ROUTES_SRC.read_text(encoding="utf-8"))
     assert "/site/g12-preview/*" in routes_data.get("include", []), "Worker routes must protect /site/g12-preview/*"
-    (root / "_worker.js").write_text(G12_WORKER_SRC.read_text(encoding="utf-8"), encoding="utf-8")
+    # The asset binding may omit Content-Length even for a fixed-size MP4.
+    sizes = {p.name: p.stat().st_size for p in sorted(senior.glob("eureka-platinum-[0-9][0-9].mp4"))}
+    source = G12_WORKER_SRC.read_text(encoding="utf-8")
+    marker = "{} /* EUREKA_SIZES */"
+    assert source.count(marker) == 1
+    (root / "_worker.js").write_text(source.replace(marker, json.dumps(sizes)), encoding="utf-8")
     (root / "_routes.json").write_text(json.dumps(routes_data, indent=2) + "\n", encoding="utf-8")
     # Serve only the verified Mathematics extracts at the canonical download
     # paths. A #page anchor on the publisher's bundle never limits a download.
