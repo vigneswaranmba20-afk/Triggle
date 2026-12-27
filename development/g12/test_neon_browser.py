@@ -18,7 +18,7 @@ class Quiet(SimpleHTTPRequestHandler):
 # Derived from the problems, independent of the reader's correct arrays.
 KEY = [1,1,1,2,3,1,4,1,1,1,2,2,4,2,2,3,1,3,4,4,2,3,4,1,1]
 
-CHECK = r"""async ({id, expected, formulas, figure, held})=>{
+CHECK = r"""async ({id, expected, formulas, alternate, figure, held})=>{
   const errors=[];
   const check=(ok,reason)=>{if(!ok)errors.push(reason)};
   const frame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
@@ -65,7 +65,7 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
     const answer=section.querySelector('.answer');
     const why=answer?.nextElementSibling?.querySelector('h3')?.textContent;
     check(section.querySelectorAll('.answer').length===1,'Rasipuram single final answer');
-    check(why===(questions.find(q=>q.id===id).sharedWorking?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?')),'Rasipuram answer immediately above rationale');
+    check(why===(questions.some(q=>q.id===id&&(q.sharedWorking||q.walkthroughs&&q.detailWhy))?T('How it works','இது எவ்வாறு செயல்படுகிறது?'):T('Why this works','இம்முறை ஏன் பொருந்தும்?')),'Rasipuram answer immediately above rationale');
   }
   check(document.documentElement.scrollWidth<=innerWidth+1,'overflow');
   for(const element of main.querySelectorAll('.formula')){
@@ -106,6 +106,14 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
       }
     }
   }
+  if(alternate.length){
+    main.querySelector('#method-1').click();
+    await frame();
+    const other=[...section.querySelectorAll('annotation')].map(e=>e.textContent);
+    for(const tex of alternate)check(other.includes(localizeTex(tex)),'missing alternate '+tex);
+    check(document.documentElement.scrollWidth<=innerWidth+1,'alternate overflow');
+    main.querySelector('#method-0').click();
+  }
   return {errors:[...new Set(errors)],count:rendered.length};
 }"""
 
@@ -139,8 +147,12 @@ def run(build, evidence):
                         if r.get('options'):
                             q=int(r['key'])
                             expected={3:0,8:3}.get(q,KEY[q-1]) if lang=='ta' else KEY[q-1]
-                        formulas=[m for group in r['derivations'].values() for note in group for m in note['math']]
+                        # A walkthrough replaces the legacy step overlay in showSolution.
+                        groups = r.get('walkthroughs', list(r['derivations'].values()))
+                        formulas = [m for note in groups[0] for m in note['math']] if r.get('walkthroughs') else [
+                            m for group in groups for note in group for m in note['math']]
                         result=page.evaluate(CHECK,dict(id=rid,expected=expected,formulas=formulas,
+                                             alternate=[m for group in r.get("walkthroughs", [])[1:] for b in group for m in b["math"]],
                                              figure=bool(r.get('figure')),held=bool(r.get('assessmentHold'))))
                         results[rid]=result
                         if result['errors']:

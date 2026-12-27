@@ -11,6 +11,15 @@ const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs')
 // Check the rendered panels, including the children reached by a single prompt.
 export async function checkComplexSolutions(page, preview) {
   const routes = {
+    'example-2.29': ['i^{18}', '1^4', '3\\pi'],
+    'example-2.30': ['z\\barz', '60\\theta'],
+    'example-2.31': ['9\\pi', '512i', '62\\pi'],
+    'example-2.32': ['2(2)\\pi', '\\omega'],
+    'example-2.33': ['(3)\\pi', '-i'],
+    'example-2.34': ['-\\pi+4(2)\\pi', '-\\sqrt3-i'],
+    'example-2.35': ['12(2)\\pi', '25\\pi'],
+    'example-2.36': ['240^\\circ','5\\pi','1-i\\sqrt3'],
+
     'ex2.1-q3': ['i^4'],
     'ex2.1-q4': [String.raw`\dfrac{1}{i^{59}}=\dfrac{1}{-i}=i`],
     'ex2.2-q1-i': ['4+i', '8-i', '7+5i', '1+17i', '15+8i'],
@@ -71,6 +80,15 @@ export async function checkComplexSolutions(page, preview) {
           assert.equal(await panel.locator('[data-solution-step]').count(), 3);
           assert(math.includes('z_3=z_0') && math.includes('z_2^3=27'));
         }
+        const second = {'example-2.32':'b^2-4ac', 'example-2.33':'(z^2-1)(z^2+1)', 'example-2.36':'z_2e^{i'};
+        if (detailed && second[key]) {
+          await main.locator('#method-1').tap();
+          const alt = (await panel.locator('annotation').allTextContents()).join('|').replace(/\s/g,'');
+          assert(alt.includes(second[key]), key);
+          assert.equal(await main.locator('.answer:visible').count(),1);
+          await main.locator('#method-0').tap();
+        }
+        if (detailed && key==='example-2.31') assert(math.includes('512i^9'));
         if (key === 'ex2.5-q7') assert.equal(math.includes('504+72S'), mode === 'detailed');
         if (lang === 'ta') assert.match(await panel.innerText(), /[\u0B80-\u0BFF]/u);
         assert.equal(await main.locator('.katex-error,.math-fallback').count(), 0);

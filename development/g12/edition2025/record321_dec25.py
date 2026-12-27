@@ -451,7 +451,7 @@ def enumeration(value, modulus, theta, radius, values, *, var='z'):
     return start, full, de_moivre, why, worked, brief
 
 
-def root_work(by):
+def root_work(by, enumerate_roots=enumeration):
     for key, value, m, theta, radius, values in [
         ('example-2.32', '1', 1, '0', '1', UNITY),
         ('example-2.33', '1', 1, '0', '1', FOUR),
@@ -461,7 +461,7 @@ def root_work(by):
         ('ex2.9-q22', '-1', 1, PI, '1', fourth(1)),
     ]:
         q = by[key]
-        start, full, theorem, why, worked, brief = enumeration(value, m, theta, radius, values)
+        start, full, theorem, why, worked, brief = enumerate_roots(value, m, theta, radius, values)
         if key == 'ex2.9-q22':
             start[0] = B('Raise each possible value to the fourth power. The cube of the given base points along the negative real axis.',
                               'ஒவ்வொரு மதிப்பையும் நான்காம் அடுக்கிற்கு உயர்த்துக. கொடுத்த அடிமானத்தின் கனம் எதிர்ம மெய்யச்சில் அமையும்.',
@@ -491,7 +491,7 @@ def root_work(by):
                            'வெவ்வேறான நான்கு அலகு மட்டு எண்களின் வீச்சுகளைக் கூட்டிப் பெருக்கற்பலன் காண்க.', *product))
             guided(q, [stage(1, 'Product of the four roots', 'நான்கு மூலங்களின் பெருக்கற்பலன்',
                              *start[0]['math'], start[-1]['math'][-1], full['math'][0],
-                             *theorem['math'], *product)], notes)
+                             *theorem['math'], *(flatten(worked) if enumerate_roots != enumeration else []), *product)], notes)
             continue
         if values is FOUR:
             q['answer']['ta'] = r'ஒன்றின் நான்காம் படி மூலங்கள் «1, i, -1, -i». அதாவது «1, \omega, \omega^2, \omega^3». இங்கு «\omega = i».'
@@ -516,7 +516,7 @@ def root_work(by):
             ('ex2.5-q9', '-4', 4, PI, r'\sqrt2', fourth(4), 'z'),
             ('ex2.8-q6', '1', 1, '0', '1', UNITY, 'u')]:
         q = by[key]
-        start, full, theorem, why, worked, _ = enumeration(value, m, theta, radius, values, var=var)
+        start, full, theorem, why, worked, _ = enumerate_roots(value, m, theta, radius, values, var=var)
         if key == 'ex2.8-q6':
             start[0]['math'].insert(0, r'u=\dfrac{z-1}{-2}')
         notes = [*start, full, theorem, why, *worked]
@@ -545,4 +545,6 @@ def attach(rows, review):
     circles(by)
     principal(by, work)
     loci(by)
+    before_roots = deepcopy(by)
     root_work(by)
+    return before_roots

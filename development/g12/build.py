@@ -178,7 +178,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
             (tree/filename).unlink(missing_ok=True)
     # Apply the approved bilingual revision before the standard release checks.
     from edition2025 import record321_dec25
-    record321_dec25.attach(rows, out)
+    before_roots = record321_dec25.attach(rows, out)
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
     entry = out/'index.html'
     html = entry.read_text()
@@ -189,6 +189,12 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     if gate:
         from review_gate import partition
         partition(out, rows)
+    # Public content stays bound to the approved Record 321 snapshot. As in
+    # the December 25 review, stage pending work only in the full reader.
+    from edition2025 import guru_dec27
+    guru_dec27.attach(rows, before_roots)
+    review = out/'teacher' if gate else out
+    (review/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
     client = (site/'tools/fresh_client.js').read_text()
     for name, script in [('reader.js', './sw.js'), ('revision/revision.js', '../sw.js')]:
         bundle = out/name
