@@ -7,13 +7,16 @@ fs.mkdirSync(out,{recursive:true});
 async function run(){
   const browser = await pw.launch({executablePath: pw.executablePath()});
   const errors=[];
+  const revisions=Object.keys(require('./edition2025/guru_dec27_review.json'));
+  assert.equal(revisions.length,13);
   let checked=0;
   try{
     for(const width of [360,390,412,430,1280]){
       const page=await browser.newPage({viewport:{width,height:width===360?802:900},hasTouch:true,
         isMobile:width<500,serviceWorkers:'block',reducedMotion:'reduce'});
       page.on('pageerror',e=>errors.push(e.message));
-      page.setDefaultTimeout(15000);
+      // WebKit can spend more than 15 seconds laying out both proofs on a busy runner.
+      page.setDefaultTimeout(75000);
       async function audit(id) {
         const result=await page.evaluate(async()=>{
           await document.fonts.ready;
@@ -37,12 +40,14 @@ async function run(){
       for(const lang of ['en','ta']){
         await page.goto(full+'?lang='+lang+'#chapter-2');
         await page.waitForSelector('main[data-route="chapter-2"]');
-        for(let n=29;n<=36;n++){
-          const id='g12-ch2-example-2.'+n;
+        for(const id of revisions){
+          const n=Number(id.split('example-2.')[1]);
           await page.evaluate(id=>location.hash=id,id);
           await page.waitForSelector('main[data-route="'+id+'"] .vp-toggle');
           for(const mode of ['exam','detailed']){
             await page.locator('.vp-toggle [data-mode='+mode+']').click();
+            await page.locator('.vp-panel[data-mode='+mode+']').waitFor({state:'visible'});
+            assert.equal(await page.locator('main .answer:visible').count(),1,id+' '+mode);
             await audit(id+' '+mode);
           }
           const tabs=page.locator('.guru-tabs button');
@@ -67,6 +72,8 @@ async function run(){
           await proof.locator('summary').first().click();
           for(const mode of ['exam','detailed']){
             await proof.locator('[data-proof-mode='+mode+']').click();
+            await proof.locator('[data-proof-panel='+mode+']').waitFor({state:'visible'});
+            assert.equal(await proof.locator('[data-proof-mode='+mode+']').getAttribute('aria-pressed'),'true');
             await audit(key+' '+mode);
           }
           const figs=proof.locator('figure');

@@ -71,5 +71,6 @@ def check_reader(directory):
 
 if __name__ == '__main__':
     check_values()
-    check_reader(Path(sys.argv[1]))
+    root = Path(sys.argv[1])
+    check_reader(root/'teacher' if (root/'teacher'/'questions.json').is_file() else root)
     print('PASS GURU · exact powers, roots, domain, rotations, bounds, polar laws and bilingual reader')
