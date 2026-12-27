@@ -931,7 +931,8 @@ function eurekaLessons(){
     ['13',T('Multiply & Rotate','பெருக்கலும் சுழற்சியும்'), '1:00'],
     ['14',T('Divide & Rotate','வகுத்தலும் சுழற்சியும்'), '1:00'],
     ['15',T('The Power Shortcut','அடுக்கைக் கணக்கிடும் குறுக்குவழி'), '1:00'],
-    ['16',T('The Three Impostors','மூன்று போலிகள்'), '1:00']
+    ['16',T('The Three Impostors','மூன்று போலிகள்'), '1:00'],
+    ['17',T('The Hidden Shapes','மறைந்திருக்கும் வடிவங்கள்'), '1:14']
   ];
   const heading=el('summary',T(`EUREKA · ${lessons.length} video lessons`,`EUREKA · ${lessons.length} காணொளிகள்`));
   heading.append(el('small',T('English audio','ஆங்கில ஒலி')));
@@ -1014,7 +1015,7 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
-      if(['01','05','10','11','12','13','14','15','16'].includes(id)){
+      if(['01','05','10','11','12','13','14','15','16','17'].includes(id)){
         const track=el('track');
         track.kind='captions';
         track.srclang='en';
