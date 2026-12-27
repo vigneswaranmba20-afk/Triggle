@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" role="img">
-
-  <rect width="280" height="220" fill="#fff"/>
-  <line x1="20" y1="110" x2="260" y2="110" stroke="#1e293b" stroke-width="1.4"/>
-  <line x1="140" y1="15" x2="140" y2="205" stroke="#1e293b" stroke-width="1.4"/>
-  <circle cx="140" cy="110" r="68" fill="none" stroke="#1e293b" stroke-width="1.5"/>
-  <polygon points="174,51.1 72,110 174,168.9" fill="#eff6ff" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
-  <circle cx="174" cy="51.1" r="3.5" fill="#dc2626"/>
-  <circle cx="72" cy="110" r="3.5" fill="#dc2626"/>
-  <circle cx="174" cy="168.9" r="3.5" fill="#dc2626"/>
-  <text x="180" y="48" font-size="11" fill="#1e293b">z₁ = 1+i√3</text>
-  <text x="24" y="103" font-size="11" fill="#1e293b">z₂ = -2</text>
-  <text x="180" y="180" font-size="11" fill="#1e293b">z₃ = 1-i√3</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" role="img" aria-labelledby="title">
+  <title id="title">A, B, C · |z| = 2 · 120° + 120°</title>
+  <rect width="320" height="270" fill="white"/>
+  <defs>
+    <marker id="tip" orient="auto" refX="5" refY="3" markerWidth="6" markerHeight="6">
+      <path d="M0 0 6 3 0 6Z" fill="#98384a"/>
+    </marker>
+  </defs>
+  <g fill="none">
+    <circle cx="146" cy="135" r="100" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M12 135H300M146 12V257" stroke="#64748b"/>
+    <path d="M196 48.39746 46 135 196 221.60254Z" stroke="#18588b" stroke-width="2.5" fill="#18588b" fill-opacity=".04"/>
+    <path d="M196 48.39746 146 135 196 221.60254M146 135H46" stroke="#166353" stroke-width="2"/>
+    <g stroke="#98384a" stroke-width="2" marker-end="url(#tip)">
+      <path d="M163 105.555 A34 34 0 0 0 112 135"/>
+      <path d="M112 135 A34 34 0 0 0 163 164.445"/>
+    </g>
+  </g>
+  <g fill="#166353">
+    <circle cx="196" cy="48.39746" r="4"/><circle cx="46" cy="135" r="4"/>
+    <circle cx="196" cy="221.60254" r="4"/><circle cx="146" cy="135" r="3"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#182e40">
+    <text x="155" y="19">Im</text><text x="282" y="127">Re</text>
+    <text x="162" y="149">O</text><text x="239" y="92">|z| = 2</text>
+    <text x="205" y="43">A · 1 + i√3</text><text x="5" y="115">B · −2</text>
+    <text x="205" y="233">C · 1 − i√3</text>
+    <g fill="#98384a" text-anchor="middle">
+      <text x="110" y="76">120°</text><text x="110" y="204">120°</text>
+    </g>
+  </g>
 </svg>

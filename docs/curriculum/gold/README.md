@@ -179,3 +179,11 @@ Rajeswaran’s five instructions in the [Chapter 2 addendum](../guru/RECORD_321.
 | C2-05 · GOLD-06, 08, 16 | Separate ordinary polar form, full turns and De Moivre’s theorem. Root the modulus and divide the entire angle. Evaluate each distinct index and explain repetition. Retain valid algebraic alternatives. |
 
 Apply the same reasoning in both languages. Keep mark allocations and concise Exam working. Editorial checks and teacher acceptance remain separate.
+
+### Chapter 2 teaching convention · 27 December 2026
+
+Rajeswaran’s combined GURU review extends GOLD-03, 06, 08 and 15. In both modes place each successive transformation on a new row and align relation signs. Wrap a single long expression at a safe boundary without inventing a new equality. A simultaneous two-sided bound is one statement. Introduce the rule and its domain first. Separate substitution, expansion, replacing the square of the imaginary unit, angle reduction, common denominators, cancellation and evaluation. Keep all prescribed methods. Shorten the prose in Exam Mode while retaining the essential working.
+
+For nonzero radicands extend the argument by whole turns, take the positive root of the modulus and divide the entire angle by the order. Simplify the general expression and substitute every index from zero through one less than the order directly in the complex root. Evaluate both coordinates with their quadrant signs and collect distinct roots. Zero has one distinct root and no argument. For powers explain periodicity of both functions. Use equal axis scales, directed angles and labelled lengths for geometric interpretations. Reduce arguments modulo a full turn before choosing the principal representative.
+
+See the [bilingual implementation and source record](../guru/GURU_2026_12_27.md).

@@ -86,6 +86,57 @@ window.ChapterTwoLibrary = (() => {
       ${axes(origin, oy)}
       ${drawing}
     </svg>`;
+    // Coordinates use one scale per diagram and positive imaginary values point up.
+    const arrow = (a, b, color = '#166353') => {
+      const direction = Math.atan2(a[1]-b[1], b[0]-a[0]);
+      const tip = sign => polarPoint(b, 8, direction + Math.PI + sign * .4);
+      return `<path d="M${a} L${b}" stroke="${color}" stroke-width="2"/>
+        <polygon points="${b} ${tip(-1)} ${tip(1)}" fill="${color}"/>`;
+    };
+    const arc = (center, radius, start, end) => {
+      const at = angle => polarPoint(center, radius, angle);
+      const stop = end - Math.sign(end-start)*5/radius;
+      return `<path d="M${at(start)} A${radius} ${radius} 0 0 ${end<start?1:0} ${at(stop)}" fill="none" stroke="#90354a" stroke-width="1.6"/>` +
+        arrow(at(stop), at(end), '#90354a');
+    };
+    if (id === 'sum-path' || id === 'endpoints') {
+      const sum = id === 'sum-path';
+      const origin = [48,155], scale = sum ? 43 : 54;
+      const point = (x,y) => [48+scale*x,155-scale*y];
+      const a = sum ? point(3,0) : point(3,1);
+      const b = sum ? point(4,2) : point(1,2);
+      return svg(origin, arrow(origin,a) + arrow(origin,b,'#694d85') +
+        arrow(a,b,'#90354a') + labelAt(a,8,14,'A · z₁','key') +
+        labelAt(b,0,-14,sum?'B · z₁ + z₂':'B · z₂','alt') +
+        labelAt(origin,84,sum?16:-10,'|z₁|','key') +
+        labelAt(origin,sum?64:-19,sum?-51:-55,sum?'|z₁ + z₂|':'|z₂|','alt') +
+        labelAt(b,sum?-3:77,sum?46:14,sum?'|z₂|':'|z₁ − z₂|','ang'));
+    }
+    if (id === 'inverse-rays') {
+      const origin = [120,114], angle = Math.PI/3, unit = 46;
+      const a = polarPoint(origin,2*unit,angle), b = polarPoint(origin,unit/2,-angle);
+      return svg(origin, arrow(origin,a)+arrow(origin,b,'#694d85')+
+        arc(origin,31,0,angle)+arc(origin,34,0,-angle)+
+        labelAt(origin,57,-16,'θ','ang')+labelAt(origin,57,20,'−θ','ang')+
+        labelAt(a,24,0,'z · r = 2','key')+labelAt(b,57,27,'1/z · 1/r = ½','alt')+
+        labelAt(origin,-69,-29,'|z| = 1'),
+        '<circle cx="120" cy="114" r="46" fill="none" stroke="#64748b" stroke-dasharray="4 3"/>');
+    }
+    if (id === 'product-rays' || id === 'quotient-rays') {
+      const product = id === 'product-rays';
+      const origin = [85,166], unit = 44;
+      const low = Math.PI/6, high = Math.PI/2;
+      const a = polarPoint(origin,2*unit,low), b = polarPoint(origin,1.5*unit,Math.PI/3);
+      const c = polarPoint(origin,3*unit,high);
+      const from = product ? low : high, to = product ? high : low;
+      return svg(origin, arrow(origin,product?a:c)+arrow(origin,b,'#1f5766')+
+        arrow(origin,product?c:a,'#694d85')+arc(origin,28,0,from)+arc(origin,79,from,to)+
+        labelAt(origin,product?40:12,product?-9:-49,'θ₁','key')+
+        labelAt(origin,64,-79,product?'θ₂':'−θ₂','ang')+
+        labelAt(a,49,-2,product?'z₁ · r₁ = 2':'z₁/z₂ · r₁/r₂ = 2',product?'key':'alt')+
+        labelAt(b,67,-4,'z₂ · r₂ = 1½','teal')+
+        labelAt(c,product?54:38,2,product?'z₁z₂ · r₁r₂ = 3':'z₁ · r₁ = 3',product?'alt':'key'));
+    }
     const o = [60, 158], p = [198, 48];
     if (id === 'argand') {
       return svg(o, `
@@ -578,6 +629,8 @@ window.ChapterTwoLibrary = (() => {
     }
 
 
+    if (/^(triangle-inequality|polar-property-[123])$/.test(item.id))
+      stmt.prepend(el('strong', T('Important for the exam', 'தேர்வுக்கு முக்கியமானது')));
     const proofSec = disclosure('proof/' + item.id,
       T('Why it works', 'ஏன் இது சரி?'), 'glee-proof-section');
     const head = el('div', '', 'glee-proof-head');
@@ -816,6 +869,15 @@ window.ChapterTwoLibrary = (() => {
       addParts(core, [plan.core[2]]);
     } else addParts(core, plan.core);
     article.append(core);
+    if (item.id === 'modulus' || item.id === 'polar-operations') {
+      const proofs = item.id === 'modulus' ? ['triangle-inequality'] :
+        ['polar-property-1', 'polar-property-2', 'polar-property-3'];
+      const links = proofs.map(id => {
+        const topic = ChapterTwoBook.theorems.find(t => t.id === id);
+        return { ...topic, id: url('theorems', topic) };
+      });
+      article.append(el('h2',T('Proofs for the exam','தேர்வுக்கான நிரூபணங்கள்')), problemLinks(links));
+    }
     if (plan.example !== undefined || plan.quadrantExample) {
       const example = el('section', '', 'calm-example');
       example.append(el('h2', T('A small example', 'ஓர் எளிய எடுத்துக்காட்டு')));

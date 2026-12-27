@@ -702,6 +702,161 @@ window.ChapterTwoBook = (() => {
   //    and provides Statement, Exam Mode proof, PROJECT GURU Detailed Mode
   //    proof, and Where it helps + verified links.
   // =========================================================================
+  // Each pair shares its mathematical core. The guided version also
+  // explains why the steps work and illustrates them on the Argand plane.
+  const proofPair = parts => [
+    parts.filter(part => !part.detailOnly).flatMap(part => part.blocks),
+    parts
+  ];
+  const geometry = (...args) => ({...guruPart(...args), detailOnly: true});
+  const triangleProof = proofPair([
+    guruPart('Triangle inequality · Expand the square', 'முக்கோணச் சமனிலி · வர்க்கத்தை விரித்தல்',
+      p('For any complex numbers use @0 and @1.', 'எந்தக் கலப்பெண்களுக்கும் @0 மற்றும் @1 ஐப் பயன்படுத்துக.',
+        m`|w|^2=w\bar w`, m`\overline{u+v}=\bar u+\bar v`),
+      eq(m`\begin{aligned}|z_1+z_2|^2&=(z_1+z_2)\overline{(z_1+z_2)}\\&=(z_1+z_2)(\bar z_1+\bar z_2)\\&=z_1(\bar z_1+\bar z_2)\\&\quad+z_2(\bar z_1+\bar z_2)\\&=z_1\bar z_1+z_1\bar z_2\\&\quad+z_2\bar z_1+z_2\bar z_2\\&=|z_1|^2+z_1\bar z_2\\&\quad+\bar z_1z_2+|z_2|^2\end{aligned}`)),
+    guruPart('Combine the conjugates', 'இணைமாற்றுகளைச் சேர்த்தல்',
+      p('Conjugating twice restores the number. Use @0 and @1.',
+        'இருமுறை இணைமாற்று கண்டால் அதே எண் கிடைக்கும். @0 மற்றும் @1 ஐப் பயன்படுத்துக.',
+        m`\overline{uv}=\bar u\bar v`, m`w+\bar w=2\operatorname{Re}w`),
+      eq(m`\begin{aligned}\bar z_1z_2&=\bar z_1\overline{\bar z_2}\\&=\overline{z_1\bar z_2}\end{aligned}`),
+      eq(m`\begin{aligned}|z_1+z_2|^2&=|z_1|^2+z_1\bar z_2\\&\quad+\overline{z_1\bar z_2}+|z_2|^2\\&=|z_1|^2+2\operatorname{Re}(z_1\bar z_2)\\&\quad+|z_2|^2\end{aligned}`)),
+    guruPart('Bound the real part', 'மெய்ப்பகுதிக்கு மேல் எல்லை காணுதல்',
+      p('Write @0. Its real part cannot exceed its length.', '@0 என்க. மெய்ப்பகுதி அதன் நீளத்தை விட அதிகமாகாது.', 'w=a+ib'),
+      eq(m`\begin{aligned}\operatorname{Re}w&=a\\&\le |a|\\&\le\sqrt{a^2+b^2}\\&=|w|\end{aligned}`),
+      eq(m`\operatorname{Re}(z_1\bar z_2)\le|z_1\bar z_2|`),
+      p('Conjugation preserves length. The product rule follows by taking nonnegative square roots.',
+        'இணைமாற்றால் நீளம் மாறாது. குறையற்ற வர்க்கமூலங்களை எடுத்தால் பெருக்கல் விதி கிடைக்கும்.'),
+      eq(m`\begin{aligned}|uv|^2&=uv\overline{uv}\\&=u\bar u\,v\bar v\\&=|u|^2|v|^2\end{aligned}`),
+      eq(m`|uv|=|u||v|,\quad|\bar v|=|v|`),
+      eq(m`\begin{aligned}|z_1+z_2|^2&\le |z_1|^2+2|z_1\bar z_2|\\&\quad+|z_2|^2\\&=|z_1|^2+2|z_1||\bar z_2|\\&\quad+|z_2|^2\\&=|z_1|^2+2|z_1||z_2|\\&\quad+|z_2|^2\\&=(|z_1|+|z_2|)^2\end{aligned}`),
+      p('Both lengths and their sum are nonnegative. Take nonnegative square roots.',
+        'மட்டுகளும் அவற்றின் கூடுதலும் குறையற்றவை. குறையற்ற வர்க்கமூலங்களை எடுக்கவும்.'),
+      key(m`|z_1+z_2|\le |z_1|+|z_2|`)),
+    geometry('Geometry of a sum', 'கூடுதலின் வடிவியல் விளக்கம்',
+      fig('sum-path','A represents 3. Translate the vector 1 + 2i to start at A. Its tip B represents the sum 4 + 2i.',
+        'A என்பது 3 ஐக் குறிக்கும். 1 + 2i என்ற வெக்டரை A இல் தொடங்குமாறு நகர்த்துக. அதன் முனை B கூடுதல் 4 + 2i ஐக் குறிக்கும்.'),
+      eq(m`OA=|z_1|,\quad AB=|z_2|`), eq(m`OB=|z_1+z_2|`),
+      eq(m`OB\le OA+AB`), eq(m`|z_1+z_2|\le|z_1|+|z_2|`),
+      p('The direct path is shortest. Equality holds for vectors in the same direction or if either is zero.',
+        'நேரடிப் பாதையே மிகக் குறுகியது. ஒரே திசை வெக்டர்களுக்கும் ஏதேனும் ஒன்று பூச்சியமாகும் போதும் சமம் கிடைக்கும்.')),
+    guruPart('Reverse triangle inequality', 'எதிர் முக்கோணச் சமனிலி',
+      p('Apply the triangle inequality to the difference and the second number. Subtract @0.',
+        'வித்தியாசத்திற்கும் இரண்டாம் எண்ணிற்கும் முக்கோணச் சமனிலியைப் பயன்படுத்துக. @0 ஐக் கழிக்கவும்.', '|z_2|'),
+      eq(m`\begin{aligned}|z_1|&=|z_1-z_2+z_2|\\&=|(z_1-z_2)+z_2|\\&\le |z_1-z_2|+|z_2|\end{aligned}`),
+      eq(m`|z_1|-|z_2|\le |z_1-z_2|\quad(1)`),
+      p('Interchange the numbers. Reversing a displacement preserves distance.',
+        'எண்களை இடம் மாற்றுக. திசையை மாற்றினாலும் தொலைவு மாறாது.'),
+      eq(m`|z_2|-|z_1|\le|z_2-z_1|`),
+      eq(m`\begin{aligned}|z_2-z_1|&=|-(z_1-z_2)|\\&=|-1||z_1-z_2|\\&=1\cdot|z_1-z_2|\\&=|z_1-z_2|\end{aligned}`),
+      eq(m`|z_2|-|z_1|\le |z_1-z_2|\quad(2)`),
+      p('Multiply (2) by @0, reverse the sign of the inequality and combine with (1).',
+        '(2) ஐ @0 ஆல் பெருக்கிச் சமனிலிக் குறியை மாற்றி (1) உடன் இணைக்கவும்.', '-1'),
+      eq(m`-|z_1-z_2|\le |z_1|-|z_2|`),
+      eq(m`-|z_1-z_2|\le|z_1|-|z_2|\le|z_1-z_2|`),
+      p('For @0, @1 means @2.', '@0 எனில் @1 என்பது @2 ஆகும்.',m`a\ge0`,m`-a\le x\le a`,m`|x|\le a`),
+      key(m`\big||z_1|-|z_2|\big|\le|z_1-z_2|`)),
+    geometry('Geometry of a difference', 'வித்தியாசத்தின் வடிவியல் விளக்கம்',
+      fig('endpoints','A and B now represent 3 + i and 1 + 2i. AB joins the tips of the two vectors.',
+        'இங்கு A, B முறையே 3 + i, 1 + 2i ஐக் குறிக்கின்றன. AB இரு வெக்டர்களின் முனைகளை இணைக்கிறது.'),
+      eq(m`OA=|z_1|,\quad OB=|z_2|`), eq(m`z_j=x_j+iy_j,\quad j=1,2`),
+      eq(m`\begin{aligned}AB&=\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}\\&=|z_1-z_2|\end{aligned}`),
+      eq(m`\begin{aligned}OA&\le OB+AB\\OB&\le OA+AB\\|OA-OB|&\le AB\end{aligned}`),
+      eq(m`\big||z_1|-|z_2|\big|\le|z_1-z_2|`),
+      p('Equality holds when the points lie on one ray from the origin, including an endpoint at the origin.',
+        'ஆதியிலிருந்து ஒரே கதிரில் இரு புள்ளிகளும் இருந்தாலும் ஒரு புள்ளி ஆதியாக இருந்தாலும் சமம் கிடைக்கும்.')),
+    guruPart('Related bounds', 'தொடர்புடைய எல்லைகள்',
+      p('Replace @0 by @1 in each theorem. Its length is unchanged.',
+        'ஒவ்வொரு தேற்றத்திலும் @0 க்குப் பதிலாக @1 என்க. மட்டு மாறாது.', 'z_2','-z_2'),
+      eq(m`\begin{aligned}|z_1-z_2|&=|z_1+(-z_2)|\\&\le |z_1|+|-z_2|\\&=|z_1|+|z_2|\end{aligned}`),
+      key(m`\big||z_1|-|z_2|\big|\le|z_1-z_2|\le|z_1|+|z_2|`),
+      eq(m`\begin{aligned}\big||z_1|-|-z_2|\big|&\le |z_1-(-z_2)|\\&=|z_1+z_2|\end{aligned}`),
+      key(m`\big||z_1|-|z_2|\big|\le|z_1+z_2|\le|z_1|+|z_2|`),
+      p('For @0 apply the two-term result repeatedly, separating the last term each time.',
+        '@0 எனில் ஒவ்வொரு முறையும் கடைசி உறுப்பைப் பிரித்து இரு உறுப்புகளுக்கான முடிவை மீண்டும் பயன்படுத்துக.',m`n\ge2`),
+      key(m`|z_1+\cdots+z_n|\le |z_1|+\cdots+|z_n|`))
+  ]);
+
+  const inverseProof = proofPair([
+    guruPart('Reciprocal', 'பெருக்கல் நேர்மாறு',
+      p('As @0, substitute the polar form and multiply above and below by the conjugate of the unit factor.',
+        '@0 என்பதால் துருவ வடிவைப் பிரதியிட்டு தொகுதியையும் பகுதியையும் அலகுக் காரணியின் இணைமாற்றால் பெருக்குக.', 'r>0'),
+      eq(m`\begin{aligned}z^{-1}&=\dfrac1z\\&=\dfrac1{r(\cos\theta+i\sin\theta)}\end{aligned}`),
+      eq(m`=\dfrac{\cos\theta-i\sin\theta}{r(\cos\theta+i\sin\theta)(\cos\theta-i\sin\theta)}`)),
+    guruPart('Difference of squares', 'வர்க்கங்களின் வித்தியாசம்',
+      eq(m`(a+b)(a-b)=a^2-b^2`), eq('i^2=-1'),
+      eq(m`\begin{aligned}z^{-1}&=\dfrac{\cos\theta-i\sin\theta}{r(\cos^2\theta-i^2\sin^2\theta)}\\&=\dfrac{\cos\theta-i\sin\theta}{r(\cos^2\theta+\sin^2\theta)}\end{aligned}`)),
+    guruPart('Simplify', 'சுருக்குக',
+      eq(m`\cos^2\theta+\sin^2\theta=1`),
+      eq(m`\begin{aligned}z^{-1}&=\dfrac{\cos\theta-i\sin\theta}r\\&=\dfrac1r(\cos\theta-i\sin\theta)\end{aligned}`),
+      eq(m`\cos(-\theta)=\cos\theta`),eq(m`\sin(-\theta)=-\sin\theta`),
+      key(m`\operatorname{Arg}(z^{-1})\equiv-\theta\pmod{2\pi}`)),
+    geometry('Reflect and rescale', 'எதிரொளித்தலும் அளவு மாற்றமும்',
+      fig('inverse-rays','Reflect the ray in the real axis. Change the length from 2 to one half. The dashed circle has radius one.',
+        'மெய்யச்சில் கதிரை எதிரொளிக்கவும். நீளத்தை 2 இலிருந்து அரையாக மாற்றுக. புள்ளிக்கோட்டு வட்டத்தின் ஆரம் ஒன்று.'),
+      eq(m`z=1+i\sqrt3,\quad z^{-1}=\dfrac{1-i\sqrt3}4`),
+      p('For @0 the length shrinks. For @1 it grows. For @2 only the direction is reflected.',
+        '@0 எனில் நீளம் குறையும். @1 எனில் அதிகரிக்கும். @2 எனில் திசை மட்டும் எதிரொளிக்கப்படும்.', 'r>1','0<r<1','r=1'))
+  ]);
+
+  function polarProof(divide) {
+    const sign = divide ? '-' : '+';
+    const realSign = divide ? '+' : '-';
+    const lhs = divide ? m`\dfrac{z_1}{z_2}` : 'z_1z_2';
+    const radius = divide ? m`\dfrac{r_1}{r_2}` : 'r_1r_2';
+    const t = m`\theta_1` + sign + m`\theta_2`;
+    const arg = divide ? m`\left(` + lhs + m`\right)` : '(' + lhs + ')';
+    const factors = '(c_1+is_1)(c_2'+sign+'is_2)';
+    const term = divide ? 'N' : lhs;
+    const scale = divide ? '' : radius;
+    const first = 'c_1c_2'+sign+'ic_1s_2';
+    const second = 'is_1c_2';
+    const expansion = (last) => eq(m`\begin{aligned}`+term+'&='+scale+'['+first+m`\\&\quad+`+second+last+m`s_1s_2]\end{aligned}`);
+    return proofPair([
+      guruPart('Substitute the polar forms', 'துருவ வடிவங்களைப் பிரதியிடுக',
+        p('To keep the four products visible, use @0 and @1 for @2.',
+          'நான்கு பெருக்கற்பலன்களையும் தெளிவாக எழுத @0, @1 என்க. இங்கு @2.',m`c_j=\cos\theta_j`,m`s_j=\sin\theta_j`,'j=1,2'),
+        ...(divide ? [
+          p('The divisor must be nonzero. Multiply above and below by the conjugate @0.',
+            'வகுத்தி பூச்சியமாகக் கூடாது. தொகுதியையும் பகுதியையும் @0 என்ற இணைமாற்றால் பெருக்குக.', 'c_2-is_2'),
+          eq(m`\begin{aligned}\dfrac{z_1}{z_2}&=\dfrac{r_1(c_1+is_1)}{r_2(c_2+is_2)}\\&=\dfrac{r_1}{r_2}\dfrac{c_1+is_1}{c_2+is_2}\\&=\dfrac{r_1}{r_2}\dfrac{(c_1+is_1)(c_2-is_2)}{(c_2+is_2)(c_2-is_2)}\end{aligned}`),
+          p('Write the inner fraction as @0.', 'அடைப்புக்குறிக்குள் உள்ள பின்னத்தை @0 என எழுதுக.',m`\dfrac ND`)
+        ] : [
+          eq(m`\begin{aligned}z_1z_2&=r_1(c_1+is_1)r_2(c_2+is_2)\\&=r_1r_2(c_1+is_1)(c_2+is_2)\end{aligned}`)
+        ])),
+      guruPart('Expand the four products', 'நான்கு பெருக்கற்பலன்களை விரிக்கவும்',
+        ...(divide ? [eq('N='+factors)] : []),
+        expansion(sign+'i^2'),
+        p('Use @0 and collect the real and imaginary terms.', '@0 எனப் பிரதியிட்டு மெய், கற்பனை உறுப்புகளைத் தொகுக்கவும்.', 'i^2=-1'),
+        expansion(realSign),
+        eq(m`\begin{aligned}`+term+'&='+scale+'[(c_1c_2'+realSign+m`s_1s_2)\\&\quad+i(s_1c_2`+sign+m`c_1s_2)]\end{aligned}`),
+        ...(divide ? [
+          p('Use the difference of squares and @0.', 'வர்க்கங்களின் வித்தியாசத்தையும் @0 ஐயும் பயன்படுத்துக.', 'c_2^2+s_2^2=1'),
+          eq(m`\begin{aligned}D&=(c_2+is_2)(c_2-is_2)\\&=c_2^2-i^2s_2^2\\&=c_2^2+s_2^2\\&=1\end{aligned}`),
+          eq(m`\begin{aligned}\dfrac{z_1}{z_2}&=\dfrac{r_1}{r_2}\dfrac ND\\&=\dfrac{r_1}{r_2}\dfrac N1\\&=\dfrac{r_1}{r_2}N\end{aligned}`)
+        ] : [])),
+      guruPart('Apply the compound-angle identities', 'கூட்டுக் கோண முற்றொருமைகளைப் பயன்படுத்துக',
+        eq(m`\cos(`+t+')=c_1c_2'+realSign+'s_1s_2'),
+        eq(m`\sin(`+t+')=s_1c_2'+sign+'c_1s_2'),
+        key(lhs+'='+radius+m`\bigl[\cos(`+t+m`)+i\sin(`+t+m`)\bigr]`),
+        eq(m`\operatorname{Arg}`+arg+m`\equiv`+t+m`\pmod{2\pi}`),
+        p('A zero result has no argument. Reduce the angle to @0 for the principal value.',
+          'விடை பூச்சியமெனில் வீச்சு வரையறுக்கப்படாது. முதன்மை மதிப்புக்குக் கோணத்தை @0 இடைவெளிக்குள் கொண்டு வருக.',m`(-\pi,\pi]`)),
+      geometry('Rotate and scale', 'சுழற்சியும் அளவு மாற்றமும்',
+        divide ? fig('quotient-rays','Turn the first ray clockwise by 60° and divide its length by 3/2.',
+          'முதல் கதிரைக் கடிகாரத் திசையில் 60° சுழற்றி அதன் நீளத்தை 3/2 ஆல் வகுக்கவும்.') :
+          fig('product-rays','Turn the first ray anticlockwise by 60° and multiply its length by 3/2.',
+            'முதல் கதிரைக் கடிகார எதிர்த்திசையில் 60° சுழற்றி அதன் நீளத்தை 3/2 ஆல் பெருக்குக.'),
+        divide ? eq(m`\dfrac{3i}{\frac32 e^{i\pi/3}}=\sqrt3+i`) : eq(m`(\sqrt3+i)\dfrac32 e^{i\pi/3}=3i`),
+        p('Positive turns are anticlockwise, negative turns clockwise. A unit factor changes only the direction. A positive real factor changes only the length.',
+          'நேர்மச் சுழற்சி கடிகார எதிர்த்திசையிலும் எதிர்மச் சுழற்சி கடிகாரத் திசையிலும் அமையும். அலகு மட்டு எனில் திசை மட்டும் மாறும். நேர்ம மெய்யெண் எனில் நீளம் மட்டும் மாறும்.')),
+      ...(divide ? [guruPart('Revision · Modulus and angle', 'மீள்பார்வை · மட்டும் வீச்சும்',
+        p('For nonzero inputs, read each pair as length and angle modulo @0.',
+          'பூச்சியமற்ற எண்களுக்கு ஒவ்வொரு சோடியும் மட்டையும் @0 இன் முழு மடங்கு நீக்கிய வீச்சையும் தரும்.',m`2\pi`),
+        key(m`\begin{aligned}z^{-1}&:\left(\dfrac1r,-\theta\right)\\z_1z_2&:(r_1r_2,\theta_1+\theta_2)\\\dfrac{z_1}{z_2}&:\left(\dfrac{r_1}{r_2},\theta_1-\theta_2\right)\end{aligned}`)
+      )] : [])
+    ]);
+  }
+
   const theorems = [
     theoremEntry(
       'multiplicative-inverse',
@@ -867,44 +1022,8 @@ window.ChapterTwoBook = (() => {
         p('For any two complex numbers @0 and @1:', 'எந்த இரு கலப்பெண்கள் @0 மற்றும் @1-க்கும்:', 'z_1', 'z_2'),
         key(m`\begin{aligned}|z_1+z_2|&\le |z_1|+|z_2|\\|z_1-z_2|&\ge \big|\,|z_1|-|z_2|\,\big|\end{aligned}`)
       ],
-      [
-        eq(m`|ab|^2=ab\overline a\,\overline b=|a|^2|b|^2\implies |ab|=|a||b|`),
-        p('Start from @0:', '@0-இலிருந்து தொடங்க:', m`|z_1+z_2|^2=(z_1+z_2)\overline{(z_1+z_2)}`),
-        eq(m`\begin{aligned}|z_1+z_2|^2&=(z_1+z_2)(\overline{z_1}+\overline{z_2})\\&=z_1\overline{z_1}+(z_1\overline{z_2}+\overline{z_1\overline{z_2}})+z_2\overline{z_2}\\&=|z_1|^2+2\operatorname{Re}(z_1\overline{z_2})+|z_2|^2\\&\le |z_1|^2+2|z_1\overline{z_2}|+|z_2|^2\\&=|z_1|^2+2|z_1|\,|z_2|+|z_2|^2\\&=(|z_1|+|z_2|)^2\end{aligned}`),
-        p('Since moduli are non-negative, taking square roots yields @0.',
-          'மட்டு மதிப்புகள் குறையற்றவை என்பதால் வர்க்கமூலம் எடுக்க @0 கிடைக்கும்.', m`|z_1+z_2|\le |z_1|+|z_2|`),
-        p('For the reverse inequality, write @0 and apply the triangle inequality:',
-          'எதிர் சமனிலிக்கு @0 என எழுதி முக்கோணச் சமனிலியைப் பயன்படுத்துக:', 'z_1=(z_1-z_2)+z_2'),
-        eq(m`\begin{aligned}|z_1|&\le |z_1-z_2|+|z_2|\\\implies |z_1|-|z_2|&\le |z_1-z_2|\end{aligned}`),
-        p('Interchanging @0 and @1 gives @2; combining both gives @3.',
-          '@0, @1-ஐ இடமாற்ற @2 கிடைக்கும்; இரண்டையும் இணைக்க @3.', 'z_1', 'z_2', m`|z_2|-|z_1|\le |z_1-z_2|`, m`\big||z_1|-|z_2|\big|\le |z_1-z_2|`)
-      ],
-      [
-        guruPart('Given & to prove', 'கொடுக்கப்பட்டவையும் நிரூபிக்க வேண்டியதும்',
-          p('Given arbitrary @0, prove both @1 (triangle inequality) and @2 (reverse triangle inequality).',
-            'ஏதேனும் @0 கொடுக்கப்பட்டுள்ளன. @1 (முக்கோணச் சமனிலி) மற்றும் @2 (எதிர் முக்கோணச் சமனிலி) ஆகிய இரண்டையும் நிரூபிக்க வேண்டும்.',
-            m`z_1,z_2\in\mathbb{C}`, m`|z_1+z_2|\le |z_1|+|z_2|`, m`\big||z_1|-|z_2|\big|\le |z_1-z_2|`)),
-        guruPart('Formulas / properties used & why applicable', 'பயன்படும் பண்புகளும் அவை பொருந்தும் காரணமும்',
-          p('We use five verified identities for all complex numbers: @0, @1, @2, @3 (since @4), and @5 with @6. Taking non-negative square roots preserves @7 because both @8 and @9 are @10.',
-            'அனைத்துக் கலப்பெண்களுக்கும் பொருந்தும் ஐந்து பண்புகளைப் பயன்படுத்துகிறோம்: @0, @1, @2, @3 (@4 என்பதால்), @5 மற்றும் @6. @8, @9 இரண்டும் @10 என்பதால் வர்க்கமூலம் எடுக்கும்போது @7 மாறாது.',
-            m`|w|^2=w\overline{w}`, m`\overline{z_1+z_2}=\overline{z_1}+\overline{z_2}`, m`w+\overline{w}=2\operatorname{Re}(w)`, m`\operatorname{Re}(w)\le |w|`, m`x\le\sqrt{x^2+y^2}`, m`|ab|=|a||b|`, m`|\overline{z_2}|=|z_2|`, m`\le`, '|z_1+z_2|', '|z_1|+|z_2|', m`\ge 0`)),
-        guruPart('Step-by-step reasoning', 'படிப்படியான நிரூபணம்',
-          p('First derive the product rule from conjugation. Both moduli are non-negative.',
-            'முதலில் இணைக் கலப்பெண்ணின் பண்பிலிருந்து பெருக்கல் விதியைப் பெறுவோம். இரு மட்டு மதிப்புகளும் குறையற்றவை.'),
-          eq(m`\begin{aligned}|ab|^2&=ab\overline{ab}=a\overline a\, b\overline b\\&=|a|^2|b|^2\implies |ab|=|a||b|\end{aligned}`),
-          eq(m`\begin{aligned}|z_1+z_2|^2&=(z_1+z_2)(\overline{z_1+z_2})\\&=(z_1+z_2)(\overline{z_1}+\overline{z_2})\\&=z_1\overline{z_1}+z_1\overline{z_2}+\overline{z_1}z_2+z_2\overline{z_2}\end{aligned}`),
-          p('Observe that @0, so the middle sum is @1:', '@0 என்பதால் நடு இரு உறுப்புகளின் கூடுதல் @1:', m`\overline{z_1}z_2=\overline{z_1\overline{z_2}}`, m`2\operatorname{Re}(z_1\overline{z_2})`),
-          eq(m`|z_1+z_2|^2=|z_1|^2+2\operatorname{Re}(z_1\overline{z_2})+|z_2|^2`),
-          p('Apply @0 and @1:', '@0 மற்றும் @1-ஐப் பயன்படுத்துக:', m`\operatorname{Re}(z_1\overline{z_2})\le |z_1\overline{z_2}|`, m`|z_1\overline{z_2}|=|z_1|\,|\overline{z_2}|=|z_1|\,|z_2|`),
-          eq(m`\begin{aligned}|z_1+z_2|^2&\le |z_1|^2+2|z_1|\,|z_2|+|z_2|^2\\&=(|z_1|+|z_2|)^2\end{aligned}`),
-          p('Take non-negative square roots: @0. Next, write @1 and apply this inequality:', 'குறையற்ற வர்க்கமூலம் எடுக்க: @0. அடுத்து @1 என எழுதி இச்சமனிலியைப் பயன்படுத்துக:', m`|z_1+z_2|\le |z_1|+|z_2|`, 'z_1=(z_1-z_2)+z_2'),
-          eq(m`\begin{aligned}|z_1|&\le |z_1-z_2|+|z_2|\\\implies |z_1|-|z_2|&\le |z_1-z_2|\end{aligned}`),
-          p('Similarly @0, so @1. Since both @2 and its negative are @3, we obtain @4.',
-            'இதேபோல் @0 என்பதால் @1. @2 மற்றும் அதன் எதிர்மம் இரண்டும் @3 என்பதால் @4.',
-            'z_2=(z_2-z_1)+z_1', m`|z_2|-|z_1|\le |z_2-z_1|=|z_1-z_2|`, '|z_1|-|z_2|', m`\le |z_1-z_2|`, m`\big||z_1|-|z_2|\big|\le |z_1-z_2|`)),
-        guruPart('Conclusion', 'முடிவு',
-          key(m`\begin{aligned}\big|\,|z_1|-|z_2|\,\big|&\le |z_1-z_2|\\|z_1+z_2|&\le |z_1|+|z_2|\end{aligned}`))
-      ],
+
+      ...triangleProof,
       p('If @0, the distance from @1 to @2 satisfies @3. The points @4 and @5 attain the two bounds respectively.',
         '@0 எனில் @1-இலிருந்து @2 வரையுள்ள தொலைவுக்கு @3 பொருந்தும். முறையே @4, @5 ஆகிய புள்ளிகளில் இரு எல்லை மதிப்புகளும் கிடைக்கும்.',
         '|z|=3','z','2',m`1\le |z-2|\le5`,'z=3','z=-3'),
@@ -1037,27 +1156,8 @@ window.ChapterTwoBook = (() => {
         p('If @0 with @1, then:', '@1 கொண்ட @0 எனில்:', m`z=r(\cos\theta+i\sin\theta)`, 'r>0'),
         key(m`z^{-1}=\dfrac{1}{r}(\cos\theta-i\sin\theta)`)
       ],
-      [
-        p('Write @0 and multiply numerator and denominator by @1:', '@0 என எழுதி தொகுதி, பகுதியை @1-ஆல் பெருக்குக:', m`z^{-1}=\dfrac{1}{z}`, m`\cos\theta-i\sin\theta`),
-        eq(m`\begin{aligned}z^{-1}&=\dfrac{1}{r(\cos\theta+i\sin\theta)}\\&=\dfrac{\cos\theta-i\sin\theta}{r(\cos\theta+i\sin\theta)(\cos\theta-i\sin\theta)}\\&=\dfrac{\cos\theta-i\sin\theta}{r(\cos^2\theta+\sin^2\theta)}\\&=\dfrac{1}{r}(\cos\theta-i\sin\theta)\end{aligned}`)
-      ],
-      [
-        guruPart('Given & to prove', 'கொடுக்கப்பட்டவையும் நிரூபிக்க வேண்டியதும்',
-          p('Given a non-zero complex number @0 (@1), prove @2.',
-            'பூஜ்ஜியமற்ற கலப்பெண் @0 (@1) கொடுக்கப்பட்டுள்ளது; @2 என நிரூபிக்க வேண்டும்.',
-            m`z=r(\cos\theta+i\sin\theta)`, 'r>0', m`z^{-1}=\dfrac{1}{r}(\cos\theta-i\sin\theta)`)),
-        guruPart('Properties used & why applicable', 'பயன்படும் பண்புகளும் காரணமும்',
-          p('Since @0 and @1, @2. Multiplying numerator and denominator by the conjugate @3 eliminates @4 from the denominator via @5.',
-            '@0 மற்றும் @1 என்பதால் @2. தொகுதி, பகுதியை இணை எண் @3-ஆல் பெருக்க @5 மூலம் பகுதியிலிருந்து @4 நீங்கும்.',
-            'r>0', m`\cos^2\theta+\sin^2\theta=1\ne 0`, m`z\ne 0`, m`\cos\theta-i\sin\theta`, 'i', m`(a+ib)(a-ib)=a^2+b^2`)),
-        guruPart('Step-by-step reasoning', 'படிப்படியான நிரூபணம்',
-          eq(m`\begin{aligned}z^{-1}&=\dfrac{1}{r(\cos\theta+i\sin\theta)}\\&=\dfrac{\cos\theta-i\sin\theta}{r(\cos\theta+i\sin\theta)(\cos\theta-i\sin\theta)}\\&=\dfrac{\cos\theta-i\sin\theta}{r\bigl(\cos^2\theta-(i\sin\theta)^2\bigr)}\\&=\dfrac{\cos\theta-i\sin\theta}{r(\cos^2\theta+\sin^2\theta)}\\&=\dfrac{1}{r}(\cos\theta-i\sin\theta)\end{aligned}`),
-          p('Note also that @0, showing the modulus is inverted to @1 and the argument is negated to @2.',
-            'மேலும் @0 என்பதால் மட்டு @1 ஆகத் தலைகீழாகவும் வீச்சு @2 ஆக எதிர்மமாகவும் மாறுகிறது.',
-            m`\cos\theta-i\sin\theta=\cos(-\theta)+i\sin(-\theta)`, m`\dfrac{1}{r}`, m`-\theta`)),
-        guruPart('Conclusion', 'முடிவு',
-          key(m`z^{-1}=\dfrac{1}{r}(\cos\theta-i\sin\theta)`))
-      ],
+
+      ...inverseProof,
       p('For @0, invert the length and reverse the angle. This gives @1.',
         '@0 எனில் நீளத்தின் பெருக்கல் நேர்மாறை எடுத்துக் கோணத்தின் குறியை மாற்றுக. எனவே @1.',
         'z=2i',m`z^{-1}=\dfrac{1}{2}e^{-i\pi/2}=-\dfrac{i}{2}`),
@@ -1080,32 +1180,8 @@ window.ChapterTwoBook = (() => {
         p('For the principal angle, add or subtract whole turns until the angle is in @0.',
           'முதன்மை வீச்சைப் பெற @0 இடைவெளியில் கோணம் அமையும் வரை முழுச் சுற்றுகளைக் கூட்டுக அல்லது கழிக்கவும்.',m`(-\pi,\pi]`)
       ],
-      [
-        p('Multiply the two polar expressions directly:', 'இரு துருவக் கோவைகளையும் நேரடியாகப் பெருக்க:'),
-        eq(m`\begin{aligned}z_1z_2&=r_1r_2(\cos\theta_1+i\sin\theta_1)\times(\cos\theta_2+i\sin\theta_2)\\&=r_1r_2\bigl[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2)\bigr]\\&=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`),
-        p('Hence @0.', 'எனவே @0.', m`\operatorname{Arg}(z_1z_2)\equiv\theta_1+\theta_2\pmod{2\pi}`)
-      ],
-      [
-        guruPart('Given & to prove', 'கொடுக்கப்பட்டவையும் நிரூபிக்க வேண்டியதும்',
-          p('Given two non-zero complex numbers @0 and @1 with @2 and @3, prove @4 and @5.',
-            '@2 மற்றும் @3 கொண்ட பூஜ்ஜியமற்ற கலப்பெண்கள் @0, @1 கொடுக்கப்பட்டுள்ளன. @4 மற்றும் @5 என நிரூபிக்க வேண்டும்.',
-            m`z_1=r_1(\cos\theta_1+i\sin\theta_1)`, m`z_2=r_2(\cos\theta_2+i\sin\theta_2)`, 'r_1,r_2>0', m`\theta_1,\theta_2\in\mathbb{R}`, m`z_1z_2=r_1r_2(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2))`, m`\operatorname{Arg}(z_1z_2)\equiv\theta_1+\theta_2\pmod{2\pi}`)),
-        guruPart('Formulas used & why applicable', 'பயன்படும் சூத்திரங்களும் காரணமும்',
-          p('Uses complex multiplication (@0) followed by the real trigonometric compound-angle identities @1 and @2, which hold for all real angles @3.',
-            'கலப்பெண் பெருக்கல் (@0) மற்றும் அனைத்து மெய் கோணங்கள் @3-க்கும் பொருந்தும் முக்கோணவியல் கூட்டல் சூத்திரங்கள் @1, @2 பயன்படுத்தப்படுகின்றன.',
-            'i^2=-1', m`\cos(\theta_1+\theta_2)=\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2`, m`\sin(\theta_1+\theta_2)=\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2`, m`\theta_1,\theta_2`)),
-        guruPart('Step-by-step reasoning', 'படிப்படியான நிரூபணம்',
-          eq(m`z_1z_2=r_1r_2(\cos\theta_1+i\sin\theta_1)\times(\cos\theta_2+i\sin\theta_2)`),
-          p('Expand and separate the real and imaginary parts using @0:', '@0 கொண்டு விரித்து மெய், கற்பனைப் பகுதிகளைப் பிரிக்க:', 'i^2=-1'),
-          eq(m`z_1z_2=r_1r_2\bigl[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2)\bigr]`),
-          p('Replace the bracketed expressions with the compound-angle identities:', 'அடைப்புக்குறிக்குள் உள்ள கோவைகளுக்குக் கூட்டல் சூத்திரங்களைப் பிரதியிடுக:'),
-          eq(m`z_1z_2=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)`),
-          p('Since @0, this is already in polar form with modulus @1 and argument @2.',
-            '@0 என்பதால் இது மட்டு @1 மற்றும் வீச்சு @2 கொண்ட துருவ வடிவிலேயே உள்ளது.', 'r_1r_2>0', 'r_1r_2', m`\theta_1+\theta_2`)),
-        guruPart('Conclusion', 'முடிவு',
-          key(m`z_1z_2=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)`),
-          eq(m`\operatorname{Arg}(z_1z_2)\equiv\theta_1+\theta_2\pmod{2\pi}`))
-      ],
+
+      ...polarProof(false),
       p('For @0 the angle sum is @1. Subtract one full turn to get @2.',
         '@0 எனில் கோணங்களின் கூடுதல் @1. ஒரு முழுச் சுற்றைக் கழித்தால் @2 கிடைக்கும்.',
         '(-1)i=-i',m`\pi+\dfrac{\pi}{2}=\dfrac{3\pi}{2}`,m`\operatorname{Arg}(-i)=-\dfrac{\pi}{2}`),
@@ -1128,30 +1204,8 @@ window.ChapterTwoBook = (() => {
         p('For the principal angle, add or subtract whole turns until the angle is in @0.',
           'முதன்மை வீச்சைப் பெற @0 இடைவெளியில் கோணம் அமையும் வரை முழுச் சுற்றுகளைக் கூட்டுக அல்லது கழிக்கவும்.',m`(-\pi,\pi]`)
       ],
-      [
-        p('Multiply numerator and denominator by @0:', 'தொகுதி மற்றும் பகுதியை @0-ஆல் பெருக்க:', m`\cos\theta_2-i\sin\theta_2`),
-        eq(m`\begin{aligned}\dfrac{z_1}{z_2}&=\dfrac{r_1(\cos\theta_1+i\sin\theta_1)(\cos\theta_2-i\sin\theta_2)}{r_2(\cos\theta_2+i\sin\theta_2)(\cos\theta_2-i\sin\theta_2)}\\&=\dfrac{r_1}{r_2}\cdot\dfrac{(\cos\theta_1\cos\theta_2+\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2-\cos\theta_1\sin\theta_2)}{\cos^2\theta_2+\sin^2\theta_2}\\&=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\bigr]\end{aligned}`),
-        eq(m`\operatorname{Arg}\!\left(\dfrac{z_1}{z_2}\right)\equiv\theta_1-\theta_2\pmod{2\pi}`)
-      ],
-      [
-        guruPart('Given & to prove', 'கொடுக்கப்பட்டவையும் நிரூபிக்க வேண்டியதும்',
-          p('Given @0 and @1 with @2, prove @3 and @4.',
-            '@2 கொண்ட @0, @1 கொடுக்கப்பட்டுள்ளன. @3 மற்றும் @4 என நிரூபிக்க வேண்டும்.',
-            m`z_1=r_1(\cos\theta_1+i\sin\theta_1)`, m`z_2=r_2(\cos\theta_2+i\sin\theta_2)`, 'r_1,r_2>0', m`\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}[\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)]`, m`\operatorname{Arg}\!\left(\dfrac{z_1}{z_2}\right)\equiv\theta_1-\theta_2\pmod{2\pi}`)),
-        guruPart('Properties used & why applicable', 'பயன்படும் பண்புகளும் காரணமும்',
-          p('Because @0, division by @1 is valid. Uses the conjugate rationalisation @2 and the difference identities for @3 and @4.',
-            '@0 என்பதால் @1-ஆல் வகுக்கலாம். இணைக் கலப்பெண் பகுதிவிகிதமாக்கல் @2 மற்றும் @3, @4 கழித்தல் சூத்திரங்கள் பயன்படுத்தப்படுகின்றன.',
-            'r_2>0', 'z_2', m`(\cos\theta_2+i\sin\theta_2)(\cos\theta_2-i\sin\theta_2)=\cos^2\theta_2+\sin^2\theta_2=1`, m`\cos(\theta_1-\theta_2)`, m`\sin(\theta_1-\theta_2)`)),
-        guruPart('Step-by-step reasoning', 'படிப்படியான நிரூபணம்',
-          eq(m`\dfrac{z_1}{z_2}=\dfrac{r_1(\cos\theta_1+i\sin\theta_1)}{r_2(\cos\theta_2+i\sin\theta_2)}\cdot\dfrac{\cos\theta_2-i\sin\theta_2}{\cos\theta_2-i\sin\theta_2}`),
-          p('In the denominator, @0. In the numerator, expand using @1:', 'பகுதியில் @0. தொகுதியில் @1 கொண்டு விரிக்க:', m`\cos^2\theta_2+\sin^2\theta_2=1`, m`(-i)(i)=1`),
-          eq(m`(\cos\theta_1+i\sin\theta_1)(\cos\theta_2-i\sin\theta_2)=(\cos\theta_1\cos\theta_2+\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2-\cos\theta_1\sin\theta_2)=\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)`),
-          p('Divide by @0 to read off modulus @1 and argument @2.',
-            '@0-ஆல் வகுத்தால் மட்டு @1 மற்றும் வீச்சு @2 கிடைக்கும்.', '1', m`\dfrac{r_1}{r_2}>0`, m`\theta_1-\theta_2`)),
-        guruPart('Conclusion', 'முடிவு',
-          key(m`\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\bigr]`),
-          eq(m`\operatorname{Arg}\!\left(\dfrac{z_1}{z_2}\right)\equiv\theta_1-\theta_2\pmod{2\pi}`))
-      ],
+
+      ...polarProof(true),
       p('Dividing @0 by @1 subtracts @2 from its angle. The length stays @3, so @4.',
         '@0-ஐ @1-ஆல் வகுக்கும்போது அதன் கோணத்திலிருந்து @2 கழிகிறது. நீளம் @3 ஆகவே இருப்பதால் @4.',
         '2','i',m`\dfrac{\pi}{2}`,'2',m`\dfrac{2}{i}=-2i`),

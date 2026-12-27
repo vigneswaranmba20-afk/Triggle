@@ -966,8 +966,8 @@
   },
   "g12-ch2-ex2.5-q9": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "f4f7a46e89c832b8ce8a320f84a39b5dca028595a68909ef853ab1d47bf51ae1"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "bcc631bde41cee192fad21eb406b79d483df9c8c850c9f3b5c1f97558e4d95af"
   },
   "g12-ch2-ex2.5-q10-i": {
     "status": "repaired",
@@ -1111,13 +1111,13 @@
   },
   "g12-ch2-ex2.8-q5": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "5a393ce30a6fbe08bb43de4f653426d902be2f44c712562601f90c2040b0d890"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "f11a91761a49650e8095c8e66405db2113a627fb5a9a4d1a419108aca5c61ae5"
   },
   "g12-ch2-ex2.8-q6": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "ceda3e46bbdb8a5fbb1e3190ecdc290ac0c88979b10c05d6060cb534dc2e2b57"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "5977e316a6edbbcb8523e273b4b19edae19d0f147164861882d22c89b52ca9d2"
   },
   "g12-ch2-ex2.8-q7": {
     "status": "repaired",
@@ -1251,8 +1251,8 @@
   },
   "g12-ch2-ex2.9-q22": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "e98d76f9581eb83992bba01542b62587c7b22c1af16ad2277e04216d68705d55"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "7876426b54fa5144f2265b08aa42de8fd30bd6755b3757c5acc40925eef246f7"
   },
   "g12-ch2-ex2.9-q23": {
     "status": "repaired",
@@ -1346,8 +1346,8 @@
   },
   "g12-ch2-example-2.16": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "ed1d05db4feb79d36967977d8672345c91ec84f6b5d58927eddd5f11e89f949b"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "1b4e791741dc61cf69cdc4b2dd0914a44ec173166dca5337afef3e8063af08f9"
   },
   "g12-ch2-example-2.17": {
     "status": "repaired",
@@ -1411,43 +1411,43 @@
   },
   "g12-ch2-example-2.29": {
     "status": "repaired",
-    "reason": "Reduce the power of i and multiply the angle by the exponent separately.",
-    "sha256": "fee45f2bb586ec59d56272eddaf8c7b27c0aed9cf0ced3b682c4668ab51da0df"
+    "reason": "Reduce the power of i and multiply the angle by the exponent separately. · GURU Dec 27 · Factor i, evaluate its power and remove one full turn.",
+    "sha256": "c7c1bf2c36e344837be254f5da89fc497777418356232391bdc4b9ea4658d86d"
   },
   "g12-ch2-example-2.30": {
     "status": "repaired",
-    "reason": "Find when the common factor is zero before cancelling. The unit point is negative one at odd multiples of π.",
-    "sha256": "6e3816b84969964b9e86c3e50aef6bc10d28d6c3b2cee2945da5a94dace9d1d1"
+    "reason": "Find when the common factor is zero before cancelling. The unit point is negative one at odd multiples of π. · GURU Dec 27 · Conjugate substitution with denominator exclusions.",
+    "sha256": "4b6937a011a543bb784c08865484eba8044563ec237f57bf835452d4eb2bdd88"
   },
   "g12-ch2-example-2.31": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value",
-    "sha256": "30a8943e8e7c58a93d7a2855f90fb2d8a779cf27263f4d6033c8f1778d1c1ca3"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 · signed coordinates, acute reference angle, quadrant rule and principal value · GURU Dec 27 · Two methods for part (i), periodicity and quadrant reduction.",
+    "sha256": "fb3cb52a3b3460cc5d8d05d30093f328654189275870d252b998db6bdd698ebc"
   },
   "g12-ch2-example-2.32": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "4b60f8e720bda40d5298a4d270cffffe13a022e56c0404820ade24aa0b6d9b9d"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Polar substitution and quadratic factor.",
+    "sha256": "2196ac3e8422ed612251a099a609336da941f98a563b0189dc36b0cdfc9078e4"
   },
   "g12-ch2-example-2.33": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "dc834a917ed6f731f581db4c201f7aabc286fc306c1b74bd7386c5b9be541461"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Polar substitution and difference of squares.",
+    "sha256": "aacade0a3de78105a3ef721f3507c3e2fcf0189c02f44029dd1a44f7d904e665"
   },
   "g12-ch2-example-2.34": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices",
-    "sha256": "3db03b7634b7e7960a82d3e88a97ae7584abf215862dfd62179d8fdb92a9d639"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-05 · polar form, full turns, modulus root and separate distinct indices · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "9cf9d7738c4e0c3cea5f945733f557cca3b10c97a527f807d4d7b15d68feecab"
   },
   "g12-ch2-example-2.35": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 and C2-05 · first quadrant then three exact polar roots",
-    "sha256": "76da848005fbeb965caa974b16a93ac9008d296b4759cb1107a489f2f58ca210"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-03 and C2-05 · first quadrant then three exact polar roots · GURU Dec 27 · Substitute each index into the complete polar expression.",
+    "sha256": "c40b6d799477a38f2856a055c2ae994426caa3434b27add3c6d1fb6050ca7cae"
   },
   "g12-ch2-example-2.36": {
     "status": "repaired",
-    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · compare the boundary circle before the distance or rotation argument",
-    "sha256": "534e019481f2da85d84ef42262486152709b1406a4b8f0eaa91d5fe5a99015b1"
+    "reason": "Record 321 (25 Dec, teacher reader) · C2-02 · compare the boundary circle before the distance or rotation argument · GURU Dec 27 · Fixed radius and two rotation methods.",
+    "sha256": "9d6656edc216487f9631ba73e28e6f8ac3a7c656848399b0a404f0f9093eb77e"
   },
   "g12-ch2-ex2.7-q3-ii": {
     "status": "repaired",

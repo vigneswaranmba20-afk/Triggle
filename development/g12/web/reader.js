@@ -412,6 +412,39 @@ const exampleVectorSymbols = new Map([
   ['g12-ch6-example-6.49', '0n'],
 ]);
 
+// Reflow successive transformations in Chapter 2. Only split outer
+// relations. Keep limits, conditions, paired assignments and bounds intact.
+function complexRows(tex){
+  const aligned=tex.startsWith('\\begin{aligned}');
+  if(/\\begin\{(?!aligned\})/.test(tex))return tex;
+  const body=aligned?tex.slice(15,-13):tex;
+  const split=row=>{
+    let depth=0;
+    const cuts=[];
+    for(const match of row.matchAll(/\\[a-zA-Z]+|\\.|[{}()[\]=,;]/g)){
+      const tok=match[0];
+      if('{[('.includes(tok))depth++;
+      else if('}])'.includes(tok))depth--;
+      else if(!depth){
+        if([',',';','\\iff','\\implies','\\Rightarrow'].includes(tok))return row;
+        if(tok==='='||/^\\(?:leq?|geq?)$/.test(tok))cuts.push(match.index);
+      }
+    }
+    if(depth||cuts.length<2||!row.includes('=')||row.includes('\\text{if'))return row;
+    if(aligned && !row.includes('&'))return row;
+    let out=row;
+    for(const i of cuts.reverse()){
+      if(row[i-1]==='&')continue;
+      const start=i===cuts[cuts.length-1];
+      if(start&&aligned)continue;
+      out=out.slice(0,i)+(start?'&':'\\\\&')+out.slice(i);
+    }
+    return out;
+  };
+  const result=body.split('\\\\').map(split).join('\\\\');
+  return result===body?tex:'\\begin{aligned}'+result+'\\end{aligned}';
+}
+
 function math(tex,display=true,route=root.dataset.route){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
@@ -453,6 +486,8 @@ function math(tex,display=true,route=root.dataset.route){
     n.classList.add('matrix-formula');
     rendered=chapter1MatrixLayout(rendered);
   }
+  if(display && /^g12-ch2-/.test(route) && !layout && !grouped)
+    rendered=complexRows(rendered);
   katex.render(rendered,n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
   if(rendered!==source)n.querySelector('annotation[encoding="application/x-tex"]').textContent=source;
   queueFormulaLayout();

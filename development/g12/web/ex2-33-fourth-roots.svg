@@ -14,4 +14,5 @@
   <text x="42" y="124" font-size="12" fill="#1e293b">-1</text>
   <text x="136" y="190" font-size="12" fill="#1e293b">-i</text>
 
+  <g fill="#1e293b" font-size="12" font-family="sans-serif"><text x="225" y="102">Re</text><text x="108" y="21">Im</text><text x="116" y="125">O</text></g>
 </svg>
