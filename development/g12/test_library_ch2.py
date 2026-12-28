@@ -1,5 +1,10 @@
 """Run against a production-mode staged student reader on localhost."""
 import argparse
+from contextlib import contextmanager
+from functools import partial
+from http.server import ThreadingHTTPServer
+from tempfile import TemporaryDirectory
+from threading import Thread
 import json
 from math import cos, sin, tau
 from os import getenv
@@ -1233,10 +1238,31 @@ def check_root_labs(page, width):
     print('PASS Chapter 3 five bilingual root labs', width, height, flush=True)
 
 
+@contextmanager
+def restored_gold_reader():
+    """Test the preserved 3–6 libraries without installing them in the student artifact."""
+    from build import build
+    from test_browser import Silent
+
+    with TemporaryDirectory() as directory:
+        reader = Path(directory) / 'site/g12-preview'
+        build(reader, infinity_review=True, prism_fusion_review=True, independent_practice=True,
+              gate=True, gold_chapters=True)
+        policy = json.loads((reader / 'release.js').read_text().split('=', 1)[1].rstrip(';'))
+        assert policy['public'] == [1, 2, 3, 4, 5, 6]
+        assert len(policy['ownerReleased']) == 488
+        with ThreadingHTTPServer(('127.0.0.1', 0), partial(Silent, directory=directory)) as server:
+            Thread(target=server.serve_forever, daemon=True).start()
+            try:
+                yield f'http://127.0.0.1:{server.server_port}/site/g12-preview/'
+            finally:
+                server.shutdown()
+
+
 def run(url, shots):
     shots.mkdir(exist_ok=True, parents=True)
     errors, media_requests, evidence, math_tokens = [], [], {}, {}
-    with sync_playwright() as pw:
+    with restored_gold_reader() as gold_url, sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=getenv('CHROMIUM_PATH') or None, args=['--no-sandbox'])
         for lang in ['en', 'ta']:
             page = browser.new_page(viewport={'width': 390, 'height': 844}, is_mobile=True,
@@ -1248,14 +1274,14 @@ def run(url, shots):
                 if msg.type != 'error':
                     return
                 src = msg.location['url']
-                if (src == urljoin(url, '/favicon.ico') or '/__auth/status' in src) and '404' in msg.text:
+                if (src in (urljoin(url, '/favicon.ico'), urljoin(gold_url, '/favicon.ico')) or '/__auth/status' in src) and '404' in msg.text:
                     return
                 errors.append((src, msg.text))
 
             page.on('console', on_console)
             page.on('response', lambda r: errors.append(r.url) if r.status >= 400 and not r.url.endswith('/favicon.ico') and '/__auth/status' not in r.url else None)
             def on_request(request):
-                if not request.url.startswith((url, 'data:', 'blob:')):
+                if not request.url.startswith((url, gold_url, 'data:', 'blob:')):
                     errors.append(request.url)
                 if request.resource_type == 'media' or Path(urlsplit(request.url).path).suffix.lower() in ('.mp4', '.webm', '.m4v', '.mov'):
                     media_requests.append(request.url)
@@ -1265,6 +1291,10 @@ def run(url, shots):
             # The hub opens interactive practice; Exercise 2.9 retains the textbook index.
             page.goto(url + '?keep=1&lang=' + lang + '#chapter-2')
             expect(page.locator('.glee-tile')).to_have_count(3)
+            no_video(page)
+            expect(page.locator('.eureka-lessons, main iframe, main track')).to_have_count(0)
+            assert page.evaluate('window.G12Release.public') == [1, 2]
+            assert page.evaluate('typeof window.GoldBooks') == 'undefined'
             assert page.evaluate('window.G12Release.eurekaVideos') is False
             assert page.evaluate('window.G12Release.eurekaImaginaryUnit') is False
             assert page.evaluate('window.G12Release.discovery') == LABS
@@ -1523,20 +1553,20 @@ def run(url, shots):
             assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
                 '#library-1/formulas', '#library-1/theorems', '#examples-1', '#practice/1'
             ]
-            # The public reader installs the Chapter 3 labs alongside Chapter 2.
+            # Continue exercising every Gold lab in the loopback-only restoration fixture.
             if lang == 'en':
                 for width in (360, 390, 412):
-                    page.goto(url + '?lang=en#chapter-3')
+                    page.goto(gold_url + '?lang=en#chapter-3')
                     expect(page.locator('main[data-route="chapter-3"] .study-paths a')).to_have_count(6)
                     check_root_labs(page, width)
                     check_equation_labs(page, width)
-                page.goto(url + '?lang=en#chapter-3')
+                page.goto(gold_url + '?lang=en#chapter-3')
                 check_chapter_three_readings(page)
-                page.goto(url + '?lang=en#chapter-4')
+                page.goto(gold_url + '?lang=en#chapter-4')
                 check_angle_pages(page)
-                page.goto(url + '?lang=en#chapter-5')
+                page.goto(gold_url + '?lang=en#chapter-5')
                 check_chapter_five_labs(page)
-                page.goto(url + '?lang=en#chapter-6')
+                page.goto(gold_url + '?lang=en#chapter-6')
                 check_chapter_six_labs(page)
             page.close()
         browser.close()

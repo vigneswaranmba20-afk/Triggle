@@ -32,7 +32,7 @@ def snapshot(out, chapter):
             for q in json.loads((out / 'questions.json').read_text()) if q['chapter'] == chapter}
 
 
-def partition(out, rows):
+def partition(out, rows, *, gold_chapters=False, chapter_two_videos=False):
     registry = json.loads(REGISTRY.read_text())
     public = [int(n) for n, entry in registry['chapters'].items()
               if entry['accessStatus'] == 'public' and entry['reviewStatus'] == 'reviewed'
@@ -48,9 +48,12 @@ def partition(out, rows):
         'node', '-e', 'global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.SocratesGrade12Practice||{}))',
         str(out / 'independent-practice.js')]))
     from gold.release import CHAPTERS, authorize, install, textbook_holds
-    owner_ids = authorize(out, rows, solutions, pairs)
+    # Keep validating the preserved chapters even while student access is suspended.
+    authorized = authorize(out, rows, solutions, pairs)
     certified = public.copy()
-    public = sorted(set(certified).union(CHAPTERS))
+    owner_ids = authorized if gold_chapters else []
+    if gold_chapters:
+        public = sorted(set(certified).union(CHAPTERS))
     released = [q for q in rows if q['chapter'] in public]
     ids = {q['id'] for q in released}
     config = {'public': public, 'reviewed': sorted(q['id'] for q in rows if q['chapter'] in certified),
@@ -68,7 +71,7 @@ def partition(out, rows):
         shutil.copyfile(HERE / 'review.js', target / 'review.js')
         shutil.copyfile(HERE / 'review.css', target / 'review.css')
         release = dict(config, privateBuild=target==teacher,
-                       eurekaImaginaryUnit=False, eurekaVideos=False)
+                       eurekaImaginaryUnit=False, eurekaVideos=chapter_two_videos)
         if target == out and 2 in public:
             release['discovery'] = discovery
         (target / 'release.js').write_text('window.G12Release=' + encode(release) + ';')
@@ -100,7 +103,7 @@ def partition(out, rows):
                 shutil.copyfile(HERE / asset, out / asset)
                 keep.add(asset)
             scripts += '<script src="library-data.js"></script><script src="library.js"></script>'
-        if 2 in public:
+        if 2 in public and chapter_two_videos:
             # Only the approved chapter menu videos, never the retired lab clips.
             for episode in ('01', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17'):
                 video = f'eureka-platinum-{episode}.mp4'
@@ -112,15 +115,24 @@ def partition(out, rows):
                 if not (out / captions).is_file() or not (out / captions).stat().st_size:
                     raise ValueError(f'Missing Chapter 2 captions: {captions}')
                 keep.add(captions)
+        if 2 in public:
             for asset in ('library-ch2-data.js', 'library-ch2.js', 'library-ch2.css', 'discovery-labs.js'):
                 shutil.copyfile(HERE / asset, out / asset)
                 keep.add(asset)
             html = html.replace('</head>', '<link rel="stylesheet" href="library-ch2.css"></head>')
             scripts += '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
-        if 2 not in certified:
-            raise ValueError('Gold requires the approved Chapter 2 renderer and styles')
-        scripts += install(out, released, keep)
-        html = html.replace('</head>', '<link rel="stylesheet" href="gold.css"></head>')
+        if gold_chapters:
+            if 2 not in certified:
+                raise ValueError('Gold requires the approved Chapter 2 renderer and styles')
+            scripts += install(out, released, keep)
+        elif 2 in certified:
+            # Chapter 2 also uses the ZEN MICRO instruments and their styles.
+            for asset in ('reference-study.js', 'gold.css'):
+                shutil.copyfile(HERE / 'gold' / asset, out / asset)
+                keep.add(asset)
+            scripts += '<script src="reference-study.js"></script>'
+        if 2 in certified:
+            html = html.replace('</head>', '<link rel="stylesheet" href="gold.css"></head>')
         entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
     keep.update(q['figure']['src'] for q in released if q.get('figure'))
     keep.update(f'revision/g12-ch{n}.json' for n in certified)

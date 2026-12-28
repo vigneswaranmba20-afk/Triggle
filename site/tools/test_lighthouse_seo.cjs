@@ -106,7 +106,7 @@ async function checkGrade12SearchArtifacts(temp) {
     assert(html.includes(mirrorMeta) && html.includes(`rel="canonical" href="${canonical}"`));
     assert(sitemap.includes(`<loc>${canonical}</loc>`) && html.includes('lang="ta"'));
     if (i) {
-      const locked = i >= 7 && i <= 12;
+      const locked = i >= 3 && i <= 12;
       assert.equal(html.includes('Teacher password required'), locked, 'English chapter ' + i);
       assert.equal(html.includes('ஆசிரியரின் கடவுச்சொல் தேவை'), locked, 'Tamil chapter ' + i);
       assert.doesNotMatch(html, /Teacher reviewed|ஆசிரியர் சரிபார்த்தது/i);

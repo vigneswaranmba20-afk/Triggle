@@ -42,7 +42,8 @@ def production_release_enabled(name, config=HERE/'production.env'):
     return values[0] == 'RELEASED'
 
 
-def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=False, independent_practice=False, gate=False):
+def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=False, independent_practice=False, gate=False,
+          gold_chapters=False, chapter_two_videos=False):
     out=out.resolve()
     if REPO==out or REPO in out.parents:
         raise ValueError("Use a separate build directory outside the checkout")
@@ -67,7 +68,21 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     from discovery import remove_retired_chapter_two_media
     remove_retired_chapter_two_media(out)
     for p in (HERE/'web').iterdir():
+        if not chapter_two_videos and p.name.startswith('eureka-'):
+            (out/p.name).unlink(missing_ok=True)
+            continue
         shutil.copyfile(p,out/p.name)
+    if not chapter_two_videos:
+        # Keep the source player and metadata intact, but ship neither to the reader.
+        reader = out/'reader.js'
+        script = reader.read_text()
+        start = script.index('function eurekaLessons()')
+        script = script[:start] + script[script.index('function chapterView(ch)', start):]
+        script = script.replace("  if(ch===2)root.querySelector('.chapter-block').append(eurekaLessons());\n", '')
+        script = script.replace("  root.querySelector('.eureka-lessons')?.disposeEureka();\n", '')
+        if 'eurekaLessons' in script or 'disposeEureka' in script:
+            raise ValueError('Unexpected Chapter 2 player dependency')
+        reader.write_text(script)
     shutil.copyfile(REPO/'site/assets/media-language-policy.js', out/'media-language-policy.js')
     for name in ("echo-index.js", "textbook-references.js", "echo.css"):
         shutil.copyfile(REPO/"site/exam-papers"/name, out/name)
@@ -189,7 +204,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
                      .replace('<script src="reader.js">', '<script src="jade.js"></script><script src="reader.js">'))
     if gate:
         from review_gate import partition
-        partition(out, rows)
+        partition(out, rows, gold_chapters=gold_chapters, chapter_two_videos=chapter_two_videos)
     client = (site/'tools/fresh_client.js').read_text()
     for name, script in [('reader.js', './sw.js'), ('revision/revision.js', '../sw.js')]:
         bundle = out/name
@@ -238,5 +253,7 @@ if __name__=='__main__':
     if args.production and include_socrates and not include_fusion:
         parser.error('Socrates requires the PRISM Fusion chapter reader in production')
     size = build(args.output, infinity_review=include_infinity, prism_fusion_review=include_fusion,
-                 socrates=include_socrates, independent_practice=include_practice, gate=args.production)
+                 socrates=include_socrates, independent_practice=include_practice, gate=args.production,
+                 gold_chapters=args.production and production_release_enabled('G12_GOLD_CHAPTERS_RELEASE'),
+                 chapter_two_videos=args.production and production_release_enabled('G12_CH2_VIDEOS_RELEASE'))
     print(f"Built Grade 12 reader; {size:,} bytes before service worker.")
