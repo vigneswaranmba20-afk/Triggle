@@ -672,6 +672,7 @@ window.ChapterTwoLibrary = (() => {
 
     switcher.append(examBtn, guruBtn);
     head.append(switcher);
+    formatWorking(guruPanel);
     proofSec.append(head, examPanel, guruPanel);
     article.append(proofSec, ...exploreCards('theorems', item));
 

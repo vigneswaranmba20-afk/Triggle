@@ -187,3 +187,18 @@ Rajeswaran’s combined GURU review extends GOLD-03, 06, 08 and 15. In both mode
 For nonzero radicands extend the argument by whole turns, take the positive root of the modulus and divide the entire angle by the order. Simplify the general expression and substitute every index from zero through one less than the order directly in the complex root. Evaluate both coordinates with their quadrant signs and collect distinct roots. Zero has one distinct root and no argument. For powers explain periodicity of both functions. Use equal axis scales, directed angles and labelled lengths for geometric interpretations. Reduce arguments modulo a full turn before choosing the principal representative.
 
 See the [bilingual implementation and source record](../guru/GURU_2026_12_27.md).
+
+## Theory of equations — 28 December 2026
+
+Apply these additions with GOLD-01–17 when authoring and checking solutions. See the [bilingual Exercise 3.1 review](../guru/EXERCISE_3_1.md) for Rajeswaran’s method selections and the separate editorial checks.
+
+- **GOLD-TEQ-01** Derive the model from the condition. Product one gives a nonzero reciprocal pair. For a nonzero ratio m to n, write mt and nt with a nonzero scale. Count repeated roots separately.
+- **GOLD-TEQ-02** Choose the most informative coefficient first. In review Q4 the product fixes the third root. Apply the Factor Theorem, show the synthetic quotient and check the zero remainder before factoring further.
+- **GOLD-TEQ-03** Evaluate at 1 using signed coefficients, then at −1 using even minus odd powers. Include the constant with even powers and supply missing zeros. For integer coefficients factor out a zero root first. For a reduced rational candidate the numerator divides the constant and denominator divides the leading coefficient. Test candidates.
+- **GOLD-TEQ-04** After recognising a root, treat any ambiguous placement in a ratio as provisional. Check unused sums, product and original condition. If any fail, change the placement or divide exactly.
+- **GOLD-TEQ-05** Separate original and new symmetric functions. Show how each product acquires k scale factors. For reciprocals use the complementary products over the nonzero total product. Avoid solving the original equation unnecessarily.
+- **GOLD-TEQ-06** Derive the square sum by removing the doubled pair products. Explain common denominators, check every division and respect principal radical branches.
+- **GOLD-TEQ-07** Preserve source questions, state missing conditions and give a counterexample when needed. Check edition differences before numbering supplements.
+- **GOLD-TEQ-08** Label diagrams, define physical domains, reject impossible answers with reasons and convert the chosen variable to the requested quantity with units. Stop at the model when asked only to formulate.
+- **GOLD-PRES-01** In every Detailed Mode derivation give each transformation its own row. Show the formula before substitution. Preserve tags, simultaneous statements and readable phone layouts.
+- **GOLD-PRES-02** Use uppercase Greek Σ with subscripts for Chapter 3 symmetric functions and ∑ for summation. Teach the foundational method first and retain complete, checked alternatives with their conditions.

@@ -1,0 +1,78 @@
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+
+const methods={'1':1,'2-i':2,'2-ii':2,'2-iii':2,'3-i':2,'3-ii':2,'3-iii':2,'4':2,'5':1,'6':3,'7':1,'8':1,'9':3,'10':2};
+export async function checkEquations(page,base,lang){
+  const width=page.viewportSize().width;
+  const check=async key=>{
+    await page.evaluate(async()=>{await document.fonts.ready;await new Promise(requestAnimationFrame);});
+    const result=await page.evaluate(()=>({
+      overflow:document.documentElement.scrollWidth>innerWidth+1,
+      errors:document.querySelectorAll('.katex-error,.math-fallback').length,
+      clipped:[...document.querySelectorAll('.formula')].filter(n=>n.offsetWidth&&n.scrollWidth>n.clientWidth+2&&
+        (getComputedStyle(n).overflowX!=='auto'||n.tabIndex!==0)).length
+    }));
+    assert.deepEqual(result,{overflow:false,errors:0,clipped:0},JSON.stringify({lang,width,key,result}));
+  };
+  await page.goto(base+'?lang='+lang+'#home');
+  await page.locator('a[href="#chapter-3"]').first().click();
+  await page.locator('a[href="#ex-3.1"]').first().click();
+  await page.locator('[data-note="number"]').waitFor();
+  for(const [note,expected] of Object.entries({radicals:'T=4',number:'109x',vieta:'\\Sigma_4',multiplicity:'P(r)',structure:'P(-1)',rational:'\\mid'})){
+    const d=page.locator('[data-note="'+note+'"]');
+    await d.locator('summary').click();
+    assert((await d.locator('annotation').allTextContents()).join('|').includes(expected),note);
+    await check(note);
+    await d.locator('summary').click();
+  }
+  const routes=await page.locator('.exercise-grid a').evaluateAll(links=>links.map(a=>a.hash));
+  assert.equal(routes.length,14);
+  for(const route of routes){
+    const key=route.split('-q')[1];
+    await page.locator('.exercise-grid a[href="'+route+'"]').click();
+    await page.locator('.vp-toggle [data-mode="detailed"]').click();
+    const panel=page.locator('.vp-panel[data-mode="detailed"]');
+    await panel.waitFor();
+    assert.equal(await page.locator('.guru-tabs button').count(),methods[key]>1?methods[key]:0,key);
+    for(let i=0;i<methods[key];i++){
+      if(i)await page.locator('#method-'+i).click();
+      assert.equal(await panel.locator('.answer:visible').count(),1,key);
+      const tex=(await panel.locator('annotation').allTextContents()).join('|');
+      assert(tex.length&&!/\bS_[1-4]/.test(tex),key);
+      if(i===1&&['4','6'].includes(key)){
+        const cells=await panel.locator('tr:last-child td').allTextContents();
+        assert.deepEqual(cells,key==='4'?['3','−10','3','0']:['1','−10','24','0']);
+      }
+      if(key==='6'&&i===2)assert(tex.includes('\\Sigma_3=-24')&&tex.includes('6:4=3:2'));
+      if(key==='1'||key==='10'){
+        const label=await panel.locator('.guru-model svg').first().getAttribute('aria-label');
+        assert(label.includes(key==='1'?'x + 3':i?'12 − y':'12 − x'));
+      }
+      await check(key+'-'+i);
+    }
+    await page.locator('.vp-toggle [data-mode="exam"]').click();
+    await page.locator('.vp-panel[data-mode="exam"] .vp-mark').first().waitFor();
+    await page.locator('.breadcrumb a[href="#ex-3.1"]').click();
+  }
+  console.log('PASS Exercise 3.1, 14 routes, all methods and review supplements',lang,width,new URL(base).hostname);
+}
+
+if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
+  const {server}=require('../../site/tools/dashboard_test_support.cjs');
+  const host=await server(process.argv[2]);
+  const browser=await require('playwright')[process.argv[3]||'chromium'].launch();
+  const errors=[];
+  try{
+    const page=await browser.newPage({hasTouch:true});
+    page.setDefaultTimeout(7000);
+    page.on('pageerror',e=>{console.error(e.message);errors.push(e.message);});
+    page.on('response',r=>{if(r.status()>=400)errors.push(r.url());});
+    for(const width of process.argv.slice(4).map(Number)){
+      await page.setViewportSize({width,height:802});
+      for(const lang of ['en','ta'])await checkEquations(page,host.base+'/',lang);
+    }
+    assert.deepEqual(errors,[]);
+  }finally{await browser.close();await host.close();}
+}

@@ -155,6 +155,7 @@ function appendPracticeWorking(panel,q){
   });
   panel.append(answerSection(q.answer),el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),
     ...q.deep.map(paragraph),paragraph({en:item.checkEn,ta:item.checkTa}));
+  formatWorking(panel);
 }
 
 function renderSocratesQuestion(q,prompt,parts=[]){
@@ -258,11 +259,11 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       pair.append(op,result);
     }
   }
-  function methodTabs(){
+  function methodTabs(count=2){
     const tabs=el('div','','guru-tabs');
     tabs.setAttribute('role','tablist');
     tabs.setAttribute('aria-label',T('Solution method','தீர்க்கும் முறை'));
-    [0,1].forEach(i=>{
+    Array.from({length:count},(_,i)=>i).forEach(i=>{
       const tab=el('button',T('Method ','முறை ')+(i+1));
       tab.type='button';
       tab.id='method-'+i;
@@ -277,7 +278,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       };
       tab.onclick=()=>select(i);
       tab.onkeydown=e=>{
-        const target={Home:0,End:1,ArrowRight:1-i,ArrowLeft:1-i}[e.key];
+        const target={Home:0,End:count-1,ArrowRight:(i+1)%count,ArrowLeft:(i+count-1)%count}[e.key];
         if(Number.isInteger(target)){e.preventDefault();select(target);}
       };
       tabs.append(tab);
@@ -335,9 +336,17 @@ function renderSocratesQuestion(q,prompt,parts=[]){
         showSolution(child,window.SocratesGrade12[child.id],section,exam);
       }
     }else showSolution(q,item,panel,exam);
+    if(!exam)formatWorking(panel);
     queueFormulaLayout();
   }
   function showSolution(q,item,panel,exam){
+    if(!exam && q.guruMethods){
+      // Keep direct multiplication, substitution and direct elimination available.
+      const legacy=/^(2-|3-|9$)/.test(q.key);
+      const count=q.guruMethods.length+Number(legacy);
+      if(count>1)methodTabs(count);
+      if(q.guruMethods[method])return equationMethod(panel,q,q.guruMethods[method]);
+    }
     if(q.alternativeMethod){
       methodTabs();
       if(method===1)q={...q,...q.alternativeMethod,detailPlan:null};
