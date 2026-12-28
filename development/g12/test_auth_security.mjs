@@ -370,6 +370,24 @@ async function runUnitAndSecurityChecks(worker) {
   assert.equal(pubData.status, 200);
   assert.equal(pubData.headers.get('X-G12-Access-Mode'), 'PUBLIC');
 
+  // Simulate a warm Pages binding that would still return a retired asset.
+  let lookups = 0;
+  const stalePages = {fetch: async () => { lookups++; return new Response('stale'); }};
+  for (const name of ['gold-data.js', 'gold-figures.js', 'gold.js', 'construction-example-3-14.svg',
+                      'arcsin-reference.svg', 'ex5-7-textbook.svg', 'ex6-7-altitudes.svg']) {
+    for (const suffix of ['', '?v=40f798d5911e54a1']) {
+      const req = new Request(httpsBase + '/site/g12-preview/' + name + suffix);
+      const res = await worker.handleRequest(req, {...publicEnv, ASSETS:stalePages});
+      assert.equal(res.status, 404, name);
+      assert.match(res.headers.get('cache-control'), /no-store/);
+    }
+  }
+  assert.equal(lookups, 0);
+  for (const name of ['reader.js', 'sw.js', 'reference-study.js', 'ex2-36-rotated-triangle.svg']) {
+    const req = new Request(httpsBase + '/site/g12-preview/' + name + '?v=current');
+    assert.equal((await worker.handleRequest(req, publicEnv)).status, 200, name);
+  }
+
   // Some Pages locations ignore Range after the first request for a video.
   const videoURL = httpsBase + '/site/g12-preview/eureka-platinum-01.mp4?v=test';
   const videoEnv = { ...publicEnv, ASSETS: {fetch: async () => new Response(

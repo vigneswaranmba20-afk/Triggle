@@ -286,7 +286,12 @@ def adapt(root):
     source = G12_WORKER_SRC.read_text(encoding="utf-8")
     marker = "{} /* EUREKA_SIZES */"
     assert source.count(marker) == 1
-    (root / "_worker.js").write_text(source.replace(marker, json.dumps(sizes)), encoding="utf-8")
+    source = source.replace(marker, json.dumps(sizes))
+    # Only the student root is public. Never include the teacher subtree.
+    reader_assets = sorted(p.name for p in senior.glob("*") if p.is_file() and p.suffix in (".js", ".svg"))
+    marker = "[] /* G12_READER_ASSETS */"
+    assert source.count(marker) == 1
+    (root / "_worker.js").write_text(source.replace(marker, json.dumps(reader_assets)), encoding="utf-8")
     (root / "_routes.json").write_text(json.dumps(routes_data, indent=2) + "\n", encoding="utf-8")
     # Serve only the verified Mathematics extracts at the canonical download
     # paths. A #page anchor on the publisher's bundle never limits a download.
