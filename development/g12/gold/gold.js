@@ -93,6 +93,7 @@ window.GoldLibrary = (() => {
         const working = el('div','','glee-guru-part');
         working.append(el('h3',T('Reasoning','காரண விளக்கம்')));
         blocks(working,item.detail);
+        formatWorking(working);
         panel.append(plan,working);
       }
       section.append(panel);

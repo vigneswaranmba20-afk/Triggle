@@ -96,7 +96,8 @@ def check_figure(page, row, item, mode, language):
     figures = page.locator(".prompt figure, .vp-panel figure")
     source = row.get("figure")
     expect(page.locator(".solution-figure")).to_have_count(0)
-    if not source and not item["diagram"]:
+    review_model = mode == "detailed" and row["id"] in {"g12-ch3-ex3.1-q1", "g12-ch3-ex3.1-q10"}
+    if not source and not item["diagram"] and not review_model:
         expect(figures).to_have_count(0)
         return None
 
@@ -277,13 +278,17 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
                 work = panel.locator(f'[id="part-{rid}"]')
                 expect(work).to_be_visible()
             expect(panel.locator(".vp-mark")).to_have_count(0)
-            assert_socrates_paragraph(page, work.locator(".vp-stage").first, row["detailPlan"][language] if (rid.startswith(("g12-ch1-", "g12-ch2-")) or row.get("sharedWorking")) and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
-            check = row.get("detailCheck") if rid.startswith(("g12-ch1-", "g12-ch2-")) else None
-            assert_socrates_paragraph(
-                page, work.locator(".vp-stage").last,
-                check[language] if check else item["checkEn" if language == "en" else "checkTa"],
-                display_math=check.get("math", []) if check else (),
-            )
+            if rid.startswith("g12-ch3-ex3.1-"):
+                from test_ch3_browser import assert_equations_review
+                assert_equations_review(page, work, rid, language)
+            else:
+                assert_socrates_paragraph(page, work.locator(".vp-stage").first, row["detailPlan"][language] if (rid.startswith(("g12-ch1-", "g12-ch2-")) or row.get("sharedWorking")) and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
+                check = row.get("detailCheck") if rid.startswith(("g12-ch1-", "g12-ch2-")) else None
+                assert_socrates_paragraph(
+                    page, work.locator(".vp-stage").last,
+                    check[language] if check else item["checkEn" if language == "en" else "checkTa"],
+                    display_math=check.get("math", []) if check else (),
+                )
         expect(page.locator(".katex-error")).to_have_count(0)
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")

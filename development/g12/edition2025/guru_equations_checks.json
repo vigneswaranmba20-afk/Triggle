@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "chapter": 3,
+    "exercise": "3.1",
+    "question_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "presentation": "one transformation per displayed row",
+    "notation": "uppercase Greek Sigma for elementary symmetric functions in Chapter 3"
+  },
+  "note": "Coefficients are descending powers. Rational values are encoded as exact strings. Expected method counts are minimums; retain other valid approved methods. Canonical repository question wording takes precedence over earlier transcription.",
+  "questions": [
+    {
+      "q": 1,
+      "minimum_methods": 1,
+      "equation_coefficients": [
+        6,
+        11,
+        -46
+      ],
+      "candidate_side_lengths": [
+        "-23/6",
+        "2"
+      ],
+      "accepted_side": "2",
+      "rejected_side": "-23/6",
+      "cube_volume": 8,
+      "cuboid_volume": 60,
+      "difference": 52,
+      "diagram_required": true
+    },
+    {
+      "q": 2,
+      "minimum_methods_per_part": 1,
+      "parts": [
+        {
+          "part": "i",
+          "roots": [
+            "1",
+            "2",
+            "3"
+          ],
+          "sigma": [
+            "6",
+            "11",
+            "6"
+          ],
+          "integer_coefficients": [
+            1,
+            -6,
+            11,
+            -6
+          ]
+        },
+        {
+          "part": "ii",
+          "roots": [
+            "1",
+            "1",
+            "-2"
+          ],
+          "sigma": [
+            "0",
+            "-3",
+            "-2"
+          ],
+          "integer_coefficients": [
+            1,
+            0,
+            -3,
+            2
+          ]
+        },
+        {
+          "part": "iii",
+          "roots": [
+            "2",
+            "1/2",
+            "1"
+          ],
+          "sigma": [
+            "7/2",
+            "7/2",
+            "1"
+          ],
+          "integer_coefficients": [
+            2,
+            -7,
+            7,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "q": 3,
+      "minimum_methods_per_part": 1,
+      "original_coefficients": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "original_sigma": [
+        "-2",
+        "3",
+        "-4"
+      ],
+      "parts": [
+        {
+          "part": "i",
+          "transform": "2*r",
+          "new_sigma": [
+            "-4",
+            "12",
+            "-32"
+          ],
+          "integer_coefficients": [
+            1,
+            4,
+            12,
+            32
+          ]
+        },
+        {
+          "part": "ii",
+          "transform": "1/r",
+          "new_sigma": [
+            "-3/4",
+            "1/2",
+            "-1/4"
+          ],
+          "integer_coefficients": [
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "part": "iii",
+          "transform": "-r",
+          "new_sigma": [
+            "2",
+            "3",
+            "4"
+          ],
+          "integer_coefficients": [
+            1,
+            -2,
+            3,
+            -4
+          ]
+        }
+      ]
+    },
+    {
+      "q": 4,
+      "minimum_methods": 2,
+      "original_coefficients": [
+        3,
+        -16,
+        23,
+        -6
+      ],
+      "roots": [
+        "3",
+        "1/3",
+        "2"
+      ],
+      "sigma": [
+        "16/3",
+        "23/3",
+        "2"
+      ],
+      "reciprocal_product": "1",
+      "synthetic_division": {
+        "root": "2",
+        "input": [
+          3,
+          -16,
+          23,
+          -6
+        ],
+        "multiply": [
+          6,
+          -20,
+          6
+        ],
+        "bottom": [
+          3,
+          -10,
+          3,
+          0
+        ],
+        "quotient": [
+          3,
+          -10,
+          3
+        ],
+        "remainder": 0
+      },
+      "methods": [
+        "Vieta reciprocal roots",
+        "Product of roots and synthetic division"
+      ]
+    },
+    {
+      "q": 5,
+      "minimum_methods": 1,
+      "original_coefficients": [
+        2,
+        -8,
+        6,
+        0,
+        -3
+      ],
+      "sigma1": "4",
+      "sigma2": "3",
+      "sum_squares": "10"
+    },
+    {
+      "q": 6,
+      "minimum_methods": 3,
+      "original_coefficients": [
+        1,
+        -9,
+        14,
+        24
+      ],
+      "roots": [
+        "-1",
+        "6",
+        "4"
+      ],
+      "sigma": [
+        "9",
+        "14",
+        "-24"
+      ],
+      "ratio": "3:2",
+      "odd_power_coefficient_sum": 15,
+      "even_power_coefficient_sum": 15,
+      "beta_candidates": [
+        "7/19",
+        "2"
+      ],
+      "rejected_beta": "7/19",
+      "rejected_beta_third_root": "136/19",
+      "rejected_beta_product": "39984/6859",
+      "accepted_beta": "2",
+      "method3_alpha": "2",
+      "synthetic_division": {
+        "root": "-1",
+        "input": [
+          1,
+          -9,
+          14,
+          24
+        ],
+        "multiply": [
+          -1,
+          10,
+          -24
+        ],
+        "bottom": [
+          1,
+          -10,
+          24,
+          0
+        ],
+        "quotient": [
+          1,
+          -10,
+          24
+        ],
+        "remainder": 0
+      },
+      "methods": [
+        "Vieta with root ratio",
+        "Rational Root Theorem and synthetic division",
+        "Alternate coefficient test and Sigma1 with verification"
+      ]
+    },
+    {
+      "q": 7,
+      "minimum_methods": 1,
+      "domain": [
+        "a != 0",
+        "d != 0"
+      ],
+      "answer": "(2*a*c-b**2)/(a*d)"
+    },
+    {
+      "q": 8,
+      "minimum_methods": 1,
+      "original_coefficients": [
+        2,
+        5,
+        -7,
+        0,
+        8
+      ],
+      "required_roots": [
+        "-5/2",
+        "4"
+      ],
+      "integer_coefficients": [
+        2,
+        -3,
+        -20
+      ]
+    },
+    {
+      "q": 9,
+      "minimum_methods": 1,
+      "published_equation": "l*x**2+n*x+n=0",
+      "claimed_expression": "sqrt(p/q)+sqrt(q/p)+sqrt(n/l)",
+      "principal_radical_claim_is_general_identity": false,
+      "counterexample": {
+        "l": 1,
+        "n": 4,
+        "coefficients": [
+          1,
+          4,
+          4
+        ],
+        "roots": [
+          "-2",
+          "-2"
+        ],
+        "expression_value": "4"
+      },
+      "distinct_root_counterexample": {
+        "l": 2,
+        "n": 9,
+        "coefficients": [
+          2,
+          9,
+          9
+        ],
+        "roots": [
+          "-3",
+          "-3/2"
+        ],
+        "expression_value": "3*sqrt(2)"
+      },
+      "instruction": "Verify repository wording. Never force false proof or reuse counterexample for a different equation."
+    },
+    {
+      "q": 10,
+      "minimum_methods": 2,
+      "formulas": [
+        "(p*qprime-pprime*q)/(q-qprime)",
+        "(q-qprime)/(pprime-p)"
+      ],
+      "conditions": [
+        "p != pprime",
+        "q != qprime"
+      ],
+      "numerical_example": {
+        "p": -5,
+        "q": 6,
+        "pprime": -1,
+        "qprime": -2,
+        "common_root": "2"
+      },
+      "edge_cases": [
+        "identical equations: ratios undefined",
+        "distinct equations with q=qprime=0: root 0; first ratio undefined"
+      ],
+      "methods": [
+        "Cross multiplication with determinants",
+        "Vieta and elimination"
+      ]
+    },
+    {
+      "q": 11,
+      "minimum_methods": 1,
+      "formulation_coefficients": [
+        1,
+        -18,
+        109,
+        -216
+      ],
+      "variable": "number"
+    },
+    {
+      "q": 12,
+      "minimum_formulations": 2,
+      "diagram_required": true,
+      "primary": {
+        "variable": "standing length x",
+        "coefficients": [
+          1,
+          0,
+          1,
+          -12
+        ],
+        "domain": "0 < x < 12",
+        "cut_away_length": "12-x (equivalently x**3)"
+      },
+      "supplemental": {
+        "variable": "cut-away length y",
+        "coefficients": [
+          1,
+          -36,
+          433,
+          -1728
+        ],
+        "domain": "0 < y < 12"
+      }
+    }
+  ]
+}

@@ -122,3 +122,5 @@ Checked the two 2025 Volume I files against the SHA-256 values in the textbook m
 | 2.7 Q1(iv) and Q2(i) | 91 / 97 | Apply polar division and multiplication, respecting the numerator quadrant. |
 
 The 148 Chapter 2 source routes remain addressable. The two grouped prompts share navigation positions while preserving their child IDs. No original handwritten solutions or more precise instruction for 2.1 Q3 were recovered. These editorial checks do not change the teacher review registry or public access.
+
+See the [28 December Exercise 3.1 register](EXERCISE_3_1.md) for the paired source pages, reviewed methods and supplemental problems.

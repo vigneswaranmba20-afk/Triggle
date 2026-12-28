@@ -1,3 +1,4 @@
+import {checkEquations} from './test_guru_equations.mjs';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -344,6 +345,7 @@ async function verifyLive() {
           });
           assert.equal(result.status(),200);
           await checkFinalStudyRoutes(page, origin, true);
+          for(const lang of ['en','ta'])await checkEquations(page,origin+'/site/g12-preview/teacher/',lang);
           await page.goto(origin+'/site/g12-preview/teacher/#concepts-1');
           await page.locator('a[href="#workshop"]').click();
           await page.locator('main[data-route="workshop"]').waitFor();

@@ -16,6 +16,7 @@ The vertical bar means “divides”. The remaining polynomial Q has no further 
 >A first division gives a quotient S and constant remainder R because the divisor has degree one.|வகுப்பியின் படி ஒன்று என்பதால் முதல் வகுத்தலில் ஈவு S, மாறிலி மீதி R கிடைக்கும்.
 =P(x)=(x-r)S(x)+R;;P(r)=R
 >Hence a zero gives a factor and a factor gives a zero. Each successful division lowers the degree by one, so the process stops at Q. For real coefficients Q keeps its sign near a real root. Only an odd power changes sign across it.|ஆகவே பூச்சியமும் காரணியும் ஒன்றையொன்று தருகின்றன. ஒவ்வொரு முறையும் படி ஒன்று குறைவதால் Q இல் நிற்கும். மெய்க்கெழுக்கள் எனில் மெய் மூலத்தின் அருகில் Q இன் குறி மாறாது. ஒற்றைப்படை அடுக்கு மட்டுமே குறியை மாற்றும்.
+>In synthetic division the last entry is the remainder. The entries before it are the quotient coefficients. Use signed coefficients and put zero for each missing power.|தொகுமுறை வகுத்தலில் இறுதி எண் மீதி. அதற்கு முந்தைய எண்கள் ஈவின் கெழுக்கள். குறிகளுடன் கெழுக்களை எழுதுக. விடுபட்ட படிகளுக்குப் பூச்சியம் இடுக.
 +The curve touches the axis at the double root −1 and crosses at the simple root 2.|இரட்டை மூலம் −1 இல் வரைபடம் அச்சைத் தொட்டுத் திரும்பும். எளிய மூலம் 2 இல் கடக்கும்.
 =P(x)=(x+1)^2(x-2)
 
@@ -31,17 +32,27 @@ FT vieta 100-105 107-113 3 3.1
 Vieta’s formulas and formation|வியட்டாவின் சூத்திரங்களும் சமன்பாடு அமைத்தலும்
 Write the degree n polynomial in descending powers. Each coefficient has the same index as its power of x.|படி n கொண்ட கோவையை அடுக்குகளின் இறங்கு வரிசையில் எழுதுக. ஒவ்வொரு கெழுவின் கீழ்க்குறியீடும் x இன் அடுக்கே.
 =P(x)=a_nx^n+\cdots+a_1x+a_0
-To find the sum S for index k, choose k root positions at a time, multiply the roots in each choice and add the products. Count repeated roots in separate positions.|குறியீடு k க்கான கூடுதல் S ஐக் காண, ஒவ்வொரு முறையும் k இடங்களைத் தேர்ந்தெடுக்கவும். அந்த இடங்களின் மூலங்களைப் பெருக்கி எல்லாப் பெருக்கல்களையும் கூட்டுக. சமமான மூலங்களுக்கும் தனித்தனி இடம் தருக.
-=S_k=(-1)^k\dfrac{a_{n-k}}{a_n},\quad 1\le k\le n
+To find the sum Σ for index k, choose k root positions at a time, multiply the roots in each choice and add the products. Count repeated roots in separate positions.|குறியீடு k க்கான கூடுதல் Σ ஐக் காண, ஒவ்வொரு முறையும் k இடங்களைத் தேர்ந்தெடுக்கவும். அந்த இடங்களின் மூலங்களைப் பெருக்கி எல்லாப் பெருக்கல்களையும் கூட்டுக. சமமான மூலங்களுக்கும் தனித்தனி இடம் தருக.
+=\Sigma_k=(-1)^k\dfrac{a_{n-k}}{a_n},\quad 1\le k\le n
 For a quadratic with roots α and β, divide by the nonzero leading coefficient a.|α, β மூலங்களைக் கொண்ட இருபடிக் கோவையைப் பூச்சியமற்ற தலைமைக் கெழு a ஆல் வகுக்கவும்.
 =ax^2+bx+c=a(x-\alpha)(x-\beta)
 =\alpha+\beta=-\dfrac ba,\quad\alpha\beta=\dfrac ca
+=x^2-\Sigma_1 x+\Sigma_2=0
 For a cubic with roots α, β and γ, use the same comparison. The constant term now has three minus signs.|α, β, γ மூலங்களைக் கொண்ட முப்படிக்கும் இதேபோல் கெழுக்களை ஒப்பிடுக. இப்போது மாறிலி உறுப்பில் மூன்று குறைக் குறிகள் வருகின்றன.
 =ax^3+bx^2+cx+d=0,\quad a\ne0
-=\alpha+\beta+\gamma=-\dfrac ba;;\alpha\beta+\beta\gamma+\gamma\alpha=\dfrac ca;;\alpha\beta\gamma=-\dfrac da
+=\Sigma_1=\alpha+\beta+\gamma;;\Sigma_1=-\dfrac ba;;\Sigma_2=\alpha\beta+\beta\gamma+\gamma\alpha;;\Sigma_2=\dfrac ca;;\Sigma_3=\alpha\beta\gamma;;\Sigma_3=-\dfrac da
+=x^3-\Sigma_1 x^2+\Sigma_2 x-\Sigma_3=0
+For a quartic with nonzero leading coefficient, count four roots, six pairs, four triples and one product. Use zero for missing coefficients.|முதன்மைக் கெழு பூச்சியமல்லாத நான்காம் படிக் கோவையில் நான்கு மூலங்கள், ஆறு இணைகள், நான்கு மூவர் தொகுதிகள், ஒரு முழுப் பெருக்கல் பலன் உண்டு. விடுபட்ட கெழுக்களுக்குப் பூச்சியம் இடுக.
+=ax^4+bx^3+cx^2+dx+e=0
+=\Sigma_1=\alpha+\beta+\gamma+\delta;;\Sigma_1=-\dfrac ba
+=\Sigma_2=\alpha\beta+\alpha\gamma+\alpha\delta+\beta\gamma+\beta\delta+\gamma\delta;;\Sigma_2=\dfrac ca
+=\Sigma_3=\alpha\beta\gamma+\alpha\beta\delta+\alpha\gamma\delta+\beta\gamma\delta;;\Sigma_3=-\dfrac da
+=\Sigma_4=\alpha\beta\gamma\delta;;\Sigma_4=\dfrac ea
+For two or more roots counted with multiplicity, squaring the sum counts each pair twice. Subtract those products to leave the squares.|மடங்கெண்ணுடன் குறைந்தது இரண்டு மூலங்கள் என்க. கூடுதலின் வர்க்கத்தில் ஒவ்வோர் இணையின் பெருக்கல் பலனும் இருமுறை வரும். அவற்றைக் கழித்தால் வர்க்கங்களின் கூடுதல் கிடைக்கும்.
+=\Sigma_1^2=\sum_i r_i^2+2\Sigma_2;;\sum_i r_i^2=\Sigma_1^2-2\Sigma_2
 !Write the polynomial as the leading coefficient times its linear factors. Compare coefficients after expansion.|தலைமைக் கெழுவையும் நேரிய காரணிகளையும் பெருக்கி விரித்து ஒரே அடுக்கின் கெழுக்களை ஒப்பிடுக.
 >To form a term of degree n minus k, choose the negative root from exactly k brackets and x everywhere else.|n இலிருந்து k குறைந்த படி கிடைக்கச் சரியாக k அடைப்புகளிலிருந்து மூலத்தின் எதிரெண்ணையும் மற்றவற்றிலிருந்து x ஐயும் எடுக்கவும்.
-=P(x)=a_n(x-r_1)\cdots(x-r_n);;a_{n-k}=a_n(-1)^k S_k
+=P(x)=a_n(x-r_1)\cdots(x-r_n);;a_{n-k}=a_n(-1)^k \Sigma_k
 >Every choice occurs once. Dividing by the nonzero leading coefficient explains the alternating signs. Conversely the factors reconstruct the monic equation uniquely. A nonzero multiplier preserves its roots.|ஒவ்வொரு தேர்வும் ஒருமுறை வரும். பூச்சியமற்ற தலைமைக் கெழுவால் வகுக்க மாறி வரும் குறிகள் விளங்கும். மறுதிசையில் காரணிகள் தலைமைக் கெழு ஒன்றுள்ள சமன்பாட்டைத் தனித்துக் கொடுக்கும். பூச்சியமற்ற எண்ணால் பெருக்கினாலும் மூலங்கள் மாறா.
 +For roots 1, 2 and 3 the pair products are 2, 6 and 3. Their sum 11 is the coefficient of x. The product 6 gives the constant −6.|1, 2, 3 ஆகிய மூலங்களின் இரட்டைப் பெருக்கல்கள் 2, 6, 3. அவற்றின் கூடுதல் 11 என்பது x இன் கெழு. மூன்றின் பெருக்கற்பலன் 6 என்பதால் மாறிலி உறுப்பு −6.
 =(x-1)(x-2)(x-3);;=x^3-6x^2+11x-6
@@ -76,9 +87,9 @@ F transform 104-106 112-114 6 3.1
 Changing the roots|மூலங்களை மாற்றுதல்
 To send each root r of a degree n polynomial P to y, first express the old variable in terms of the new one. For scaling take a nonzero k and for translation use a constant h.|படி n உடைய P இன் ஒவ்வொரு மூலத்தையும் y ஆக மாற்றப் பழைய மாறியைப் புதிய மாறியால் எழுதுக. அளவுமாற்றத்துக்கு பூச்சியமற்ற k, இடப்பெயர்ச்சிக்கு மாறிலி h எடுக்க.
 =y=kr+h\implies P\left(\dfrac{y-h}k\right)=0
-For reciprocals require a nonzero constant term. For squared quadratic roots use their sum S and product B.|தலைகீழ் மூலங்களுக்கு மாறிலி உறுப்பு பூச்சியமல்ல. இருபடி மூலங்களின் வர்க்கங்களுக்கு அவற்றின் கூடுதல் S, பெருக்கல் B பயன்படுத்துக.
+For reciprocals require a nonzero constant term. For squared quadratic roots use their sum Σ₁ and product Σ₂.|தலைகீழ் மூலங்களுக்கு மாறிலி உறுப்பு பூச்சியமல்ல. இருபடி மூலங்களின் வர்க்கங்களுக்கு அவற்றின் கூடுதல் Σ₁, பெருக்கல் Σ₂ பயன்படுத்துக.
 =y=\dfrac1r\implies y^n P\left(\dfrac1y\right)=0
-=y=r^2\implies y^2-(S^2-2B)y+B^2=0
+=y=r^2\implies y^2-(\Sigma_1^2-2\Sigma_2)y+\Sigma_2^2=0
 ?The square of a sum counts the cross term twice.|கூட்டுத்தொகையின் வர்க்கத்தில் இரு மூலங்களின் பெருக்கல் இருமுறை வருகிறது.
 +Roots 2 and 3 become 4 and 9. Their sum is 13, their product 36.|2, 3 ஆகியவை 4, 9 ஆகின்றன. கூடுதல் 13, பெருக்கல் 36.
 =y^2-13y+36=0
@@ -128,8 +139,8 @@ Let u and v be irrational square roots of positive rationals p and q with irrati
 
 F structure 111-118 121-129 23 3.4
 Choosing a substitution|பிரதியீட்டைத் தேர்ந்தெடுத்தல்
-Let E be the sum of coefficients of even powers, including the constant. Let O be the sum for odd powers. At −1 only odd powers change sign. Test 1 and −1 before factoring.|மாறிலி உட்பட இரட்டை அடுக்குகளின் கெழுக்களைக் கூட்டி E என்க. ஒற்றை அடுக்குகளின் கெழுக்களைக் கூட்டி O என்க. −1 இல் ஒற்றை அடுக்குகளின் குறி மட்டுமே மாறும். காரணிப்படுத்துமுன் 1, −1 ஐச் சோதிக்கவும்.
-=P(1)=E+O,\quad P(-1)=E-O
+At 1 every power is 1, so a zero sum of coefficients gives root 1. At −1 even powers give 1 and odd powers give −1. Write E and O for the corresponding signed coefficient sums, counting the constant in E. Equal sums give root −1.|1-ன் எல்லா அடுக்குகளும் 1. எனவே கெழுக்களின் கூடுதல் பூச்சியமெனில் 1 ஒரு மூலம். −1-ன் இரட்டை அடுக்குகள் 1, ஒற்றை அடுக்குகள் −1. இவற்றின் குறியுடனான கெழுக் கூடுதல்கள் E, O என்க. மாறிலியை E-ல் சேர்க்க. கூடுதல்கள் சமமெனில் −1 ஒரு மூலம்.
+=P(1)=E+O;;P(-1)=E-O
 For even powers set y equal to the square of x. Keep both signs when returning, but discard negative y for real x. For paired factors look for a common quadratic expression.|இரட்டை அடுக்குகளுக்கு x இன் வர்க்கத்தை y என்க. மீளும்போது இரு குறிகளையும் எடுக்க. மெய் x வேண்டுமெனில் எதிர்ம y நீக்குக. இணைக் காரணிகளில் பொதுவான இருபடிக் கோவையைத் தேடுக.
 +Set the product below equal to zero. Pair the outer roots 1 and 4, then 2 and 3. Both pairs have sum 5. Solving for y gives −4 or −6. Substitute back to recover the two pairs.|கீழுள்ள பெருக்கற்பலனைப் பூச்சியத்திற்குச் சமமாக்குக. 1, 4 மற்றும் 2, 3 என இணைக்கவும். இரு இணைகளின் கூடுதலும் 5. y இன் மதிப்புகள் −4 அல்லது −6. மீண்டும் பிரதியிட்டு இரு இணைகளையும் பெறுக.
 =y=x^2-5x;;(x-1)(x-4)(x-2)(x-3);;=(y+4)(y+6)
@@ -144,8 +155,8 @@ For a circle of radius R greater than zero centred at the origin, replace y by m
 
 F progressions 115-117 126-128 19 3.3
 Cubic roots in progression|தொடர்முறையில் முப்படி மூலங்கள்
-Write S for the sum of three roots and B for their product. In arithmetic progression the middle root is the mean. In geometric progression with nonzero terms its cube is B. For harmonic progression use the arithmetic test on reciprocals.|மூன்று மூலங்களின் கூடுதல் S, பெருக்கல் B என்க. கூட்டுத் தொடரில் நடுமூலம் சராசரி. பூச்சியமற்ற பெருக்குத் தொடரில் அதன் கனமே B. இசைத் தொடரில் தலைகீழ்களுக்குக் கூட்டுத் தொடர் சோதனை செய்க.
-=m-d,\ m,\ m+d\implies 3m=S;;\dfrac mt,\ m,\ mt\implies m^3=B
+Write Σ₁ for the sum of three roots and Σ₃ for their product. In arithmetic progression the middle root is the mean. In geometric progression with nonzero terms its cube is Σ₃. For harmonic progression use the arithmetic test on reciprocals.|மூன்று மூலங்களின் கூடுதல் Σ₁, பெருக்கல் Σ₃ என்க. கூட்டுத் தொடரில் நடுமூலம் சராசரி. பூச்சியமற்ற பெருக்குத் தொடரில் அதன் கனமே Σ₃. இசைத் தொடரில் தலைகீழ்களுக்குக் கூட்டுத் தொடர் சோதனை செய்க.
+=m-d,\ m,\ m+d\implies 3m=\Sigma_1;;\dfrac mt,\ m,\ mt\implies m^3=\Sigma_3
 Here d is the common difference and t the nonzero ratio. Test the candidate m in the cubic and check the remaining pair. For nonzero roots r, m and s in harmonic progression the reciprocals have equal differences.|இங்கு d பொது வித்தியாசம், t பூச்சியமற்ற பொது விகிதம். m ஐ முப்படியில் பிரதியிட்டுப் பிற மூலங்களையும் சோதிக்கவும். பூச்சியமற்ற r, m, s இசைத் தொடரில் இருந்தால் அவற்றின் தலைகீழ்களின் வித்தியாசங்கள் சமம்.
 =\dfrac1r+\dfrac1s=\dfrac2m
 +The middle root 4 works in both the product and ratio tests.|நடுமூலம் 4 பெருக்கல், விகிதச் சோதனைகள் இரண்டுக்கும் பொருந்தும்.

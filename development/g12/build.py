@@ -205,6 +205,16 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     if gate:
         from review_gate import partition
         partition(out, rows, gold_chapters=gold_chapters, chapter_two_videos=chapter_two_videos)
+    # Use one compiler for the full local QA reader and the protected copy.
+    # Never attach unapproved material to the student or Gold restore trees.
+    from edition2025.guru_equations import teacher_notes
+    full = out/'teacher' if gate else out
+    full_rows = json.loads((full/'questions.json').read_text())
+    teacher_notes(full_rows)
+    (full/'questions.json').write_text(json.dumps(full_rows, ensure_ascii=False, separators=(',', ':')))
+    shutil.copyfile(HERE/'edition2025/equations.js', full/'equations.js')
+    page = full/'index.html'
+    page.write_text(page.read_text().replace('</head>', '<script src="equations.js"></script></head>'))
     client = (site/'tools/fresh_client.js').read_text()
     for name, script in [('reader.js', './sw.js'), ('revision/revision.js', '../sw.js')]:
         bundle = out/name

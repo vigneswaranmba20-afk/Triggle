@@ -168,6 +168,9 @@ const exampleTamilMathLabels = {
   "(Identity Law)": "(சமனி விதி)"
 };
 function localizeTex(tex){
+  // These four audited routes use S_i only for elementary symmetric functions.
+  if(/^g12-ch3-ex3\.(?:1-q[56]|3-q[34])$/.test(root.dataset.route))
+    tex=tex.replace(/S_([1-4])(?!\d)/g,'\\Sigma_$1');
   if(lang!=='ta')return tex;
   if(root.dataset.route?.includes('-example-')){
     return tex.replace(/\\text\{([^{}]*)\}/g, (original, label) => {
@@ -445,6 +448,81 @@ function complexRows(tex){
   return result===body?tex:'\\begin{aligned}'+result+'\\end{aligned}';
 }
 
+// Work on display TeX only. Keep original annotations and authored mobile
+// layouts. A relation inside an argument, matrix, limit, condition or paired
+// delimiter belongs to that expression, not to the outer derivation.
+const displaySources=new WeakMap();
+function workingRows(tex){
+  // A whole boxed derivation may itself contain a chain. Keep the box.
+  const boxed=tex.match(/^\\boxed\{([\s\S]+)\}$/);
+  if(boxed&&!boxed[1].includes('\\boxed{'))return '\\boxed{'+workingRows(boxed[1])+'}';
+  // Some probability answers put the calculations after a piecewise CDF.
+  // Format the calculations independently of the cases and their conditions.
+  const afterCases=tex.match(/^([\s\S]*?\\end\{cases\},\s*\\qquad\s*)(\\begin\{aligned\}[\s\S]*\\end\{aligned\})$/);
+  if(afterCases)return '\\begin{gathered}'+afterCases[1].replace(/\\qquad\s*$/,'')+'\\\\'+workingRows(afterCases[2])+'\\end{gathered}';
+  const outer=tex.match(/^\\begin\{(aligned|gathered)\}([\s\S]*)\\end\{\1\}$/);
+  const body=outer?outer[2]:tex;
+  const aligned=outer?.[1]==='aligned';
+  const tokens=/\\(?:begin|end)\{[^{}]*\}|\\text\{\s*(?:or|and|அல்லது|மற்றும்)\s*\}|\\(?:[a-zA-Z]+|.)|:(?=\\ )|[{}()[\]=,;&]/g;
+  let depth=0,env=0,delimiters=0,seen=false,start=0,arrow=false,separator=0;
+  const cuts=[];
+  for(const {0:t,index:i} of body.matchAll(tokens)){
+    if(t.startsWith('\\begin{')){env++;continue;}
+    if(t.startsWith('\\end{')){env--;continue;}
+    if(env)continue;
+    if(t==='{'){depth++;continue;}
+    if(t==='}'){depth--;continue;}
+    if(depth)continue;
+    if(['(','[','\\{','\\langle','\\lvert','\\lVert'].includes(t)){delimiters++;continue;}
+    if([')',']','\\}','\\rangle','\\rvert','\\rVert'].includes(t)){delimiters=Math.max(0,delimiters-1);continue;}
+    if(t==='\\\\'){start=i+2;separator=0;seen=arrow=false;delimiters=0;continue;}
+    if(delimiters)continue;
+    // A new independent equation starts after the list separator, never
+    // between its left side and its equals sign. Leave bare value lists alone.
+    if(seen && ([',',';',':','\\quad','\\qquad'].includes(t)||t.startsWith('\\text{'))){
+      separator=i+t.length;
+      continue;
+    }
+    const implication=/^\\(?:implies|iff|Rightarrow|Longrightarrow|Leftrightarrow|Longleftrightarrow|therefore)$/.test(t);
+    // Separate a distribution declaration (X ~ B) from its mass function.
+    const relation=t==='='||t==='\\sim'||implication;
+    if(!relation)continue;
+    // Keep the first equality after an implication with its conclusion.
+    const lhs=body.slice(start,i);
+    if((seen||implication&&lhs.replace(/[\s&]/g,'')) && (!arrow||implication)){
+      const distinct=!implication&&separator>start && /[a-zA-Z0-9]/.test(body.slice(separator,i).replace(/\\(?:q?quad|;|,)/g,''));
+      const pos=distinct?separator:i-(lhs.match(/&\s*$/)?.[0].length||0);
+      if(pos>start)cuts.push([pos,aligned&&body[pos]!=='&'?'&':'']);
+    }
+    seen=true;
+    separator=0;
+    arrow=implication;
+  }
+  if(!cuts.length||depth||env)return tex;
+  let rows=body;
+  for(const [pos,prefix] of cuts.reverse())rows=rows.slice(0,pos)+'\\\\'+prefix+rows.slice(pos);
+  const type=outer?.[1]||'gathered';
+  return '\\begin{'+type+'}'+rows+'\\end{'+type+'}';
+}
+
+function formatWorking(panel){
+  for(const formula of panel.querySelectorAll('.formula')){
+    // Figure captions list coordinates, labels and simultaneous constraints.
+    // They must match the same labels in the enlarged diagram.
+    if(formula.closest('figcaption'))continue;
+    const original=displaySources.get(formula);
+    if(!original)continue;
+    const layout=workingRows(original);
+    if(original===layout)continue;
+    // As in the library's responsive layouts, keep the original MathML
+    // expression and TeX for screen readers and copying.
+    const variant=document.createElement('span');
+    katex.render(layout,variant,{displayMode:true,throwOnError:true,trust:false,strict:'ignore',output:'html'});
+    formula.querySelector('.katex-html').replaceWith(variant.querySelector('.katex-html'));
+    displaySources.set(formula,layout);
+  }
+}
+
 function math(tex,display=true,route=root.dataset.route){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
@@ -488,6 +566,7 @@ function math(tex,display=true,route=root.dataset.route){
   }
   if(display && /^g12-ch2-/.test(route) && !layout && !grouped)
     rendered=complexRows(rendered);
+  if(display)displaySources.set(n,rendered);
   katex.render(rendered,n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
   if(rendered!==source)n.querySelector('annotation[encoding="application/x-tex"]').textContent=source;
   queueFormulaLayout();
@@ -1146,6 +1225,7 @@ function exercise(ex){
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
   populateGrid(g,heading,items,false);
+  if(items.some(q=>q.rules))root.append(equationNotes());
   if(ch===2 && window.ChapterTwoLibrary && items.some(q=>q.options)){
     root.append(link(T('MCQ Practice','பலவுள் தெரிவுப் பயிற்சி'),'practice/2','back'));
   }
@@ -1408,6 +1488,7 @@ function vectorProofPilot(q){
       stage('Why this works','இம்முறை ஏன் பொருந்தும்?',false,...q.deep.map(paragraph));
       stage('5. Look back and verify','5. மீண்டும் பார்த்துச் சரிபார்க்க',false,B('Check the chosen angles. The symbolic argument proves the identity; numerical agreement is only a check.','தேர்ந்தெடுத்த கோணங்களைச் சரிபார்க்க. குறியீட்டு நிரூபணம் முற்றொருமையை நிறுவுகிறது; எண் மதிப்புகளின் சமத்துவம் ஒரு சரிபார்ப்பு மட்டுமே.'),result,B('Try replacing β with −β. What cosine sum identity follows?','β-க்கு பதிலாக −β என எடுத்தால் எந்தக் கொசைன் கூட்டல் முற்றொருமை கிடைக்கும்?'));
     }
+    if(!exam)formatWorking(panel);
     queueFormulaLayout();
   }
   wrap.append(toggle,panel);root.append(wrap,answer);show();
@@ -1665,6 +1746,7 @@ function question(q,keepOpen=false){
   }
   if(ch===1)d.append(link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));
   if(ch===2)d.append(link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary'));
+  formatWorking(d);
   root.append(d);
   practiceEntry(q);
   const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
@@ -2176,7 +2258,7 @@ function restoreQuestionState(state){
 language.onclick=()=>{
   const attempt=captureQuestionState();
   // Alternative methods belong to the current solution, not to the language.
-  const secondMethod=root.querySelector('.guru-tabs #method-1[aria-selected="true"]');
+  const selectedMethod=root.querySelector('.guru-tabs [aria-selected="true"]')?.id;
   const open=Boolean(document.querySelector('#deep')?.open);
   const revisionOpen=Boolean(root.querySelector('.infinity-revision')?.open);
   const practice=root.dataset.route?.startsWith('practice/');
@@ -2191,8 +2273,8 @@ language.onclick=()=>{
   save('g12-preview-language',lang);
   render(open);
   restoreQuestionState(attempt);
-  if(secondMethod){
-    root.querySelector('.guru-tabs #method-1')?.click();
+  if(selectedMethod){
+    root.querySelector('.guru-tabs #'+selectedMethod)?.click();
     language.focus({preventScroll:true});
   }
   const revision=root.querySelector('.infinity-revision');

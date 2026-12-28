@@ -800,3 +800,17 @@ main[data-route] .math-unit.gold-short :is(.katex,.katex-html) {white-space:nowr
 main[data-route^="g12-ch2-"] .prompt .formula-inline:not(.formula-scroll) {
   padding-inline-end: .16em;
 }
+
+.guru-tabs:has(#method-2){grid-template-columns:repeat(3,minmax(0,1fr))}
+.guru-tabs button{overflow-wrap:anywhere}
+.equation-notes{margin-block:1rem;min-width:0}
+.equation-notes details{margin-block:.4rem;background:#f4faf8;color:#193740;border:1px solid #cadfd8;border-radius:.7rem;min-width:0;padding:.6rem}
+.equation-notes summary{cursor:pointer;line-height:1.6;font-weight:650;padding:.3rem}
+.guru-model{margin:1rem auto;max-width:26rem;background:white;color:#193740}
+.guru-model svg{width:100%;height:auto;display:block}
+.synthetic{width:100%;max-width:24rem;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-inline:auto}
+.synthetic caption{font-weight:bold;margin-bottom:.5rem}
+.synthetic td,.synthetic th{padding:.3rem .1rem;text-align:center}
+.synthetic th{border-right:2px solid currentColor}
+.synthetic tr:last-child td{border-top:2px solid currentColor;font-weight:bold}
+.synthetic tr:last-child td:last-child{border-left:1px dashed currentColor}
