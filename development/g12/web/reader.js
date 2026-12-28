@@ -506,13 +506,18 @@ function workingRows(tex){
 
 function formatWorking(panel){
   for(const formula of panel.querySelectorAll('.formula')){
+    // Figure captions list coordinates, labels and simultaneous constraints.
+    // They must match the same labels in the enlarged diagram.
+    if(formula.closest('figcaption'))continue;
     const original=displaySources.get(formula);
     if(!original)continue;
     const layout=workingRows(original);
     if(original===layout)continue;
-    const annotation=formula.querySelector('annotation').textContent;
-    katex.render(layout,formula,{displayMode:true,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
-    formula.querySelector('annotation').textContent=annotation;
+    // As in the library's responsive layouts, keep the original MathML
+    // expression and TeX for screen readers and copying.
+    const variant=document.createElement('span');
+    katex.render(layout,variant,{displayMode:true,throwOnError:true,trust:false,strict:'ignore',output:'html'});
+    formula.querySelector('.katex-html').replaceWith(variant.querySelector('.katex-html'));
     displaySources.set(formula,layout);
   }
 }

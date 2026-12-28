@@ -506,7 +506,8 @@ window.ChapterTwoLibrary = (() => {
           const tex = variant === 'narrow' ? narrowRows(source, node) : stackedTex(source, variant === 'compact');
           if (!tex || (variant === 'compact' && tex === saved.tex)) continue;
           const temp = document.createElement('span');
-          katex.render(tex, temp, {displayMode:node.classList.contains('formula'), output:'html', trust:false});
+          const guided=node.matches('.formula') && node.closest('.glee-guru-panel');
+          katex.render(guided ? workingRows(tex) : tex, temp, {displayMode:node.classList.contains('formula'), output:'html', trust:false});
           saved[variant] = temp.querySelector('.katex-html');
           saved[variant].classList.add('glee-stacked');
           if (variant === 'stacked') saved.tex = tex;
