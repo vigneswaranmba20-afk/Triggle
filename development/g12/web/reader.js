@@ -170,7 +170,7 @@ const exampleTamilMathLabels = {
 function localizeTex(tex){
   // These four audited routes use S_i only for elementary symmetric functions.
   if(/^g12-ch3-ex3\.(?:1-q[56]|3-q[34])$/.test(root.dataset.route))
-    tex=tex.replace(/\bS_([1-4])\b/g,'\\Sigma_$1');
+    tex=tex.replace(/S_([1-4])(?!\d)/g,'\\Sigma_$1');
   if(lang!=='ta')return tex;
   if(root.dataset.route?.includes('-example-')){
     return tex.replace(/\\text\{([^{}]*)\}/g, (original, label) => {

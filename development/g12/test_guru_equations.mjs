@@ -23,6 +23,7 @@ export async function checkEquations(page,base,lang){
   for(const [note,expected] of Object.entries({radicals:'T=4',number:'109x',vieta:'\\Sigma_4',multiplicity:'P(r)',structure:'P(-1)',rational:'\\mid'})){
     const d=page.locator('[data-note="'+note+'"]');
     await d.locator('summary').click();
+    await d.locator('annotation').first().waitFor({state:'attached'});
     assert((await d.locator('annotation').allTextContents()).join('|').includes(expected),note);
     await check(note);
     await d.locator('summary').click();
@@ -40,7 +41,7 @@ export async function checkEquations(page,base,lang){
       if(i)await page.locator('#method-'+i).click();
       assert.equal(await panel.locator('.answer:visible').count(),1,key);
       const tex=(await panel.locator('annotation').allTextContents()).join('|');
-      assert(tex.length&&!/\bS_[1-4]/.test(tex),key);
+      assert(tex.length&&!/S_[1-4]/.test(tex),key);
       if(i===1&&['4','6'].includes(key)){
         const cells=await panel.locator('tr:last-child td').allTextContents();
         assert.deepEqual(cells,key==='4'?['3','−10','3','0']:['1','−10','24','0']);
@@ -51,6 +52,16 @@ export async function checkEquations(page,base,lang){
         assert(label.includes(key==='1'?'x + 3':i?'12 − y':'12 − x'));
       }
       await check(key+'-'+i);
+      if(key==='6'&&i===2){
+        const selected=page.locator('#method-2[aria-selected="true"]');
+        await selected.press('Home');
+        await page.locator('#method-0[aria-selected="true"]').press('ArrowLeft');
+        await selected.waitFor();
+        await page.locator('#language').click();
+        await selected.waitFor();
+        await page.locator('#language').click();
+        await selected.waitFor();
+      }
     }
     await page.locator('.vp-toggle [data-mode="exam"]').click();
     await page.locator('.vp-panel[data-mode="exam"] .vp-mark').first().waitFor();

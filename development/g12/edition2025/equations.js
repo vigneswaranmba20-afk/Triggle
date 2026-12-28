@@ -7,7 +7,7 @@ function equationNotes(ids){
     if(ids&&!ids.includes(note.id))continue;
     const details=el('details');
     details.dataset.note=note.id;
-    details.append(el('summary',(note.title||note)[lang]));
+    details.append(el('summary',note.id==='structure'?T('Testing +1 and −1','+1, −1 சோதனைகள்'):(note.title||note)[lang]));
     details.ontoggle=()=>{
       if(!details.open)return;
       if(details.children.length===1){
@@ -68,8 +68,8 @@ function modelFigure(name,id){
     path('M14 136H212');
     path('M74 136V17 M178 136V86 M229 30L306 92','none','#865328',10);
     path('M74 50L47 27 M74 38L95 14 M247 45L247 17 M255 51L222 54','none','#24775d',5);
-    path('M25 17H37 M31 17V136 M25 136H37 M123 86H135 M129 86V136 M123 136H135');
-    label(23,76,'12 m',-90);label(105,116,x+' m');label(279,48,y+' m',39);
+    path('M25 17H37 M31 17V136 M25 136H37 M93 86H105 M99 86V136 M93 136H105');
+    label(23,76,'12 m',-90);label(139,116,x+' m');label(277,39,y+' m',39);
   }
   const caption=el('figcaption',text+T(' Sketch, not to scale.',' அளவுப்படி வரையவில்லை.'));
   appendEnlargeableFigure(figure,svg,caption,id);
@@ -89,7 +89,7 @@ function equationMethod(panel,q,review){
   plan.dataset.solutionStage='plan';
   if(review.figure)plan.append(modelFigure(review.figure,q.id));
   const ids=({4:['vieta','multiplicity'],6:['structure','multiplicity','rational','vieta'],9:['radicals'],10:['number']})[q.key]||['vieta'];
-  plan.append(equationNotes(ids));
+  if(q.key!=='1')plan.append(equationNotes(ids));
   review.steps.forEach((step,i)=>stage('',step).dataset.solutionStep=i+1);
   panel.append(answerSection(review.answer||q.answer));
   stage(T('How it works','இது எவ்வாறு செயல்படுகிறது?'),review.why);
