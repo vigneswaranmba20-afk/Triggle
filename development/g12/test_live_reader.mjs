@@ -7,7 +7,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs');
 
-// Run in the existing authenticated session on both production hosts.
+// Check the public reader before sign-in and Teacher View after sign-in on both hosts.
 // Check the rendered panels, including the children reached by a single prompt.
 export async function checkComplexSolutions(page, preview) {
   const routes = {
@@ -341,6 +341,7 @@ async function verifyLive() {
             await page.locator('.chapter-hub-card').first().waitFor();
             await checkPublicEntry(page, origin, lang);
           }
+          await checkComplexSolutions(page, origin+'/site/g12-preview/');
           const result=await context.request.post(origin+'/site/g12-preview/__auth/unlock',{
             data:{code:process.env.GRADE12_REVIEW_PASSWORD},
             headers:{Origin:origin,'X-Requested-With':'samacheer-g12-gate'}

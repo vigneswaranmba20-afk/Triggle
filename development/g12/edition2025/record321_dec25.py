@@ -545,6 +545,4 @@ def attach(rows, review):
     circles(by)
     principal(by, work)
     loci(by)
-    before_roots = deepcopy(by)
-    root_work(by)
-    return before_roots
+    return by
