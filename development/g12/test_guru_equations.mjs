@@ -84,6 +84,7 @@ if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
     await page.locator('.chapter-hub-card').first().waitFor();
     const cases=[
       ['a=b=c','\\begin{gathered}a=b\\\\=c\\end{gathered}'],
+      ['X\\sim B(n,p),\\qquad f(x)=q','\\begin{gathered}X\\sim B(n,p),\\qquad\\\\ f(x)=q\\end{gathered}'],
       ['\\boxed{A=B=2}','\\boxed{\\begin{gathered}A=B\\\\=2\\end{gathered}}'],
       ['x=1\\text{ or }x=2','\\begin{gathered}x=1\\text{ or }\\\\x=2\\end{gathered}'],
       ['x=1\\text{ அல்லது }x=2','\\begin{gathered}x=1\\text{ அல்லது }\\\\x=2\\end{gathered}'],

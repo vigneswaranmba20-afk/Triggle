@@ -484,7 +484,8 @@ function workingRows(tex){
       continue;
     }
     const implication=/^\\(?:implies|iff|Rightarrow|Longrightarrow|Leftrightarrow|Longleftrightarrow|therefore)$/.test(t);
-    const relation=t==='='||implication;
+    // Separate a distribution declaration (X ~ B) from its mass function.
+    const relation=t==='='||t==='\\sim'||implication;
     if(!relation)continue;
     // Keep the first equality after an implication with its conclusion.
     const lhs=body.slice(start,i);
