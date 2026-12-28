@@ -2786,6 +2786,7 @@ window.ReferenceStudy = (() => {
   }
 
   function panels(route) {
+    if (!G12Release.public.some(chapter => route.startsWith('library-' + chapter + '/'))) return [];
     if (vectorRoutes.has(route)) return anglePanels(route,vectorLesson(route));
     if (contactRoutes.has(route)) return anglePanels(route,contactLesson(route));
     if (focalRoutes.has(route)) return anglePanels(route,focalLesson(route));
@@ -2807,7 +2808,8 @@ window.ReferenceStudy = (() => {
         math(tex`w^4=1,\quad w=1,i,-1,-i`),
         math(tex`w^4-1=(w-1)(w+1)(w-i)(w+i)`),
         el('p',T('The real graph has only two crossings. The complex plane shows all four roots.',
-          'மெய் வரைபடம் இரு இடங்களில் மட்டுமே அச்சைக் கடக்கும். கலப்பெண் தளத்தில் நான்கு மூலங்களும் தெரியும்.')),
+          'மெய் வரைபடம் இரு இடங்களில் மட்டுமே அச்சைக் கடக்கும். கலப்பெண் தளத்தில் நான்கு மூலங்களும் தெரியும்.')));
+      if (G12Release.public.includes(unity ? 3 : 2)) bridge.append(
         link(unity ? T('Count roots in Chapter 3 →','அத்தியாயம் 3 · மூலங்களை எண்ணுக →')
           : T('See the square in Chapter 2 →','அத்தியாயம் 2 · சதுரத்தைக் காண்க →'),
           unity ? 'library-3/theorems/complete' : 'library-2/definitions/roots-of-unity','glee-link-pill'));

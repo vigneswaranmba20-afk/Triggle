@@ -280,7 +280,9 @@ def adapt(root):
     routes_data = json.loads(G12_ROUTES_SRC.read_text(encoding="utf-8"))
     assert "/site/g12-preview/*" in routes_data.get("include", []), "Worker routes must protect /site/g12-preview/*"
     # The asset binding may omit Content-Length even for a fixed-size MP4.
-    sizes = {p.name: p.stat().st_size for p in sorted(senior.glob("eureka-platinum-[0-9][0-9].mp4"))}
+    # Serve only media explicitly included by the production reader.
+    sizes = {p.name: p.stat().st_size for p in sorted(senior.glob("eureka-platinum-*"))
+             if p.suffix in (".mp4", ".vtt")}
     source = G12_WORKER_SRC.read_text(encoding="utf-8")
     marker = "{} /* EUREKA_SIZES */"
     assert source.count(marker) == 1

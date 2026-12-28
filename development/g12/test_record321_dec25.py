@@ -67,7 +67,7 @@ def check_release(directory):
     assert set(reviewed) == {'g12-ch2-'+key for key in [
         'example-2.16', *(f'example-2.{i}' for i in range(29,37)),
         'ex2.5-q9', 'ex2.8-q5', 'ex2.8-q6', 'ex2.9-q22']}
-    student = [q for q in full if q['chapter'] in (1, 2, 3, 4, 5, 6)]
+    student = [q for q in full if q['chapter'] in (1, 2)]
     assert public == student, 'Published chapters must match the corresponding Teacher View records'
     approved = json.loads(REGISTRY.read_text())['chapters']['2']['reviewedContentVersion']
     assert len(approved) == 148 and snapshot(directory, 2) == approved

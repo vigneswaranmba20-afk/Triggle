@@ -979,8 +979,10 @@ export async function handleRequest(request, env, options = {}) {
     const { pathname } = url;
     const publicMode = isPublicMode(env);
 
-    // Keep retired bookmarks from falling back to a cached clip or the HTML shell.
-    if (/^\/(?:site\/)?g12-preview\/(?:teacher\/)?eureka-platinum-02\.mp4$/i.test(pathname)) {
+    // Reject retired media before Pages can serve an old asset or an HTML fallback.
+    // The generated manifest contains only files in this release, including captions.
+    const media = /^\/(?:site\/)?g12-preview\/(?:teacher\/)?(eureka-[^/]+|imaginary-unit-v5\.mp4|gold-\d+-[^/]+-attention\.mp4)$/i.exec(pathname);
+    if (media && !Object.hasOwn(videoSizes, media[1])) {
       return jsonResponse({error:'not_found'}, 404);
     }
 

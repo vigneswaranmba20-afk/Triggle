@@ -377,6 +377,26 @@ async function runUnitAndSecurityChecks(worker) {
       for (const part of ['012', '345', '6789']) c.enqueue(new TextEncoder().encode(part));
       c.close();
     }}), {headers: {'Content-Type':'video/mp4', 'Content-Length':'10', ETag:'"current"'}})}};
+  // Even a warm Pages binding must never see a retired request.
+  const sourceRoot = new URL('web/',import.meta.url);
+  const media = (await fs.readdir(sourceRoot)).filter(name=>name.startsWith('eureka-'));
+  assert(media.includes('eureka-platinum-01.mp4') && media.includes('eureka-platinum-01.en.vtt'));
+  for (const name of [...media,'eureka-platinum-02.mp4','eureka-platinum-999.mp4']) {
+    await assert.rejects(fs.access(path.join(releaseRoot,'site/g12-preview',name)),{code:'ENOENT'});
+    for (const prefix of ['/site/g12-preview/','/g12-preview/','/site/g12-preview/teacher/']) {
+      const request = new Request(httpsBase+prefix+name+'?v=old',{headers:{Range:'bytes=0-'}});
+      assert.equal((await worker.handleRequest(request,videoEnv)).status,404,name);
+    }
+  }
+
+  // Exercise the original byte-range behavior on an isolated restored manifest.
+  const firstClip = await fs.readFile(new URL('eureka-platinum-01.mp4',sourceRoot));
+  const restoredPath = path.join(scratch,'restored-worker.mjs');
+  const source = await fs.readFile(path.join(releaseRoot,'_worker.js'),'utf8');
+  assert(source.includes('const videoSizes = {};'));
+  await fs.writeFile(restoredPath,source.replace('const videoSizes = {};',
+    'const videoSizes = '+JSON.stringify({'eureka-platinum-01.mp4':firstClip.length})+';'));
+  const restored = await import(pathToFileURL(restoredPath).href);
   for (const [range, status, contentRange, body] of [
     ['bytes=0-', 206, 'bytes 0-9/10', '0123456789'],
     ['bytes=4-7', 206, 'bytes 4-7/10', '4567'],
@@ -388,7 +408,7 @@ async function runUnitAndSecurityChecks(worker) {
     ['bytes=-0', 416, 'bytes */10', ''],
     ['bytes=1-2,7-8', 200, null, '0123456789'],
   ]) {
-    const res = await worker.handleRequest(new Request(videoURL, {headers:{Range:range}}), videoEnv);
+    const res = await restored.handleRequest(new Request(videoURL, {headers:{Range:range}}), videoEnv);
     assert.equal(res.status, status);
     assert.equal(res.headers.get('Content-Range'), contentRange);
     assert.equal(res.headers.get('Accept-Ranges'), 'bytes');
@@ -396,22 +416,21 @@ async function runUnitAndSecurityChecks(worker) {
     assert.equal(await res.text(), body);
   }
   // A warm asset fetch can return a stream without a Content-Length header.
-  // Seek into a real staged file using the release-generated size table.
-  const firstClip = await fs.readFile(path.join(releaseRoot, 'site/g12-preview/eureka-platinum-01.mp4'));
+  // Seek into a real preserved file using the release-generated size table.
   const warmAssets = {fetch: async () => new Response(firstClip, {headers:{'Content-Type':'video/mp4'}})};
   for (const start of [0, firstClip.length - 100, 127]) {
-    const res = await worker.handleRequest(new Request(videoURL, {headers:{Range:`bytes=${start}-${start+31}`}}),
+    const res = await restored.handleRequest(new Request(videoURL, {headers:{Range:`bytes=${start}-${start+31}`}}),
       {...publicEnv, ASSETS:warmAssets});
     assert.equal(res.status, 206);
     assert.equal(res.headers.get('Content-Range'), `bytes ${start}-${start+31}/${firstClip.length}`);
     assert.deepEqual(Buffer.from(await res.arrayBuffer()), firstClip.subarray(start, start+32));
   }
   const stale = new Request(videoURL, {headers:{Range:'bytes=2-', 'If-Range':'"old"'}});
-  assert.equal((await worker.handleRequest(stale, videoEnv)).status, 200);
-  assert.equal((await worker.handleRequest(stale, env)).status, 401);
+  assert.equal((await restored.handleRequest(stale, videoEnv)).status, 200);
+  assert.equal((await restored.handleRequest(stale, env)).status, 401);
   const removed = new Request(videoURL.replace('01.mp4','02.mp4'));
-  assert.equal((await worker.handleRequest(removed, videoEnv)).status, 404);
-  const partial = await worker.handleRequest(new Request(videoURL, {headers:{Range:'bytes=2-3'}}),
+  assert.equal((await restored.handleRequest(removed, videoEnv)).status, 404);
+  const partial = await restored.handleRequest(new Request(videoURL, {headers:{Range:'bytes=2-3'}}),
     {...publicEnv, ASSETS:{fetch:async () => new Response('23', {status:206,
       headers:{'Content-Type':'video/mp4','Content-Range':'bytes 2-3/10'}})}});
   assert.equal(partial.status, 206);
