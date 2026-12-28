@@ -80,6 +80,20 @@ if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
     page.setDefaultTimeout(7000);
     page.on('pageerror',e=>{console.error(e.message);errors.push(e.message);});
     page.on('response',r=>{if(r.status()>=400)errors.push(r.url());});
+    await page.goto(host.base+'/?lang=en#home');
+    await page.locator('.chapter-hub-card').first().waitFor();
+    const cases=[
+      ['a=b=c','\\begin{gathered}a=b\\\\=c\\end{gathered}'],
+      ['\\boxed{A=B=2}','\\boxed{\\begin{gathered}A=B\\\\=2\\end{gathered}}'],
+      ['x=1\\text{ or }x=2','\\begin{gathered}x=1\\text{ or }\\\\x=2\\end{gathered}'],
+      ['x=1\\text{ அல்லது }x=2','\\begin{gathered}x=1\\text{ அல்லது }\\\\x=2\\end{gathered}'],
+      ['P(X=1)=1/2'],['(x=1,y=2)'],['\\begin{matrix}x=1&y=2\\end{matrix}'],
+      ['\\sum_{i=1}^n i=n(n+1)/2'],['\\text{a=b}=c']
+    ];
+    for(const [input,expected=input] of cases){
+      const layout=await page.evaluate(tex=>workingRows(workingRows(tex)),input);
+      assert.equal(layout,expected);
+    }
     for(const width of process.argv.slice(4).map(Number)){
       await page.setViewportSize({width,height:802});
       for(const lang of ['en','ta'])await checkEquations(page,host.base+'/',lang);

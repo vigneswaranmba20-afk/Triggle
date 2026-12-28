@@ -453,10 +453,17 @@ function complexRows(tex){
 // delimiter belongs to that expression, not to the outer derivation.
 const displaySources=new WeakMap();
 function workingRows(tex){
+  // A whole boxed derivation may itself contain a chain. Keep the box.
+  const boxed=tex.match(/^\\boxed\{([\s\S]+)\}$/);
+  if(boxed&&!boxed[1].includes('\\boxed{'))return '\\boxed{'+workingRows(boxed[1])+'}';
+  // Some probability answers put the calculations after a piecewise CDF.
+  // Format the calculations independently of the cases and their conditions.
+  const afterCases=tex.match(/^([\s\S]*?\\end\{cases\},\s*\\qquad\s*)(\\begin\{aligned\}[\s\S]*\\end\{aligned\})$/);
+  if(afterCases)return '\\begin{gathered}'+afterCases[1].replace(/\\qquad\s*$/,'')+'\\\\'+workingRows(afterCases[2])+'\\end{gathered}';
   const outer=tex.match(/^\\begin\{(aligned|gathered)\}([\s\S]*)\\end\{\1\}$/);
   const body=outer?outer[2]:tex;
   const aligned=outer?.[1]==='aligned';
-  const tokens=/\\(?:begin|end)\{[^{}]*\}|\\(?:[a-zA-Z]+|.)|[{}()[\]=,;&]/g;
+  const tokens=/\\(?:begin|end)\{[^{}]*\}|\\text\{\s*(?:or|and|அல்லது|மற்றும்)\s*\}|\\(?:[a-zA-Z]+|.)|:(?=\\ )|[{}()[\]=,;&]/g;
   let depth=0,env=0,delimiters=0,seen=false,start=0,arrow=false,separator=0;
   const cuts=[];
   for(const {0:t,index:i} of body.matchAll(tokens)){
@@ -472,7 +479,7 @@ function workingRows(tex){
     if(delimiters)continue;
     // A new independent equation starts after the list separator, never
     // between its left side and its equals sign. Leave bare value lists alone.
-    if(seen && [',',';','\\quad','\\qquad'].includes(t)){
+    if(seen && ([',',';',':','\\quad','\\qquad'].includes(t)||t.startsWith('\\text{'))){
       separator=i+t.length;
       continue;
     }
