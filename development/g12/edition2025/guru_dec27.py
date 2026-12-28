@@ -263,10 +263,9 @@ def enumerate_roots(value, modulus, theta, radius, values, *, var='z'):
 
 
 
-def attach(rows, before_roots):
-    """The protected teacher edition and the curriculum check share this revision."""
+def attach(by):
+    """Apply the reviewed root methods and powers once before the release gate."""
     from .record321_dec25 import root_work, guided
-    by = before_roots
     root_work(by, enumerate_roots)
     factor(by['example-2.32'], 3)
     factor(by['example-2.33'], 4)
@@ -277,6 +276,3 @@ def attach(rows, before_roots):
     powers(by, guided)
     power_pair(by['example-2.31'], guided)
     rotation(by['example-2.36'], guided)
-    for row in rows:
-        if row['chapter'] == 2:
-            row.update(by[row['id'].removeprefix('g12-ch2-')])

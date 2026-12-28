@@ -63,22 +63,16 @@ def check_mathematics():
 def check_release(directory):
     public = json.loads((directory/'questions.json').read_text())
     full = json.loads((directory/'teacher/questions.json').read_text())
-    pending = json.loads((REGISTRY.parent/'edition2025/guru_dec27_review.json').read_text())
-    assert set(pending) == {'g12-ch2-'+key for key in [
+    reviewed = json.loads((REGISTRY.parent/'edition2025/guru_dec27_review.json').read_text())
+    assert set(reviewed) == {'g12-ch2-'+key for key in [
         'example-2.16', *(f'example-2.{i}' for i in range(29,37)),
         'ex2.5-q9', 'ex2.8-q5', 'ex2.8-q6', 'ex2.9-q22']}
     student = [q for q in full if q['chapter'] in (1, 2, 3, 4, 5, 6)]
-    assert [q['id'] for q in public] == [q['id'] for q in student]
-    for old, new in zip(public, student):
-        if old['id'] not in pending:
-            assert old == new, old['id']
-        else:
-            changed = {key for key in old.keys() | new.keys() if old.get(key) != new.get(key)}
-            assert changed and changed <= {'walkthroughs','quick','examSteps','alternativePlan','derivations','detailWhy'}, old['id']
-
+    assert public == student, 'Published chapters must match the corresponding Teacher View records'
     approved = json.loads(REGISTRY.read_text())['chapters']['2']['reviewedContentVersion']
     assert len(approved) == 148 and snapshot(directory, 2) == approved
-    assert snapshot(directory/'teacher', 2) == {**approved, **pending}
+    assert snapshot(directory/'teacher', 2) == approved
+    assert {key: approved[key] for key in reviewed} == reviewed
     figure = 'ex2-27-upper.svg'
     assert figure in (directory/'sw.js').read_text()
     assert (directory/figure).read_bytes() == (directory/'teacher'/figure).read_bytes()
@@ -88,4 +82,4 @@ def check_release(directory):
 if __name__ == '__main__':
     check_mathematics()
     check_release(Path(sys.argv[1]))
-    print('PASS Record 321 mathematics, 148 approved routes, 13 isolated teacher revisions and offline diagram')
+    print('PASS Record 321 mathematics, 148 approved routes, 13 published GURU revisions and offline diagram')

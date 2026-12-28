@@ -1,7 +1,7 @@
-// Use the local full curriculum reader for pending material, production for the library.
+// Pass the production student URL for both solutions and library to test anonymous access.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const [full, student, out, engine='chromium'] = process.argv.slice(2);
+const [solutions, student, out, engine='chromium'] = process.argv.slice(2);
 const pw = require('playwright')[engine];
 fs.mkdirSync(out,{recursive:true});
 async function run(){
@@ -38,7 +38,7 @@ async function run(){
         checked++;
       }
       for(const lang of ['en','ta']){
-        await page.goto(full+'?lang='+lang+'#chapter-2');
+        await page.goto(solutions+'?lang='+lang+'#chapter-2');
         await page.waitForSelector('main[data-route="chapter-2"]');
         for(const id of revisions){
           const n=Number(id.split('example-2.')[1]);
