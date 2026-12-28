@@ -45,11 +45,11 @@ function modelFigure(name,id){
     'பக்கம் x உள்ள கனச்சதுரம். கனச் செவ்வகத்தின் விளிம்புகள் x + 1, x + 2, x + 3.'):
     T('Original tree 12 m. Standing height '+x+' m. Cut length '+y+' m.',
       'முழு மரம் 12 மீ. நிற்கும் உயரம் '+x+' மீ. முறிந்த நீளம் '+y+' மீ.');
-  const figure=el('figure','','question-figure guru-model');
+  const figure=el('figure','','question-figure guru-model socrates-figure');
+  figure.dataset.figureSource='authored';
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
   svg.setAttribute('viewBox','0 0 330 154');
   svg.setAttribute('role','img');
-  svg.setAttribute('aria-label',text);
   function draw(tag,attrs,value){
     const node=document.createElementNS(svg.namespaceURI,tag);
     for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
@@ -72,6 +72,7 @@ function modelFigure(name,id){
     label(23,76,'12 m',-90);label(139,116,x+' m');label(277,39,y+' m',39);
   }
   const caption=el('figcaption',text+T(' Sketch, not to scale.',' அளவுப்படி வரையவில்லை.'));
+  svg.setAttribute('aria-label',caption.textContent);
   appendEnlargeableFigure(figure,svg,caption,id);
   return figure;
 }

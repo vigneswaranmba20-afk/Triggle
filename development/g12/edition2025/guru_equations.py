@@ -39,8 +39,8 @@ def box():
            r'x^3+(1+2+3)x^2+(1\cdot2+2\cdot3+3\cdot1)x+1\cdot2\cdot3=x^3+52|'
            r'x^3+6x^2+(2+6+3)x+6=x^3+52|x^3+6x^2+11x+6=x^3+52|'
            r'x^3+6x^2+11x+6-x^3-52=0|6x^2+11x-46=0'),
-         b('Split the middle coefficient into two numbers with product 6 times −46 and sum 11. Group the common factors.',
-           'நடுக் கெழுவைப் பிரிக்க இரு எண்களின் பெருக்கல் பலன் 6 மடங்கு −46 ஆகவும் கூடுதல் 11 ஆகவும் இருக்க வேண்டும். பொதுக் காரணியை வெளியே எடுப்போம்.',
+         b('Split the middle coefficient into two numbers with product 6 times «-46» and sum 11. Group the common factors.',
+           'நடுக் கெழுவைப் பிரிக்க இரு எண்களின் பெருக்கல் பலன் 6 மடங்கு «-46» ஆகவும் கூடுதல் 11 ஆகவும் இருக்க வேண்டும். பொதுக் காரணியை வெளியே எடுப்போம்.',
            r'6(-46)=-276|23(-12)=-276|23-12=11|6x^2+23x-12x-46=0|x(6x+23)-2(6x+23)=0|(6x+23)(x-2)=0'),
          b('A zero product has a zero factor. The first gives a negative length, so reject it.',
            'பெருக்கல் பலன் பூச்சியம் எனில் ஒரு காரணி பூச்சியம். முதல் காரணியால் கிடைக்கும் நீளம் எதிர்மம் என்பதால் அதை நீக்குவோம்.',
@@ -93,8 +93,8 @@ def transform(part):
                 r'\dfrac1{\alpha\beta}+\dfrac1{\beta\gamma}+\dfrac1{\gamma\alpha}|\dfrac{\gamma+\alpha+\beta}{\alpha\beta\gamma}|\dfrac{\Sigma_1}{\Sigma_3}|\dfrac{-2}{-4}|\dfrac12',
                 r'\dfrac1{\alpha\beta\gamma}|\dfrac1{\Sigma_3}|\dfrac1{-4}|-\dfrac14'],
                r'x^3-(-\dfrac34)x^2+\dfrac12x-(-\dfrac14)=0|x^3+\dfrac34x^2+\dfrac12x+\dfrac14=0|4x^3+3x^2+2x+1=0',
-               b('The product −4 excludes zero roots. Multiply above and below by the missing factors to use the product as common denominator.',
-                 'பெருக்கல் பலன் −4 என்பதால் எந்த மூலமும் பூச்சியமில்லை. விடுபட்ட காரணிகளால் தொகுதியையும் பகுதியையும் பெருக்கி மூன்றின் பெருக்கல் பலனைப் பொதுப் பகுதியாக்குவோம்.')),
+               b('The product «-4» excludes zero roots. Multiply above and below by the missing factors to use the product as common denominator.',
+                 'பெருக்கல் பலன் «-4» என்பதால் எந்த மூலமும் பூச்சியமில்லை. விடுபட்ட காரணிகளால் தொகுதியையும் பகுதியையும் பெருக்கி மூன்றின் பெருக்கல் பலனைப் பொதுப் பகுதியாக்குவோம்.')),
         'iii': (r'-\alpha,-\beta,-\gamma',
                 [r'(-\alpha)+(-\beta)+(-\gamma)|-(\alpha+\beta+\gamma)|-\Sigma_1|-(-2)|2',
                  r'(-\alpha)(-\beta)+(-\beta)(-\gamma)+(-\gamma)(-\alpha)|'+PAIRS+r'|\Sigma_2|3',
@@ -104,8 +104,8 @@ def transform(part):
                   'ஒன்று அல்லது மூன்று எதிர்மக் குறிகளால் குறி மாறும். இரண்டு எதிர்மக் குறிகள் ஒன்றையொன்று நீக்கும்.'))
     }[part]
     return method(
-        b('Let α, β, γ be the original roots. Compare coefficients with the general cubic.',
-          'முதல் சமன்பாட்டின் மூலங்கள் α, β, γ என்க. பொது முப்படிச் சமன்பாட்டுடன் கெழுக்களை ஒப்பிடுக.',
+        b('Let «\\alpha,\\beta,\\gamma» be the original roots. Compare coefficients with the general cubic.',
+          'முதல் சமன்பாட்டின் மூலங்கள் «\\alpha,\\beta,\\gamma» என்க. பொது முப்படிச் சமன்பாட்டுடன் கெழுக்களை ஒப்பிடுக.',
           r'ax^3+bx^2+cx+d=0|x^3+2x^2+3x+4=0|'+values([
               SUM+r'|-\dfrac ba|-\dfrac21|-2', PAIRS+r'|\dfrac ca|\dfrac31|3', PRODUCT+r'|-\dfrac da|-\dfrac41|-4'])),
         [why, b('Use the new roots in a new monic cubic. Compute its coefficients from the original sums.',
@@ -148,8 +148,8 @@ def reciprocal():
               '(3)-ஐச் சுருக்கி மூன்றாம் மூலத்தை (1)-ல் பிரதியிடுக.',
               third+r'|\alpha+\dfrac1\alpha+2=\dfrac{16}3|\alpha+\dfrac1\alpha=\dfrac{16}3-2|'
               r'\alpha+\dfrac1\alpha=\dfrac{16-6}3|\alpha+\dfrac1\alpha=\dfrac{10}3'),
-            b('Combine over the nonzero denominator α. Multiply by 3α and split −10 as −9 and −1.',
-              'பூச்சியமற்ற α-ஐப் பொதுப் பகுதியாக்குக. 3α-ஆல் பெருக்கி −10-ஐ −9, −1 எனப் பிரிக்க.',
+            b('Combine over the nonzero denominator «\\alpha». Multiply by «3\\alpha» and split «-10» as «-9» and «-1».',
+              'பூச்சியமற்ற «\\alpha»-ஐப் பொதுப் பகுதியாக்குக. «3\\alpha»-ஆல் பெருக்கி «-10»-ஐ «-9», «-1» எனப் பிரிக்க.',
               r'\dfrac{\alpha^2+1}\alpha=\dfrac{10}3|3(\alpha^2+1)=10\alpha|3\alpha^2+3=10\alpha|'
               r'3\alpha^2-10\alpha+3=0|3\alpha^2-9\alpha-\alpha+3=0|3\alpha(\alpha-3)-1(\alpha-3)=0|(3\alpha-1)(\alpha-3)=0'),
             b('Set each factor to zero. Either choice gives the same reciprocal pair.',
@@ -173,8 +173,8 @@ def reciprocal():
 
 def squares():
     return method(
-        b('Let the roots be α, β, γ, δ. Compare the quartics, including zero for the missing linear term.',
-          'மூலங்கள் α, β, γ, δ என்க. விடுபட்ட நேரியல் உறுப்பிற்குப் பூச்சியக் கெழு கொடுத்து நான்காம் படிச் சமன்பாடுகளை ஒப்பிடுவோம்.',
+        b('Let the roots be «\\alpha,\\beta,\\gamma,\\delta». Compare the quartics, including zero for the missing linear term.',
+          'மூலங்கள் «\\alpha,\\beta,\\gamma,\\delta» என்க. விடுபட்ட நேரியல் உறுப்பிற்குப் பூச்சியக் கெழு கொடுத்து நான்காம் படிச் சமன்பாடுகளை ஒப்பிடுவோம்.',
           'ax^4+bx^3+cx^2+dx+e=0|2x^4-8x^3+6x^2-3=0|a=2|b=-8|c=6|d=0|e=-3'),
         [b('Use the sum and all six distinct pair products.', 'கூடுதலையும் ஆறு வெவ்வேறு இணைகளின் பெருக்கல் பலன்களையும் பயன்படுத்துவோம்.',
            values([SUM+r'+\delta|-\dfrac ba|-\dfrac{-8}2|4', FOUR+r'|\dfrac ca|\dfrac62|3'])),
@@ -200,8 +200,8 @@ def ratio():
             b('Substitute (1) into (2). Collect powers, then reverse every sign.',
               '(1)-ஐ (2)-ல் பிரதியிடுக. ஒத்த உறுப்புகளைச் சேர்த்து எல்லாக் குறிகளையும் மாற்றுக.',
               r'5(9-5\beta)\beta+6\beta^2=14|45\beta-25\beta^2+6\beta^2=14|45\beta-19\beta^2=14|-19\beta^2+45\beta-14=0|19\beta^2-45\beta+14=0'),
-            b('Split −45 into −38 and −7. Solve each factor separately.',
-              '−45-ஐ −38, −7 எனப் பிரித்து ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமமாக்குக.',
+            b('Split «-45» into «-38» and «-7». Solve each factor separately.',
+              '«-45»-ஐ «-38», «-7» எனப் பிரித்து ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமமாக்குக.',
               r'19\beta^2-38\beta-7\beta+14=0|19\beta(\beta-2)-7(\beta-2)=0|(19\beta-7)(\beta-2)=0|19\beta-7=0|19\beta=7|\beta=\dfrac7{19}|\beta-2=0|\beta=2'),
             b('Both candidates satisfy (1) and (2). Reject the first because its positive product contradicts (3).',
               '(1), (2) இரண்டையும் இரு மதிப்புகளும் நிறைவு செய்கின்றன. முதல் மதிப்பில் பெருக்கல் பலன் நேர்மம் என்பதால் (3)-க்குப் பொருந்தாது.',
@@ -216,15 +216,15 @@ def ratio():
               'முதல் மதிப்பில் பூச்சியம் கிடைக்கவில்லை. இரண்டாவதில் பூச்சியம் கிடைப்பதால் «x+1» ஒரு காரணி.',
               'f(1)=1-9+14+24|f(1)=30|f(-1)=-1-9-14+24|f(-1)=-24+24|f(-1)=0'),
             synthetic(-1,[1,-9,14,24]),
-            b('Split −10 into −6 and −4. Restore the first factor and solve each case.',
-              '−10-ஐ −6, −4 எனப் பிரிக்க. முதல் காரணியையும் சேர்த்து ஒவ்வொரு மூலத்தையும் காண்க.',
+            b('Split «-10» into «-6» and «-4». Restore the first factor and solve each case.',
+              '«-10»-ஐ «-6», «-4» எனப் பிரிக்க. முதல் காரணியையும் சேர்த்து ஒவ்வொரு மூலத்தையும் காண்க.',
               'Q(x)=x^2-10x+24|x^2-10x+24=0|x^2-6x-4x+24=0|x(x-6)-4(x-6)=0|(x-6)(x-4)=0|(x+1)(x-6)(x-4)=0|'
               'x+1=0|x=-1|x-6=0|x=6|x-4=0|x=4')], check),
-        method(b('Test −1 first. Odd powers change sign and even powers, including the constant, keep theirs. Call the odd and even coefficient sums O and E. Equal sums give a zero.',
-                 'முதலில் −1-ஐச் சோதிப்போம். ஒற்றைப்படி உறுப்புகளின் குறி மாறும். மாறிலி உட்பட இரட்டைப்படி உறுப்புகளின் குறி மாறாது. ஒற்றை, இரட்டைப் படிக் கெழுக்களின் கூடுதல்கள் O, E என்க. இவை சமமெனில் மதிப்பு பூச்சியம்.',
+        method(b('Test «-1» first. Odd powers change sign and even powers, including the constant, keep theirs. Call the odd and even coefficient sums O and E. Equal sums give a zero.',
+                 'முதலில் «-1»-ஐச் சோதிப்போம். ஒற்றைப்படி உறுப்புகளின் குறி மாறும். மாறிலி உட்பட இரட்டைப்படி உறுப்புகளின் குறி மாறாது. ஒற்றை, இரட்டைப் படிக் கெழுக்களின் கூடுதல்கள் O, E என்க. இவை சமமெனில் மதிப்பு பூச்சியம்.',
                  eq+r'|O=1+14|O=15|E=-9+24|E=15|f(-1)=E-O|f(-1)=15-15|f(-1)=0|x=-1'), [
-            b('Try the other two roots in ratio 3:2. This is provisional because −1 could belong to the pair.',
-              'மற்ற இரு மூலங்களும் 3:2 விகிதத்தில் உள்ளதாக முதலில் கொள்வோம். −1 கூட அந்த இணையில் இருக்கலாம் என்பதால் இதைச் சரிபார்க்க வேண்டும்.',
+            b('Try the other two roots in ratio 3:2. This is provisional because «-1» could belong to the pair.',
+              'மற்ற இரு மூலங்களும் 3:2 விகிதத்தில் உள்ளதாக முதலில் கொள்வோம். «-1» கூட அந்த இணையில் இருக்கலாம் என்பதால் இதைச் சரிபார்க்க வேண்டும்.',
               r'\Sigma_1=-\dfrac{-9}1|\Sigma_1=9|-1+3\alpha+2\alpha=9|-1+5\alpha=9|5\alpha=9+1|5\alpha=10|\alpha=\dfrac{10}5|\alpha=2|3\alpha=3(2)|3\alpha=6|2\alpha=2(2)|2\alpha=4'),
             b('Check both unused coefficients and the ratio before accepting the triple.',
               'மூன்று மூலங்களையும் ஏற்குமுன் மீதமுள்ள இரு கெழுக்களையும் விகிதத்தையும் சரிபார்ப்போம்.',
@@ -236,11 +236,11 @@ def ratio():
 
 def cyclic():
     return method(
-        b('For the cubic with roots α, β, γ we need a nonzero leading coefficient and three nonzero roots. The product shows why d cannot vanish.',
-          'α, β, γ மூலங்களுள்ள முப்படிச் சமன்பாட்டில் முதன்மைக் கெழுவும் மூன்று மூலங்களும் பூச்சியமாகக் கூடாது. எனவே பெருக்கல் பலனால் d பூச்சியமாகாது.',
+        b('For the cubic with roots «\\alpha,\\beta,\\gamma» we need a nonzero leading coefficient and three nonzero roots. The product shows why d cannot vanish.',
+          '«\\alpha,\\beta,\\gamma» மூலங்களுள்ள முப்படிச் சமன்பாட்டில் முதன்மைக் கெழுவும் மூன்று மூலங்களும் பூச்சியமாகக் கூடாது. எனவே பெருக்கல் பலனால் d பூச்சியமாகாது.',
           r'ax^3+bx^2+cx+d=0|a\ne0|d\ne0|'+values([SUM+r'|-\dfrac ba', PAIRS+r'|\dfrac ca', PRODUCT+r'|-\dfrac da'])),
-        [b('Let T denote the cyclic sum. Multiply numerator and denominator in turn by α, β and γ to obtain the same nonzero denominator.',
-           'சுழற்சி முறைக் கூடுதல் T என்க. ஒரே பூச்சியமற்ற பகுதியைப் பெற முறையே α, β, γ ஆகியவற்றால் தொகுதியையும் பகுதியையும் பெருக்குக.',
+        [b('Let T denote the cyclic sum. Multiply numerator and denominator in turn by «\\alpha,\\beta,\\gamma» to obtain the same nonzero denominator.',
+           'சுழற்சி முறைக் கூடுதல் T என்க. ஒரே பூச்சியமற்ற பகுதியைப் பெற முறையே «\\alpha,\\beta,\\gamma» ஆகியவற்றால் தொகுதியையும் பகுதியையும் பெருக்குக.',
            r'T=\sum_{\rm cyc}\dfrac{\alpha}{\beta\gamma}|T=\dfrac{\alpha}{\beta\gamma}+\dfrac{\beta}{\gamma\alpha}+\dfrac{\gamma}{\alpha\beta}|'
            r'T=\dfrac{\alpha^2}{\alpha\beta\gamma}+\dfrac{\beta^2}{\alpha\beta\gamma}+\dfrac{\gamma^2}{\alpha\beta\gamma}|'
            r'T=\dfrac{\alpha^2+\beta^2+\gamma^2}{\alpha\beta\gamma}'),
@@ -294,8 +294,8 @@ def common():
             b('Cross-multiply without dividing. Subtract (1) from (2), then subtract p times (2) from p′ times (1) to eliminate the linear terms.',
               'வகுக்காமல் குறுக்குப் பெருக்கல் செய்வோம். (2)-லிருந்து (1)-ஐக் கழிக்க. பின் நேரியல் உறுப்புகளை நீக்க (1)-ஐ p′-ஆலும் (2)-ஐ p-ஆலும் பெருக்கிக் கழிக்க.',
               r"(p'-p)r=q-q'|D_3r=D_2|(p'-p)r^2+p'q-pq'=0|D_3r^2=D_1"),
-            b('Since D₂ and D₃ are nonzero, r and D₁ are nonzero too. Replace one factor of D₃r by D₂.',
-              'D₂, D₃ பூச்சியமல்ல என்பதால் r, D₁ ஆகியவையும் பூச்சியமல்ல. D₃r-க்குப் பதிலாக D₂-ஐ எழுதுக.',
+            b('Since «D_2» and «D_3» are nonzero, r and «D_1» are nonzero too. Replace one factor of «D_3r» by «D_2».',
+              '«D_2», «D_3» பூச்சியமல்ல என்பதால் r, «D_1» ஆகியவையும் பூச்சியமல்ல. «D_3r»-க்குப் பதிலாக «D_2»-ஐ எழுதுக.',
               r"D_2r=D_1|r=\dfrac{D_1}{D_2}|r=\dfrac{pq'-p'q}{q-q'}|r=\dfrac{D_2}{D_3}|r=\dfrac{q-q'}{p'-p}|"+equal)],
             b('The two eliminations determine the same root. The cyclic order fixes the signs.',
               'இரு நீக்கல் முறைகளும் ஒரே மூலத்தைத் தரும். சுழற்சி வரிசை குறிகளைத் தீர்மானிக்கும்.'), ans),
@@ -303,20 +303,20 @@ def common():
                  'பொது மூலம் «\\alpha» என்க. முதல் சமன்பாட்டிலிருந்து இரண்டாவதைக் கழிக்க.',
                  r"\alpha^2+p\alpha+q=0|\alpha^2+p'\alpha+q'=0|(p-p')\alpha+q-q'=0|(p-p')\alpha=q'-q|r=\alpha"), [
             conditions,
-            b('Assume both differences are nonzero. Reverse both signs for (A). Denote the other roots by β and γ.',
-              'இரு வித்தியாசங்களும் பூச்சியமல்ல என்க. (A) பெறத் தொகுதி, பகுதி இரண்டின் குறிகளையும் மாற்றுக. மற்ற மூலங்கள் β, γ என்க.',
+            b('Assume both differences are nonzero. Reverse both signs for (A). Denote the other roots by «\\beta» and «\\gamma».',
+              'இரு வித்தியாசங்களும் பூச்சியமல்ல என்க. (A) பெறத் தொகுதி, பகுதி இரண்டின் குறிகளையும் மாற்றுக. மற்ற மூலங்கள் «\\beta», «\\gamma» என்க.',
               r"p\ne p'|q\ne q'|\alpha=\dfrac{q'-q}{p-p'}|\alpha=\dfrac{q-q'}{p'-p}\quad(A)|"
               r"\Sigma_1^{(1)}=\alpha+\beta|\alpha+\beta=-p|\Sigma_2^{(1)}=\alpha\beta|\alpha\beta=q|"
               r"\Sigma_1^{(2)}=\alpha+\gamma|\alpha+\gamma=-p'|\Sigma_2^{(2)}=\alpha\gamma|\alpha\gamma=q'"),
-            b('Multiply the products by γ and β respectively. Their left sides agree, even if β or γ is zero.',
-              'பெருக்கல் பலன்களை முறையே γ, β ஆல் பெருக்குக. β அல்லது γ பூச்சியமாக இருந்தாலும் இடப்பக்கங்கள் சமம்.',
+            b('Multiply the products by «\\gamma» and «\\beta» respectively. Their left sides agree, even if «\\beta» or «\\gamma» is zero.',
+              'பெருக்கல் பலன்களை முறையே «\\gamma», «\\beta» ஆல் பெருக்குக. «\\beta» அல்லது «\\gamma» பூச்சியமாக இருந்தாலும் இடப்பக்கங்கள் சமம்.',
               r"\alpha\beta\gamma=\gamma q|\alpha\gamma\beta=\beta q'|\beta q'=\gamma q|\beta q'-\gamma q=0"),
             b('Multiply the sums by q′ and q. Subtract and cancel the group just found.',
               'கூடுதல்களை முறையே q′, q ஆல் பெருக்கிக் கழிக்க. இப்போது கண்ட தொகுதி பூச்சியம்.',
               r"\alpha q'+\beta q'=-pq'|\alpha q+\gamma q=-p'q|\alpha q'+\beta q'-\alpha q-\gamma q=p'q-pq'|"
               r"\alpha(q'-q)+(\beta q'-\gamma q)=p'q-pq'|\alpha(q'-q)=p'q-pq'|\alpha=\dfrac{p'q-pq'}{q'-q}|\alpha=\dfrac{pq'-p'q}{q-q'}\quad(B)|"+equal)],
-            b('Both (A) and (B) give α without dividing by either of the other roots.',
-              'மற்ற இரு மூலங்களாலும் வகுக்காமலே (A), (B) இரண்டும் α-ஐத் தருகின்றன.'), ans)]
+            b('Both (A) and (B) give «\\alpha» without dividing by either of the other roots.',
+              'மற்ற இரு மூலங்களாலும் வகுக்காமலே (A), (B) இரண்டும் «\\alpha»-ஐத் தருகின்றன.'), ans)]
 
 
 def tree():
@@ -345,8 +345,8 @@ def supplements():
             b('Supplement to the 2025 exercise. For roots p and q, test the claim that T is always zero.',
               '2025 பயிற்சிக்கான கூடுதல் வினா. p, q மூலங்கள் எனில் T எப்போதும் பூச்சியமா எனச் சோதிப்போம்.',
               r'lx^2+nx+n=0|l\ne0|n\ne0|p+q=-\dfrac nl|pq=\dfrac nl|T=\sqrt{\dfrac pq}+\sqrt{\dfrac qp}+\sqrt{\dfrac nl}'),
-            b('Take l = 1 and n = 4. Both roots are −2, so both ratios are positive.',
-              'l = 1, n = 4 என்க. இரு மூலங்களும் −2 என்பதால் இரு விகிதங்களும் நேர்மம்.',
+            b('Take «l=1» and «n=4». Both roots are «-2», so both ratios are positive.',
+              '«l=1», «n=4» என்க. இரு மூலங்களும் «-2» என்பதால் இரு விகிதங்களும் நேர்மம்.',
               r'x^2+4x+4=0|(x+2)^2=0|p=-2|q=-2|T=\sqrt1+\sqrt1+\sqrt4|T=1+1+2|T=4|4\ne0'),
             b('The claim is false for principal square roots. Positive inputs have positive principal roots. Splitting radicals across products or quotients with negative or complex inputs can change the value. We cannot choose signs just to force cancellation.',
               'முதன்மை வர்க்கமூலங்களுக்குக் கூற்று தவறு. நேர்ம எண்ணின் முதன்மை வர்க்கமூலம் நேர்மம். எதிர்ம அல்லது கலப்பு எண்களின் பெருக்கல், வகுத்தலில் வர்க்கமூலத்தைப் பிரித்தால் மதிப்பு மாறலாம். பூச்சியம் பெற விருப்பம்போல் குறிகளைத் தேர்ந்தெடுக்க இயலாது.')]),
@@ -361,7 +361,7 @@ def supplements():
 
 
 def teacher_notes(rows):
-    """Compile only inside the protected tree. Leave the approved Gold snapshot intact."""
+    """Compile for the full reader only. Leave the approved Gold snapshot intact."""
     from gold import chapter
     groups = {'1':[box()], '4':reciprocal(), '5':[squares()], '6':ratio(),
               '7':[cyclic()], '8':[quadratic()], '9':common(), '10':tree()}

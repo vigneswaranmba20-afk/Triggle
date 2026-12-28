@@ -30,10 +30,13 @@ SOCRATES_DATA = json.loads(_raw[len(_DATA_PREFIX):-2])
 def expected_scripts():
     rows = content()
     gold_exam.attach(rows)
-    return {row['id']:row['examSteps'] for row in rows if row['chapter'] in (3,4,5,6) and 'examSteps' in row}
+    from edition2025.guru_equations import teacher_notes
+    teacher_notes(rows)
+    reviewed = {q['id']: q['guruMethods'][0] for q in rows if 'guruMethods' in q}
+    return reviewed, {row['id']:row['examSteps'] for row in rows if row['chapter'] in (3,4,5,6) and 'examSteps' in row}
 
 
-GOLD_SCRIPTS = expected_scripts()
+REVIEWED, GOLD_SCRIPTS = expected_scripts()
 
 
 def run(build):
@@ -142,6 +145,14 @@ def assert_socrates_paragraph(page, stage, raw, *, display_math=()):
     expect(step.locator('.katex-error')).to_have_count(0)
 
 
+def assert_equations_review(page, panel, qid, lang):
+    review = REVIEWED[qid]
+    stages = panel.locator('.vp-stage').all()
+    for stage, expected in zip(stages, [review['plan'], *review['steps'], review['why']], strict=True):
+        assert_socrates_paragraph(page, stage, expected[lang], display_math=expected['math'])
+    expect(panel.locator('.answer + .vp-stage')).to_have_count(1)
+
+
 def check_source(page, source, lang, width, overflows):
     for key, evidence in source['questions'].items():
         qid = f"g12-ch{source['chapter']}-ex{source['exercise']}-q{key}"
@@ -227,8 +238,11 @@ def check_source(page, source, lang, width, overflows):
             expect(panel).to_have_attribute('data-mode','detailed')
             expect(panel.locator('.vp-mark')).to_have_count(0)
             expect(panel.locator('.vp-stage').first).to_be_visible()
-            assert_socrates_paragraph(page, panel.locator('.vp-stage').first, item['planEn' if lang == 'en' else 'planTa'])
-            assert_socrates_paragraph(page, panel.locator('.vp-stage').last, item['checkEn' if lang == 'en' else 'checkTa'])
+            if qid in REVIEWED:
+                assert_equations_review(page, panel, qid, lang)
+            else:
+                assert_socrates_paragraph(page, panel.locator('.vp-stage').first, item['planEn' if lang == 'en' else 'planTa'])
+                assert_socrates_paragraph(page, panel.locator('.vp-stage').last, item['checkEn' if lang == 'en' else 'checkTa'])
             expect(panel.locator('.katex-error')).to_have_count(0)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (qid,lang,width)
             for formula in panel.locator('.formula:visible').all():

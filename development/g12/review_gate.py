@@ -63,15 +63,6 @@ def partition(out, rows, *, gold_chapters=False, chapter_two_videos=False):
     teacher = out / 'teacher'
     # The teacher tree has no service worker or offline manifest.
     shutil.copytree(out, teacher, ignore=shutil.ignore_patterns('.*', 'teacher', 'sw.js'))
-    # Compile supplemental material exclusively in the authenticated copy.
-    # Neither the approved Gold restore nor the offline student tree includes it.
-    from edition2025.guru_equations import teacher_notes
-    teacher_rows = json.loads((teacher / 'questions.json').read_text())
-    teacher_notes(teacher_rows)
-    (teacher / 'questions.json').write_text(encode(teacher_rows))
-    shutil.copyfile(HERE / 'edition2025/equations.js', teacher / 'equations.js')
-    page = teacher / 'index.html'
-    page.write_text(page.read_text().replace('</head>', '<script src="equations.js"></script></head>'))
     # Owner-directed Chapter 2 video retirement: the five Explore activities
     # remain available without publishing or reading any archived clip bytes.
     from discovery import discovery_labs
