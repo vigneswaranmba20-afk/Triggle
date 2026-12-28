@@ -38,11 +38,10 @@ async function check(browser, origin, live) {
           await main.locator('.glee-row').first().click();
           await page.locator('.book-paper math').first().waitFor();
           if(i===2){
-            if(n===3 || n===4 || n===5){
-              const proof=page.locator('details.glee-proof-section');
-              assert.equal(await proof.evaluate(d=>d.open),false);
-              await proof.locator('summary').click();
-            }
+            // All four restored chapters start with the theorem proof collapsed.
+            const proof=page.locator('details.glee-proof-section');
+            assert.equal(await proof.evaluate(d=>d.open),false);
+            await proof.locator('summary').click();
             await page.locator('[data-proof-mode="detailed"]').click();
             await page.locator('[data-proof-panel="detailed"]').waitFor();
             await page.locator('[data-proof-mode="exam"]').click();
