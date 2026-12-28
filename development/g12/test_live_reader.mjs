@@ -226,6 +226,14 @@ export async function checkPublicEntry(page, origin, lang) {
   assert(rows.some(q => q.id === 'g12-ch1-ex1.1-q1-i'));
   assert.equal(rows.filter(q => q.chapter === 2).length, 148);
   assert.equal(rows.length,279);
+  if (lang === 'en') {
+    for (const file of ['gold-data.js', 'gold.js', 'gold-figures.js', 'ex5-7-textbook.svg']) {
+      for (const query of ['', '?v=40f798d5911e54a1']) {
+        const retired = await page.request.get(base + file + query);
+        assert.equal(retired.status(), 404, file + query);
+      }
+    }
+  }
   assert(rows.every(q => [1, 2].includes(q.chapter)));
   assert.deepEqual(await page.locator('.chapter-hub-card:has(.g12-locked)').evaluateAll(
     cards=>cards.map(a=>a.hash)),Array.from({length:10},(_,i)=>'#chapter-'+(i+3)));

@@ -723,6 +723,7 @@ body:lang(ta) .status-row{border-radius:10px;font-size:.73rem;padding:.24rem .58
 // Pages sometimes returns the entire MP4 on a repeated Range request.
 // Keep native partial responses and stream just the requested bytes on a 200.
 const videoSizes = {} /* EUREKA_SIZES */;
+const readerAssets = new Set([] /* G12_READER_ASSETS */);
 function videoResponse(request, asset, range, sizeHint) {
   if (![200, 206].includes(asset.status) || !/^video\/mp4\b/i.test(asset.headers.get('Content-Type') || '')) return asset;
   const headers = new Headers(asset.headers);
@@ -1049,6 +1050,12 @@ export async function handleRequest(request, env, options = {}) {
 
     // Public release switch (server-side only): serve Grade 12 directly when explicitly set to PUBLIC.
     if (publicMode) {
+      // Pages can return a cached script or diagram from a previous release even
+      // after it disappears from the build. Check the path before ASSETS.fetch.
+      const asset = /^\/site\/g12-preview\/([^/]+\.(?:js|svg))$/i.exec(pathname);
+      if (asset && !readerAssets.has(asset[1])) {
+        return jsonResponse({error:'not_found'}, 404);
+      }
       const video = /^\/site\/g12-preview\/(eureka-platinum-\d{2}\.mp4)$/.exec(pathname);
       const range = video && request.headers.get('Range');
       let assetRes = await env.ASSETS.fetch(request);
