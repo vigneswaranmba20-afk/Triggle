@@ -342,10 +342,10 @@ function renderSocratesQuestion(q,prompt,parts=[]){
   function showSolution(q,item,panel,exam){
     if(!exam && q.guruMethods){
       // Keep direct multiplication, substitution and direct elimination available.
-      const legacy=/^(2-|3-|9$)/.test(q.key);
+      const legacy=q.exercise==='3.1' && /^(2-|3-|9$)/.test(q.key);
       const count=q.guruMethods.length+Number(legacy);
       if(count>1)methodTabs(count);
-      if(q.guruMethods[method])return equationMethod(panel,q,q.guruMethods[method]);
+      if(q.guruMethods[method])return equationMethod(panel,q,q.guruMethods[method],item,placement?.detailed);
     }
     if(q.alternativeMethod){
       methodTabs();

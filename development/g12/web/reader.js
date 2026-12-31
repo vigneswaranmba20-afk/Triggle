@@ -43,6 +43,7 @@ const TA_TEX_MAP=[
   ['undefined','வரையறுக்கப்படவில்லை'],
   [' and ',' மற்றும் '],
   [' or ',' அல்லது '],
+  ['\\text{or}','\\text{அல்லது}'],
   ['Area','பரப்பளவு']
 ];
 const exampleTamilMathLabels = {
@@ -168,9 +169,14 @@ const exampleTamilMathLabels = {
   "(Identity Law)": "(சமனி விதி)"
 };
 function localizeTex(tex){
-  // These four audited routes use S_i only for elementary symmetric functions.
-  if(/^g12-ch3-ex3\.(?:1-q[56]|3-q[34])$/.test(root.dataset.route))
-    tex=tex.replace(/S_([1-4])(?!\d)/g,'\\Sigma_$1');
+  // Numeric subscripts in Theory of Equations denote elementary symmetric functions.
+  // Leave indexed sums, cyclic sums and other chapters alone.
+  if(/^(?:(?:concept\/|practice\/)?g12-ch3-|ex-3\.|chapter-3$|examples-3$)/.test(root.dataset.route)){
+    tex=tex.replace(/(?:(?<![a-zA-Z])S|(?<=a)S|\\Sigma|\\sum)_([1-6])(?!\d)/g,'\\sum\\nolimits_$1');
+  }
+  if(/^g12-ch3-example-3\.(1|2|8|9)$/.test(root.dataset.route)){
+    tex=tex.replace(/\bS(?=[x &=])/g,'\\sum\\nolimits_1 ').replace(/\bP(?=[ &=]|$)/g,'\\sum\\nolimits_2 ');
+  }
   if(lang!=='ta')return tex;
   if(root.dataset.route?.includes('-example-')){
     return tex.replace(/\\text\{([^{}]*)\}/g, (original, label) => {
@@ -819,7 +825,7 @@ function answerSection(b){
 }
 function grid(){return el('nav','','grid');}
 const special=()=>location.hash.slice(1)||'home';
-const partLabel=key=>key.replace(/-(.+)$/, '($1)');
+const partLabel=key=>String(key||'—').replace(/-(.+)$/, '($1)');
 const countLabel=(n)=>T(n+' items',n+' வினாக்கள்');
 const chapterOf=q=>q.chapter||Number(q.exercise.split('.')[0]);
 const chapterTitles={
@@ -1582,7 +1588,13 @@ function question(q,keepOpen=false){
   const items = questions.filter(x => x.exercise === q.exercise && (ch!==2||listedQuestion(x)));
   const heading = el('div', '', 'question-heading');
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(display.key));
-  const metadata = window.TriggleGrade12Question.heading(ch, title, display.difficulty, lang, 'div');
+  const identity=el('div','','question-identity');
+  if(!isEx){
+    const exercise=q.exercise || T('unavailable','கிடைக்கவில்லை');
+    identity.append(el('strong',T('Exercise ','பயிற்சி ')+exercise,'exercise-identity'));
+  }
+  identity.append(title);
+  const metadata = window.TriggleGrade12Question.heading(ch, identity, display.difficulty, lang, 'div');
   const position=el('p', (items.indexOf(first) + 1) + ' / ' + items.length, 'question-position');
   const platinum=usesPlatinumReader(ch);
   const topNav=questionNav(q,true);

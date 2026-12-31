@@ -24,18 +24,21 @@ function equationNotes(ids){
 
 function divisionTable([rootValue,coefficients,products,bottom]){
   const table=el('table','','synthetic');
-  table.append(el('caption',T('Synthetic division at ','தொகுமுறை வகுத்தல் · ')+rootValue));
+  const caption=el('caption',T('Synthetic division at ','தொகுமுறை வகுத்தல் · '));
+  caption.append(math(String(rootValue),false));
+  table.append(caption);
   const headings=[T('Coefficients','கெழுக்கள்'),T('Products','பெருக்கல்கள்'),T('Quotient and remainder','ஈவும் மீதியும்')];
   [coefficients,['',...products],bottom].forEach((row,i)=>{
     const tr=table.insertRow();
-    const th=el('th',i?'':String(rootValue).replace('-','−'));
+    const th=el('th');
+    if(!i)th.append(math(String(rootValue),false));
     th.scope='row';
     th.setAttribute('aria-label',headings[i]);
     tr.append(th);
     for(const value of row)tr.insertCell().textContent=String(value).replace('-','−');
   });
-  const label=el('p',T('Bottom row · Quotient coefficients, then remainder 0.',
-    'கடைசி வரி · ஈவின் கெழுக்கள், இறுதியில் மீதி 0.'));
+  const label=el('p',T('The last entry is the remainder. The preceding entries give the quotient coefficients.',
+    'கடைசி எண் மீதி. அதற்கு முன் உள்ளவை ஈவின் கெழுக்கள்.'));
   return [table,label];
 }
 
@@ -77,12 +80,38 @@ function modelFigure(name,id){
   return figure;
 }
 
-function equationMethod(panel,q,review){
+function signChart({variable,lo,hi,factors}){
+  const table=el('table','','sign-chart');
+  table.append(el('caption',T('Signs along the number line','எண் கோட்டில் குறிகள்')));
+  const header=table.createTHead().insertRow();
+  for(const tex of [variable,...factors,'\\Delta','']){
+    const th=el('th');
+    th.scope='col';
+    th.append(tex?math(tex,false):T('Roots','மூலங்கள்'));
+    header.append(th);
+  }
+  const body=table.createTBody();
+  const ranges=[variable+'<'+lo,variable+'='+lo,lo+'<'+variable+'<'+hi,variable+'='+hi,variable+'>'+hi];
+  const labels=[T('Distinct real','வெவ்வேறு மெய்'),T('Equal real','சம மெய்'),T('Non-real conjugates','மெய்யற்ற இணை')];
+  ['−−+','0−0','+−−','+00','+++'].forEach((signs,i)=>{
+    const tr=body.insertRow();
+    const th=el('th');
+    th.scope='row';
+    th.append(math(ranges[i],false));
+    tr.append(th);
+    for(const sign of signs)tr.insertCell().textContent=sign;
+    tr.insertCell().textContent=labels[Math.min(i,4-i)];
+  });
+  return table;
+}
+
+function equationMethod(panel,q,review,item,slot){
   const stage=(title,block)=>{
     const section=el('section','','vp-stage guru-stage');
     if(title)section.append(el('h3',title));
     if(block.division)section.append(...divisionTable(block.division));
     section.append(paragraph(block));
+    if(block.chart)section.append(signChart(block.chart));
     panel.append(section);
     return section;
   };
@@ -90,8 +119,16 @@ function equationMethod(panel,q,review){
   plan.dataset.solutionStage='plan';
   if(review.figure)plan.append(modelFigure(review.figure,q.id));
   const ids=({4:['vieta','multiplicity'],6:['structure','multiplicity','rational','vieta'],9:['radicals'],10:['number']})[q.key]||['vieta'];
-  if(q.key!=='1')plan.append(equationNotes(ids));
-  review.steps.forEach((step,i)=>stage('',step).dataset.solutionStep=i+1);
+  if(q.exercise==='3.1'&&q.key!=='1')plan.append(equationNotes(ids));
+  review.steps.forEach((step,i)=>{
+    const section=stage('',step);
+    section.dataset.solutionStep=i+1;
+    if(slot===i+1){
+      const head=el('div','','vp-stage-heading');
+      head.append(el('h3',T('Intersection points','வெட்டுப்புள்ளிகள்')));
+      section.prepend(head,renderSocratesFigure(q,item));
+    }
+  });
   panel.append(answerSection(review.answer||q.answer));
   stage(T('How it works','இது எவ்வாறு செயல்படுகிறது?'),review.why);
 }

@@ -814,3 +814,11 @@ main[data-route^="g12-ch2-"] .prompt .formula-inline:not(.formula-scroll) {
 .synthetic th{border-right:2px solid currentColor}
 .synthetic tr:last-child td{border-top:2px solid currentColor;font-weight:bold}
 .synthetic tr:last-child td:last-child{border-left:1px dashed currentColor}
+
+.question-identity {min-width:0}
+.exercise-identity {display:block;font-size:.95rem;line-height:1.5}
+.sign-chart {border-collapse:collapse;width:100%;max-width:38rem;margin:1rem auto;font-size:.94rem}
+.sign-chart :is(th,td) {border-bottom:1px solid #9caead;padding:.35rem .16rem;text-align:center}
+.sign-chart td:last-child {overflow-wrap:anywhere;line-height:1.45;text-align:start}
+.sign-chart caption {font-weight:700;padding-bottom:.35rem}
+.sign-chart .katex {font-size:1em}

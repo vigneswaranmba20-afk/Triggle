@@ -20,7 +20,7 @@ export async function checkEquations(page,base,lang){
   await page.locator('a[href="#chapter-3"]').first().click();
   await page.locator('a[href="#ex-3.1"]').first().click();
   await page.locator('[data-note="number"]').waitFor();
-  for(const [note,expected] of Object.entries({radicals:'T=4',number:'109x',vieta:'\\Sigma_4',multiplicity:'P(r)',structure:'P(-1)',rational:'\\mid'})){
+  for(const [note,expected] of Object.entries({radicals:'T=4',number:'109x',vieta:'\\sum\\nolimits_4',multiplicity:'P(r)',structure:'P(-1)',rational:'\\mid'})){
     const d=page.locator('[data-note="'+note+'"]');
     await d.locator('summary').click();
     await d.locator('annotation').first().waitFor({state:'attached'});
@@ -46,7 +46,7 @@ export async function checkEquations(page,base,lang){
         const cells=await panel.locator('tr:last-child td').allTextContents();
         assert.deepEqual(cells,key==='4'?['3','−10','3','0']:['1','−10','24','0']);
       }
-      if(key==='6'&&i===2)assert(tex.includes('\\Sigma_3=-24')&&tex.includes('6:4=3:2'));
+      if(key==='6'&&i===2)assert(tex.includes('\\sum\\nolimits_3=-24')&&tex.includes('6:4=3:2'));
       if(key==='1'||key==='10'){
         const label=await panel.locator('.guru-model svg').first().getAttribute('aria-label');
         assert(label.includes(key==='1'?'x + 3':i?'12 − y':'12 − x'));
