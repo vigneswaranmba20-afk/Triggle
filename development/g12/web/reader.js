@@ -537,7 +537,12 @@ function math(tex,display=true,route=root.dataset.route){
   const narrow=goldPromptLayout(route,source);
   const gold=/^g12-ch[3-6]-/.test(route) && goldLayouts.get(source);
   if(narrow||(!display&&gold))n.classList.add('gold-multiline');
-  const layout=narrow||gold||display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
+  // The chapter's symmetric-sum notation changes the lookup key. Recover the
+  // authored line breaks before localizing the display, including in Exam Mode.
+  const sumLayout=display && /^g12-ch3-example-/.test(route) &&
+    source.includes('\\sum\\nolimits_') && workedExampleLayouts.get(tex);
+  const layout=narrow||gold||(sumLayout&&workingRows(localizeTex(sumLayout)))||
+    display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   const grouped=display && groupedSolution(route,tex);
   let rendered=grouped ? localizeTex(grouped) : layout||source;
   if(!display && shortRelations.get(route)===tex)n.classList.add('math-unit','gold-short');

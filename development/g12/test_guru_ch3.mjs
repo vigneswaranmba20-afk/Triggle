@@ -8,7 +8,8 @@ const [dir,engine='chromium',evidence,...sizes]=process.argv.slice(2);
 const {server}=require('../../site/tools/dashboard_test_support.cjs');
 const rows=JSON.parse(readFileSync(join(dir,'questions.json')));
 const reviewed=rows.filter(q=>q.chapter===3&&q.guruMethods&&q.exercise!=='3.1');
-const controls=['g12-ch1-ex1.1-q1-i','g12-ch2-ex2.6-q1','g12-ch3-ex3.1-q4'];
+const controls=['g12-ch1-ex1.1-q1-i','g12-ch2-ex2.6-q1','g12-ch3-ex3.1-q4',
+  'g12-ch3-example-3.1','g12-ch3-example-3.2','g12-ch3-example-3.6'];
 const targets=[...controls.map(id=>rows.find(q=>q.id===id)),...reviewed];
 assert.equal(reviewed.filter(q=>['3.2','3.3','3.4'].includes(q.exercise)).length,16);
 const browser=await require('playwright')[engine].launch();
@@ -48,6 +49,7 @@ try{
               return {
                 answers:[...document.querySelectorAll('.answer')].filter(visible).length,
                 errors:document.querySelectorAll('.math-fallback,.katex-error').length,
+                scrolls:[...view.querySelectorAll('.formula')].some(n=>n.offsetWidth&&n.scrollWidth>n.clientWidth+1),
                 overflow:document.documentElement.scrollWidth>innerWidth+1,
                 clipped:[...document.querySelectorAll('.formula, .synthetic, .sign-chart')].filter(n=>n.offsetWidth&&
                   (!visible(n)||(n.scrollWidth>n.clientWidth+2&&(getComputedStyle(n).overflowX!=='auto'||n.tabIndex!==0))))
@@ -61,6 +63,10 @@ try{
             });
             const key=[width,lang,q.id,mode,i].join(' ');
             if(result.errors||result.overflow||result.clipped.length||result.answers!==1)failures.push([key,{...result,math:undefined}]);
+            if(example&&['3.1','3.2','3.6'].includes(q.key)&&mode==='exam'){
+              assert(result.math.includes('\\sum\\nolimits_'),key);
+              assert(!result.scrolls,key);
+            }
             if(!m)continue;
             assert.equal(result.stages,m.steps.length,key);
             assert.deepEqual(result.tables,m.steps.filter(s=>s.division).map(({division:[c,a,p,r]})=>
