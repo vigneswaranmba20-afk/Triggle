@@ -487,6 +487,9 @@ body.ver-glyph.textbook-reader .status-row .crumb-sep { display: inline !importa
   min-width: 0;
   gap: var(--ver-space-2);
 }
+.ver-glyph.textbook-reader #lessonCard #exerciseHeading {
+  color: var(--jade-text, var(--ver-ink));
+}
 .ver-glyph.textbook-reader #lessonCard #questionHead {
   margin: 0;
   color: var(--ver-ink);
