@@ -124,3 +124,5 @@ Checked the two 2025 Volume I files against the SHA-256 values in the textbook m
 The 148 Chapter 2 source routes remain addressable. The two grouped prompts share navigation positions while preserving their child IDs. No original handwritten solutions or more precise instruction for 2.1 Q3 were recovered. These editorial checks do not change the teacher review registry or public access.
 
 See the [28 December Exercise 3.1 register](EXERCISE_3_1.md) for the paired source pages, reviewed methods and supplemental problems.
+
+See the [31 December Chapter 3 register](CH3_20261231.md) for Exercises 3.1–3.4, the 2025 Example 3.24 reconciliation and transfer cases.

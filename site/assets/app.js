@@ -1060,6 +1060,16 @@
   $('questionHead').textContent=zen&&lang==='en'
     ?identifier.replace(/^Q(?:uestion)?\s*(?=\d)/,'Question ').replace(/(\d) +\(/,'$1(')
     :identifier;
+  let exerciseHeading=$('exerciseHeading');
+  if(!exerciseHeading){
+    const titles=document.createElement('div');
+    exerciseHeading=document.createElement('strong');
+    exerciseHeading.id='exerciseHeading';
+    $('questionHead').before(titles);
+    titles.append(exerciseHeading,$('questionHead'));
+  }
+  exerciseHeading.hidden=!isTextbookExercise||workedExample||!current.exercise;
+  exerciseHeading.textContent=exerciseHeading.hidden?'':group;
   $('questionPickerLabel').textContent=grade9Example?(lang==='ta'?'எடுத்துக்காட்டுகள்':'Examples'):(lang==='ta'?'வினாக்கள்':'Questions');
   $('workedExampleDeepLabel').textContent=lang==='ta'?'விரிவாகப் புரிந்துகொள்க':'Understand Deeply';
   $('itemPosition').textContent=position+' / '+list.length;

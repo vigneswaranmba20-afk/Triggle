@@ -20,7 +20,7 @@ export async function checkEquations(page,base,lang){
   await page.locator('a[href="#chapter-3"]').first().click();
   await page.locator('a[href="#ex-3.1"]').first().click();
   await page.locator('[data-note="number"]').waitFor();
-  for(const [note,expected] of Object.entries({radicals:'T=4',number:'109x',vieta:'\\Sigma_4',multiplicity:'P(r)',structure:'P(-1)',rational:'\\mid'})){
+  for(const [note,expected] of Object.entries({radicals:'T=4',number:'109x',vieta:'\\sum\\nolimits_4',multiplicity:'P(r)',structure:'P(-1)',rational:'\\mid'})){
     const d=page.locator('[data-note="'+note+'"]');
     await d.locator('summary').click();
     await d.locator('annotation').first().waitFor({state:'attached'});
@@ -46,7 +46,7 @@ export async function checkEquations(page,base,lang){
         const cells=await panel.locator('tr:last-child td').allTextContents();
         assert.deepEqual(cells,key==='4'?['3','−10','3','0']:['1','−10','24','0']);
       }
-      if(key==='6'&&i===2)assert(tex.includes('\\Sigma_3=-24')&&tex.includes('6:4=3:2'));
+      if(key==='6'&&i===2)assert(tex.includes('\\sum\\nolimits_3=-24')&&tex.includes('6:4=3:2'));
       if(key==='1'||key==='10'){
         const label=await panel.locator('.guru-model svg').first().getAttribute('aria-label');
         assert(label.includes(key==='1'?'x + 3':i?'12 − y':'12 − x'));
@@ -67,6 +67,35 @@ export async function checkEquations(page,base,lang){
     await page.locator('.vp-panel[data-mode="exam"] .vp-mark').first().waitFor();
     await page.locator('.breadcrumb a[href="#ex-3.1"]').click();
   }
+  // This same check runs inside the authorised live Teacher View session.
+  for(const [route,expected] of [
+    ['ex3.2-q1','\\Delta=k(k-8)'],
+    ['ex3.3-q4','R=k-2'],
+    ['ex3.3-q6-ii','8+(-7)=1'],
+    ['ex3.4-q2','(4,4)=4(1,1)'],
+    ['example-3.24','(6x-1)(x-2)=6x^2-13x+2']
+  ]){
+    const id='g12-ch3-'+route;
+    await page.evaluate(key=>location.hash=key,id);
+    const main=page.locator('main[data-route="'+id+'"]');
+    await main.locator('.vp-toggle [data-mode="detailed"]').click();
+    const panel=main.locator('.vp-panel[data-mode="detailed"]');
+    await panel.waitFor();
+    assert((await panel.locator('annotation').allTextContents()).includes(expected),route);
+    if(route.startsWith('ex3.')){
+      assert.equal(await main.locator('.exercise-identity').innerText(),(lang==='en'?'Exercise ':'பயிற்சி ')+route.slice(2,5));
+    }else assert.equal(await main.locator('.exercise-identity').count(),0);
+    if(route==='ex3.2-q1')assert.equal(await panel.locator('.sign-chart tbody tr:visible').count(),5);
+    if(route==='ex3.3-q4'){
+      assert.equal(await panel.locator('.synthetic tr:last-child td:last-child').innerText(),'k−2');
+      await main.locator('#method-1').click();
+      assert((await panel.locator('annotation').allTextContents()).includes('\\beta\\gamma=-\\dfrac12'));
+    }
+    if(route==='ex3.3-q6-ii')assert((await main.locator('.question-heading h1').innerText()).includes('6(ii)'));
+    await check(route);
+    await main.locator('.vp-toggle [data-mode="exam"]').click();
+  }
+  console.log('PASS Exercise 3.2–3.4 and Example 3.24',lang,width,new URL(base).hostname);
   console.log('PASS Exercise 3.1, 14 routes, all methods and review supplements',lang,width,new URL(base).hostname);
 }
 

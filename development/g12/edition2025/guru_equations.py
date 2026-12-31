@@ -132,7 +132,7 @@ def synthetic(root, coeffs):
 
 
 def reciprocal():
-    plan = b(r'The product is 1, so neither root is zero. Write the pair as «\alpha» and «\dfrac1\alpha» and the third root as «\beta».',
+    plan = b(r'The given pair has product 1, so neither root is zero. Write the pair as «\alpha» and «\dfrac1\alpha» and the third root as «\beta».',
              r'பெருக்கல் பலன் 1 என்பதால் இரு மூலங்களும் பூச்சியமல்ல. அவற்றை «\alpha», «\dfrac1\alpha» என்றும் மூன்றாம் மூலத்தை «\beta» என்றும் கொள்வோம்.',
              r'3x^3-16x^2+23x-6=0|\alpha\ne0')
     product = r'\Sigma_3=-\dfrac da|\Sigma_3=-\dfrac{-6}3|\Sigma_3=\dfrac63|\Sigma_3=2|\alpha\cdot\dfrac1\alpha\cdot\beta=2'
@@ -160,10 +160,10 @@ def reciprocal():
         method(plan, [
             b('Only the product is needed. The pair contributes 1, revealing the third root immediately.',
               'பெருக்கல் பலன் மட்டுமே போதும். இணையின் பெருக்கல் பலன் 1 என்பதால் மூன்றாம் மூலம் உடனே கிடைக்கும்.', product+'|'+third),
-            b('By the Factor Theorem divide by «x-2».', 'காரணித் தேற்றப்படி «x-2» ஆல் வகுக்கலாம்.'),
+            b('For a root «c», the divisor is «x-c». Divide by «x-2».', '«c» ஒரு மூலமெனில் வகுத்தி «x-c». இங்கு «x-2» ஆல் வகுக்கலாம்.'),
             synthetic(2, [3,-16,23,-6]),
             b('Read the quotient and split its middle term.', 'ஈவை எழுதி நடு உறுப்பைப் பிரிக்க.',
-              'Q(x)=3x^2-10x+3|(x-2)(3x^2-10x+3)=0|3x^2-10x+3=0|3x^2-9x-x+3=0|3x(x-3)-1(x-3)=0|(x-3)(3x-1)=0'),
+              'Q(x)=3x^2-10x+3|R=0|(x-2)(3x^2-10x+3)=0|(x-2)(3x^2-9x-x+3)=0|(x-2)[3x(x-3)-(x-3)]=0|(x-2)(3x-1)(x-3)=0'),
             b('Solve the two factors and include the root used for division.',
               'இரு காரணிகளிலிருந்தும் மூலங்களைக் கண்டு வகுக்கப் பயன்படுத்திய மூலத்தையும் சேர்க்க.',
               r'x-3=0|x=3|3x-1=0|3x=1|x=\dfrac13|x-2=0|x=2')],

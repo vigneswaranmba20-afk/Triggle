@@ -32,6 +32,8 @@ def expected_scripts():
     gold_exam.attach(rows)
     from edition2025.guru_equations import teacher_notes
     teacher_notes(rows)
+    from edition2025 import guru_ch3
+    guru_ch3.attach(rows)
     reviewed = {q['id']: q['guruMethods'][0] for q in rows if 'guruMethods' in q}
     return reviewed, {row['id']:row['examSteps'] for row in rows if row['chapter'] in (3,4,5,6) and 'examSteps' in row}
 

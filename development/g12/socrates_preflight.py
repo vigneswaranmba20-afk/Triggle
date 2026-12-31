@@ -278,7 +278,7 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
                 work = panel.locator(f'[id="part-{rid}"]')
                 expect(work).to_be_visible()
             expect(panel.locator(".vp-mark")).to_have_count(0)
-            if rid.startswith("g12-ch3-ex3.1-"):
+            if row.get("guruMethods"):
                 from test_ch3_browser import assert_equations_review
                 assert_equations_review(page, work, rid, language)
             else:
