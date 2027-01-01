@@ -110,7 +110,6 @@ def partition(out, rows, *, gold_chapters=False, chapter_two_videos=False):
                 if not (out / video).is_file() or not (out / video).stat().st_size:
                     raise ValueError(f'Missing Chapter 2 video: {video}')
                 keep.add(video)
-            for episode in ('01', '05', '10', '11', '12', '13', '14', '15', '16', '17'):
                 captions = f'eureka-platinum-{episode}.en.vtt'
                 if not (out / captions).is_file() or not (out / captions).stat().st_size:
                     raise ValueError(f'Missing Chapter 2 captions: {captions}')

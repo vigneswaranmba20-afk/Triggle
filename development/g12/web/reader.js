@@ -1140,14 +1140,12 @@ function eurekaLessons(){
       stop();
       button.setAttribute('aria-pressed','true');
       const player=item?.player??prepare(id,title);
-      if(['01','05','10','11','12','13','14','15','16','17'].includes(id)){
-        const track=el('track');
-        track.kind='captions';
-        track.srclang='en';
-        track.label='English';
-        track.src=lessonAsset(id,'.en.vtt');
-        player.append(track);
-      }
+      const track=el('track');
+      track.kind='captions';
+      track.srclang='en';
+      track.label='English';
+      track.src=lessonAsset(id,'.en.vtt');
+      player.append(track);
       player.preload='auto';
       player.onerror=()=>{
         if(stage.contains(player))message.textContent=T('Check your connection and select the lesson again.','இணைய இணைப்பைச் சரிபார்த்து மீண்டும் தேர்வு செய்யவும்.');
