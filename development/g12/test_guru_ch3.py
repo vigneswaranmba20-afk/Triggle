@@ -40,6 +40,21 @@ class ChapterThree(unittest.TestCase):
                         self.assertNotRegex(tex, r'[\x00-\x1f]')
                         self.assertNotRegex(tex, r'\bS_\d')
 
+    def test_surd_quadratics(self):
+        direct, paired = self.methods['ex3.2-q4']
+        a, b = sqrt(5)-sqrt(3), sqrt(5)+sqrt(3)
+        p, q = x**2-8+2*sqrt(15), x**2-8-2*sqrt(15)
+        self.assertEqual(expand((x-a)*(x+a)), p)
+        self.assertEqual(expand((x-b)*(x+b)), q)
+        self.assertEqual(expand(p*q), x**4-16*x**2+4)
+        steps = [s['math'] for s in paired['steps']]
+        first = next(i for i,s in enumerate(steps) if r'P(x)=x^2-8+2\sqrt{15}' in s)
+        second = next(i for i,s in enumerate(steps) if r'Q(x)=x^2-8-2\sqrt{15}' in s)
+        self.assertLess(first, second)
+        self.assertIn('P(x)Q(x)=0', steps[second+1])
+        for m in (direct, paired):
+            self.assertEqual(m['steps'][-1]['math'][-1], 'x^4-16x^2+4=0')
+
     def test_horner(self):
         found = {}
         for route, methods in self.methods.items():
