@@ -106,10 +106,32 @@ def surds():
                             'வர்க்கப்படுத்தி மீதமுள்ள மூலத்தைத் தனியாக்கி மீண்டும் வர்க்கப்படுத்துக.',
                             r'x=\sqrt5-\sqrt3|x^2=(\sqrt5-\sqrt3)^2|x^2=5+3-2\sqrt5\sqrt3|x^2=8-2\sqrt{15}|'
                             r'x^2-8=-2\sqrt{15}|(x^2-8)^2=60|x^4-16x^2+64=60|x^4-16x^2+4=0')], why),
-            method(plan, [b('Pair opposite roots and multiply using a difference of squares.',
-                            'எதிரெண் மூலங்களை இணைத்து வர்க்கங்களின் வித்தியாசத்தைப் பயன்படுத்துக.',
-                            r'[x^2-(\sqrt5-\sqrt3)^2][x^2-(\sqrt5+\sqrt3)^2]=0|'
-                            r'(x^2-8+2\sqrt{15})(x^2-8-2\sqrt{15})=0|(x^2-8)^2-60=0|x^4-16x^2+4=0')], why)]
+            method(plan, [
+                b('Pair each root with its opposite. For roots «r» and «-r», the linear terms cancel.',
+                  'ஒவ்வொரு மூலத்தையும் அதன் எதிரெண்ணுடன் இணைக்கவும். «r», «-r» ஆகிய மூலங்களுக்கான காரணிகளைப் பெருக்கும்போது முதற்படி உறுப்புகள் ஒன்றையொன்று நீக்குகின்றன.',
+                  r'(x-r)(x+r)=x^2-r^2'),
+                b('First pair. Square the difference, keeping the negative middle term.',
+                  'முதல் இணை. வித்தியாசத்தை வர்க்கப்படுத்தும்போது நடு உறுப்பின் குறி எதிர்க்குறி.',
+                  r'a=\sqrt5-\sqrt3|-a=-\sqrt5+\sqrt3|a^2=(\sqrt5-\sqrt3)^2|'
+                  r'a^2=5-2\sqrt5\sqrt3+3|a^2=8-2\sqrt{15}'),
+                b('Form the first quadratic. Subtracting the whole bracket changes both signs.',
+                  'முதல் இருபடிக் கோவையை அமைக்கவும். அடைப்புக்குறிக்குள் உள்ள கோவையைக் கழிப்பதால் இரு உறுப்புகளின் குறிகளும் மாறுகின்றன.',
+                  r'P(x)=(x-a)(x+a)|P(x)=x^2-a^2|P(x)=x^2-(8-2\sqrt{15})|P(x)=x^2-8+2\sqrt{15}'),
+                b('Second pair. This time we square a sum, so the middle term is positive.',
+                  'இரண்டாம் இணை. இப்போது கூட்டுத்தொகையை வர்க்கப்படுத்துவதால் நடு உறுப்பின் குறி நேர்க்குறி.',
+                  r'b=\sqrt5+\sqrt3|-b=-\sqrt5-\sqrt3|b^2=(\sqrt5+\sqrt3)^2|'
+                  r'b^2=5+2\sqrt5\sqrt3+3|b^2=8+2\sqrt{15}'),
+                b('Form the second quadratic. Subtract both terms inside the bracket.',
+                  'இரண்டாம் இருபடிக் கோவையை அமைக்கவும். அடைப்புக்குறிக்குள் உள்ள இரு உறுப்புகளையும் கழிக்கவும்.',
+                  r'Q(x)=(x-b)(x+b)|Q(x)=x^2-b^2|Q(x)=x^2-(8+2\sqrt{15})|Q(x)=x^2-8-2\sqrt{15}'),
+                b('Each root makes one factor zero. Multiply the quadratics using the difference of squares to remove the radical.',
+                  'ஒவ்வொரு மூலத்தையும் பிரதியிடும்போது ஒரு காரணி பூச்சியமாகும். வர்க்கங்களின் வித்தியாச வாய்ப்பாட்டைப் பயன்படுத்தி இரு கோவைகளையும் பெருக்கினால் வர்க்கமூலம் நீங்கும்.',
+                  r'P(x)Q(x)=0|(x^2-8+2\sqrt{15})(x^2-8-2\sqrt{15})=0|'
+                  r'(x^2-8)^2-(2\sqrt{15})^2=0|(x^2-8)^2-4\cdot15=0|(x^2-8)^2-60=0'),
+                b('Expand the square and combine the constants. All coefficients are now rational.',
+                  'வர்க்கத்தை விரித்து மாறிலிகளைச் சேர்க்கவும். இப்போது எல்லாக் கெழுக்களும் விகிதமுறு எண்கள்.',
+                  r'(x^2)^2-2\cdot x^2\cdot8+8^2-60=0|x^4-16x^2+64-60=0|x^4-16x^2+4=0')
+            ], why)]
 
 
 def parabola():
