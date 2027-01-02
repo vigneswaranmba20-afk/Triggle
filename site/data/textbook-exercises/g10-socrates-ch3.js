@@ -2028,7 +2028,7 @@
       },
       working: {
         2: {...bilingual('Divide by four and factor.', 'நான்கால் வகுத்துக் காரணிப்படுத்துக.'),
-          math: display('\\begin{array}{l|l}k^2-5k+6=0&(-2)(-3)=6\\\\(k-2)(k-3)=0&-2-3=-5\\end{array}',
+          math: display('\\small\\begin{array}{l|l}k^2-5k+6=0&\\scriptstyle(-2)(-3)=6\\\\(k-2)(k-3)=0&\\scriptstyle-2-3=-5\\end{array}',
             'k² − 5k + 6 = (k − 2)(k − 3) = 0. Product 6, sum −5.')}
       },
       "understand": {
@@ -2073,11 +2073,10 @@
       },
       working: {
         2: {...bilingual('Divide by four, split the middle term and group.', 'நான்கால் வகுத்து நடு உறுப்பைப் பிரித்துத் தொகுக்க.'),
-          math: display('\\begin{array}{l|l}9k^2-10k+1=0&(-9)(-1)=9\\\\9k^2-9k-k+1=0&-9-1=-10\\end{array}',
-            '9k² − 10k + 1 = 9k² − 9k − k + 1 = 0. Product 9, sum −10.')},
-        3: {...bilingual('Extract the common factor and solve.', 'பொதுக் காரணியை வெளியே எடுத்துத் தீர்க்க.'),
-          math: display('\\begin{aligned}9k(k-1)-(k-1)&=0\\\\(9k-1)(k-1)&=0\\\\k&=\\dfrac19,\\ 1\\end{aligned}',
-            '9k(k − 1) − (k − 1) = (9k − 1)(k − 1) = 0. k = 1/9 or 1.')}
+          math: display('\\small\\begin{gathered}\\begin{array}{l|l}9k^2-10k+1=0&\\scriptstyle(-9)(-1)=9\\\\9k^2-9k-k+1=0&\\scriptstyle-9-1=-10\\end{array}\\\\9k(k-1)-(k-1)=0\\\\(9k-1)(k-1)=0\\end{gathered}',
+            '9k² − 10k + 1 = 9k² − 9k − k + 1 = 9k(k − 1) − (k − 1) = (9k − 1)(k − 1) = 0. Product 9, sum −10.')},
+        3: {...bilingual('Set each factor equal to zero.', 'ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமமாக்குக.'),
+          math: display('k=\\dfrac19,\\ 1','k = 1/9 or 1.')}
       },
       "understand": {
         "en": "The leading coefficient depends on k. It must remain nonzero for a quadratic equation.",
@@ -4236,6 +4235,18 @@
     ]
   },
   "c10-3-example-3-41": {
+    working: {
+      0: {...bilingual('Compare the discriminant with zero.', 'தன்மைகாட்டியைப் பூச்சியத்துடன் ஒப்பிடுக.'),
+          math: display('\\begin{gathered}\\Delta=b^2-4ac\\\\(i)\\ \\Delta=0\\qquad(ii)\\ \\Delta<0\\end{gathered}', 'Δ = b² − 4ac. (i) Δ = 0. (ii) Δ < 0.')},
+      1: {...bilingual('In (i), expand, divide by four and factor.', '(i) இல் விரித்து நான்கால் வகுத்துக் காரணிப்படுத்துக.'),
+          math: display('\\begin{gathered}[-(8k+4)]^2-4k(81)=0\\\\64k^2+64k+16-324k=0\\\\64k^2-260k+16=0\\\\16k^2-65k+4=0\\\\(16k-1)(k-4)=0\\\\k=\\dfrac1{16},\\ 4\\end{gathered}',
+            '(8k + 4)² − 324k = 0. Divide by four. (16k − 1)(k − 4) = 0. k = 1/16 or 4.')},
+      2: {...bilingual('In (ii), find where the product is negative.', '(ii) இல் பெருக்கல் குறையாகும் இடைவெளியைக் காண்க.'),
+          math: display('\\begin{gathered}(k+1)^2-4(k+9)<0\\\\k^2+2k+1-4k-36<0\\\\k^2-2k-35<0\\\\(k+5)(k-7)<0\\\\-5<k<7\\end{gathered}',
+            '(k + 1)² − 4(k + 9) < 0. (k + 5)(k − 7) < 0. −5 < k < 7.')},
+      3: {...bilingual('Test a point between the zeros.', 'பூச்சியங்களுக்கு இடையில் ஒரு மதிப்பைச் சோதிக்க.'),
+          math: display('\\begin{gathered}k=0\\\\9x^2+x+1=0\\\\\\Delta=1-36\\\\\\Delta=-35<0\\end{gathered}', 'k = 0 gives 9x² + x + 1 = 0 and Δ = −35.')}
+    },
     derivations: {
       0: {...bilingual('The exceptional values give linear equations. Each has one simple real root.',
               'விதிவிலக்கான மதிப்புகளில் நேரியல் சமன்பாடுகள் கிடைக்கும். ஒவ்வொன்றுக்கும் ஒரு தனி மெய் மூலம் உண்டு.'),
