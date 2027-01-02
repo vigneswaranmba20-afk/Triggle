@@ -213,6 +213,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     teacher_notes(full_rows)
     from edition2025 import guru_ch3
     guru_ch3.attach(full_rows)
+    guru_ch3.label_axes(full)
     (full/'questions.json').write_text(json.dumps(full_rows, ensure_ascii=False, separators=(',', ':')))
     shutil.copyfile(HERE/'edition2025/equations.js', full/'equations.js')
     page = full/'index.html'

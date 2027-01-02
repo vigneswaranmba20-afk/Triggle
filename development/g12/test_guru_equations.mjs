@@ -73,6 +73,11 @@ export async function checkEquations(page,base,lang){
     ['ex3.3-q4','R=k-2'],
     ['ex3.3-q6-ii','8+(-7)=1'],
     ['ex3.4-q2','(4,4)=4(1,1)'],
+    ['ex3.5-q6','t^2-12t+32=0'],
+    ['ex3.5-q7','Q(x)=2x^2+5x+2'],
+    ['ex3.6-q1','p=4-2n'],
+    ['ex3.6-q2','\\Delta=-39'],
+    ['example-3.7','\\Delta=16(p-2)(p+1)'],
     ['example-3.24','(6x-1)(x-2)=6x^2-13x+2']
   ]){
     const id='g12-ch3-'+route;
@@ -86,6 +91,20 @@ export async function checkEquations(page,base,lang){
       assert.equal(await main.locator('.exercise-identity').innerText(),(lang==='en'?'Exercise ':'பயிற்சி ')+route.slice(2,5));
     }else assert.equal(await main.locator('.exercise-identity').count(),0);
     if(route==='ex3.2-q1')assert.equal(await panel.locator('.sign-chart tbody tr:visible').count(),5);
+    if(route==='ex3.5-q6'){
+      const rows=panel.locator('.working-pair');
+      assert.equal(await rows.count(),3);
+      assert(await rows.evaluateAll(items=>items.every(row=>{
+        const [main,note]=row.children;
+        return parseInt(getComputedStyle(note).borderInlineStartWidth)>0 &&
+          note.getBoundingClientRect().left>=main.getBoundingClientRect().right-1;
+      })));
+    }
+    if(route==='ex3.5-q7')assert.equal(await panel.locator('.synthetic:visible').count(),2);
+    if(route==='ex3.6-q1')assert.deepEqual(await panel.locator('.sign-run').evaluateAll(runs=>
+      runs.map(row=>row.querySelectorAll('.changed-sign').length)),[4,3]);
+    if(route==='ex3.6-q2')await panel.locator('.question-figure img').waitFor();
+    if(route==='example-3.7')assert.equal(await panel.locator('.critical-point:not(.included)').count(),2);
     if(route==='ex3.3-q4'){
       assert.equal(await panel.locator('.synthetic tr:last-child td:last-child').innerText(),'k−2');
       await main.locator('#method-1').click();

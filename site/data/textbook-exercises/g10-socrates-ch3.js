@@ -6,6 +6,19 @@
   const stage = (indexes, marks, en, ta) => ({indexes, marks, title: bilingual(en, ta)});
   const display = (latex, fallback) => ({latex, fallback, display: true});
 
+  // These discriminants have a positive leading coefficient and two simple zeros.
+  // A solid point denotes an included zero, a hollow point an excluded boundary.
+  const signLine = (lo, hi, equal, fallback) => {
+    const point = equal ? '\\bullet' : '\\circ';
+    return display('\\begin{array}{ccccc}+&0&-&0&+\\\\\\longleftarrow&'+point+
+      '&\\text{——}&'+point+'&\\longrightarrow\\\\&'+lo+'&&'+hi+'&\\end{array}', fallback);
+  };
+  const equalRoots = (lo, hi, fallback) => ({
+    ...bilingual('The factors have opposite signs between the zeros and matching signs outside. Only the filled points give equal roots.',
+      'இரு பூச்சியங்களுக்கிடையே காரணிகளின் குறிகள் வேறுபடும். வெளியே குறிகள் ஒரே வகை. நிரப்பிய புள்ளிகளில் மட்டுமே சமமான மூலங்கள் கிடைக்கும்.'),
+    math: signLine(lo, hi, true, fallback)
+  });
+
   window.TriggleG10SocratesChapter3 = {
     'c10-3-ex3-1-q1-i': {
       understand: bilingual(
@@ -2008,6 +2021,16 @@
       ]
     },
     "c10-3-ex3-13-q2-i": {
+      derivations: {
+        0: {...bilingual('Exclude the linear case.', 'நேரியல் நிலையை விலக்குக.'),
+            math: display('k=\\dfrac65:\\quad \\dfrac{12}5x+1=0','k = 6/5 gives (12/5)x + 1 = 0')},
+        3: equalRoots('2','3','Δ signs +, 0, −, 0, +. Include 2 and 3.')
+      },
+      working: {
+        2: {...bilingual('Divide by four and factor.', 'நான்கால் வகுத்துக் காரணிப்படுத்துக.'),
+          math: display('\\begin{array}{l|l}k^2-5k+6=0&(-2)(-3)=6\\\\(k-2)(k-3)=0&-2-3=-5\\end{array}',
+            'k² − 5k + 6 = (k − 2)(k − 3) = 0. Product 6, sum −5.')}
+      },
       "understand": {
         "en": "The leading coefficient depends on k. It must remain nonzero for a quadratic equation.",
         "ta": "இருபடிக் கெழு k-ஐப் பொறுத்தது. சமன்பாடு இருபடியாக இருக்க அக்கெழு பூச்சியமல்லாமல் இருக்க வேண்டும்."
@@ -2043,6 +2066,19 @@
       ]
     },
     "c10-3-ex3-13-q2-ii": {
+      derivations: {
+        0: {...bilingual('Exclude the linear case.', 'நேரியல் நிலையை விலக்குக.'),
+            math: display('k=0:\\quad 2x+16=0','k = 0 gives 2x + 16 = 0')},
+        3: equalRoots('\\frac19','1','Δ signs +, 0, −, 0, +. Include 1/9 and 1.')
+      },
+      working: {
+        2: {...bilingual('Divide by four, split the middle term and group.', 'நான்கால் வகுத்து நடு உறுப்பைப் பிரித்துத் தொகுக்க.'),
+          math: display('\\begin{array}{l|l}9k^2-10k+1=0&(-9)(-1)=9\\\\9k^2-9k-k+1=0&-9-1=-10\\end{array}',
+            '9k² − 10k + 1 = 9k² − 9k − k + 1 = 0. Product 9, sum −10.')},
+        3: {...bilingual('Extract the common factor and solve.', 'பொதுக் காரணியை வெளியே எடுத்துத் தீர்க்க.'),
+          math: display('\\begin{aligned}9k(k-1)-(k-1)&=0\\\\(9k-1)(k-1)&=0\\\\k&=\\dfrac19,\\ 1\\end{aligned}',
+            '9k(k − 1) − (k − 1) = (9k − 1)(k − 1) = 0. k = 1/9 or 1.')}
+      },
       "understand": {
         "en": "The leading coefficient depends on k. It must remain nonzero for a quadratic equation.",
         "ta": "இருபடிக் கெழு k-ஐப் பொறுத்தது. சமன்பாடு இருபடியாக இருக்க அக்கெழு பூச்சியமல்லாமல் இருக்க வேண்டும்."
@@ -4200,6 +4236,16 @@
     ]
   },
   "c10-3-example-3-41": {
+    derivations: {
+      0: {...bilingual('The exceptional values give linear equations. Each has one simple real root.',
+              'விதிவிலக்கான மதிப்புகளில் நேரியல் சமன்பாடுகள் கிடைக்கும். ஒவ்வொன்றுக்கும் ஒரு தனி மெய் மூலம் உண்டு.'),
+          math: display('\\begin{aligned}(i)\\ k=0 &: -4x+81=0\\\\(ii)\\ k=-9 &: -8x+1=0\\end{aligned}',
+            '(i) k = 0 gives −4x + 81 = 0. (ii) k = −9 gives −8x + 1 = 0.')},
+      2: equalRoots('\\frac1{16}','4','(i) Δ signs +, 0, −, 0, +. Include 1/16 and 4.'),
+      3: {...bilingual('In (ii) the factors have opposite signs only between the open points. The endpoints give equal real roots and must be excluded.',
+              '(ii) இல் திறந்த முனைகளுக்கு இடையில் மட்டுமே காரணிகளின் குறிகள் வேறுபடும். முனைகளில் சமமான மெய் மூலங்கள் கிடைப்பதால் அவற்றை விலக்குக.'),
+          math: signLine('-5','7',false,'(ii) Δ signs +, 0, −, 0, +. Exclude −5 and 7.')}
+    },
     "understand": {
       "en": "Part (i) needs a zero discriminant and k ≠ 0. Part (ii) needs a negative discriminant and k ≠ −9.",
       "ta": "பகுதி (i)-இல் தன்மைகாட்டி பூச்சியமாகவும் k ≠ 0 ஆகவும் வேண்டும். பகுதி (ii)-இல் தன்மைகாட்டி குறையாகவும் k ≠ −9 ஆகவும் வேண்டும்."
