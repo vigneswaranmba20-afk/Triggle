@@ -63,7 +63,7 @@ class ChapterThree(unittest.TestCase):
                     if not step.get('division'):
                         continue
                     root, coeff, products, result = step['division']
-                    c = Rational({r'\dfrac{1}{2}':'1/2', r'\dfrac{4}{3}':'4/3'}.get(root,root))
+                    c = Rational({r'\dfrac{1}{3}':'1/3',r'\dfrac{1}{2}':'1/2', r'\dfrac{4}{3}':'4/3'}.get(root,root))
                     p = Poly.from_list([k if n=='k' else n for n in coeff],x)
                     q,r = p.div(Poly(x-c,x))
                     self.assertEqual(products, [c*a for a in q.all_coeffs()])
@@ -83,6 +83,36 @@ class ChapterThree(unittest.TestCase):
             table = next(s['chart'] for s in self.methods[route][0]['steps'] if 'chart' in s)
             self.assertEqual(expand(b*b-4*a*c-b.coeff(k)**2*(k-table['lo'])*(k-table['hi'])),0)
             self.assertLess(table['lo'],table['hi'])
+
+    def test_sign_changes_and_zero_multiplicity(self):
+        for i, pairs in enumerate([[(4,3,0)], [(2,0,0),(2,0,0)], [(2,1,0)], [(1,1,7)], [(0,0,1)]],1):
+            steps = self.methods[f'ex3.6-q{i}'][0]['steps']
+            strips = [s['variations'] for s in steps if 'variations' in s]
+            self.assertEqual(len(strips), 2*len(pairs))
+            for j, (pos,neg,z) in enumerate(pairs):
+                for strip, target in zip(strips[2*j:2*j+2], (pos,neg)):
+                    signs = strip['signs']
+                    self.assertEqual(sum(a!=b for a,b in zip(signs, signs[1:])), target)
+                    self.assertEqual(strip['count'], target)
+                self.assertIn(f'z={z}',self.math(f'ex3.6-q{i}'))
+
+    def test_original_equation_and_factorisation(self):
+        t = symbols('t', positive=True)
+        self.assertEqual(expand((64*t**3-1)*(t**3-64)),64*t**6-4097*t**3+64)
+        for n in (-3,-1,1,2,3):
+            for v, rhs in [(4,63),(Rational(1,4),-63)]:
+                power=(Rational(v)**n)**Rational(3,2*n)
+                self.assertEqual(8*power-8/power,rhs)
+        self.assertIn(r'=-63\ne63',self.math('ex3.5-q3'))
+        for n in (2,3):
+            self.assertEqual(4**n-3*2**(n+2)+2**5,0)
+        for route, roots in [('5-ii',['1','-1']), ('7',[r'\dfrac{1}{3}','3'])]:
+            blocks = self.methods['ex3.5-q'+route][0]['steps']
+            self.assertEqual([b['division'][0] for b in blocks if 'division' in b],roots)
+        self.assertEqual(len(self.methods['ex3.5-q4']),2)
+        a,b,c = symbols('a b c')
+        self.assertEqual(expand((a*b+b*c+c*a)**2-2*a*b*c*(a+b+c)),
+                         a**2*b**2+b**2*c**2+c**2*a**2)
 
     def test_six(self):
         for route, q, r, p in [

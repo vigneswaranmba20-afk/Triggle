@@ -151,7 +151,11 @@ def assert_equations_review(page, panel, qid, lang):
     review = REVIEWED[qid]
     stages = panel.locator('.vp-stage').all()
     for stage, expected in zip(stages, [review['plan'], *review['steps'], review['why']], strict=True):
-        assert_socrates_paragraph(page, stage, expected[lang], display_math=expected['math'])
+        formulas = []
+        for i, tex in enumerate(expected['math']):
+            formulas.append(tex)
+            formulas.extend(expected.get('sideWork', {}).get(str(i), []))
+        assert_socrates_paragraph(page, stage, expected[lang], display_math=formulas)
     expect(panel.locator('.answer + .vp-stage')).to_have_count(1)
 
 

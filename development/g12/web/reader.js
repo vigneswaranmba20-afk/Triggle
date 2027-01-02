@@ -293,6 +293,13 @@ function chapter1MatrixLayout(tex){
 // Keep the literal prompt in MathML. Break at summand boundaries, inside
 // the outer brackets only. KaTeX otherwise treats each pair as a single box.
 function goldPromptLayout(route,source){
+  // Restore the continuous polynomial at its original summand boundaries.
+  // Keep the literal bilingual source (including author line breaks) in MathML.
+  if(/^g12-ch3-ex3\.[56]-/.test(route) && source.startsWith('\\begin{aligned}&') &&
+     !source.includes('\\left') && !source.includes('\\right') && source.includes('\\\\')){
+    const single=source.slice('\\begin{aligned}&'.length,-'\\end{aligned}'.length).replace(/\\\\\s*&\s*\\q?quad(?:\{\})?/g,'');
+    if(!/[&]|\\\\/.test(single))return single;
+  }
   if(route==='g12-ch4-example-4.18' && source.startsWith(String.raw`\tan\left[\dfrac{1}{2}\sin^{-1}`)){
     return String.raw`\tan\!\left[\begin{aligned}&\dfrac12\sin^{-1}\!\left(\dfrac{2a}{1+a^2}\right)\\&+\dfrac12\cos^{-1}\!\left(\dfrac{1-a^2}{1+a^2}\right)\end{aligned}\right]`;
   }
@@ -752,7 +759,11 @@ function paragraph(b,options){
       }else{
         const tex=parts[i];
         if(!tex.trim())continue;
-        if(isDisplayTex(tex)||isChapter9DisplayIntegral(tex,parts[i-1],parts[i+1],options?.displayIntegrals)){
+        // Only lift a complete equation following an instruction, never a short parameter in prose.
+        const stem=options?.displayIntegrals && tex.includes('=') &&
+          (/(?:solve|equation|satisfying|தீர்க்க|சமன்பாடு)\s*[:.]?\s*$/iu.test(parts[i-1]) ||
+           /^\s*எனும் சமன்பாட/u.test(parts[i+1]));
+        if(stem||isDisplayTex(tex)||isChapter9DisplayIntegral(tex,parts[i-1],parts[i+1],options?.displayIntegrals)){
           flushP();
           lastDisplayRow=appendDisplayRow(n,tex);
         }else{
@@ -782,7 +793,17 @@ function paragraph(b,options){
     }
     flushP();
   }
-  for(const formula of (b.math||[]))n.append(math(formula,true));
+  for(const [i,tex] of (b.math||[]).entries()){
+    const formula=math(tex,true);
+    const notes=b.sideWork?.[i];
+    if(!notes){n.append(formula);continue;}
+    const row=el('div','','working-pair');
+    const aside=el('aside');
+    aside.setAttribute('aria-label',T('Supporting calculation','துணைக் கணக்கீடு'));
+    aside.append(...notes.map(note=>math(note,true)));
+    row.append(formula,aside);
+    n.append(row);
+  }
   return n;
 }
 function section(title,blocks,style='card'){

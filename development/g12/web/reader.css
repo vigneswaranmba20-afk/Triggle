@@ -822,3 +822,37 @@ main[data-route^="g12-ch2-"] .prompt .formula-inline:not(.formula-scroll) {
 .sign-chart td:last-child {overflow-wrap:anywhere;line-height:1.45;text-align:start}
 .sign-chart caption {font-weight:700;padding-bottom:.35rem}
 .sign-chart .katex {font-size:1em}
+
+/* Auxiliary arithmetic belongs to its equation in reading and print order. */
+.working-pair{display:grid;grid-template-columns:minmax(0,55fr) minmax(0,45fr);align-items:stretch;break-inside:avoid}
+.working-pair>aside{border-inline-start:2px solid #688c87;padding-inline-start:.5rem;display:grid;align-content:center;min-width:0}
+.working-pair .formula{align-self:center;margin:0;min-width:0}
+.working-pair aside .formula{font-size:.92em}
+.working-pair aside .katex-display>.katex{text-align:start}
+@media(max-width:350px){
+  .working-pair{grid-template-columns:minmax(0,1fr)}
+  .working-pair>aside{margin-inline-start:1.25rem}
+}
+.sign-line,.sign-variations{max-width:35rem;margin:1rem auto;text-align:center;break-inside:avoid}
+.sign-axis{display:grid;grid-template-columns:1fr 0 1fr 0 1fr;position:relative;margin:.25rem .8rem;font:bold 1.15rem/1.5 system-ui}
+.sign-axis::before,.sign-axis::after{content:'';position:absolute;top:calc(1.72rem - 4px);border:6px solid transparent}
+.sign-axis::before{border-right-color:currentColor;left:-.66rem}
+.sign-axis::after{border-left-color:currentColor;right:-.66rem}
+.interval-sign{border-bottom:3px solid currentColor;margin-bottom:1.8rem}
+.interval-sign:first-child,.interval-sign:last-child{border-bottom:5px double currentColor}
+.critical-point{position:relative;justify-self:center;padding-top:2rem}
+.critical-point::before{content:'';position:absolute;top:calc(1.72rem - 5px);left:calc(50% - 7px);width:10px;height:10px;box-sizing:content-box;border:2px solid currentColor;border-radius:50%;background:white}
+.critical-point.included::before{background:currentColor}
+.sign-variations{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem 1rem}
+.sign-run{display:inline-flex;font:bold 1.15rem/1.4 system-ui;padding-top:.65rem}
+.sign-run>span{position:relative;width:1.42rem}
+.changed-sign::before{content:'';position:absolute;right:50%;bottom:100%;width:100%;height:.55rem;border:2px solid currentColor;border-bottom:0;border-radius:1em 1em 0 0}
+.prompt .step:has(>.formula-display-row .mtable)>.formula-display-row{flex-basis:100%}
+@media print{.sign-axis,.sign-run{print-color-adjust:exact}.synthetic,.sign-chart,.sign-line,.sign-variations{break-inside:avoid}}
+
+.sign-chart th .katex-html{white-space:nowrap}
+.sign-chart th .katex{font-size:.95em}
+@media(max-width:540px){
+  .working-pair>aside{padding-inline-start:.25rem}
+  .working-pair .katex-display>.katex{text-align:start}
+}

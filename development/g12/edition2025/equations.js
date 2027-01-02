@@ -105,13 +105,45 @@ function signChart({variable,lo,hi,factors}){
   return table;
 }
 
+function signLine({variable,lo,hi,closed}){
+  const line=el('div','','sign-line');
+  const relation=closed?'≥':'>';
+  line.append(el('div','Δ '+relation+' 0','line-key'));
+  const axis=el('div','','sign-axis');
+  for(const value of ['+',lo,'−',hi,'+']){
+    if(typeof value==='number'){
+      const point=el('span',String(value).replace('-','−'),'critical-point');
+      point.classList.toggle('included',closed);
+      axis.append(point);
+    }else axis.append(el('span',value,'interval-sign'));
+  }
+  axis.setAttribute('aria-hidden','true');
+  line.append(axis,el('div',variable+' · '+(closed?T('Filled points included','நிரப்பிய முனைகள் உட்படும்'):
+    T('Open points excluded','திறந்த முனைகள் விலக்கப்படும்'))));
+  return line;
+}
+
+function variations({label,signs,count}){
+  const group=el('div','','sign-variations');
+  group.append(math(label,false));
+  const row=el('span','','sign-run');
+  signs.forEach((sign,i)=>{
+    const mark=el('span',sign);
+    if(i&&signs[i-1]!==sign)mark.className='changed-sign';
+    row.append(mark);
+  });
+  group.append(row,el('span',T('Changes','குறி மாற்றங்கள்')+' · '+count));
+  return group;
+}
+
 function equationMethod(panel,q,review,item,slot){
   const stage=(title,block)=>{
     const section=el('section','','vp-stage guru-stage');
     if(title)section.append(el('h3',title));
     if(block.division)section.append(...divisionTable(block.division));
+    if(block.variations)section.append(variations(block.variations));
     section.append(paragraph(block));
-    if(block.chart)section.append(signChart(block.chart));
+    if(block.chart)section.append(signLine(block.chart),signChart(block.chart));
     panel.append(section);
     return section;
   };
@@ -125,7 +157,7 @@ function equationMethod(panel,q,review,item,slot){
     section.dataset.solutionStep=i+1;
     if(slot===i+1){
       const head=el('div','','vp-stage-heading');
-      head.append(el('h3',T('Intersection points','வெட்டுப்புள்ளிகள்')));
+      head.append(el('h3',q.exercise==='3.6'?T('Axis crossings','அச்சு வெட்டுகள்'):T('Intersection points','வெட்டுப்புள்ளிகள்')));
       section.prepend(head,renderSocratesFigure(q,item));
     }
   });

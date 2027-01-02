@@ -2,6 +2,7 @@
 from fractions import Fraction
 
 from .guru_equations import b, method
+from . import guru_reciprocal as reciprocal, guru_signs
 
 
 def work(rows):
@@ -55,7 +56,7 @@ def signs(var, lo, hi, equation, calculation, leading, middle, constant, repeate
               rf'\Delta=0|{lower if lo==0 else "("+lower+")"}({upper})=0|{lower}=0\quad\lor\quad {upper}=0|{var}\in\{{{lo},{hi}\}}')
     chart = dict(b('These points split the number line into three open intervals. Each linear factor can change sign only at its own zero.',
                    'இப்புள்ளிகள் எண் கோட்டை மூன்று திறந்த இடைவெளிகளாகப் பிரிக்கின்றன. ஒவ்வொரு நேரியல் காரணியும் பூச்சியமாகும் இடத்தில் மட்டுமே குறி மாறலாம்.'),
-                 chart=dict(variable=var, lo=lo, hi=hi, factors=[lower, upper]))
+                 chart=dict(variable=var, lo=lo, hi=hi, factors=[lower, upper], closed=(lo, hi)==(-6, 6)))
     return method(plan, [
         b('Substitute in the discriminant and factor.', 'பண்புகாட்டியில் பிரதியிட்டுக் காரணிப்படுத்துக.', r'\Delta=b^2-4ac|'+calculation),
         zeros, chart,
@@ -436,7 +437,7 @@ def quartics():
 
 
 def transfer():
-    # The palindromic quartic has a known nonzero pair. Keep long division first.
+    # The palindromic quartic has a known nonzero pair. Retain both earlier alternatives.
     plan = b('The constant is nonzero. The coefficients read the same backwards, so a nonzero root and its reciprocal occur together.',
              'மாறிலி பூச்சியமல்ல. கெழுக்கள் எதிர் வரிசையிலும் மாறாததால் பூச்சியமற்ற மூலமும் அதன் தலைகீழும் ஒன்றாக வரும்.',
              r'P(0)=6|x^4P(\dfrac1x)=P(x)|\alpha=\dfrac13|\beta=3')
@@ -463,7 +464,22 @@ def transfer():
                     'ஒவ்வொரு முனையிலும் இரட்டை மூலத்தை இருமுறை எண்ணுக. பூச்சியத்துடன் மூன்று மெய் மூலங்கள் வெளிப்புற இடைவெளிகளில் முனைகள் உட்படக் கிடைக்கும்.',
                     r'k\le-6\quad\lor\quad k\ge6|\lvert k\rvert\ge6')
     return {
-        'ex3.5-q7':[division_method, sums],
+        'ex3.5-q7':reciprocal.known(division, [division_method, sums]),
+        'ex3.5-q3':reciprocal.powers(),
+        'ex3.5-q4':reciprocal.radicals(),
+        'ex3.5-q5-i':[reciprocal.symmetric()],
+        'ex3.5-q5-ii':reciprocal.opposite(division),
+        'ex3.5-q6':[reciprocal.exponential()],
+        'example-3.6':[reciprocal.squared_roots()],
+        'example-3.28':[reciprocal.symmetric(True)],
+        'example-3.27':[method(
+            b('For odd degree the reversed coefficients agree in Type I and are opposites in Type II. Substitution forces a root at minus one in Type I and at one in Type II. Here the coefficients agree.',
+              'ஒற்றைப் படியில் எதிரெதிர்க் கெழுக்கள் முதல் வகையில் சமம். இரண்டாம் வகையில் அவை எதிர்மதிப்புகள். பிரதியிட்டால் முதல் வகையில் எதிர் ஒன்றும் இரண்டாம் வகையில் ஒன்றும் மூலமாகும். இங்கு கெழுக்கள் சமம்.',
+              'P(x)=7x^3-43x^2-43x+7|P(-1)=-7-43+43+7|P(-1)=0'),
+            [*division(-1,[7,-43,-43,7],'7x^2-50x+7'),
+             solve(r'7x^2-50x+7=0|(7x-1)(x-7)=0|x=\dfrac17\quad\lor\quad x=7')],
+            b('The remaining roots are reciprocals.', 'எஞ்சிய மூலங்கள் ஒன்றுக்கொன்று தலைகீழிகள்.',r'7\cdot\dfrac17=1'))],
+        **guru_signs.routes(),
         'ex3.7-q6':[real],
         'example-3.9':[method(
             b('A rational polynomial vanishing at this quadratic surd also vanishes at its conjugate, since the sign change fixes rational numbers.',
@@ -486,7 +502,22 @@ def transfer():
               '«q=r» எனும் இரட்டை மூலம் உட்பட இரு மதிப்புகளும் விகிதமுறு எண்கள்.'))]}
 
 
+def label_axes(directory):
+    # Annotate the verified curves in the full reader only. Preserve their geometry.
+    graph = directory / 'descartes-parabolas.svg'
+    ticks = """  <path stroke="#526071" fill="none" d="M86 112v6 M212 112v6 M254 112v6 M41 37h6 M86 300v6 M128 300v6 M170 300v6 M212 300v6 M254 300v6 M41 207h6"/>
+  <g font-family="sans-serif" font-size="14" fill="#253041" text-anchor="middle">
+    <text x="30" y="42">6</text><text x="86" y="133">1</text><text x="254" y="133">5</text>
+    <text x="27" y="212">16</text><text x="86" y="322">1</text><text x="254" y="322">5</text>
+  </g>
+"""
+    source = graph.read_text()
+    if ticks not in source:
+        graph.write_text(source.replace('</svg>', ticks+'</svg>'))
+
+
 def attach(rows):
+    exams = reciprocal.exam_scripts()
     groups = {
         'ex3.2-q1':[signs('k',0,8,'2x^2+kx+k=0',
             r'\Delta=k^2-4(2)(k)|\Delta=k^2-8k|\Delta=k(k-8)',2,'k','k',
@@ -535,6 +566,10 @@ def attach(rows):
     }
     for q in rows:
         key = q['id'].removeprefix('g12-ch3-')
+        if key in exams and 'examSteps' in q:
+            q['examSteps'] = [
+                dict(en=en, ta=ta, math=forms, m=old['m'])
+                for old, (en, ta, *forms) in zip(q['examSteps'], exams[key], strict=True)]
         if key in groups:
             q['guruMethods'] = groups.pop(key)
     if groups:

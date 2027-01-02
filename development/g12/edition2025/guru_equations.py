@@ -39,9 +39,10 @@ def box():
            r'x^3+(1+2+3)x^2+(1\cdot2+2\cdot3+3\cdot1)x+1\cdot2\cdot3=x^3+52|'
            r'x^3+6x^2+(2+6+3)x+6=x^3+52|x^3+6x^2+11x+6=x^3+52|'
            r'x^3+6x^2+11x+6-x^3-52=0|6x^2+11x-46=0'),
-         b('Split the middle coefficient into two numbers with product 6 times «-46» and sum 11. Group the common factors.',
+         dict(b('Split the middle coefficient into two numbers with product 6 times «-46» and sum 11. Group the common factors.',
            'நடுக் கெழுவைப் பிரிக்க இரு எண்களின் பெருக்கல் பலன் 6 மடங்கு «-46» ஆகவும் கூடுதல் 11 ஆகவும் இருக்க வேண்டும். பொதுக் காரணியை வெளியே எடுப்போம்.',
-           r'6(-46)=-276|23(-12)=-276|23-12=11|6x^2+23x-12x-46=0|x(6x+23)-2(6x+23)=0|(6x+23)(x-2)=0'),
+           r'6x^2+23x-12x-46=0|x(6x+23)-2(6x+23)=0|(6x+23)(x-2)=0'),
+              sideWork={'0':['6(-46)=-276'],'1':['23(-12)=-276'],'2':['23-12=11']}),
          b('A zero product has a zero factor. The first gives a negative length, so reject it.',
            'பெருக்கல் பலன் பூச்சியம் எனில் ஒரு காரணி பூச்சியம். முதல் காரணியால் கிடைக்கும் நீளம் எதிர்மம் என்பதால் அதை நீக்குவோம்.',
            r'6x+23=0|6x=-23|x=-\dfrac{23}{6}|x-2=0|x=2'),
